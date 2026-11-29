@@ -1,0 +1,23 @@
+name: Check R04 import environment
+on:
+  push:
+    branches:
+      - checkpoint/import-r04-20261129
+    paths:
+      - .github/workflows/import-preflight.yml
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check standard transfer tools
+        shell: bash
+        run: |
+          set -euo pipefail
+          git --version
+          python3 --version
+          gh --version
+          test -n "$GITHUB_REPOSITORY"
+          printf 'R04 import environment ready. No source or main-branch changes made.\n'
