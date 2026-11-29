@@ -1,0 +1,15 @@
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/disc.c: In function 'er_disc_resolve':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/disc.c:63:8: warning: implicit declaration of function 'strcmp' [-Wimplicit-function-declaration]
+     if(strcmp(name,cached_member)!=0){
+        ^~~~~~
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/disc.c:63:8: note: 'strcmp' is defined in header '<string.h>'; did you forget to '#include <string.h>'?
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/disc.c:5:1:
++#include <string.h>
+ 
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/disc.c:63:8:
+     if(strcmp(name,cached_member)!=0){
+        ^~~~~~
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/disc.c:74:9: warning: implicit declaration of function 'strcpy' [-Wimplicit-function-declaration]
+         strcpy(cached_member,name);cached_range=range;
+         ^~~~~~
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/disc.c:74:9: note: 'strcpy' is defined in header '<string.h>'; did you forget to '#include <string.h>'?

@@ -1,0 +1,22 @@
+{
+  "file_bytes": 24496,
+  "image_bytes": 24268,
+  "memory_bytes": 24268,
+  "required_block_bytes": 24496,
+  "relocation_count": 41,
+  "package_sha256": "c941847c99624e6b12bcf348cdf26deb12ae6e424e2bd90d22b29cee02e204f2"
+}
+{
+  "variant": "baseline",
+  "gate_passed": true,
+  "gate_error": null,
+  "metrics": {
+    "image_bytes": 24268,
+    "memory_bytes": 24268,
+    "executable_bytes": 22484,
+    "relocation_count": 41,
+    "file_bytes": 24496,
+    "required_block_bytes": 24496,
+    "margin_bytes": 80
+  }
+}

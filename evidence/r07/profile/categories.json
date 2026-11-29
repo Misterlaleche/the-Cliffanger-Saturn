@@ -1,0 +1,115 @@
+[
+  {
+    "name": "collision",
+    "pc_rule": "0x518 <= pc < 0xdbe"
+  },
+  {
+    "name": "scroll_word",
+    "pc_rule": "0x5d1e0 <= pc < 0x5d360"
+  },
+  {
+    "name": "scroll_long",
+    "pc_rule": "0x5d38e <= pc < 0x5dd8e"
+  },
+  {
+    "name": "map_pairs",
+    "pc_rule": "0x5de40 <= pc < 0x5deda"
+  },
+  {
+    "name": "loop_9b40",
+    "pc_rule": "pc in {0x9b40,0x9b42,0x9b44}"
+  },
+  {
+    "name": "loop_b0dc",
+    "pc_rule": "pc in {0xb0dc,0xb0de}"
+  },
+  {
+    "name": "geometry_2000_2fff",
+    "pc_rule": "0x2000 <= pc < 0x3000"
+  },
+  {
+    "name": "low_misc_below_9000",
+    "pc_rule": "pc < 0x9000 excluding selected collision/geometry"
+  },
+  {
+    "name": "graphics_9000_9fff",
+    "pc_rule": "0x9000 <= pc < 0xa000 excluding loop9b40"
+  },
+  {
+    "name": "graphics_a000_afff",
+    "pc_rule": "0xa000 <= pc < 0xb000"
+  },
+  {
+    "name": "graphics_b000_bfff",
+    "pc_rule": "0xb000 <= pc < 0xc000 excluding loopb0dc"
+  },
+  {
+    "name": "sprite_c000_cfff",
+    "pc_rule": "0xc000 <= pc < 0xd000"
+  },
+  {
+    "name": "sprite_d000_dfff",
+    "pc_rule": "0xd000 <= pc < 0xe000"
+  },
+  {
+    "name": "sprite_e000_efff",
+    "pc_rule": "0xe000 <= pc < 0xf000"
+  },
+  {
+    "name": "actors_1b000_1cfff",
+    "pc_rule": "0x1b000 <= pc < 0x1d000"
+  },
+  {
+    "name": "actors_57000_58fff",
+    "pc_rule": "0x57000 <= pc < 0x59000"
+  },
+  {
+    "name": "scroll_setup_5c000_5cfff",
+    "pc_rule": "0x5c000 <= pc < 0x5d000"
+  },
+  {
+    "name": "scroll_map_other_5d000_5ffff",
+    "pc_rule": "0x5d000 <= pc < 0x60000 excluding selected scroll/map bodies"
+  },
+  {
+    "name": "actors_60000_6050f",
+    "pc_rule": "0x60000 <= pc < 0x60510"
+  },
+  {
+    "name": "actor_60510_60fff",
+    "pc_rule": "0x60510 <= pc < 0x61000"
+  },
+  {
+    "name": "actors_61000_61fff",
+    "pc_rule": "0x61000 <= pc < 0x62000"
+  },
+  {
+    "name": "actors_62000_62b55",
+    "pc_rule": "0x62000 <= pc < 0x62b56"
+  },
+  {
+    "name": "actor_full_window_62b56_62c67",
+    "pc_rule": "0x62b56 <= pc < 0x62c68",
+    "qualification": "Address window containing the 77 R06 full-actor heads. This bucket does not itself prove that an admitted head was accelerated; non-head entries inside this window would also be included."
+  },
+  {
+    "name": "actors_73000_73fff",
+    "pc_rule": "0x73000 <= pc < 0x74000"
+  },
+  {
+    "name": "actors_74000_74fff",
+    "pc_rule": "0x74000 <= pc < 0x75000"
+  },
+  {
+    "name": "other_legacy_candidate",
+    "pc_rule": "remaining PCs for which the preserved conservative legacy bitmap is nonzero"
+  },
+  {
+    "name": "other_generic_candidate",
+    "pc_rule": "remaining PCs for which the preserved conservative legacy bitmap is zero"
+  },
+  {
+    "name": "actor_other_62c68_62fff",
+    "pc_rule": "0x62c68 <= pc < 0x63000"
+  }
+]

@@ -1,0 +1,375 @@
+{
+  "baseline_manifest": {
+    "bytes": 1556412246,
+    "captured_utc": "2026-11-29T11:14:22.180786+00:00",
+    "file_count": 17594,
+    "path": "/tmp/cliffhanger-r07/profile/source_identity.json",
+    "sha256": "6f624fda8bba80a81f56ac7f70a3de8718825f8d115dfc2995f7062249880002"
+  },
+  "changed_metadata_during_audit": [],
+  "checks": {
+    "baseline_file_count_matches_record": true,
+    "baseline_manifest_unchanged": true,
+    "exact_expected_added_paths": true,
+    "exact_expected_modified_paths": true,
+    "exact_six_integration_entries": true,
+    "files_stable_during_hashing": true,
+    "integration_manifest_unchanged": true,
+    "inventory_stable_during_audit": true,
+    "only_expected_compiled_source_changes": true,
+    "r06_frozen_cpu_copies_match": true,
+    "six_integration_hashes_and_lengths_match": true,
+    "zero_removed": true
+  },
+  "compiled_source_pins": {
+    "baseline_count": 103,
+    "changed_paths": [
+      "phase567/cpu/er567_actor_full.inc",
+      "phase567/cpu/er567_overlay.c"
+    ],
+    "missing_paths": []
+  },
+  "diff": {
+    "added": {
+      "phase567/cpu/er567_actor_words.inc": {
+        "bytes": 1385,
+        "sha256": "16907675b22e66f7149d901bc52355c8c2f2fc35c31a32eea61ed60a8ca58faa"
+      },
+      "tests/test_stage567_actor_words.py": {
+        "bytes": 4975,
+        "sha256": "cf93c95bfb038fad346d5b99f2610faf3cb6e8bb732670ad888d83a7e79b3697"
+      },
+      "tools/phase567_perf/actor_words_probe.c": {
+        "bytes": 2572,
+        "sha256": "a78f964c01cda02d5657c3cc2f7b171597b13b5fb57a648d39e5abb7f114ce0b"
+      },
+      "tools/phase567_perf/gen_actor_words.py": {
+        "bytes": 2043,
+        "sha256": "fb2e55a1d7795fa617a42fdfb58892c6fc2e6b3bf02059c5fd1a937934e19ecb"
+      }
+    },
+    "modified": {
+      "phase567/cpu/er567_actor_full.inc": {
+        "r06": {
+          "bytes": 6292,
+          "sha256": "fe902f64d96eb5649979f20af7e2713a44f8bf75cba84889bcf8b3a8dcb77b8f"
+        },
+        "r07": {
+          "bytes": 6318,
+          "sha256": "5ec0e2cd9f15e2fdcf8503e600adac07f6e21bd25453b19a9833d1164818b2bb"
+        }
+      },
+      "phase567/cpu/er567_overlay.c": {
+        "r06": {
+          "bytes": 2796,
+          "sha256": "f3dd16c2df9a1ed526dad3a21effc44480736a6f9bc28e233f2f2487e7d42185"
+        },
+        "r07": {
+          "bytes": 2933,
+          "sha256": "a14e48170905b7b444ba181f50f8fe350d60140bdc47481b23e91851165c734b"
+        }
+      }
+    },
+    "removed": [],
+    "unchanged_file_count": 17592
+  },
+  "finished_utc": "2026-11-29T11:29:00.767937+00:00",
+  "frozen_r06_cpu_checks": [
+    {
+      "expected": {
+        "bytes": 9981,
+        "sha256": "04672085165b4be024ec5215e7c6bb91e8f319031313d63661a835ac5111bd75"
+      },
+      "independent_of_current_source_inode": true,
+      "matches": true,
+      "nlink": 1,
+      "observed": {
+        "bytes": 9981,
+        "sha256": "04672085165b4be024ec5215e7c6bb91e8f319031313d63661a835ac5111bd75"
+      },
+      "path": "/tmp/cliffhanger-r07/baseline_audit/r06_cpu_originals/INTEGRACION_R04.md",
+      "r06_source_path": "phase567/cpu/INTEGRACION_R04.md"
+    },
+    {
+      "expected": {
+        "bytes": 6292,
+        "sha256": "fe902f64d96eb5649979f20af7e2713a44f8bf75cba84889bcf8b3a8dcb77b8f"
+      },
+      "independent_of_current_source_inode": true,
+      "matches": true,
+      "nlink": 1,
+      "observed": {
+        "bytes": 6292,
+        "sha256": "fe902f64d96eb5649979f20af7e2713a44f8bf75cba84889bcf8b3a8dcb77b8f"
+      },
+      "path": "/tmp/cliffhanger-r07/baseline_audit/r06_cpu_originals/er567_actor_full.inc",
+      "r06_source_path": "phase567/cpu/er567_actor_full.inc"
+    },
+    {
+      "expected": {
+        "bytes": 930,
+        "sha256": "f470cf8b12ac13994bc135dedb67414ac7f4de9ab92eccadaf9ba3b7a5b2928f"
+      },
+      "independent_of_current_source_inode": true,
+      "matches": true,
+      "nlink": 1,
+      "observed": {
+        "bytes": 930,
+        "sha256": "f470cf8b12ac13994bc135dedb67414ac7f4de9ab92eccadaf9ba3b7a5b2928f"
+      },
+      "path": "/tmp/cliffhanger-r07/baseline_audit/r06_cpu_originals/er567_actor_full_data.inc",
+      "r06_source_path": "phase567/cpu/er567_actor_full_data.inc"
+    },
+    {
+      "expected": {
+        "bytes": 1173,
+        "sha256": "7d079f1f8f3214288d4ca3217dc676e6f8a322d8c231307ab218247625902ea8"
+      },
+      "independent_of_current_source_inode": true,
+      "matches": true,
+      "nlink": 1,
+      "observed": {
+        "bytes": 1173,
+        "sha256": "7d079f1f8f3214288d4ca3217dc676e6f8a322d8c231307ab218247625902ea8"
+      },
+      "path": "/tmp/cliffhanger-r07/baseline_audit/r06_cpu_originals/er567_actor_prefix.inc",
+      "r06_source_path": "phase567/cpu/er567_actor_prefix.inc"
+    },
+    {
+      "expected": {
+        "bytes": 957,
+        "sha256": "712728fd82f29de2f8ea1abdbd2f9347b787ee13f4dbcbb28b649a3048bca753"
+      },
+      "independent_of_current_source_inode": true,
+      "matches": true,
+      "nlink": 1,
+      "observed": {
+        "bytes": 957,
+        "sha256": "712728fd82f29de2f8ea1abdbd2f9347b787ee13f4dbcbb28b649a3048bca753"
+      },
+      "path": "/tmp/cliffhanger-r07/baseline_audit/r06_cpu_originals/er567_board.c",
+      "r06_source_path": "phase567/cpu/er567_board.c"
+    },
+    {
+      "expected": {
+        "bytes": 10819,
+        "sha256": "9286e401e9762c84a66b64a17b553fe6654b135171f81c6bc7524e45d605cae3"
+      },
+      "independent_of_current_source_inode": true,
+      "matches": true,
+      "nlink": 1,
+      "observed": {
+        "bytes": 10819,
+        "sha256": "9286e401e9762c84a66b64a17b553fe6654b135171f81c6bc7524e45d605cae3"
+      },
+      "path": "/tmp/cliffhanger-r07/baseline_audit/r06_cpu_originals/er567_collision.inc",
+      "r06_source_path": "phase567/cpu/er567_collision.inc"
+    },
+    {
+      "expected": {
+        "bytes": 6724,
+        "sha256": "faeb38854cc453136b1f5447d6fea3e7785e3d857d56430184d1faa02aac1108"
+      },
+      "independent_of_current_source_inode": true,
+      "matches": true,
+      "nlink": 1,
+      "observed": {
+        "bytes": 6724,
+        "sha256": "faeb38854cc453136b1f5447d6fea3e7785e3d857d56430184d1faa02aac1108"
+      },
+      "path": "/tmp/cliffhanger-r07/baseline_audit/r06_cpu_originals/er567_collision_compact.inc",
+      "r06_source_path": "phase567/cpu/er567_collision_compact.inc"
+    },
+    {
+      "expected": {
+        "bytes": 4300,
+        "sha256": "27f04568870b945899c78e794bea2f9cab6aa8c6f5a30624c9ebbdc0170cd688"
+      },
+      "independent_of_current_source_inode": true,
+      "matches": true,
+      "nlink": 1,
+      "observed": {
+        "bytes": 4300,
+        "sha256": "27f04568870b945899c78e794bea2f9cab6aa8c6f5a30624c9ebbdc0170cd688"
+      },
+      "path": "/tmp/cliffhanger-r07/baseline_audit/r06_cpu_originals/er567_collision_dispatch.inc",
+      "r06_source_path": "phase567/cpu/er567_collision_dispatch.inc"
+    },
+    {
+      "expected": {
+        "bytes": 8948,
+        "sha256": "44189d9f81d16112c1f78d433fff7d649a558eb7e8e488c983badbb1e9b4c0a4"
+      },
+      "independent_of_current_source_inode": true,
+      "matches": true,
+      "nlink": 1,
+      "observed": {
+        "bytes": 8948,
+        "sha256": "44189d9f81d16112c1f78d433fff7d649a558eb7e8e488c983badbb1e9b4c0a4"
+      },
+      "path": "/tmp/cliffhanger-r07/baseline_audit/r06_cpu_originals/er567_collision_words.inc",
+      "r06_source_path": "phase567/cpu/er567_collision_words.inc"
+    },
+    {
+      "expected": {
+        "bytes": 2020,
+        "sha256": "4e6f4c2639e8c4b8494898a25723bc7cba1bd815455db59c34ae81b4d2a51fa6"
+      },
+      "independent_of_current_source_inode": true,
+      "matches": true,
+      "nlink": 1,
+      "observed": {
+        "bytes": 2020,
+        "sha256": "4e6f4c2639e8c4b8494898a25723bc7cba1bd815455db59c34ae81b4d2a51fa6"
+      },
+      "path": "/tmp/cliffhanger-r07/baseline_audit/r06_cpu_originals/er567_map_continuation.inc",
+      "r06_source_path": "phase567/cpu/er567_map_continuation.inc"
+    },
+    {
+      "expected": {
+        "bytes": 2796,
+        "sha256": "f3dd16c2df9a1ed526dad3a21effc44480736a6f9bc28e233f2f2487e7d42185"
+      },
+      "independent_of_current_source_inode": true,
+      "matches": true,
+      "nlink": 1,
+      "observed": {
+        "bytes": 2796,
+        "sha256": "f3dd16c2df9a1ed526dad3a21effc44480736a6f9bc28e233f2f2487e7d42185"
+      },
+      "path": "/tmp/cliffhanger-r07/baseline_audit/r06_cpu_originals/er567_overlay.c",
+      "r06_source_path": "phase567/cpu/er567_overlay.c"
+    },
+    {
+      "expected": {
+        "bytes": 5724,
+        "sha256": "939bf4ab4e467da21aac5f8d0b06478c30ff2eab0eb8a60ef82cb62d7822760d"
+      },
+      "independent_of_current_source_inode": true,
+      "matches": true,
+      "nlink": 1,
+      "observed": {
+        "bytes": 5724,
+        "sha256": "939bf4ab4e467da21aac5f8d0b06478c30ff2eab0eb8a60ef82cb62d7822760d"
+      },
+      "path": "/tmp/cliffhanger-r07/baseline_audit/r06_cpu_originals/er567_scroll.inc",
+      "r06_source_path": "phase567/cpu/er567_scroll.inc"
+    }
+  ],
+  "ignored": [
+    "__pycache__ directories",
+    "*.pyc"
+  ],
+  "integration_checks": [
+    {
+      "expected": {
+        "bytes": 2933,
+        "sha256": "a14e48170905b7b444ba181f50f8fe350d60140bdc47481b23e91851165c734b"
+      },
+      "integration_r06_sha256_matches": true,
+      "matches": true,
+      "observed": {
+        "bytes": 2933,
+        "sha256": "a14e48170905b7b444ba181f50f8fe350d60140bdc47481b23e91851165c734b"
+      },
+      "path": "phase567/cpu/er567_overlay.c",
+      "r06_sha256": "f3dd16c2df9a1ed526dad3a21effc44480736a6f9bc28e233f2f2487e7d42185"
+    },
+    {
+      "expected": {
+        "bytes": 6318,
+        "sha256": "5ec0e2cd9f15e2fdcf8503e600adac07f6e21bd25453b19a9833d1164818b2bb"
+      },
+      "integration_r06_sha256_matches": true,
+      "matches": true,
+      "observed": {
+        "bytes": 6318,
+        "sha256": "5ec0e2cd9f15e2fdcf8503e600adac07f6e21bd25453b19a9833d1164818b2bb"
+      },
+      "path": "phase567/cpu/er567_actor_full.inc",
+      "r06_sha256": "fe902f64d96eb5649979f20af7e2713a44f8bf75cba84889bcf8b3a8dcb77b8f"
+    },
+    {
+      "expected": {
+        "bytes": 1385,
+        "sha256": "16907675b22e66f7149d901bc52355c8c2f2fc35c31a32eea61ed60a8ca58faa"
+      },
+      "integration_r06_sha256_matches": true,
+      "matches": true,
+      "observed": {
+        "bytes": 1385,
+        "sha256": "16907675b22e66f7149d901bc52355c8c2f2fc35c31a32eea61ed60a8ca58faa"
+      },
+      "path": "phase567/cpu/er567_actor_words.inc",
+      "r06_sha256": null
+    },
+    {
+      "expected": {
+        "bytes": 2043,
+        "sha256": "fb2e55a1d7795fa617a42fdfb58892c6fc2e6b3bf02059c5fd1a937934e19ecb"
+      },
+      "integration_r06_sha256_matches": true,
+      "matches": true,
+      "observed": {
+        "bytes": 2043,
+        "sha256": "fb2e55a1d7795fa617a42fdfb58892c6fc2e6b3bf02059c5fd1a937934e19ecb"
+      },
+      "path": "tools/phase567_perf/gen_actor_words.py",
+      "r06_sha256": null
+    },
+    {
+      "expected": {
+        "bytes": 2572,
+        "sha256": "a78f964c01cda02d5657c3cc2f7b171597b13b5fb57a648d39e5abb7f114ce0b"
+      },
+      "integration_r06_sha256_matches": true,
+      "matches": true,
+      "observed": {
+        "bytes": 2572,
+        "sha256": "a78f964c01cda02d5657c3cc2f7b171597b13b5fb57a648d39e5abb7f114ce0b"
+      },
+      "path": "tools/phase567_perf/actor_words_probe.c",
+      "r06_sha256": null
+    },
+    {
+      "expected": {
+        "bytes": 4975,
+        "sha256": "cf93c95bfb038fad346d5b99f2610faf3cb6e8bb732670ad888d83a7e79b3697"
+      },
+      "integration_r06_sha256_matches": true,
+      "matches": true,
+      "observed": {
+        "bytes": 4975,
+        "sha256": "cf93c95bfb038fad346d5b99f2610faf3cb6e8bb732670ad888d83a7e79b3697"
+      },
+      "path": "tests/test_stage567_actor_words.py",
+      "r06_sha256": null
+    }
+  ],
+  "integration_manifest": {
+    "path": "/tmp/cliffhanger-r07/integration.json",
+    "sha256": "6234848c1e9f5fdf166d11fc494e5f45a4367fa0fab7ae2af02c13eedfa037f1",
+    "variant": "public nonactor selector split plus pinned actor instruction words"
+  },
+  "observed_manifest": {
+    "bytes": 1556423384,
+    "file_count": 17598,
+    "files_identity_sha256": "7db183b9dcc4ff243263ce0c163baf345eea6197077a182d25c0e2220c74d036",
+    "path": "/tmp/cliffhanger-r07/final_source_audit/source_sha256.json",
+    "sha256": "4a29b2713585bf124ddd35e266e1cc5633545e28854e2626ae162882d807edc4"
+  },
+  "passed": true,
+  "read_only_receipt": {
+    "builds_run": 0,
+    "deleted_files": false,
+    "historical_evidence_modified_by_auditor": false,
+    "native_runs": 0,
+    "root_modified_by_auditor": false,
+    "test_suites_run": 0,
+    "writes_limited_to": "/tmp/cliffhanger-r07/final_source_audit"
+  },
+  "schema": "r07-independent-final-source-audit-1",
+  "source_root": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
+  "started_utc": "2026-11-29T11:28:53.168243+00:00",
+  "unstable_while_hashed": []
+}

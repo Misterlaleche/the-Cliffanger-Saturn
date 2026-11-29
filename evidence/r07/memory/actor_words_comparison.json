@@ -1,0 +1,65 @@
+{
+  "format": "r07-actor-words-size-comparison-1",
+  "variants": {
+    "baseline": {
+      "gate_passed": true,
+      "metrics": {
+        "image_bytes": 24268,
+        "memory_bytes": 24268,
+        "executable_bytes": 22484,
+        "relocation_count": 41,
+        "file_bytes": 24496,
+        "required_block_bytes": 24496,
+        "margin_bytes": 80
+      },
+      "package_sha256": "c941847c99624e6b12bcf348cdf26deb12ae6e424e2bd90d22b29cee02e204f2"
+    },
+    "split_direct": {
+      "gate_passed": true,
+      "metrics": {
+        "image_bytes": 23732,
+        "memory_bytes": 23732,
+        "executable_bytes": 21948,
+        "relocation_count": 38,
+        "file_bytes": 23948,
+        "required_block_bytes": 23948,
+        "margin_bytes": 628
+      },
+      "package_sha256": "cce738de1e7e4ba12ba0a99b4c80aa58a5e3d95c19e348ed2372ef4bd114d979"
+    },
+    "actor_words_only": {
+      "gate_passed": false,
+      "unadmitted_elf_metrics": {
+        "image_bytes": 24524,
+        "memory_bytes": 24524,
+        "executable_bytes": 22464,
+        "relocation_count": 44,
+        "format_derived_file_bytes": 24764,
+        "header_plus_memory_bytes": 24588,
+        "format_derived_required_block_bytes": 24764,
+        "margin_bytes": -188
+      },
+      "elf_sha256": "839fa13cf706cdee8e39cf92cb5bb66299f4c2a47952eac88ca01e849af4c451",
+      "gate_reason": "allocation budget exceeded",
+      "package_written": false
+    },
+    "combined": {
+      "gate_passed": true,
+      "metrics": {
+        "file_bytes": 24216,
+        "image_bytes": 23988,
+        "memory_bytes": 23988,
+        "executable_bytes": 21928,
+        "relocation_count": 41,
+        "required_block_bytes": 24216,
+        "context_abi_version": 3,
+        "context_bytes": 48,
+        "margin_bytes": 360
+      },
+      "package_sha256": "f36f3efce777ed76b09232146983038b49b1ab71c474d92c401fd023423b27e6"
+    }
+  },
+  "combined_cpu": "/tmp/cliffhanger-r07/memory/combined/phase567/cpu",
+  "combined_patch_sha256": "e1814dd7a1d39807fab186f3c6dd083c9aba8b63b1bd33647be1317f110e41b1",
+  "no_emulation_performed": true
+}

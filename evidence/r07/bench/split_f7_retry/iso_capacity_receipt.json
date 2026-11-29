@@ -1,0 +1,470 @@
+{
+  "scope": "Every ISO9660 directory record, including . and ..; no silent truncation permitted",
+  "iso": "/tmp/cliffhanger-r07/bench/split_f7_retry/game.iso",
+  "limit": 64,
+  "checker_sha256": "9fc7da462650bceb65364084244d17adc72d6e79e40a4e19fc500f520500c810",
+  "passed": true,
+  "iso_bytes": 35565568,
+  "iso_sha256": "851452be09f26c97490951e831b4531541ce8f0f8fbd525335b059e4e3bdfca1",
+  "directories": [
+    {
+      "path": "/",
+      "aliases": [],
+      "parent_extent": [
+        23,
+        4096
+      ],
+      "sector": 23,
+      "bytes": 4096,
+      "record_count": 63,
+      "capacity": 64,
+      "fits": true,
+      "sha256": "7e008edd0ebebb11584a1792c10af45b65ba8e38c04a9e774bac4f79f034b140",
+      "entries": [
+        {
+          "index": 0,
+          "name": ".",
+          "directory": true,
+          "sector": 23,
+          "bytes": 4096
+        },
+        {
+          "index": 1,
+          "name": "..",
+          "directory": true,
+          "sector": 23,
+          "bytes": 4096
+        },
+        {
+          "index": 2,
+          "name": "0.BIN;1",
+          "directory": false,
+          "sector": 25,
+          "bytes": 471720
+        },
+        {
+          "index": 3,
+          "name": "ABS.TXT;1",
+          "directory": false,
+          "sector": 256,
+          "bytes": 24
+        },
+        {
+          "index": 4,
+          "name": "BENCH.BIN;1",
+          "directory": false,
+          "sector": 257,
+          "bytes": 53902
+        },
+        {
+          "index": 5,
+          "name": "BGBACK.BIN;1",
+          "directory": false,
+          "sector": 284,
+          "bytes": 1572864
+        },
+        {
+          "index": 6,
+          "name": "BGMAP.BIN;1",
+          "directory": false,
+          "sector": 1052,
+          "bytes": 24576
+        },
+        {
+          "index": 7,
+          "name": "BGTILES.BIN;1",
+          "directory": false,
+          "sector": 1064,
+          "bytes": 144000
+        },
+        {
+          "index": 8,
+          "name": "BIB.TXT;1",
+          "directory": false,
+          "sector": 1135,
+          "bytes": 29
+        },
+        {
+          "index": 9,
+          "name": "BOOT.BIN;1",
+          "directory": false,
+          "sector": 1136,
+          "bytes": 53902
+        },
+        {
+          "index": 10,
+          "name": "CPY.TXT;1",
+          "directory": false,
+          "sector": 1163,
+          "bytes": 2
+        },
+        {
+          "index": 11,
+          "name": "DEMO.BIN;1",
+          "directory": false,
+          "sector": 1164,
+          "bytes": 53902
+        },
+        {
+          "index": 12,
+          "name": "F3FX0.BNK;1",
+          "directory": false,
+          "sector": 1191,
+          "bytes": 352344
+        },
+        {
+          "index": 13,
+          "name": "F3FX1.BNK;1",
+          "directory": false,
+          "sector": 1364,
+          "bytes": 408132
+        },
+        {
+          "index": 14,
+          "name": "F4FX0.BNK;1",
+          "directory": false,
+          "sector": 1564,
+          "bytes": 327180
+        },
+        {
+          "index": 15,
+          "name": "F4FX1.BNK;1",
+          "directory": false,
+          "sector": 1724,
+          "bytes": 301836
+        },
+        {
+          "index": 16,
+          "name": "FONT.BIN;1",
+          "directory": false,
+          "sector": 1872,
+          "bytes": 131072
+        },
+        {
+          "index": 17,
+          "name": "FONTCMP.BIN;1",
+          "directory": false,
+          "sector": 1936,
+          "bytes": 100128
+        },
+        {
+          "index": 18,
+          "name": "FONTMAP.BIN;1",
+          "directory": false,
+          "sector": 1985,
+          "bytes": 6144
+        },
+        {
+          "index": 19,
+          "name": "FRONT.BIN;1",
+          "directory": false,
+          "sector": 1988,
+          "bytes": 84240
+        },
+        {
+          "index": 20,
+          "name": "FX2.BIN;1",
+          "directory": false,
+          "sector": 2030,
+          "bytes": 389244
+        },
+        {
+          "index": 21,
+          "name": "FXBANK.BIN;1",
+          "directory": false,
+          "sector": 2221,
+          "bytes": 424648
+        },
+        {
+          "index": 22,
+          "name": "MENUFONT.BIN;1",
+          "directory": false,
+          "sector": 2429,
+          "bytes": 3072
+        },
+        {
+          "index": 23,
+          "name": "PROGRAM.BIN;1",
+          "directory": false,
+          "sector": 2431,
+          "bytes": 1048576
+        },
+        {
+          "index": 24,
+          "name": "ROMPACK.BIN;1",
+          "directory": false,
+          "sector": 2943,
+          "bytes": 705463
+        },
+        {
+          "index": 25,
+          "name": "S0EX.BIN;1",
+          "directory": false,
+          "sector": 3288,
+          "bytes": 192888
+        },
+        {
+          "index": 26,
+          "name": "S0IX.BIN;1",
+          "directory": false,
+          "sector": 3383,
+          "bytes": 20480
+        },
+        {
+          "index": 27,
+          "name": "S0VA.BIN;1",
+          "directory": false,
+          "sector": 3393,
+          "bytes": 106484
+        },
+        {
+          "index": 28,
+          "name": "S0VB.BIN;1",
+          "directory": false,
+          "sector": 3445,
+          "bytes": 128942
+        },
+        {
+          "index": 29,
+          "name": "S0VC.BIN;1",
+          "directory": false,
+          "sector": 3508,
+          "bytes": 118040
+        },
+        {
+          "index": 30,
+          "name": "S1IX.BIN;1",
+          "directory": false,
+          "sector": 3566,
+          "bytes": 20480
+        },
+        {
+          "index": 31,
+          "name": "S1RAM.BIN;1",
+          "directory": false,
+          "sector": 3576,
+          "bytes": 93660
+        },
+        {
+          "index": 32,
+          "name": "S2BG.BIN;1",
+          "directory": false,
+          "sector": 3622,
+          "bytes": 256896
+        },
+        {
+          "index": 33,
+          "name": "S2COLD.BIN;1",
+          "directory": false,
+          "sector": 3748,
+          "bytes": 2772548
+        },
+        {
+          "index": 34,
+          "name": "S2CPU.BIN;1",
+          "directory": false,
+          "sector": 5102,
+          "bytes": 23948
+        },
+        {
+          "index": 35,
+          "name": "S2HIGH.BIN;1",
+          "directory": false,
+          "sector": 5114,
+          "bytes": 143748
+        },
+        {
+          "index": 36,
+          "name": "S2IX.BIN;1",
+          "directory": false,
+          "sector": 5185,
+          "bytes": 20480
+        },
+        {
+          "index": 37,
+          "name": "S2LOW.BIN;1",
+          "directory": false,
+          "sector": 5195,
+          "bytes": 302988
+        },
+        {
+          "index": 38,
+          "name": "S2MAP.BIN;1",
+          "directory": false,
+          "sector": 5343,
+          "bytes": 24576
+        },
+        {
+          "index": 39,
+          "name": "S3B001.BIN;1",
+          "directory": false,
+          "sector": 5355,
+          "bytes": 248448
+        },
+        {
+          "index": 40,
+          "name": "S3B002.BIN;1",
+          "directory": false,
+          "sector": 5477,
+          "bytes": 219392
+        },
+        {
+          "index": 41,
+          "name": "S3BG.BIN;1",
+          "directory": false,
+          "sector": 5585,
+          "bytes": 151680
+        },
+        {
+          "index": 42,
+          "name": "S3COLD.BIN;1",
+          "directory": false,
+          "sector": 5660,
+          "bytes": 2772548
+        },
+        {
+          "index": 43,
+          "name": "S3HIGH.BIN;1",
+          "directory": false,
+          "sector": 7014,
+          "bytes": 121140
+        },
+        {
+          "index": 44,
+          "name": "S3I001.BIN;1",
+          "directory": false,
+          "sector": 7074,
+          "bytes": 20480
+        },
+        {
+          "index": 45,
+          "name": "S3I002.BIN;1",
+          "directory": false,
+          "sector": 7084,
+          "bytes": 20480
+        },
+        {
+          "index": 46,
+          "name": "S3IX.BIN;1",
+          "directory": false,
+          "sector": 7094,
+          "bytes": 20480
+        },
+        {
+          "index": 47,
+          "name": "S3L001.BIN;1",
+          "directory": false,
+          "sector": 7104,
+          "bytes": 106620
+        },
+        {
+          "index": 48,
+          "name": "S3L002.BIN;1",
+          "directory": false,
+          "sector": 7157,
+          "bytes": 185608
+        },
+        {
+          "index": 49,
+          "name": "S3LOW.BIN;1",
+          "directory": false,
+          "sector": 7248,
+          "bytes": 303044
+        },
+        {
+          "index": 50,
+          "name": "S3M001.BIN;1",
+          "directory": false,
+          "sector": 7396,
+          "bytes": 24576
+        },
+        {
+          "index": 51,
+          "name": "S3M002.BIN;1",
+          "directory": false,
+          "sector": 7408,
+          "bytes": 24576
+        },
+        {
+          "index": 52,
+          "name": "S3MAP.BIN;1",
+          "directory": false,
+          "sector": 7420,
+          "bytes": 24576
+        },
+        {
+          "index": 53,
+          "name": "S4B001.BIN;1",
+          "directory": false,
+          "sector": 7432,
+          "bytes": 199552
+        },
+        {
+          "index": 54,
+          "name": "S4COLD.BIN;1",
+          "directory": false,
+          "sector": 7530,
+          "bytes": 2772548
+        },
+        {
+          "index": 55,
+          "name": "S4I001.BIN;1",
+          "directory": false,
+          "sector": 8884,
+          "bytes": 20480
+        },
+        {
+          "index": 56,
+          "name": "S4L001.BIN;1",
+          "directory": false,
+          "sector": 8894,
+          "bytes": 244912
+        },
+        {
+          "index": 57,
+          "name": "S4M001.BIN;1",
+          "directory": false,
+          "sector": 9014,
+          "bytes": 24576
+        },
+        {
+          "index": 58,
+          "name": "S567DATA.BIN;1",
+          "directory": false,
+          "sector": 9026,
+          "bytes": 13987840
+        },
+        {
+          "index": 59,
+          "name": "SPCOLD.BIN;1",
+          "directory": false,
+          "sector": 15856,
+          "bytes": 2176690
+        },
+        {
+          "index": 60,
+          "name": "SPRHIGH.BIN;1",
+          "directory": false,
+          "sector": 16919,
+          "bytes": 149996
+        },
+        {
+          "index": 61,
+          "name": "SPRLOW.BIN;1",
+          "directory": false,
+          "sector": 16993,
+          "bytes": 303044
+        },
+        {
+          "index": 62,
+          "name": "TITLE.BIN;1",
+          "directory": false,
+          "sector": 17141,
+          "bytes": 153600
+        }
+      ]
+    }
+  ],
+  "directory_count": 1,
+  "maximum_records": 63
+}

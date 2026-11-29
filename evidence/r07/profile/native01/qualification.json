@@ -1,0 +1,7 @@
+{
+  "literal_ffspeed_token": "10.0",
+  "original_strict_comparator_claim": false,
+  "qualified_timing_evidence": false,
+  "reason": "Diagnostic state/profile observations only. See profile/environment_qualification.json; no original strict-comparator or production-speedup claim.",
+  "role": "profile"
+}

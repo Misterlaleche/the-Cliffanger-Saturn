@@ -1,0 +1,11 @@
+--- a/phase567/cpu/er567_collision.inc
++++ b/phase567/cpu/er567_collision.inc
+@@ -65,7 +65,7 @@
+ {
+  ER567_COL_TRACE(1,2,a,(u16)value);ctx->board->ram[((a&0xffffffu)-0x194000u)>>1]=(u16)value;
+ }
+-static int er567_collision(const Er13OverlayContext*ctx,unsigned pc)
++static __attribute__((noinline)) int er567_collision(const Er13OverlayContext*ctx,unsigned pc)
+ {
+  M68kCpu*c=ctx->cpu;unsigned actor=c->a_regs[5].l&0xffffffu;
+  if(c->cycles_remaining<=0||c->a_regs[6].l!=0x194000u||actor<0x194000u||actor>0x197fdeu||(actor&1u))return 0;

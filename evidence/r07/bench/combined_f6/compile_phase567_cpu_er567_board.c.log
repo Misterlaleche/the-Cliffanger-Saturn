@@ -1,0 +1,391 @@
+In file included from /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/er567_board.c:4:
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/board.c: In function 'raster_control_write':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/board.c:26:43: warning: declaration of 'bank' shadows a global declaration [-Wshadow]
+ static void raster_control_write(unsigned bank,unsigned reg,unsigned value)
+                                  ~~~~~~~~~^~~~
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/board.c:17:22: note: shadowed declaration is here
+ static unsigned char bank,latched,region,raster,irqmode,irqv,irqr,vblank;
+                      ^~~~
+In file included from /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/board.c:283,
+                 from /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/er567_board.c:4:
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'er19_r4':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:57:72: warning: unused parameter 'raw' [-Wunused-parameter]
+ static __attribute__((always_inline)) inline u32 er19_r4(u16 *base,u32 raw,unsigned offset)
+                                                                    ~~~~^~~
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'er19_w4':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:69:73: warning: unused parameter 'raw' [-Wunused-parameter]
+ static __attribute__((always_inline)) inline void er19_w4(u16 *base,u32 raw,unsigned offset,u32 value)
+                                                                     ~~~~^~~
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'ram_inv_r2':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:94:78: warning: unused parameter 'raw' [-Wunused-parameter]
+ static __attribute__((always_inline)) inline u16 ram_inv_r2(const u16 *p,u32 raw)
+                                                                          ~~~~^~~
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'ram_inv_r4':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:98:78: warning: unused parameter 'raw' [-Wunused-parameter]
+ static __attribute__((always_inline)) inline u32 ram_inv_r4(const u16 *p,u32 raw)
+                                                                          ~~~~^~~
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'ram_inv_w2':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:117:73: warning: unused parameter 'raw' [-Wunused-parameter]
+ static __attribute__((always_inline)) inline void ram_inv_w2(u16 *p,u32 raw,u16 value)
+                                                                     ~~~~^~~
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'ram_inv_w4':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:121:73: warning: unused parameter 'raw' [-Wunused-parameter]
+ static __attribute__((always_inline)) inline void ram_inv_w4(u16 *p,u32 raw,u32 value)
+                                                                     ~~~~^~~
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp20':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:19170:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u8)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:19203:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u8)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:19236:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u8)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp45':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:23716:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u32)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:23735:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u32)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:23754:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u32)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:23773:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u32)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:23792:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u32)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:23811:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u32)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:23830:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u32)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp51':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:27095:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u8)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:27107:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:27132:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:27143:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:27181:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp52':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:27320:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u8)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:27332:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:27357:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:27368:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:27406:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp53':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:28296:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:28327:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:28799:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:28836:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u8)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:28936:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u8)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp56':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:30520:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:30633:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u8)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp57':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:31829:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:31866:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u8)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp113_generic':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:33298:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:33309:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp113':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:33613:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:33624:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp205':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:36538:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u32)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp258_generic':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:40818:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp258':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:41427:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp263_generic':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:45169:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:45248:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp263':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:45498:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:45577:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp267':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:46782:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:47126:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp273_generic':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:50871:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp273':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:51266:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp311_generic':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:54949:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp311':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:55903:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp314':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:58576:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp324':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:62827:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u8)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp330_generic':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:63090:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:63102:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:63179:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:63386:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:63452:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp330':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:63609:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:63621:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:63698:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:63905:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:63971:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp393_generic':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:65828:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp393':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:66773:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp398':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:67390:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:67414:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+In file included from /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/board.c:283,
+                 from /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/er567_board.c:4:
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp400':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:70846:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u32)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp405_generic':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:72900:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:72912:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:73270:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:73310:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:73491:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:73531:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp405':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:74695:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:74707:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:75065:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:75105:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:75286:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:75326:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp407':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:76914:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:76992:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp408_generic':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:77471:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp408':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:78310:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp409_generic':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:79809:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:80021:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:80033:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp409':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:81200:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:81412:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:81424:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp410_generic':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:81656:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:81668:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:81813:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:81825:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:81895:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:81907:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:82431:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:82443:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp410':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:83248:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:83260:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:83405:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:83417:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:83487:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:83499:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:84023:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:84035:5: warning: unused variable 'z' [-Wunused-variable]
+ u32 z=(u16)(y-x);
+     ^
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc: In function 'fp62':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/translated.inc:89454:1: warning: label 'done' defined but not used [-Wunused-label]
+ done:cpu.sr=sr;cpu.cycles_remaining-=cycles;return 1;}
+ ^~~~
+In file included from /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/board.c:289,
+                 from /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/er567_board.c:4:
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/fast_cpu.inc: In function 'er09_write':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/fast_cpu.inc:200:55: warning: operand of ?: changes signedness from 'long int' to 'unsigned int' due to unsignedness of other operand [-Wsign-compare]
+  }else if(e->meta.kind==ER09_A)A(e->meta.reg)=size==2?(s32)(s16)value:value;
+                                                       ^~~~~~~~~~~~~~~
+In file included from /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/board.c:289,
+                 from /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/er567_board.c:4:
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/fast_cpu.inc: In function 'er09_instruction':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/../../project/logic/fast_cpu.inc:413:32: warning: operand of ?: changes signedness from 'long int' to 'unsigned int' due to unsignedness of other operand [-Wsign-compare]
+    if(dmode==1)A(dreg)=size==2?(s32)(s16)source:source;
+                                ^~~~~~~~~~~~~~~~

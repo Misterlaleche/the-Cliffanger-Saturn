@@ -1,0 +1,121 @@
+Archive member included to satisfy reference by file (symbol)
+
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_ashiftlt.o)
+                              /tmp/cliffhanger-r07/memory/selected_os/build/er567_overlay.o (__ashlsi3_r0)
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_lshiftrt.o)
+                              /tmp/cliffhanger-r07/memory/selected_os/build/er567_overlay.o (__lshrsi3_r0)
+
+Discarded input sections
+
+ .text          0x0000000000000000        0x0 /tmp/cliffhanger-r07/memory/selected_os/build/er567_overlay.o
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r07/memory/selected_os/build/er567_overlay.o
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r07/memory/selected_os/build/er567_overlay.o
+ .text          0x0000000000000000        0x0 /tmp/cliffhanger-r07/memory/selected_os/build/frozen_overlay.o
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r07/memory/selected_os/build/frozen_overlay.o
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r07/memory/selected_os/build/frozen_overlay.o
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_ashiftlt.o)
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_ashiftlt.o)
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_lshiftrt.o)
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_lshiftrt.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD /tmp/cliffhanger-r07/memory/selected_os/build/er567_overlay.o
+LOAD /tmp/cliffhanger-r07/memory/selected_os/build/frozen_overlay.o
+LOAD /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a
+                0x0000000001000000                . = OVERLAY_LINK_BASE
+                0x0000000001000000                __erov_start = .
+
+.text           0x0000000001000000     0x5700
+ *(.text.erov_entry)
+ .text.erov_entry
+                0x0000000001000000       0x84 /tmp/cliffhanger-r07/memory/selected_os/build/er567_overlay.o
+                0x0000000001000000                erov_entry
+ .text.erov_entry
+                0x0000000001000084      0x4a4 /tmp/cliffhanger-r07/memory/selected_os/build/frozen_overlay.o
+                0x0000000001000084                er34_frozen_entry
+                0x00000000010000bc                er567_frozen_overlay
+ *(.text*)
+ .text.er567_w4
+                0x0000000001000528       0x30 /tmp/cliffhanger-r07/memory/selected_os/build/er567_overlay.o
+ .text.er567_col_raw2
+                0x0000000001000558       0x58 /tmp/cliffhanger-r07/memory/selected_os/build/er567_overlay.o
+ .text.er567_col_r4
+                0x00000000010005b0       0x30 /tmp/cliffhanger-r07/memory/selected_os/build/er567_overlay.o
+ .text.er567_collision
+                0x00000000010005e0      0xbf4 /tmp/cliffhanger-r07/memory/selected_os/build/er567_overlay.o
+ .text.er567_ready
+                0x00000000010011d4      0x118 /tmp/cliffhanger-r07/memory/selected_os/build/er567_overlay.o
+ .text.er567_r2.isra.1
+                0x00000000010012ec       0x30 /tmp/cliffhanger-r07/memory/selected_os/build/er567_overlay.o
+ .text.er567_r4
+                0x000000000100131c       0x60 /tmp/cliffhanger-r07/memory/selected_os/build/er567_overlay.o
+ .text.er567_scroll_long
+                0x000000000100137c      0x3e4 /tmp/cliffhanger-r07/memory/selected_os/build/er567_overlay.o
+ .text.er567_actor_prefix
+                0x0000000001001760      0x1d0 /tmp/cliffhanger-r07/memory/selected_os/build/er567_overlay.o
+ .text.er567_map_pairs
+                0x0000000001001930      0x4b0 /tmp/cliffhanger-r07/memory/selected_os/build/er567_overlay.o
+ .text.er567_scroll_word
+                0x0000000001001de0      0x330 /tmp/cliffhanger-r07/memory/selected_os/build/er567_overlay.o
+ .text.er567_actor_full
+                0x0000000001002110      0x840 /tmp/cliffhanger-r07/memory/selected_os/build/er567_overlay.o
+ .text.er567_selected
+                0x0000000001002950       0xe4 /tmp/cliffhanger-r07/memory/selected_os/build/er567_overlay.o
+                0x0000000001002950                er567_selected
+ .text.erov_region_68710
+                0x0000000001002a34     0x1858 /tmp/cliffhanger-r07/memory/selected_os/build/frozen_overlay.o
+ .text.erov_region_6b820
+                0x000000000100428c     0x12fc /tmp/cliffhanger-r07/memory/selected_os/build/frozen_overlay.o
+ .text          0x0000000001005588       0xbc /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_ashiftlt.o)
+                0x0000000001005588                __ashlsi3
+                0x000000000100558c                __ashlsi3_r0
+ .text          0x0000000001005644       0xbc /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_lshiftrt.o)
+                0x0000000001005644                __lshrsi3
+                0x0000000001005648                __lshrsi3_r0
+
+.rodata         0x0000000001005700      0x6f7
+ *(.rodata.erov_abi)
+ .rodata.erov_abi
+                0x0000000001005700       0x68 /tmp/cliffhanger-r07/memory/selected_os/build/frozen_overlay.o
+                0x0000000001005700                erov_abi_words
+ *(.rodata*)
+ .rodata.er567_actor_tags
+                0x0000000001005768       0x89 /tmp/cliffhanger-r07/memory/selected_os/build/er567_overlay.o
+ *fill*         0x00000000010057f1        0x1 
+ .rodata.er567_col_values
+                0x00000000010057f2      0x120 /tmp/cliffhanger-r07/memory/selected_os/build/er567_overlay.o
+ *fill*         0x0000000001005912        0x2 
+ .rodata.er567_col_handlers
+                0x0000000001005914       0x90 /tmp/cliffhanger-r07/memory/selected_os/build/er567_overlay.o
+ .rodata.er567_col_tokens
+                0x00000000010059a4      0x453 /tmp/cliffhanger-r07/memory/selected_os/build/er567_overlay.o
+
+.data
+ *(.data*)
+ *(.sdata*)
+                0x0000000001005df8                . = ALIGN (0x4)
+                0x0000000001005df8                __erov_init_end = .
+
+.bss            0x0000000001005df8        0x0
+                0x0000000001005df8                __erov_bss_start = .
+ *(.bss*)
+ *(.sbss*)
+ *(COMMON)
+                0x0000000001005df8                __erov_bss_end = .
+                0x0000000001005df8                . = ALIGN (0x4)
+                0x0000000001005df8                __erov_end = .
+
+/DISCARD/
+ *(.comment)
+ *(.note*)
+ *(.eh_frame*)
+                0x0000000000000001                ASSERT (((__erov_end - __erov_start) <= 0x6000), overlay exceeds tentative phase2 budget)
+                0x0000000000000001                ASSERT (DEFINED (_erov_entry), overlay entry missing)
+                0x0000000001000000                OVERLAY_LINK_BASE = 0x1000000
+OUTPUT(/tmp/cliffhanger-r07/memory/selected_os/build/phase567_overlay.elf elf32-sh)

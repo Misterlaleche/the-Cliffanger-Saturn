@@ -1,0 +1,1319 @@
+{
+  "schema": "r07-r06-disc-cleanup-candidates-1",
+  "created_utc": "2026-11-29T11:06:04.746236+00:00",
+  "deletions_performed": false,
+  "archive": {
+    "path": "/workspace/scratch/dc8b8c2799bc/deliverables/Edward_Randy_R06_Rendimiento_Incremental.zip",
+    "bytes": 35536639,
+    "sha256": "7352c149a718b09fe965fe0eb873cbe00f497f1a300de789d208f7b8e65a3bb2",
+    "expected_sha256": "7352c149a718b09fe965fe0eb873cbe00f497f1a300de789d208f7b8e65a3bb2",
+    "match": true
+  },
+  "phases": {
+    "5": {
+      "native_passed": true,
+      "completed_jobs": 600,
+      "terminal_tick": 55022,
+      "terminal_displayed_tick": 55022,
+      "quit_acknowledged": true,
+      "terminal_erb": {
+        "path": "/tmp/cliffhanger-r06/bench/actor_f5_native/final.erb",
+        "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+        "summary_matches": true
+      },
+      "capture": {
+        "path": "/tmp/cliffhanger-r06/bench/actor_f5_native/native/checkpoints/082_0070.173.mc0",
+        "sha256": "2c9ae04fcd772fb186b9d3a98a9ab42c7dc0767137b7321b3db66acbf7fea626",
+        "summary_matches": true
+      },
+      "paired_comparisons": {
+        "r04": true,
+        "r05": true
+      },
+      "archive_checks": [
+        {
+          "member": "evidence/r06/builds/actor_f5/compile__tmp_cliffhanger-r06_bench_actor_f5_diagnostic_main_diagnostic.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/compile__tmp_cliffhanger-r06_bench_actor_f5_diagnostic_main_diagnostic.c.log",
+          "bytes": 2165,
+          "sha256": "ba3172fb9fca8344c1adf1ac79035e4b7920db41afc0d1f20b63b09dc54e8cbc",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/compile__tmp_cliffhanger-r06_bench_actor_f5_diagnostic_render_diagnostic.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/compile__tmp_cliffhanger-r06_bench_actor_f5_diagnostic_render_diagnostic.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/compile_phase34_src_er_stage34.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/compile_phase34_src_er_stage34.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/compile_phase34_src_er_stage34_runner.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/compile_phase34_src_er_stage34_runner.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/compile_phase34_stages_stage3_stage3.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/compile_phase34_stages_stage3_stage3.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/compile_phase34_stages_stage4_stage4.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/compile_phase34_stages_stage4_stage4.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/compile_phase567_cpu_er567_board.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/compile_phase567_cpu_er567_board.c.log",
+          "bytes": 29942,
+          "sha256": "b057a559c500709790138838a7d41daf43e5c97199ce54a809dc7fdec10cd063",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/compile_phase567_src_er567_pack.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/compile_phase567_src_er567_pack.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/compile_phase567_stages_stage5_stage5.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/compile_phase567_stages_stage5_stage5.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/compile_phase567_stages_stage6_stage6.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/compile_phase567_stages_stage6_stage6.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/compile_phase567_stages_stage7_stage7.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/compile_phase567_stages_stage7_stage7.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/compile_project_assets.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/compile_project_assets.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/compile_project_color.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/compile_project_color.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/compile_project_disc.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/compile_project_disc.c.log",
+          "bytes": 1142,
+          "sha256": "5a085618777d8ecadef50f739a5804f99a7337b8e604f1aec3cd03571fcef5b8",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/compile_project_er16_cadence_trace.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/compile_project_er16_cadence_trace.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/compile_project_logic_core_src_m68k_m68k.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/compile_project_logic_core_src_m68k_m68k.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/compile_project_logic_core_src_m68k_ops_arith.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/compile_project_logic_core_src_m68k_ops_arith.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/compile_project_logic_core_src_m68k_ops_bit.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/compile_project_logic_core_src_m68k_ops_bit.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/compile_project_logic_core_src_m68k_ops_control.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/compile_project_logic_core_src_m68k_ops_control.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/compile_project_logic_core_src_m68k_ops_logic.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/compile_project_logic_core_src_m68k_ops_logic.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/compile_project_logic_core_src_m68k_ops_move.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/compile_project_logic_core_src_m68k_ops_move.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/compile_project_perf.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/compile_project_perf.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/compile_project_phase34_color.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/compile_project_phase34_color.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/compile_project_presentation.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/compile_project_presentation.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/compile_project_scene_audio.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/compile_project_scene_audio.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/compile_sdk_jo_engine_audio.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/compile_sdk_jo_engine_audio.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/compile_sdk_jo_engine_fs.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/compile_sdk_jo_engine_fs.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/diagnostic/BENCH.BIN",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/diagnostic/BENCH.BIN",
+          "bytes": 53902,
+          "sha256": "0fc280d24e35de47e7a5c59203ff6a54c771269e8cd194a413c8c8ce4d8d3bec",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/diagnostic/inputs.tsv",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/diagnostic/inputs.tsv",
+          "bytes": 10256,
+          "sha256": "dfb2f888b1864bd7a5b9694a947105018cd3ef33654c81772130e6bce9476e27",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/diagnostic/main_diagnostic.c",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/diagnostic/main_diagnostic.c",
+          "bytes": 22858,
+          "sha256": "93be2047284405c468fbc1397b594a1a9fcbd820a4ddfdcb8f1e23a7e366be6d",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/diagnostic/manifest.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/diagnostic/manifest.json",
+          "bytes": 5257,
+          "sha256": "cc073d3708c79a5f79210a005de829920ada148cf8b985f26aea050796b8b8be",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/diagnostic/render_diagnostic.c",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/diagnostic/render_diagnostic.c",
+          "bytes": 540,
+          "sha256": "f1d5006b74a90af11c75ae783ca8067d0f615c011bee135987e47e4b778f7b2a",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/disc_step0.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/disc_step0.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/disc_step1.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/disc_step1.log",
+          "bytes": 500,
+          "sha256": "37de87ae0dc4f543df98ed3fec78f58f3c6ea46d0d6a0724330b4d711f368feb",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/disc_step2.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/disc_step2.log",
+          "bytes": 613,
+          "sha256": "42e070201e0b851f2f94f952be56f9ea5510c6b5a9e29f4ebd3ac060cbfb5ce7",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/game.elf",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/game.elf",
+          "bytes": 533744,
+          "sha256": "f86972a9feae90ea8aaee177720c2ba2d05761efff62d1150d50b8d923d27fb8",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/game.map",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/game.map",
+          "bytes": 180711,
+          "sha256": "3b3f693dc0a9e3de35126ec7724c257dbeab13e702b4bdf665a98bbd2440aa93",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/game.raw",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/game.raw",
+          "bytes": 471720,
+          "sha256": "4ee7e14c9ae4fb2abf394faab93a11b8b9862a1c85a6d13b0efc34b7b3c345d6",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/game.res",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/game.res",
+          "bytes": 81300,
+          "sha256": "908ee3281b4943e53ecd49e80725ef8487798cbde19d37c730b739be25f66948",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/iso_capacity.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/iso_capacity.log",
+          "bytes": 108,
+          "sha256": "28ebc057671a3aa3a9545f78a0a163dc0ed91df84991df4f934e32da2f6bb511",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/iso_capacity_receipt.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/iso_capacity_receipt.json",
+          "bytes": 10753,
+          "sha256": "0ec84411f54649fd5222ebd6826a8436e5e4c61e965d29b91f3d53e7ff9eece4",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/link.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/link.log",
+          "bytes": 88509,
+          "sha256": "72fccb0c6f17d7bc9c7337127fa697195270249e16043152649d81cebed7e5fb",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/memory_admission.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/memory_admission.json",
+          "bytes": 484,
+          "sha256": "24534d55963bce57e01e242cfd0150ebc6d1451f14613e529f62408211428d03",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/objcopy.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/objcopy.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/overlay.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/overlay.log",
+          "bytes": 357,
+          "sha256": "f711f2135a0ae1ec2b4121a56de5d0e26959325257f58ee99fcbb8d2196c5dfa",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/rebuild_receipt.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/rebuild_receipt.json",
+          "bytes": 161569,
+          "sha256": "d7748e318c9400e62178cc4c50409a1484aec7acc54fdf607a9389119f6d2e07",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/resources/S2CPU.BIN",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/resources/S2CPU.BIN",
+          "bytes": 24496,
+          "sha256": "c941847c99624e6b12bcf348cdf26deb12ae6e424e2bd90d22b29cee02e204f2",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/resources/S2CPU.manifest.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/resources/S2CPU.manifest.json",
+          "bytes": 12919,
+          "sha256": "8604feb283d029fe7b66ff67c927daa926b0b2ecbf7e2332e1cfb541ce8c24dc",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/resources/build.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/resources/build.json",
+          "bytes": 6286,
+          "sha256": "84cfa21ade8d46c762dc296d2296712851fc8be9832ce1f51e4b95968722c3bc",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/resources/er567_overlay.o",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/resources/er567_overlay.o",
+          "bytes": 14116,
+          "sha256": "d43944f5c5214e02c6d21dbd9b016ce4d290cd2518b2c1e2f6617e3bb520a501",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/resources/frozen_overlay.o",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/resources/frozen_overlay.o",
+          "bytes": 13508,
+          "sha256": "0534ffca0f039ccc58e8d5da2e8ca134c719646ac4db424bfb9e52002fdc3924",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/resources/phase34_overlay.o",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/resources/phase34_overlay.o",
+          "bytes": 13500,
+          "sha256": "3216de6dbd6a89bf6849308564c7b3c090f7c5eea10720170ba3ff85e45d2eca",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/resources/phase567_overlay.elf",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/resources/phase567_overlay.elf",
+          "bytes": 26216,
+          "sha256": "272082ef87872e5c1f1c08638feb48817c2428aef181becc98aa129d88eed964",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/resources/phase567_overlay.map",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/resources/phase567_overlay.map",
+          "bytes": 6885,
+          "sha256": "ffc674208a73b9c71468abc2d58870fc427a4498729bbded592e1c274ae6a993",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f5/stage567_pack.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5/stage567_pack.json",
+          "bytes": 11896,
+          "sha256": "616ffb2e9096f1f1e7c5e0c965c66169c0742ac6d077bef5f6cded18afa75b77",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f5/benchmark_manifest.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5_native/benchmark_manifest.json",
+          "bytes": 5257,
+          "sha256": "cc073d3708c79a5f79210a005de829920ada148cf8b985f26aea050796b8b8be",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f5/benchmark_summary.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5_native/benchmark_summary.json",
+          "bytes": 9490,
+          "sha256": "b1d0b55d8d766dc76e273b970f58163f222c5e79adf0c1e790ac18f604d41ef5",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f5/cadence.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5_native/cadence.json",
+          "bytes": 515,
+          "sha256": "fe4be87f34a055463bf994ce8fe2fc26f34e23f966ef401421c884bce277dab8",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f5/captures.jsonl",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5_native/captures.jsonl",
+          "bytes": 20870,
+          "sha256": "44d2cbf6a413f111d6025fe324668775cd5d3719c592841a7f6e0e41383042f7",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f5/controller_result.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5_native/controller_result.json",
+          "bytes": 8521,
+          "sha256": "c05a80c39f51f9de912f8a9135b88d289bfe73162f62e15405563fcfd82d8ec8",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f5/final.erb",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5_native/final.erb",
+          "bytes": 53902,
+          "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f5/final.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5_native/final.json",
+          "bytes": 1097,
+          "sha256": "46453812ea9861509caaccfc78b24d73dcbd9ff67c8628df678eff90f4f3a5a9",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f5/live_events.jsonl",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5_native/live_events.jsonl",
+          "bytes": 133692,
+          "sha256": "b21f6ce82526f4d19e736186058522818c54c954306c5377aa69d90372202de0",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f5/native/checkpoints/082_0070.173.mc0",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5_native/native/checkpoints/082_0070.173.mc0",
+          "bytes": 2183420,
+          "sha256": "2c9ae04fcd772fb186b9d3a98a9ab42c7dc0767137b7321b3db66acbf7fea626",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f5/native/command.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5_native/native/command.json",
+          "bytes": 6996,
+          "sha256": "74c90d1a31a209482532eb98e13eaae73fe9522a46659870346d64931b4fae4b",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f5/native/host_keys.c",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5_native/native/host_keys.c",
+          "bytes": 3059,
+          "sha256": "a02cdeeec5d916cb0e6f583621718320fabe870d3d0806e604ae6cb9fdb5c53e",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f5/native/mednafen.cfg",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5_native/native/mednafen.cfg",
+          "bytes": 652778,
+          "sha256": "3a07a8aef13fb358add42d267b19d34113c1583642c7183e494a6529c0e06cbc",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f5/native/run.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5_native/native/run.log",
+          "bytes": 18196,
+          "sha256": "1199caacd5ee9362f1fe145dcecccde54ba9ba138c11c4857922561d7bf6b345",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f5/native/snaps/game-0000.png",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5_native/native/snaps/game-0000.png",
+          "bytes": 35027,
+          "sha256": "14e3cedefc938999359d1a25e41cfb10b412d71aa532bb794ba5ac050053d13c",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f5/native/snaps/game-0001.png",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5_native/native/snaps/game-0001.png",
+          "bytes": 39455,
+          "sha256": "40481f3904e5bdf901cbf0cc66057ae4bf1f687014d1299de6738ba7131a073e",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f5/native/snaps/game-counter.txt",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5_native/native/snaps/game-counter.txt",
+          "bytes": 2,
+          "sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f5/observations.jsonl",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5_native/observations.jsonl",
+          "bytes": 228185,
+          "sha256": "e9e995ed7b83e21c654e302c45476413f6c4d9bfd6f935e64c117d96b1a69be2",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f5/paired_r04_comparison.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5_native/paired_r04_comparison.json",
+          "bytes": 905,
+          "sha256": "2ae4bea8b61b32e9797d01e4c23c66c9a359a1e70dcd708dabe31ebfab68568c",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f5/paired_r05_comparison.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5_native/paired_r05_comparison.json",
+          "bytes": 928,
+          "sha256": "b4fc0e9bdac30a7c4df774204cba30f39cee518666a5558ef83ad23390d10c3d",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f5/plan.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5_native/plan.json",
+          "bytes": 5375,
+          "sha256": "bc7a8633f64b2ffb4f0560120abf7373f85e9a3f3f0d1ebf64ff80c8513bae92",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f5/progress.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5_native/progress.json",
+          "bytes": 139,
+          "sha256": "65aae606217914b0fba8a19932fc0d24b9121759cf189a138205a98302fe1e2b",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f5/sources/controller.py",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5_native/sources/controller.py",
+          "bytes": 11627,
+          "sha256": "c278896065c249dce5efc19fff5ba6ce167d2f63e1a1487f5ac234b96c6ac564",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f5/sources/native_reader.py",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5_native/sources/native_reader.py",
+          "bytes": 4567,
+          "sha256": "0bfe17953ea06dfdbbbcdc45d2c9b57a5a76cd09759bdec0c1a6096c740f6569",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f5/sources/originals/host_keys.c",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5_native/sources/originals/host_keys.c",
+          "bytes": 3059,
+          "sha256": "a02cdeeec5d916cb0e6f583621718320fabe870d3d0806e604ae6cb9fdb5c53e",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f5/sources/originals/inspect_edrandy_state.py",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5_native/sources/originals/inspect_edrandy_state.py",
+          "bytes": 5489,
+          "sha256": "88668c2dbc7732d3a6b2921f453a417fafcb366fbfce71eb3caff6f81b7013ee",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f5/sources/phase567_perf/benchmark.py",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5_native/sources/phase567_perf/benchmark.py",
+          "bytes": 15343,
+          "sha256": "49e3825d1b9bda19e2202bc07b717913e4dd2f7f3cee0ab5a07ba2335a9effcb",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f5/sources/phase567_perf/run_benchmark.py",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5_native/sources/phase567_perf/run_benchmark.py",
+          "bytes": 14810,
+          "sha256": "3c78d9650ccb183f2d092077741a0cf3f5d4951ee6625ce7500cf521c9b91426",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f5/sources/run_route.py",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5_native/sources/run_route.py",
+          "bytes": 22404,
+          "sha256": "7d38d1425ff24a152ae2ebab278b33ea6772fed6c9e7e990d1be9399b7ac9720",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f5/sources/transport.py",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f5_native/sources/transport.py",
+          "bytes": 3714,
+          "sha256": "0e3e1e31c749819175e794948a1efaf26099db3ada4cd3b031ab90497f9012f9",
+          "archive_matches": true
+        }
+      ],
+      "all_local_archive_checks_match": true
+    },
+    "6": {
+      "native_passed": true,
+      "completed_jobs": 600,
+      "terminal_tick": 69040,
+      "terminal_displayed_tick": 69040,
+      "quit_acknowledged": true,
+      "terminal_erb": {
+        "path": "/tmp/cliffhanger-r06/bench/actor_f6_native/final.erb",
+        "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+        "summary_matches": true
+      },
+      "capture": {
+        "path": "/tmp/cliffhanger-r06/bench/actor_f6_native/native/checkpoints/077_0063.545.mc0",
+        "sha256": "09dd2390f2f05be9648f92067c34b773241eeba360d6e87fc771cfcdcbd5ab85",
+        "summary_matches": true
+      },
+      "paired_comparisons": {
+        "r04": true,
+        "r05": true
+      },
+      "archive_checks": [
+        {
+          "member": "evidence/r06/builds/actor_f6/compile__tmp_cliffhanger-r06_bench_actor_f6_diagnostic_main_diagnostic.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/compile__tmp_cliffhanger-r06_bench_actor_f6_diagnostic_main_diagnostic.c.log",
+          "bytes": 2165,
+          "sha256": "45d54449ee666d15bb5372694e8ed4b60c5aa60a464abb462fe3730fc92f4c30",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/compile__tmp_cliffhanger-r06_bench_actor_f6_diagnostic_render_diagnostic.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/compile__tmp_cliffhanger-r06_bench_actor_f6_diagnostic_render_diagnostic.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/compile_phase34_src_er_stage34.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/compile_phase34_src_er_stage34.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/compile_phase34_src_er_stage34_runner.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/compile_phase34_src_er_stage34_runner.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/compile_phase34_stages_stage3_stage3.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/compile_phase34_stages_stage3_stage3.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/compile_phase34_stages_stage4_stage4.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/compile_phase34_stages_stage4_stage4.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/compile_phase567_cpu_er567_board.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/compile_phase567_cpu_er567_board.c.log",
+          "bytes": 29942,
+          "sha256": "b057a559c500709790138838a7d41daf43e5c97199ce54a809dc7fdec10cd063",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/compile_phase567_src_er567_pack.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/compile_phase567_src_er567_pack.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/compile_phase567_stages_stage5_stage5.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/compile_phase567_stages_stage5_stage5.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/compile_phase567_stages_stage6_stage6.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/compile_phase567_stages_stage6_stage6.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/compile_phase567_stages_stage7_stage7.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/compile_phase567_stages_stage7_stage7.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/compile_project_assets.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/compile_project_assets.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/compile_project_color.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/compile_project_color.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/compile_project_disc.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/compile_project_disc.c.log",
+          "bytes": 1142,
+          "sha256": "5a085618777d8ecadef50f739a5804f99a7337b8e604f1aec3cd03571fcef5b8",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/compile_project_er16_cadence_trace.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/compile_project_er16_cadence_trace.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/compile_project_logic_core_src_m68k_m68k.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/compile_project_logic_core_src_m68k_m68k.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/compile_project_logic_core_src_m68k_ops_arith.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/compile_project_logic_core_src_m68k_ops_arith.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/compile_project_logic_core_src_m68k_ops_bit.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/compile_project_logic_core_src_m68k_ops_bit.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/compile_project_logic_core_src_m68k_ops_control.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/compile_project_logic_core_src_m68k_ops_control.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/compile_project_logic_core_src_m68k_ops_logic.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/compile_project_logic_core_src_m68k_ops_logic.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/compile_project_logic_core_src_m68k_ops_move.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/compile_project_logic_core_src_m68k_ops_move.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/compile_project_perf.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/compile_project_perf.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/compile_project_phase34_color.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/compile_project_phase34_color.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/compile_project_presentation.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/compile_project_presentation.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/compile_project_scene_audio.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/compile_project_scene_audio.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/compile_sdk_jo_engine_audio.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/compile_sdk_jo_engine_audio.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/compile_sdk_jo_engine_fs.c.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/compile_sdk_jo_engine_fs.c.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/diagnostic/BENCH.BIN",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/diagnostic/BENCH.BIN",
+          "bytes": 53902,
+          "sha256": "23fc0ff35469ad005a8f1ef577049928b3aa3774a834fec8a7d3deef1f60e09b",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/diagnostic/inputs.tsv",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/diagnostic/inputs.tsv",
+          "bytes": 10256,
+          "sha256": "0f453621affa06b6aa59e9a930f18f0628f61621045a943814865ddeb293872b",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/diagnostic/main_diagnostic.c",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/diagnostic/main_diagnostic.c",
+          "bytes": 22893,
+          "sha256": "1c4f36cd84e9bc18d5ce98c6a52fd2fb0ef1ec2abf75735a1de1b55ccff779ea",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/diagnostic/manifest.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/diagnostic/manifest.json",
+          "bytes": 5214,
+          "sha256": "00929e8fcf261a489d7efd2602ec03e3e139f24c7db8b3309910d4f2515394e3",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/diagnostic/render_diagnostic.c",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/diagnostic/render_diagnostic.c",
+          "bytes": 540,
+          "sha256": "f1d5006b74a90af11c75ae783ca8067d0f615c011bee135987e47e4b778f7b2a",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/disc_step0.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/disc_step0.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/disc_step1.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/disc_step1.log",
+          "bytes": 500,
+          "sha256": "37de87ae0dc4f543df98ed3fec78f58f3c6ea46d0d6a0724330b4d711f368feb",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/disc_step2.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/disc_step2.log",
+          "bytes": 613,
+          "sha256": "42e070201e0b851f2f94f952be56f9ea5510c6b5a9e29f4ebd3ac060cbfb5ce7",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/game.elf",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/game.elf",
+          "bytes": 533852,
+          "sha256": "4f62258921e435a507939dd4aead0a4e7c9a39b5d86c51d61404badfd36830bc",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/game.map",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/game.map",
+          "bytes": 180859,
+          "sha256": "1233815d52fd08560a0dcd4c1ea099f9041f070ccfac168eaa801c83a8dff7f2",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/game.raw",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/game.raw",
+          "bytes": 471784,
+          "sha256": "fa391837b33240d848ec22fccf2d83f90455d394233b82c322f4019226ba354f",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/game.res",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/game.res",
+          "bytes": 81317,
+          "sha256": "01295fc76a8f87f4efe5010e44c1ea7bbdaa5f88e1155330b6312c0e9b2ef15a",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/iso_capacity.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/iso_capacity.log",
+          "bytes": 108,
+          "sha256": "faefbabea3dcef9f9ceb0659c42d8e9a343756afc3b893d3fe1cb6a225eb2ed2",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/iso_capacity_receipt.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/iso_capacity_receipt.json",
+          "bytes": 10753,
+          "sha256": "2f0e713374193d05de3bc57d07580b8ed19ef3011f4c34310f7ed9f88176f6e5",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/link.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/link.log",
+          "bytes": 88509,
+          "sha256": "a65bb88027ca072292215d2b0a082ff87b8d568d980ad8bc80ac36b73ec89382",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/memory_admission.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/memory_admission.json",
+          "bytes": 484,
+          "sha256": "b41e0e4d3caca447fe99cd18a1b32927f2ff6dd31fc2d5823442a85e055796a9",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/objcopy.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/objcopy.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/overlay.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/overlay.log",
+          "bytes": 357,
+          "sha256": "f711f2135a0ae1ec2b4121a56de5d0e26959325257f58ee99fcbb8d2196c5dfa",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/rebuild_receipt.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/rebuild_receipt.json",
+          "bytes": 161514,
+          "sha256": "74aaf94b99bac8bef76797b17f34f9510a86c1b7faf29e86f6f7beeceed1b9b8",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/resources/S2CPU.BIN",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/resources/S2CPU.BIN",
+          "bytes": 24496,
+          "sha256": "c941847c99624e6b12bcf348cdf26deb12ae6e424e2bd90d22b29cee02e204f2",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/resources/S2CPU.manifest.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/resources/S2CPU.manifest.json",
+          "bytes": 12919,
+          "sha256": "243968637c9530c764a52c9adba4e3353493a6c5add363d6ff424f00dd2d3558",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/resources/build.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/resources/build.json",
+          "bytes": 6286,
+          "sha256": "834c39be69394641efe6f8b2700b88e03a4c5663f11bdb211bda2991a04bbbc2",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/resources/er567_overlay.o",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/resources/er567_overlay.o",
+          "bytes": 14116,
+          "sha256": "d43944f5c5214e02c6d21dbd9b016ce4d290cd2518b2c1e2f6617e3bb520a501",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/resources/frozen_overlay.o",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/resources/frozen_overlay.o",
+          "bytes": 13508,
+          "sha256": "0534ffca0f039ccc58e8d5da2e8ca134c719646ac4db424bfb9e52002fdc3924",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/resources/phase34_overlay.o",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/resources/phase34_overlay.o",
+          "bytes": 13500,
+          "sha256": "3216de6dbd6a89bf6849308564c7b3c090f7c5eea10720170ba3ff85e45d2eca",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/resources/phase567_overlay.elf",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/resources/phase567_overlay.elf",
+          "bytes": 26216,
+          "sha256": "272082ef87872e5c1f1c08638feb48817c2428aef181becc98aa129d88eed964",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/resources/phase567_overlay.map",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/resources/phase567_overlay.map",
+          "bytes": 6885,
+          "sha256": "a0513eac8a46f99cf810e0ba5cbe0954991192793640763a43ec1c0d413b1c69",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/builds/actor_f6/stage567_pack.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6/stage567_pack.json",
+          "bytes": 11896,
+          "sha256": "616ffb2e9096f1f1e7c5e0c965c66169c0742ac6d077bef5f6cded18afa75b77",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f6/benchmark_manifest.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6_native/benchmark_manifest.json",
+          "bytes": 5214,
+          "sha256": "00929e8fcf261a489d7efd2602ec03e3e139f24c7db8b3309910d4f2515394e3",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f6/benchmark_summary.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6_native/benchmark_summary.json",
+          "bytes": 9470,
+          "sha256": "02a2698fdddc85dc38e2fde585e91fb46b0a2209aea99eb7673b3a5eacf007b5",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f6/cadence.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6_native/cadence.json",
+          "bytes": 516,
+          "sha256": "f0dc097200a62abde38fac6718c536dd6147bf65d6adabebd263385d1a262cc6",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f6/captures.jsonl",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6_native/captures.jsonl",
+          "bytes": 19834,
+          "sha256": "125da67394564ba2d883f1b01c822688546069fffb0f5804ac11eaf9ac9de8fe",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f6/controller_result.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6_native/controller_result.json",
+          "bytes": 8521,
+          "sha256": "ad45ffafbf7dc2244f9eb385cc420d38f35ce64c391c002cea096b919502d200",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f6/final.erb",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6_native/final.erb",
+          "bytes": 53902,
+          "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f6/final.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6_native/final.json",
+          "bytes": 1101,
+          "sha256": "92ad5f326ae58351f0809a6dfa99caa65c50a895b87e007c262d5793cfd1acea",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f6/live_events.jsonl",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6_native/live_events.jsonl",
+          "bytes": 126760,
+          "sha256": "95e40a46f9d849858ba3762e69e6a59ca7ea2a067006ccc17367df4935e9a2a4",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f6/native/checkpoints/077_0063.545.mc0",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6_native/native/checkpoints/077_0063.545.mc0",
+          "bytes": 2154927,
+          "sha256": "09dd2390f2f05be9648f92067c34b773241eeba360d6e87fc771cfcdcbd5ab85",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f6/native/command.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6_native/native/command.json",
+          "bytes": 6994,
+          "sha256": "dbc04e3428460bcba6d4040edd1ae9becc6bc90e1037373646d074cbcf1762db",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f6/native/host_keys.c",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6_native/native/host_keys.c",
+          "bytes": 3059,
+          "sha256": "a02cdeeec5d916cb0e6f583621718320fabe870d3d0806e604ae6cb9fdb5c53e",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f6/native/mednafen.cfg",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6_native/native/mednafen.cfg",
+          "bytes": 652778,
+          "sha256": "3a07a8aef13fb358add42d267b19d34113c1583642c7183e494a6529c0e06cbc",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f6/native/run.log",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6_native/native/run.log",
+          "bytes": 17307,
+          "sha256": "31d711cd26061dfe816d731b3861eff028741b4b31e695912107b033f41b340d",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f6/native/snaps/game-0000.png",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6_native/native/snaps/game-0000.png",
+          "bytes": 326,
+          "sha256": "f0858bda6c535ff0619c61598b8e4b972eb40f2802648c1b75e004562e900ef6",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f6/native/snaps/game-0001.png",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6_native/native/snaps/game-0001.png",
+          "bytes": 24574,
+          "sha256": "90ce9ea496f05b07d2b35e0f63fa3d5fb084175d6116cefba34fc2d0bb2e5048",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f6/native/snaps/game-counter.txt",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6_native/native/snaps/game-counter.txt",
+          "bytes": 2,
+          "sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f6/observations.jsonl",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6_native/observations.jsonl",
+          "bytes": 213997,
+          "sha256": "bd3c0aaf50498d373eab6cabfae2aec2f7d2b47a5f838a4eb3e3283d253ebb00",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f6/paired_r04_comparison.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6_native/paired_r04_comparison.json",
+          "bytes": 907,
+          "sha256": "aaaeef8770146f79cde6aa0e0e1eb7a66e1ac3c9f67c5ccb03510ab4d3040261",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f6/paired_r05_comparison.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6_native/paired_r05_comparison.json",
+          "bytes": 915,
+          "sha256": "7c9b3b67cd85a727a9dd45e26054d349f3ee13b4bdec9dcabca2af8b8f930ac8",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f6/plan.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6_native/plan.json",
+          "bytes": 5373,
+          "sha256": "c1cc616580baf83cd6b5f3877f28884942a8d4c3c66e87ebfab7202a94f75ef5",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f6/progress.json",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6_native/progress.json",
+          "bytes": 139,
+          "sha256": "169ef5766e8b102ef35f4953bf041bf3f6ffc904e8a332ca7faa1630906817e4",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f6/sources/controller.py",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6_native/sources/controller.py",
+          "bytes": 11627,
+          "sha256": "c278896065c249dce5efc19fff5ba6ce167d2f63e1a1487f5ac234b96c6ac564",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f6/sources/native_reader.py",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6_native/sources/native_reader.py",
+          "bytes": 4567,
+          "sha256": "0bfe17953ea06dfdbbbcdc45d2c9b57a5a76cd09759bdec0c1a6096c740f6569",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f6/sources/originals/host_keys.c",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6_native/sources/originals/host_keys.c",
+          "bytes": 3059,
+          "sha256": "a02cdeeec5d916cb0e6f583621718320fabe870d3d0806e604ae6cb9fdb5c53e",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f6/sources/originals/inspect_edrandy_state.py",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6_native/sources/originals/inspect_edrandy_state.py",
+          "bytes": 5489,
+          "sha256": "88668c2dbc7732d3a6b2921f453a417fafcb366fbfce71eb3caff6f81b7013ee",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f6/sources/phase567_perf/benchmark.py",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6_native/sources/phase567_perf/benchmark.py",
+          "bytes": 15343,
+          "sha256": "49e3825d1b9bda19e2202bc07b717913e4dd2f7f3cee0ab5a07ba2335a9effcb",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f6/sources/phase567_perf/run_benchmark.py",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6_native/sources/phase567_perf/run_benchmark.py",
+          "bytes": 14810,
+          "sha256": "3c78d9650ccb183f2d092077741a0cf3f5d4951ee6625ce7500cf521c9b91426",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f6/sources/run_route.py",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6_native/sources/run_route.py",
+          "bytes": 22404,
+          "sha256": "7d38d1425ff24a152ae2ebab278b33ea6772fed6c9e7e990d1be9399b7ac9720",
+          "archive_matches": true
+        },
+        {
+          "member": "evidence/r06/native/actor_f6/sources/transport.py",
+          "local": "/tmp/cliffhanger-r06/bench/actor_f6_native/sources/transport.py",
+          "bytes": 3714,
+          "sha256": "0e3e1e31c749819175e794948a1efaf26099db3ada4cd3b031ab90497f9012f9",
+          "archive_matches": true
+        }
+      ],
+      "all_local_archive_checks_match": true
+    }
+  },
+  "candidates": [
+    {
+      "path": "/tmp/cliffhanger-r06/bench/actor_f5/game.bin",
+      "bytes": 280835856,
+      "allocated_bytes": 280838144,
+      "nlink": 1,
+      "sha256": "a8f8fca72e9150cf06162f9552659ec03fec942308e5255ce234f657157c99e1",
+      "expected_sha256": "a8f8fca72e9150cf06162f9552659ec03fec942308e5255ce234f657157c99e1",
+      "expected_bytes": 280835856,
+      "receipt_matches": true,
+      "native_input_sha256": "a8f8fca72e9150cf06162f9552659ec03fec942308e5255ce234f657157c99e1",
+      "native_input_matches": true,
+      "build_receipt": "/tmp/cliffhanger-r06/bench/actor_f5/rebuild_receipt.json",
+      "build_receipt_sha256": "d7748e318c9400e62178cc4c50409a1484aec7acc54fdf607a9389119f6d2e07",
+      "iso_receipt": "/tmp/cliffhanger-r06/bench/actor_f5/iso_capacity_receipt.json",
+      "generated_diagnostic": true,
+      "not_a_playable_release_delivery": true,
+      "retained_evidence_verified": true,
+      "candidate_verified": true
+    },
+    {
+      "path": "/tmp/cliffhanger-r06/bench/actor_f5/game.iso",
+      "bytes": 35565568,
+      "allocated_bytes": 35565568,
+      "nlink": 1,
+      "sha256": "bf5a6979c57d818ea1a387d25bb8c8c395dd1116f391ae656fbfd51ef6ce2e61",
+      "expected_sha256": "bf5a6979c57d818ea1a387d25bb8c8c395dd1116f391ae656fbfd51ef6ce2e61",
+      "expected_bytes": 35565568,
+      "receipt_matches": true,
+      "native_input_sha256": null,
+      "native_input_matches": null,
+      "build_receipt": "/tmp/cliffhanger-r06/bench/actor_f5/rebuild_receipt.json",
+      "build_receipt_sha256": "d7748e318c9400e62178cc4c50409a1484aec7acc54fdf607a9389119f6d2e07",
+      "iso_receipt": "/tmp/cliffhanger-r06/bench/actor_f5/iso_capacity_receipt.json",
+      "generated_diagnostic": true,
+      "not_a_playable_release_delivery": true,
+      "retained_evidence_verified": true,
+      "candidate_verified": true
+    },
+    {
+      "path": "/tmp/cliffhanger-r06/bench/actor_f6/game.bin",
+      "bytes": 280835856,
+      "allocated_bytes": 280838144,
+      "nlink": 1,
+      "sha256": "b92bbc143074c7769c57df7b6a71f7f804591dfd44e429b2f2911c559123eb0e",
+      "expected_sha256": "b92bbc143074c7769c57df7b6a71f7f804591dfd44e429b2f2911c559123eb0e",
+      "expected_bytes": 280835856,
+      "receipt_matches": true,
+      "native_input_sha256": "b92bbc143074c7769c57df7b6a71f7f804591dfd44e429b2f2911c559123eb0e",
+      "native_input_matches": true,
+      "build_receipt": "/tmp/cliffhanger-r06/bench/actor_f6/rebuild_receipt.json",
+      "build_receipt_sha256": "74aaf94b99bac8bef76797b17f34f9510a86c1b7faf29e86f6f7beeceed1b9b8",
+      "iso_receipt": "/tmp/cliffhanger-r06/bench/actor_f6/iso_capacity_receipt.json",
+      "generated_diagnostic": true,
+      "not_a_playable_release_delivery": true,
+      "retained_evidence_verified": true,
+      "candidate_verified": true
+    },
+    {
+      "path": "/tmp/cliffhanger-r06/bench/actor_f6/game.iso",
+      "bytes": 35565568,
+      "allocated_bytes": 35565568,
+      "nlink": 1,
+      "sha256": "a9dddc48641911bcd5a09bac0f01183f7134937023d0d679f3d1bb094a7e4cf1",
+      "expected_sha256": "a9dddc48641911bcd5a09bac0f01183f7134937023d0d679f3d1bb094a7e4cf1",
+      "expected_bytes": 35565568,
+      "receipt_matches": true,
+      "native_input_sha256": null,
+      "native_input_matches": null,
+      "build_receipt": "/tmp/cliffhanger-r06/bench/actor_f6/rebuild_receipt.json",
+      "build_receipt_sha256": "74aaf94b99bac8bef76797b17f34f9510a86c1b7faf29e86f6f7beeceed1b9b8",
+      "iso_receipt": "/tmp/cliffhanger-r06/bench/actor_f6/iso_capacity_receipt.json",
+      "generated_diagnostic": true,
+      "not_a_playable_release_delivery": true,
+      "retained_evidence_verified": true,
+      "candidate_verified": true
+    }
+  ],
+  "all_candidates_verified": true,
+  "total_logical_bytes": 632802848,
+  "total_reclaimable_allocated_bytes": 632807424
+}

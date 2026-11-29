@@ -1,0 +1,9 @@
+test_bad_indices_sizes_and_transition_bank (test_phase34_graphics.GraphicsTests.test_bad_indices_sizes_and_transition_bank) ... ok
+test_installed_banks_and_cold_sprite_decode (test_phase34_graphics.GraphicsTests.test_installed_banks_and_cold_sprite_decode) ... ok
+test_joined_snapshot_and_vdp_map_publication (test_phase34_graphics.GraphicsTests.test_joined_snapshot_and_vdp_map_publication) ... ok
+test_raster_and_band_tables_on_arcade_samples (test_phase34_graphics.GraphicsTests.test_raster_and_band_tables_on_arcade_samples) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.423s
+
+OK

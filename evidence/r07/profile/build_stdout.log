@@ -1,0 +1,60 @@
+Running compile__tmp_cliffhanger-r07_profile_build01_diagnostic_main_diagnostic.c.log
+Running compile__tmp_cliffhanger-r07_profile_build01_diagnostic_render_diagnostic.c.log
+Running compile_project_assets.c.log
+Running compile_project_disc.c.log
+Running compile_project_scene_audio.c.log
+Running compile_project_perf.c.log
+Running compile_project_color.c.log
+Running compile_project_presentation.c.log
+Running compile_project_er16_cadence_trace.c.log
+Running compile__tmp_cliffhanger-r07_profile_board_profile.c.log
+Running compile_project_logic_core_src_m68k_m68k.c.log
+Running compile_project_logic_core_src_m68k_ops_arith.c.log
+Running compile_project_logic_core_src_m68k_ops_bit.c.log
+Running compile_project_logic_core_src_m68k_ops_control.c.log
+Running compile_project_logic_core_src_m68k_ops_logic.c.log
+Running compile_project_logic_core_src_m68k_ops_move.c.log
+Running compile_sdk_jo_engine_audio.c.log
+Running compile_sdk_jo_engine_fs.c.log
+Running compile_phase34_src_er_stage34.c.log
+Running compile_phase34_src_er_stage34_runner.c.log
+Running compile_phase34_stages_stage3_stage3.c.log
+Running compile_phase34_stages_stage4_stage4.c.log
+Running compile_project_phase34_color.c.log
+Running compile_phase567_stages_stage5_stage5.c.log
+Running compile_phase567_stages_stage6_stage6.c.log
+Running compile_phase567_stages_stage7_stage7.c.log
+Running compile_phase567_src_er567_pack.c.log
+Running link.log
+Running objcopy.log
+Running overlay.log
+Running disc_step0.log
+Running iso_capacity.log
+Running disc_step1.log
+Running disc_step2.log
+{
+  "status": "BUILT_REQUIRES_NATIVE_VALIDATION",
+  "output": "/tmp/cliffhanger-r07/profile/build01",
+  "artifacts": {
+    "game.elf": {
+      "bytes": 535136,
+      "sha256": "fbfdec6479adb6cab60d9800a415aa9ec1a1287f921600b63c174c55bc48884e"
+    },
+    "game.raw": {
+      "bytes": 473000,
+      "sha256": "fc198bbefa6549c10dce9129daff9c0ca8ad7c09d871f6f8314b0ca11b0e5301"
+    },
+    "game.map": {
+      "bytes": 181987,
+      "sha256": "a7b0e48451843b98f4b16d6c48c41ac619d1b29d35df55ec7244e9ee13ef8485"
+    },
+    "game.bin": {
+      "bytes": 280835856,
+      "sha256": "471badc9f84e9a4318b0d85e1139d56a0d54e25684c4c8b753c4383dbfba777f"
+    },
+    "game.cue": {
+      "bytes": 576,
+      "sha256": "dde66b0c7c39ff36f7581bc8cdcac501eb766d3bf47bfb6b7e157e92081d2498"
+    }
+  }
+}

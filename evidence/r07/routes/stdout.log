@@ -1,0 +1,16 @@
+{"checkpoint": "54382_active", "compared": 4000, "different": 0, "host_seconds": 0.7}
+{"checkpoint": "54382_active", "compared": 8000, "different": 0, "host_seconds": 1.3}
+{"checkpoint": "54382_active", "compared": 12000, "different": 0, "host_seconds": 1.9}
+{"checkpoint": "54382_active", "compared": 16000, "different": 0, "host_seconds": 2.6}
+{"checkpoint": "54382_active", "compared": 20000, "different": 0, "host_seconds": 3.3}
+{"checkpoint": "54382_active", "compared": 24000, "different": 0, "host_seconds": 3.9}
+{"checkpoint": "54382_active", "compared": 28000, "different": 0, "host_seconds": 4.6}
+{"checkpoint": "54382_active", "compared": 32000, "different": 0, "host_seconds": 5.2}
+{"checkpoint": "54382_active", "compared": 36000, "different": 0, "host_seconds": 5.7}
+{"checkpoint": "54382_active", "frames": 39394, "different_frames": 0, "passed": true}
+{"checkpoint": "68400_sample", "frames": 900, "different_frames": 0, "passed": true}
+{"checkpoint": "76201_active", "frames": 900, "different_frames": 0, "passed": true}
+{"checkpoint": "79200_sample", "frames": 900, "different_frames": 0, "passed": true}
+{"checkpoint": "cold_70500_sample", "frames": 900, "different_frames": 0, "passed": true}
+{"checkpoint": "90000_sample", "frames": 3776, "different_frames": 0, "passed": true}
+{"passed": true, "source_unchanged_during_validation": true, "frames": 46770, "control": "Original R04", "candidate": "R07 selector split plus pinned actor words"}

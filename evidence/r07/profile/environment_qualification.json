@@ -1,0 +1,117 @@
+{
+  "built_and_raw_artifacts_unchanged": true,
+  "cache_mode": {
+    "accepted_r06": "full",
+    "actual_accepted_r06": "Full",
+    "actual_diagnostic_profile": "Full",
+    "diagnostic_profile": "full"
+  },
+  "cause": "Copied run_benchmark.py declares --fast-forward with type=float and default=10; the untouched default is integer10, while an explicitly supplied10 is converted to float10.0. Copied run_route.py serializes with str(args.fast_forward). Actual frozen JSON and command tokens confirm both paths.",
+  "command_records": {
+    "accepted_r06": {
+      "fast_forward_json_type": "int",
+      "fast_forward_json_value": 10,
+      "path": "/tmp/cliffhanger-r06/bench/actor_f7_native/native/command.json",
+      "sha256": "00496031262a6d7c343773fc74a56891385a5c5ad9e19ab0f50020ae25b9b603"
+    },
+    "diagnostic_profile": {
+      "fast_forward_json_type": "float",
+      "fast_forward_json_value": 10.0,
+      "path": "/tmp/cliffhanger-r07/profile/native01/native/command.json",
+      "sha256": "be84603c24ba520dc522b17a346bdabc8dde397819903e592fc9a6d4046da8fb"
+    }
+  },
+  "decoder_runtime_check_scope": "The frozen same_actual_runtime_and_bios check compares three recorded binary hashes. It does not compare command-token spellings. Its PASS is not an original strict-comparator PASS.",
+  "format": "r07-r06-profile-command-format-qualification-1",
+  "future_comparison_policy": "Omit --fast-forward to retain the original integer default and literal -ffspeed10 token. Do not relax or change the original comparator or harness. The historical profile command is retained as executed.",
+  "literal_normalized_command_identity": false,
+  "normalization": "Only the final per-run diagnostic-disc path is replaced by <diagnostic-disc>; runtime and BIOS paths are already literally equal. No numeric option token is normalized for the identity result.",
+  "normalized_command_differences": [
+    {
+      "accepted_r06": "10",
+      "diagnostic_profile": "10.0",
+      "index": 68,
+      "preceding_option": "-ffspeed"
+    }
+  ],
+  "normalized_command_token_count": {
+    "accepted_r06": 72,
+    "diagnostic_profile": 72
+  },
+  "numeric_ffspeed_equality": true,
+  "numeric_ffspeed_scope": "Both option tokens denote the decimal value ten. Numerical equality does not satisfy the original comparator literal-command equality requirement or establish identity of the entire runtime environment.",
+  "observer_backend_hash_equal": true,
+  "observer_source_hashes_equal": true,
+  "original_strict_comparator_invoked_for_this_profile": false,
+  "original_strict_comparator_pass_claimed": false,
+  "original_strict_literal_command_requirement_satisfied": false,
+  "preserved_built_and_raw_artifact_sha256": {
+    "board_profile.c": "ec755321eab8418bd0880708dbde9108f66fc148e97f80d3aea57b281f9195a5",
+    "build_profile.py": "3c32bed15153a0e094b6fc2b26cac409db052c71d197f83c4e6337e3e6b5d243",
+    "categories.json": "4c9363ffcec6c529d4ff0001ac31eeabb26be245240fc7d5e81b0c6fbe116c07",
+    "decode_profile.py": "01d42b7b51263224504dca0f68587ce90c67fbcdb6cbe7904a8887beadd593af",
+    "native_linkage_check.json": "33082b5458521ed31f4090e416e4c45bb8a441e82320c00d3fb747cd7676732d",
+    "observer_v3.inc": "368ca82250c058b84ad41c76b26e1cbc3fab8230bd74b73899fee24be33518bc",
+    "profile_inputs.json": "b31bdc162637b672a9ae935c9c29e9d8c8fcb562a5d3618da7fcaf11f09a8b12",
+    "profile_result.json": "6322898572e4b9588bf1f088ebd4b0f362c19cd99d61bdfda60b0648686a413e",
+    "source_identity.json": "6f624fda8bba80a81f56ac7f70a3de8718825f8d115dfc2995f7062249880002"
+  },
+  "prior_reports": {
+    "DESIGN.md": {
+      "historical_copy": "/tmp/cliffhanger-r07/profile/report_history/before_environment_qualification/DESIGN.md",
+      "sha256": "f382bc943e71b2ec2ce1124609f9fb869bbf466948cc5d0281529aead9070deb"
+    },
+    "interpretation.json": {
+      "historical_copy": "/tmp/cliffhanger-r07/profile/report_history/before_environment_qualification/interpretation.json",
+      "sha256": "0b3ba1fa6fffc85413077d91044994702581b7888680bc712218fd5551a07c2d"
+    },
+    "interpretation.md": {
+      "historical_copy": "/tmp/cliffhanger-r07/profile/report_history/before_environment_qualification/interpretation.md",
+      "sha256": "a27dbf955af5dba58ca02797891a1eebc81eeaef0ac6c7e9f0d0305a334087e9"
+    },
+    "profile_report.md": {
+      "historical_copy": "/tmp/cliffhanger-r07/profile/report_history/before_environment_qualification/profile_report.md",
+      "sha256": "9227f4a691964d400e10ecc5a2c72a66f55eac116544a9b44a4243b9be6067f8"
+    }
+  },
+  "production_gain_claim": false,
+  "qualification_effect": "Current bucket observations, exact final-state equality and export linkage remain diagnostic evidence. No literal environment identity, original comparator PASS or production speedup is claimed.",
+  "recorded_utc": "2026-11-29T11:32:48.117595+00:00",
+  "retained_diagnostic_state_and_decoder_pass": true,
+  "retained_export_linkage_pass": true,
+  "runtime_and_bios_recorded_hashes": {
+    "bios": {
+      "accepted_r06": "96e106f740ab448cf89f0dd49dfbac7fe5391cb6bd6e14ad5e3061c13330266f",
+      "diagnostic_profile": "96e106f740ab448cf89f0dd49dfbac7fe5391cb6bd6e14ad5e3061c13330266f",
+      "equal": true
+    },
+    "runtime_executable": {
+      "accepted_r06": "2a2df36c3a4231b0f9d61c8ebf2ea9fe339fe326ab20a67477170fa4ed8b3242",
+      "diagnostic_profile": "2a2df36c3a4231b0f9d61c8ebf2ea9fe339fe326ab20a67477170fa4ed8b3242",
+      "equal": true
+    },
+    "runtime_launcher": {
+      "accepted_r06": "b943527d09894d9e41da18d5d8b37ed4bdc1379ea1cb7f745853106aa61a3d25",
+      "diagnostic_profile": "b943527d09894d9e41da18d5d8b37ed4bdc1379ea1cb7f745853106aa61a3d25",
+      "equal": true
+    }
+  },
+  "scope": "Formatting qualification of frozen native command records; no runtime launch, compiler, test suite, production ROOT read or gate modification.",
+  "status": "DIAGNOSTIC_STATE_QUALIFIED_LITERAL_COMMAND_DIFFERENT",
+  "supporting_artifact_sha256": {
+    "accepted_r06_run_benchmark_copy": "3c78d9650ccb183f2d092077741a0cf3f5d4951ee6625ce7500cf521c9b91426",
+    "accepted_r06_run_route_copy": "7d38d1425ff24a152ae2ebab278b33ea6772fed6c9e7e990d1be9399b7ac9720",
+    "analogous_split_environment_difference": "34a699f95fd105b05c6c46fb2c0215042ac506dbe2d5257935279205a658d506",
+    "native_linkage_check.json": "33082b5458521ed31f4090e416e4c45bb8a441e82320c00d3fb747cd7676732d",
+    "profile_result.json": "6322898572e4b9588bf1f088ebd4b0f362c19cd99d61bdfda60b0648686a413e",
+    "profile_run_benchmark_copy": "3c78d9650ccb183f2d092077741a0cf3f5d4951ee6625ce7500cf521c9b91426",
+    "profile_run_route_copy": "7d38d1425ff24a152ae2ebab278b33ea6772fed6c9e7e990d1be9399b7ac9720"
+  },
+  "updated_report_sha256": {
+    "DESIGN.md": "46ea395af3def808adcfde654e383960e57cbda95d6b2b00c7cf3fe050b59d0b",
+    "environment_qualification.md": "30ea9ddeba41fa0bd9a660e9b1b35e9c72ffdbc2933d8c976dc6233eb252807c",
+    "interpretation.json": "356f9086ff0e83c7bab7d136a4445b801953464bb85977b4458ef4c6be6d3301",
+    "interpretation.md": "dc060026993d0ac5593a4902f70e69ae810b4e9c6770e0bb63cf7d00a73739a1",
+    "profile_report.md": "4a0e495938bded600eec5d907932a4b0cc2f7ee0c124a6b372c4d63348fc9eb9"
+  }
+}

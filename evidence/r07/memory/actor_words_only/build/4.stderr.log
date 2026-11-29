@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/tools/phase2_overlay/pack_overlay.py", line 246, in <module>
+    main()
+  File "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/tools/phase2_overlay/pack_overlay.py", line 234, in main
+    package, manifest = make_package(inspect_elf(data))
+                                     ^^^^^^^^^^^^^^^^^
+  File "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/tools/phase2_overlay/pack_overlay.py", line 105, in inspect_elf
+    require(HEADER_BYTES + memory_bytes <= MAX_BLOCK_BYTES, "allocation budget exceeded")
+  File "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/tools/phase2_overlay/pack_overlay.py", line 17, in require
+    raise ValueError(message)
+ValueError: allocation budget exceeded

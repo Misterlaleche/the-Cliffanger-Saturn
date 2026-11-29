@@ -1,0 +1,62 @@
+[
+  {
+    "command": [
+      "cc",
+      "-O2",
+      "-std=gnu99",
+      "-DER_TRANSLATE",
+      "-DER13_OVERLAY_HOST_TEST",
+      "-DER567_TEST_TRACE",
+      "-I/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic",
+      "-I/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/include",
+      "-c",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/phase34_overlay.c",
+      "-o",
+      "/tmp/tmpdr0fbsse/map.frozen.o"
+    ],
+    "cwd": "/workspace/scratch/dc8b8c2799bc",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "objcopy",
+      "--redefine-sym",
+      "erov_entry=er567_frozen_overlay",
+      "/tmp/tmpdr0fbsse/map.frozen.o"
+    ],
+    "cwd": "/workspace/scratch/dc8b8c2799bc",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "cc",
+      "-O2",
+      "-std=gnu99",
+      "-DER_TRANSLATE",
+      "-DER13_OVERLAY_HOST_TEST",
+      "-DER567_TEST_TRACE",
+      "-I/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic",
+      "-I/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/include",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/tools/phase567_perf/map_differential.c",
+      "/tmp/cliffhanger-r07/memory/split_direct/phase567/cpu/er567_overlay.c",
+      "/tmp/tmpdr0fbsse/map.frozen.o",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/m68k.c",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_arith.c",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_bit.c",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_control.c",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_logic.c",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_move.c",
+      "-o",
+      "/tmp/tmpdr0fbsse/map"
+    ],
+    "cwd": "/tmp/cliffhanger-r07/memory/split_direct",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "/tmp/tmpdr0fbsse/map"
+    ],
+    "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
+    "returncode": 0
+  }
+]

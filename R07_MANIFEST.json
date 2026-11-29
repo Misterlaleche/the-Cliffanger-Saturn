@@ -1,0 +1,38 @@
+{
+  "added_files": [
+    "phase567/cpu/er567_actor_words.inc",
+    "tools/phase567_perf/gen_actor_words.py",
+    "tools/phase567_perf/actor_words_probe.c",
+    "tests/test_stage567_actor_words.py"
+  ],
+  "base_r06_archive_sha256": "7352c149a718b09fe965fe0eb873cbe00f497f1a300de789d208f7b8e65a3bb2",
+  "base_r06_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "base_r06_tree": "d7327d408545fe871089d359ed9894dd9be5d17f",
+  "context_abi_version": 3,
+  "context_bytes": 48,
+  "current_change_files": 37,
+  "format": "edrandy-r07-source-checkpoint-1",
+  "git_publication_performed_by_builder": false,
+  "historical_unqualified_split": "evidence/r07/bench/split_f7_native",
+  "integrated_files": 6,
+  "integration_receipt": "evidence/r07/integration.json",
+  "overlay_margin_bytes": 360,
+  "overlay_package_bytes": 24216,
+  "overlay_package_sha256": "f36f3efce777ed76b09232146983038b49b1ab71c474d92c401fd023423b27e6",
+  "overlay_reservation_bytes": 24576,
+  "patches": [
+    "patches/r04_to_r07_existing_files.patch",
+    "patches/r06_to_r07_existing_cpu_files.patch"
+  ],
+  "physical_saturn_tested": false,
+  "playable_release": false,
+  "profile_original_strict_comparator_claim": false,
+  "profile_qualification": "evidence/r07/profile/environment_qualification.json",
+  "qualified_split_control": "evidence/r07/bench/split_f7_native_retry",
+  "replaced_r06_files": [
+    "phase567/cpu/er567_overlay.c",
+    "phase567/cpu/er567_actor_full.inc"
+  ],
+  "source_checkpoint": "R07",
+  "strict_native_comparisons": 7
+}

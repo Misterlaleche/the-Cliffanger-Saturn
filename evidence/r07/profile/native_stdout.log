@@ -1,0 +1,40 @@
+Mednafen PID 12 output /tmp/cliffhanger-r07/profile/native01
+{
+  "passed": true,
+  "failure": null,
+  "backend_exit_code": 0,
+  "host_seconds": 76.76923307800462,
+  "checkpoint_count": 91
+}
+{
+  "passed": true,
+  "completed_jobs": 600,
+  "terminal_tick": 76841,
+  "timing": {
+    "logic_mean_ms": 60.818333333333335,
+    "logic_frt_total_ms": 36491,
+    "logic_frt_invalid": 0,
+    "logic_frt_wraps": 0,
+    "vblank_fields_to_last_join": 2213,
+    "vblank_fields_to_final_presentation": 2215,
+    "emulated_seconds": 37.02397111111111,
+    "presented_states": 600,
+    "presented_states_per_emulated_second": 16.20571705286191,
+    "mean_present_interval_ms": 61.70661851851852,
+    "stage_ms_per_job": {
+      "logic": 60.818333333333335,
+      "maps": 0.6766666666666666,
+      "sprites": 2.4983333333333335,
+      "slave": 3.171666666666667,
+      "sound": 0.115,
+      "vram": 0.0,
+      "cd": 0.0
+    },
+    "note": "Concurrent worker and master timings are not additive; CD and VRAM are nested graphics measurements."
+  },
+  "final_erb": {
+    "file": "final.erb",
+    "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+    "bytes": 53902
+  }
+}

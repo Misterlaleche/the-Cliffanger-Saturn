@@ -2,6 +2,7 @@
  * heads are admitted. Readiness is shared with the accepted overlay. A5/A6
  * may alias; every RAM read remains after all preceding original stores. */
 #include "er567_actor_full_data.inc"
+#include "er567_actor_words.inc"
 
 static __attribute__((noinline,noclone,optimize("Os"))) int
 er567_actor_full(unsigned pc,const Er13OverlayContext *ctx)
@@ -14,9 +15,9 @@ er567_actor_full(unsigned pc,const Er13OverlayContext *ctx)
  int budget=c->cycles_remaining;
 #define ACT_D(r) c->d_regs[r].l
 #define ACT_W(r) c->d_regs[r].w
-/* Each fetch resolves the current page again: an indexed data ROM read may
- * evict a page, so no instruction-page pointer survives an operand access. */
-#define ACT_EXT(n) er567_col_raw2(ctx,pc+2u*(n))
+/* Pinned immutable instruction words need no ROM page resolution. Actual
+ * indexed ROM operands still use the original live data helpers below. */
+#define ACT_EXT(n) er567_actor_words[index+(n)]
  for(;;){
   unsigned offset=pc-0x62b56u;
   if(offset>=0x112u||(offset&1u))break;

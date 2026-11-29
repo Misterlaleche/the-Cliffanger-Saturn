@@ -1,0 +1,46 @@
+{
+  "variant": "combined",
+  "gate_passed": true,
+  "gate_error": null,
+  "source_cpu": "/tmp/cliffhanger-r07/memory/combined/phase567/cpu",
+  "candidate_source_sha256": {
+    "INTEGRACION_R04.md": "04672085165b4be024ec5215e7c6bb91e8f319031313d63661a835ac5111bd75",
+    "er567_actor_full.inc": "5ec0e2cd9f15e2fdcf8503e600adac07f6e21bd25453b19a9833d1164818b2bb",
+    "er567_actor_full_data.inc": "f470cf8b12ac13994bc135dedb67414ac7f4de9ab92eccadaf9ba3b7a5b2928f",
+    "er567_actor_prefix.inc": "7d079f1f8f3214288d4ca3217dc676e6f8a322d8c231307ab218247625902ea8",
+    "er567_board.c": "712728fd82f29de2f8ea1abdbd2f9347b787ee13f4dbcbb28b649a3048bca753",
+    "er567_collision.inc": "9286e401e9762c84a66b64a17b553fe6654b135171f81c6bc7524e45d605cae3",
+    "er567_collision_compact.inc": "faeb38854cc453136b1f5447d6fea3e7785e3d857d56430184d1faa02aac1108",
+    "er567_collision_dispatch.inc": "27f04568870b945899c78e794bea2f9cab6aa8c6f5a30624c9ebbdc0170cd688",
+    "er567_collision_words.inc": "44189d9f81d16112c1f78d433fff7d649a558eb7e8e488c983badbb1e9b4c0a4",
+    "er567_map_continuation.inc": "4e6f4c2639e8c4b8494898a25723bc7cba1bd815455db59c34ae81b4d2a51fa6",
+    "er567_overlay.c": "a14e48170905b7b444ba181f50f8fe350d60140bdc47481b23e91851165c734b",
+    "er567_scroll.inc": "939bf4ab4e467da21aac5f8d0b06478c30ff2eab0eb8a60ef82cb62d7822760d",
+    "er567_actor_words.inc": "16907675b22e66f7149d901bc52355c8c2f2fc35c31a32eea61ed60a8ca58faa"
+  },
+  "changed_from_r06": [
+    "er567_actor_full.inc",
+    "er567_overlay.c",
+    "er567_actor_words.inc"
+  ],
+  "all_input_sources_unchanged": true,
+  "build_tool_sha256": "271b8a266f551f60fafd70d3e9f38219b4e4f6b57fc2eed9512b7e805b4d05ce",
+  "packer_sha256": "595c5cf959a0ea4959a940ab77c94659881533f54eaf7f9cf92524356606b676",
+  "compiler_sha256": "02e24e5ebc1bed33b47138f51491812156c4fc66fd10b85ccd37485de48d75f1",
+  "frozen_original_sha256": "3216de6dbd6a89bf6849308564c7b3c090f7c5eea10720170ba3ff85e45d2eca",
+  "frozen_renamed_sha256": "0534ffca0f039ccc58e8d5da2e8ca134c719646ac4db424bfb9e52002fdc3924",
+  "scope": "Original SH2 build and package gates only; no emulator or runtime timing.",
+  "metrics": {
+    "file_bytes": 24216,
+    "image_bytes": 23988,
+    "memory_bytes": 23988,
+    "executable_bytes": 21928,
+    "relocation_count": 41,
+    "required_block_bytes": 24216,
+    "context_abi_version": 3,
+    "context_bytes": 48,
+    "margin_bytes": 360
+  },
+  "package_sha256": "f36f3efce777ed76b09232146983038b49b1ab71c474d92c401fd023423b27e6",
+  "elf_sha256": "da87f7f81203d300c2b94e81bdc2d058df00d8582b7af26d1e58423278e9b5f0"
+}

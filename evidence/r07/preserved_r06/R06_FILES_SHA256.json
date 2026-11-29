@@ -1,0 +1,75 @@
+{
+  "files": {
+    "phase567/cpu/er567_actor_full.inc": {
+      "bytes": 6292,
+      "git_blob_sha": "08f7ad542048f0e4b3bf35cd43838245d6c6b202",
+      "sha256": "fe902f64d96eb5649979f20af7e2713a44f8bf75cba84889bcf8b3a8dcb77b8f"
+    },
+    "phase567/cpu/er567_actor_full_data.inc": {
+      "bytes": 930,
+      "git_blob_sha": "569222869916df1b26e5a1d601d1285788342143",
+      "sha256": "f470cf8b12ac13994bc135dedb67414ac7f4de9ab92eccadaf9ba3b7a5b2928f"
+    },
+    "phase567/cpu/er567_board.c": {
+      "bytes": 957,
+      "git_blob_sha": "a5b416db76622bb0b58114064311d62470f49eb8",
+      "sha256": "712728fd82f29de2f8ea1abdbd2f9347b787ee13f4dbcbb28b649a3048bca753"
+    },
+    "phase567/cpu/er567_collision.inc": {
+      "bytes": 10819,
+      "git_blob_sha": "52d27159229fe7197fff54468df996037469e652",
+      "sha256": "9286e401e9762c84a66b64a17b553fe6654b135171f81c6bc7524e45d605cae3"
+    },
+    "phase567/cpu/er567_collision_compact.inc": {
+      "bytes": 6724,
+      "git_blob_sha": "6ef3c377a69076b641698c15d840bc9ba7a61590",
+      "sha256": "faeb38854cc453136b1f5447d6fea3e7785e3d857d56430184d1faa02aac1108"
+    },
+    "phase567/cpu/er567_overlay.c": {
+      "bytes": 2796,
+      "git_blob_sha": "bf0ebd1d8d446231ef483766d6dee11e38d29e3d",
+      "sha256": "f3dd16c2df9a1ed526dad3a21effc44480736a6f9bc28e233f2f2487e7d42185"
+    },
+    "tests/test_stage567_actor_full.py": {
+      "bytes": 3277,
+      "git_blob_sha": "71246a531bb17a480675f164564651ac472dfba7",
+      "sha256": "2262e83c28c969d77831e57bdd5eefab16fdce98e41fb6987121f4a64e3a1391"
+    },
+    "tests/test_stage567_collision_compact.py": {
+      "bytes": 9308,
+      "git_blob_sha": "4af3d995fbe1a108a7dee3e97f05c21cc1683a6a",
+      "sha256": "75ba91f298eb8902e3de39e54320992086bb5ecaf8275de1fe66f965ed4ad946"
+    },
+    "tools/phase567_perf/actor_full_design.md": {
+      "bytes": 6287,
+      "git_blob_sha": "5099f699246d85bdfd9245a46734adb6d170a6e6",
+      "sha256": "090aa7b92666ee9ee5cff030804e3950aee772d8ce0dff2df4e715b4315032d1"
+    },
+    "tools/phase567_perf/actor_full_differential.c": {
+      "bytes": 13081,
+      "git_blob_sha": "ae483fcef5c6ed9bf9ddc8256d1b897885db1924",
+      "sha256": "d38997cef6e627b3b363628ed45fd044191386fc68fb504b5496a679a28114d1"
+    },
+    "tools/phase567_perf/actor_full_original_pcs.inc": {
+      "bytes": 931,
+      "git_blob_sha": "08d546f99c20353d3773ce53a529c9a95756e78a",
+      "sha256": "f56e13f86444834e69281ac9f34e288031523a3db29825d22ccac3ad03558558"
+    },
+    "tools/phase567_perf/actor_prefix_gateway.c": {
+      "bytes": 3332,
+      "git_blob_sha": "b31cc4808510f85fef079a89816d2a4b3dea4a99",
+      "sha256": "96d7be7f031135c53898724c904b3115ed121527ffd831742ec0bafe81e41768"
+    },
+    "tools/phase567_perf/fixtures/actor_full_world_v3.json": {
+      "bytes": 1828,
+      "git_blob_sha": "71f40db3e794d475260bab6ac6190a305f8821b8",
+      "sha256": "eeea3db719c6a9a720dd31e9c5228a8204796c30e429070ae72f1acfa7d0a514"
+    },
+    "tools/phase567_perf/gen_collision_compact.py": {
+      "bytes": 4144,
+      "git_blob_sha": "1a1b8151542ffaab4cbf2a822c4602145d0c8ffe",
+      "sha256": "c0230b1bc1ea460a8943d79d5c0003d5f2288c16a1f884582f047e7d53b58375"
+    }
+  },
+  "format": "edrandy-r06-integrated-files-1"
+}

@@ -1,0 +1,2356 @@
+Archive member included to satisfy reference by file (symbol)
+
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/../../../../sh-none-elf/lib/libc.a(lib_a-memcmp.o)
+                              /tmp/cliffhanger-r07/bench/combined_f7/phase34_objects/er567_pack.o (symbol from plugin) (memcmp)
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/../../../../sh-none-elf/lib/libc.a(lib_a-memcpy.o)
+                              /tmp/cliffhanger-r07/bench/combined_f7/app_objects/logic/board.o (symbol from plugin) (memcpy)
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/../../../../sh-none-elf/lib/libc.a(lib_a-memset.o)
+                              /tmp/cliffhanger-r07/bench/combined_f7/app_objects/er16_cadence_trace.o (symbol from plugin) (memset)
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/../../../../sh-none-elf/lib/libc.a(lib_a-strcmp.o)
+                              /tmp/cliffhanger-r07/bench/combined_f7/app_objects/disc.o (symbol from plugin) (strcmp)
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/../../../../sh-none-elf/lib/libc.a(lib_a-strcpy.o)
+                              /tmp/cliffhanger-r07/bench/combined_f7/app_objects/disc.o (symbol from plugin) (strcpy)
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_ashiftrt_n.o)
+                              /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o (__ashrsi3)
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_ashiftlt.o)
+                              /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o (__ashlsi3_r0)
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_lshiftrt.o)
+                              /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o (__lshrsi3_r0)
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_movmem.o)
+                              /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o (__movmemSI56)
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_udivsi3.o)
+                              /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o (__udivsi3)
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_divdi3.o)
+                              /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o (__divdi3)
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_moddi3.o)
+                              /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o (__moddi3)
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_udivdi3.o)
+                              /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o (__udivdi3)
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_umoddi3.o)
+                              /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o (__umoddi3)
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_udiv_qrnnd_16.o)
+                              /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_divdi3.o) (__udiv_qrnnd_16)
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_clz.o)
+                              /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_divdi3.o) (__clz_tab)
+
+Discarded input sections
+
+ .text          0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/start.o
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/start.o
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/start.o
+ .text          0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___addsf3
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___subsf3
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___mulsf3
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___divsf3
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___negsf2
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___cmpsf2
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___eqsf2
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___nesf2
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___gtsf2
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___gesf2
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___ltsf2
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___lesf2
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___unordsf2
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___fixsfsi
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___fixunssfsi
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___fixsfdi
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___fixunssfdi
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___floatsisf
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___floatunsisf
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___floatdisf
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___floatundisf
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___powisf2
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___adddf3
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___subdf3
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___muldf3
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___divdf3
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___negdf2
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___cmpdf2
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___eqdf2
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___nedf2
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___gtdf2
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___gedf2
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___ltdf2
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___ledf2
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___unorddf2
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___fixdfsi
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___fixunsdfsi
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___fixdfdi
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___fixunsdfdi
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___floatsidf
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___floatunsidf
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___floatdidf
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___floatundidf
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___powidf2
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___extendsfdf2
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .gnu.warning.___truncdfsf2
+                0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .bss.__jo_audio_direct_mix.lto_priv.212
+                0x0000000000000000        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .rodata.__jo_screen
+                0x0000000000000000       0x10 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .bss.__jo_slave_idle_time.lto_priv.176
+                0x0000000000000000        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .rodata.__jo_vdp1_depth_bias
+                0x0000000000000000        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .comment       0x0000000000000000       0x12 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text          0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .comment       0x0000000000000000       0x12 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text          0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans2.ltrans.o
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans2.ltrans.o
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans2.ltrans.o
+ .comment       0x0000000000000000       0x12 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans2.ltrans.o
+ .text          0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans3.ltrans.o
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans3.ltrans.o
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans3.ltrans.o
+ .comment       0x0000000000000000       0x12 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans3.ltrans.o
+ .text          0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans4.ltrans.o
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans4.ltrans.o
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans4.ltrans.o
+ .comment       0x0000000000000000       0x12 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans4.ltrans.o
+ .text          0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans5.ltrans.o
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans5.ltrans.o
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans5.ltrans.o
+ .comment       0x0000000000000000       0x12 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans5.ltrans.o
+ .text          0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans6.ltrans.o
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans6.ltrans.o
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans6.ltrans.o
+ .comment       0x0000000000000000       0x12 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans6.ltrans.o
+ .text          0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans7.ltrans.o
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans7.ltrans.o
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans7.ltrans.o
+ .comment       0x0000000000000000       0x12 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans7.ltrans.o
+ .text          0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans8.ltrans.o
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans8.ltrans.o
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans8.ltrans.o
+ .comment       0x0000000000000000       0x12 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans8.ltrans.o
+ .text          0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+ .comment       0x0000000000000000       0x12 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+ .text          0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans10.ltrans.o
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans10.ltrans.o
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans10.ltrans.o
+ .comment       0x0000000000000000       0x12 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans10.ltrans.o
+ .text          0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans11.ltrans.o
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans11.ltrans.o
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans11.ltrans.o
+ .comment       0x0000000000000000       0x12 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans11.ltrans.o
+ .text          0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans12.ltrans.o
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans12.ltrans.o
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans12.ltrans.o
+ .comment       0x0000000000000000       0x12 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans12.ltrans.o
+ .text          0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans13.ltrans.o
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans13.ltrans.o
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans13.ltrans.o
+ .comment       0x0000000000000000       0x12 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans13.ltrans.o
+ .text          0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.index_read
+                0x0000000000000000       0x18 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.__jo_sprite_def
+                0x0000000000000000       0x80 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.__jo_sprite_end_codes
+                0x0000000000000000       0x10 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.__jo_vdp1_taken_clear
+                0x0000000000000000        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.__jo_vdp1_taken_clear_full
+                0x0000000000000000        0x2 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .comment       0x0000000000000000       0x12 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/../../../../sh-none-elf/lib/libc.a(lib_a-memcmp.o)
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/../../../../sh-none-elf/lib/libc.a(lib_a-memcmp.o)
+ .comment       0x0000000000000000       0x12 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/../../../../sh-none-elf/lib/libc.a(lib_a-memcmp.o)
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/../../../../sh-none-elf/lib/libc.a(lib_a-memcpy.o)
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/../../../../sh-none-elf/lib/libc.a(lib_a-memcpy.o)
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/../../../../sh-none-elf/lib/libc.a(lib_a-memset.o)
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/../../../../sh-none-elf/lib/libc.a(lib_a-memset.o)
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/../../../../sh-none-elf/lib/libc.a(lib_a-strcmp.o)
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/../../../../sh-none-elf/lib/libc.a(lib_a-strcmp.o)
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/../../../../sh-none-elf/lib/libc.a(lib_a-strcpy.o)
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/../../../../sh-none-elf/lib/libc.a(lib_a-strcpy.o)
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_ashiftrt_n.o)
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_ashiftrt_n.o)
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_ashiftlt.o)
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_ashiftlt.o)
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_lshiftrt.o)
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_lshiftrt.o)
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_movmem.o)
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_movmem.o)
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_udivsi3.o)
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_udivsi3.o)
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_divdi3.o)
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_divdi3.o)
+ .comment       0x0000000000000000       0x12 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_divdi3.o)
+ .eh_frame      0x0000000000000000       0x74 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_divdi3.o)
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_moddi3.o)
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_moddi3.o)
+ .comment       0x0000000000000000       0x12 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_moddi3.o)
+ .eh_frame      0x0000000000000000       0x78 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_moddi3.o)
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_udivdi3.o)
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_udivdi3.o)
+ .comment       0x0000000000000000       0x12 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_udivdi3.o)
+ .eh_frame      0x0000000000000000       0xa8 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_udivdi3.o)
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_umoddi3.o)
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_umoddi3.o)
+ .comment       0x0000000000000000       0x12 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_umoddi3.o)
+ .eh_frame      0x0000000000000000       0xdc /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_umoddi3.o)
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_udiv_qrnnd_16.o)
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_udiv_qrnnd_16.o)
+ .text          0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_clz.o)
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_clz.o)
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_clz.o)
+ .comment       0x0000000000000000       0x12 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_clz.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+
+JO_START        0x0000000006004000       0x74
+                0x0000000006004000                ___Start = .
+ *(JO_START)
+ JO_START       0x0000000006004000       0x74 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/start.o
+                0x0000000006004000                jo_start
+
+.text           0x0000000006004080    0x67d88
+ *(.text)
+ .text          0x0000000006004080      0x160 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006004080                __jo_vdp1_radix_count
+                0x00000000060040a4                __jo_vdp1_radix_scatter_low
+                0x00000000060040c8                __jo_vdp1_radix_scatter_high
+                0x00000000060040f0                __jo_vdp1_build_dma
+ .text          0x00000000060041e0       0x1e /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/../../../../sh-none-elf/lib/libc.a(lib_a-memcmp.o)
+                0x00000000060041e0                memcmp
+ *fill*         0x00000000060041fe        0x2 
+ .text          0x0000000006004200       0x94 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/../../../../sh-none-elf/lib/libc.a(lib_a-memcpy.o)
+                0x0000000006004200                memcpy
+ .text          0x0000000006004294       0x40 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/../../../../sh-none-elf/lib/libc.a(lib_a-memset.o)
+                0x0000000006004294                memset
+ .text          0x00000000060042d4       0x38 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/../../../../sh-none-elf/lib/libc.a(lib_a-strcmp.o)
+                0x00000000060042d4                strcmp
+ .text          0x000000000600430c       0x3c /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/../../../../sh-none-elf/lib/libc.a(lib_a-strcpy.o)
+                0x000000000600430c                strcpy
+ .text          0x0000000006004348       0x80 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_ashiftrt_n.o)
+                0x0000000006004348                __ashrsi3
+ .text          0x00000000060043c8       0xbc /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_ashiftlt.o)
+                0x00000000060043c8                __ashlsi3
+                0x00000000060043cc                __ashlsi3_r0
+ .text          0x0000000006004484       0xbc /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_lshiftrt.o)
+                0x0000000006004484                __lshrsi3
+                0x0000000006004488                __lshrsi3_r0
+ .text          0x0000000006004540       0x78 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_movmem.o)
+                0x0000000006004540                __movstr
+                0x0000000006004540                __movmem
+                0x0000000006004574                __movmemSI64
+                0x0000000006004574                __movstrSI64
+                0x0000000006004578                __movstrSI60
+                0x0000000006004578                __movmemSI60
+                0x000000000600457c                __movmemSI56
+                0x000000000600457c                __movstrSI56
+                0x0000000006004580                __movstrSI52
+                0x0000000006004580                __movmemSI52
+                0x0000000006004584                __movstrSI48
+                0x0000000006004584                __movmemSI48
+                0x0000000006004588                __movstrSI44
+                0x0000000006004588                __movmemSI44
+                0x000000000600458c                __movstrSI40
+                0x000000000600458c                __movmemSI40
+                0x0000000006004590                __movstrSI36
+                0x0000000006004590                __movmemSI36
+                0x0000000006004594                __movmemSI32
+                0x0000000006004594                __movstrSI32
+                0x0000000006004598                __movmemSI28
+                0x0000000006004598                __movstrSI28
+                0x000000000600459c                __movstrSI24
+                0x000000000600459c                __movmemSI24
+                0x00000000060045a0                __movmemSI20
+                0x00000000060045a0                __movstrSI20
+                0x00000000060045a4                __movstrSI16
+                0x00000000060045a4                __movmemSI16
+                0x00000000060045a8                __movmemSI12
+                0x00000000060045a8                __movstrSI12
+                0x00000000060045ac                __movmemSI8
+                0x00000000060045ac                __movstrSI8
+                0x00000000060045b0                __movmemSI4
+                0x00000000060045b0                __movstrSI4
+ .text          0x00000000060045b8       0x6c /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_udivsi3.o)
+                0x00000000060045da                __udivsi3
+ .text          0x0000000006004624      0x268 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_divdi3.o)
+                0x0000000006004624                __divdi3
+ .text          0x000000000600488c      0x2a8 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_moddi3.o)
+                0x000000000600488c                __moddi3
+ .text          0x0000000006004b34      0x258 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_udivdi3.o)
+                0x0000000006004b34                __udivdi3
+ .text          0x0000000006004d8c      0x2bc /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_umoddi3.o)
+                0x0000000006004d8c                __umoddi3
+ .text          0x0000000006005048       0x60 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_udiv_qrnnd_16.o)
+                0x0000000006005048                __udiv_qrnnd_16
+ *(.text.*)
+ .text.update_flags_add.constprop.125
+                0x00000000060050a8       0xe4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.update_flags_logic.constprop.120
+                0x000000000600518c       0x5c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.update_flags_cmp.constprop.115
+                0x00000000060051e8       0xbc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.update_flags_sub.constprop.112
+                0x00000000060052a4       0xbc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_set_pc.constprop.105
+                0x0000000006005360       0x20 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_is_unmapped_target.constprop.102
+                0x0000000006005380       0x30 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_check_condition.constprop.101
+                0x00000000060053b0       0xdc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_set_sr.constprop.91
+                0x000000000600548c       0x58 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_ext.constprop.77
+                0x00000000060054e4       0x5c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_peek_word.constprop.56
+                0x0000000006005540       0x50 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.__jo_smpc_command
+                0x0000000006005590       0x4c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.jo_smpc_read_status
+                0x00000000060055dc       0xa4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.jo_smpc_parse_port
+                0x0000000006005680      0x5b0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.jo_smpc_handler
+                0x0000000006005c30       0xf8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.jo_vdp2_is_bank_used_by_rotation.part.4
+                0x0000000006005d28       0x28 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.jo_vdp2_shadow_set_bits
+                0x0000000006005d50       0xd0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.piece.part.2.constprop.148
+                0x0000000006005e20       0x84 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006005e20                piece.part.2.constprop.148
+ .text.m68k_read_32.constprop.139
+                0x0000000006005ea4      0x230 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006005ea4                m68k_read_32.constprop.139
+ .text.m68k_exception.constprop.138
+                0x00000000060060d4      0x1c0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_write_32.constprop.144
+                0x0000000006006294      0x240 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_push_32.constprop.143
+                0x00000000060064d4       0x1c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_write_16.constprop.142
+                0x00000000060064f0      0x224 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_push_16.constprop.141
+                0x0000000006006714       0x1c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_raise_odd_target_fault.constprop.137
+                0x0000000006006730       0x80 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_write_8.constprop.136
+                0x00000000060067b0      0x16c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_write_size.constprop.135
+                0x000000000600691c       0x30 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_read_16.constprop.134
+                0x000000000600694c      0x220 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_read_8.constprop.133
+                0x0000000006006b6c      0x180 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_fetch.constprop.130
+                0x0000000006006cec      0x230 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_movep.constprop.50
+                0x0000000006006f1c      0x140 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_raise_bus_target_fault.constprop.104
+                0x000000000600705c       0x80 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_movec.constprop.67
+                0x00000000060070dc       0xf4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.check_interrupts.constprop.42
+                0x00000000060071d0       0xd8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_read_size.constprop.132
+                0x00000000060072a8       0x44 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.addx_read_predec.constprop.122
+                0x00000000060072ec       0x90 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_calc_ea_ex.constprop.128
+                0x000000000600737c      0x36c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_calc_ea.constprop.127
+                0x00000000060076e8       0xa4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_not.constprop.94
+                0x000000000600778c       0xe8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_neg.constprop.93
+                0x0000000006007874       0xf4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_clr.constprop.92
+                0x0000000006007968       0xe4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_negx.constprop.89
+                0x0000000006007a4c      0x170 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_tst.constprop.88
+                0x0000000006007bbc       0xdc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_nbcd.constprop.83
+                0x0000000006007c98      0x120 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_tas.constprop.82
+                0x0000000006007db8       0xec /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_chk.constprop.75
+                0x0000000006007ea4       0xa8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_move_ccr.constprop.74
+                0x0000000006007f4c       0x60 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_bset.constprop.54
+                0x0000000006007fac      0x108 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_bclr.constprop.53
+                0x00000000060080b4      0x110 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_bchg.constprop.52
+                0x00000000060081c4      0x108 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_btst.constprop.51
+                0x00000000060082cc       0xe8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_cmpi.constprop.49
+                0x00000000060083b4       0xf4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_eori.constprop.48
+                0x00000000060084a8      0x1c8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_addi.constprop.47
+                0x0000000006008670      0x150 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_subi.constprop.46
+                0x00000000060087c0      0x150 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_andi.constprop.45
+                0x0000000006008910      0x1c8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_ori.constprop.44
+                0x0000000006008ad8      0x1bc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_calc_ea_addr.constprop.97
+                0x0000000006008c94       0x70 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_move_sr.constprop.90
+                0x0000000006008d04      0x18c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_move.constprop.55
+                0x0000000006008e90      0x55c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_moves.constprop.43
+                0x00000000060093ec      0x16c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_calc_ea_ctl.constprop.86
+                0x0000000006009558       0xc0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_pea.constprop.85
+                0x0000000006009618       0x2c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_lea.constprop.76
+                0x0000000006009644       0x3c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_jmp.constprop.73
+                0x0000000006009680       0xa8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_movem.constprop.78
+                0x0000000006009728      0x3f0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_unlk.constprop.81
+                0x0000000006009b18       0x50 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_pop_32.constprop.66
+                0x0000000006009b68       0x20 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_exec_rte.constprop.59
+                0x0000000006009b88       0xcc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.m68k_step_ex.constprop.41
+                0x0000000006009c54     0x3448 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006009c54                m68k_step_ex.constprop.41
+ .text.er34_runner_tick.constprop.35
+                0x000000000600d09c      0xa9c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x000000000600d09c                er34_runner_tick.constprop.35
+ .text.er34_audio_can_write.constprop.28
+                0x000000000600db38       0x50 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x000000000600db38                er34_audio_can_write.constprop.28
+ .text.jo_audio_channel_on.constprop.15
+                0x000000000600db88      0x4c8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x000000000600db88                jo_audio_channel_on.constprop.15
+ .text.jo_list_foreach.constprop.12
+                0x000000000600e050       0x30 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x000000000600e050                jo_list_foreach.constprop.12
+ .text.fill_longs.constprop.2
+                0x000000000600e080      0x280 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x000000000600e080                fill_longs.constprop.2
+ .text.transfer_words.constprop.1
+                0x000000000600e300      0x3cc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x000000000600e300                transfer_words.constprop.1
+ .text.copy_longs.constprop.0
+                0x000000000600e6cc      0x2ec /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x000000000600e6cc                copy_longs.constprop.0
+ .text.valid_name.part.0.lto_priv.389
+                0x000000000600e9b8       0x42 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x000000000600e9b8                valid_name.part.0.lto_priv.389
+ .text.be32.lto_priv.388
+                0x000000000600e9fa       0x1e /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x000000000600e9fa                be32.lto_priv.388
+ .text.jo_smpc_gun_set_port.lto_priv.350
+                0x000000000600ea18      0x194 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x000000000600ea18                jo_smpc_gun_set_port.lto_priv.350
+ .text.__jo_vdp1_commit_commands
+                0x000000000600ebac       0x50 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x000000000600ebac                __jo_vdp1_commit_commands
+ .text.__jo_time_update_ticks.lto_priv.349
+                0x000000000600ebfc       0xcc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x000000000600ebfc                __jo_time_update_ticks.lto_priv.349
+ .text.jo_get_ticks
+                0x000000000600ecc8       0x28 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x000000000600ecc8                jo_get_ticks
+ .text.__jo_vdp2_end_frame
+                0x000000000600ecf0      0x124 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x000000000600ecf0                __jo_vdp2_end_frame
+ .text.jo_vdp2_commit.lto_priv.347
+                0x000000000600ee14       0x58 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x000000000600ee14                jo_vdp2_commit.lto_priv.347
+ .text.jo_vdp2_shadow_set.lto_priv.348
+                0x000000000600ee6c       0xc4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x000000000600ee6c                jo_vdp2_shadow_set.lto_priv.348
+ .text.jo_vdp2_update_cycle_patterns
+                0x000000000600ef30      0x400 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.jo_vdp2_set_zoom
+                0x000000000600f330       0xc4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .text.jo_list_add
+                0x000000000600f3f4       0x44 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x000000000600f3f4                jo_list_add
+ .text.jo_dma_start.part.3.lto_priv.345
+                0x000000000600f438       0xbc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x000000000600f438                jo_dma_start.part.3.lto_priv.345
+ .text.jo_memset.part.2
+                0x000000000600f4f4       0xb0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x000000000600f4f4                jo_memset.part.2
+ .text.jo_core_init.constprop.3
+                0x000000000600f5a4      0xc0c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x000000000600f5a4                jo_core_init.constprop.3
+ .text.__jo_vdp1_end_frame
+                0x00000000060101b0      0x88c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x00000000060101b0                __jo_vdp1_end_frame
+ .text.jo_malloc_find_free_block
+                0x0000000006010a3c       0xc8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.__jo_call_event.lto_priv.161
+                0x0000000006010b04        0x8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006010b04                __jo_call_event.lto_priv.161
+ .text.jo_core_slave_bootstrap.lto_priv.381
+                0x0000000006010b0c       0x20 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006010b0c                jo_core_slave_bootstrap.lto_priv.381
+ .text.jo_core_vblank_out_handler.lto_priv.156
+                0x0000000006010b2c       0x44 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006010b2c                jo_core_vblank_out_handler.lto_priv.156
+ .text.jo_get_inputs_vblank
+                0x0000000006010b70       0xec /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006010b70                jo_get_inputs_vblank
+ .text.jo_slave_main.lto_priv.154
+                0x0000000006010c5c      0x188 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006010c5c                jo_slave_main.lto_priv.154
+ .text.er09_sync_fault
+                0x0000000006010de4      0x164 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.er09_ready
+                0x0000000006010f48       0xa0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.er09_write
+                0x0000000006010fe8       0xb8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.er09_span
+                0x00000000060110a0       0x40 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.er09_condition
+                0x00000000060110e0       0xb0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.er09_math
+                0x0000000006011190       0xcc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.er09_nz  0x000000000601125c       0x3c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.er16_dispatch_miss
+                0x0000000006011298        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.er09_read
+                0x000000000601129c       0xd4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.er17_actor_position
+                0x0000000006011370      0x8c4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.er09_raster
+                0x0000000006011c34      0x5c4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.er12_deco_write_word
+                0x00000000060121f8       0x98 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.er11_stream
+                0x0000000006012290      0x7a0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.er17_select_sprite
+                0x0000000006012a30      0xa98 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.er17_actor_motion
+                0x00000000060134c8      0x4dc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.jo_slave_callbacks
+                0x00000000060139a4       0x10 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.er10_operand
+                0x00000000060139b4      0x558 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.er09_ea  0x0000000006013f0c      0x4d4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.er09_run
+                0x00000000060143e0     0x15ec /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.er567_frozen_fast
+                0x00000000060159cc      0x310 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.er_fast  0x0000000006015cdc       0x68 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.er13_rom16
+                0x0000000006015d44       0x4c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.fp62     0x0000000006015d90       0x18 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.jo_dma_wait
+                0x0000000006015da8       0x10 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006015da8                jo_dma_wait
+ .text.jo_dma_purge_cache.lto_priv.165
+                0x0000000006015db8       0x58 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006015db8                jo_dma_purge_cache.lto_priv.165
+ .text.jo_memcpy
+                0x0000000006015e10      0x2a4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006015e10                jo_memcpy
+ .text.jo_dma_copy
+                0x00000000060160b4       0x68 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x00000000060160b4                jo_dma_copy
+ .text.jo_core_vblank_in_handler.lto_priv.155
+                0x000000000601611c      0x588 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x000000000601611c                jo_core_vblank_in_handler.lto_priv.155
+ .text.jo_free  0x00000000060166a4       0x58 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x00000000060166a4                jo_free
+ .text.jo_malloc_with_behaviour
+                0x00000000060166fc       0xd8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x00000000060166fc                jo_malloc_with_behaviour
+ .text.jo_add_memory_zone
+                0x00000000060167d4       0x60 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x00000000060167d4                jo_add_memory_zone
+ .text.jo_core_wait_for_slave
+                0x0000000006016834       0xb8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006016834                jo_core_wait_for_slave
+ .text.__jo_fs_get_file_id.part.6
+                0x00000000060168ec       0x58 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x00000000060168ec                __jo_fs_get_file_id.part.6
+ .text.jo_fs_close
+                0x0000000006016944       0xa8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006016944                jo_fs_close
+ .text.__jo_fs_open
+                0x00000000060169ec       0x64 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x00000000060169ec                __jo_fs_open
+ .text.jo_cd_command.lto_priv.385
+                0x0000000006016a50       0xc0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006016a50                jo_cd_command.lto_priv.385
+ .text.jo_cd_stop_read.part.2.lto_priv.386
+                0x0000000006016b10       0x5c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006016b10                jo_cd_stop_read.part.2.lto_priv.386
+ .text.jo_cd_toc_fad.lto_priv.387
+                0x0000000006016b6c       0xb0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006016b6c                jo_cd_toc_fad.lto_priv.387
+ .text.jo_cd_get_sectors
+                0x0000000006016c1c      0x204 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.jo_cd_start_read
+                0x0000000006016e20       0xe4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.jo_cd_init.lto_priv.162
+                0x0000000006016f04       0xf0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006016f04                jo_cd_init.lto_priv.162
+ .text.__jo_cd_pause
+                0x0000000006016ff4       0x4c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006016ff4                __jo_cd_pause
+ .text.__jo_cd_get_status
+                0x0000000006017040       0x5c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006017040                __jo_cd_get_status
+ .text.__jo_cd_play_tracks
+                0x000000000601709c       0x88 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x000000000601709c                __jo_cd_play_tracks
+ .text.__jo_cd_play_from_fad
+                0x0000000006017124       0xcc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006017124                __jo_cd_play_from_fad
+ .text.jo_audio_cd_update.lto_priv.372
+                0x00000000060171f0       0x88 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x00000000060171f0                jo_audio_cd_update.lto_priv.372
+ .text.jo_cd_sector_count
+                0x0000000006017278       0x38 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.jo_core_run
+                0x00000000060172b0      0x79c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.startup.main
+                0x0000000006017a4c       0x7c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006017a4c                main
+ .text.jo_cd_read_sectors.lto_priv.163
+                0x0000000006017ac8      0x1a8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006017ac8                jo_cd_read_sectors.lto_priv.163
+ .text.__jo_fs_read_sectors
+                0x0000000006017c70       0x94 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006017c70                __jo_fs_read_sectors
+ .text.jo_fs_read_sectors_to.isra.9
+                0x0000000006017d04       0x74 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.jo_fs_open
+                0x0000000006017d78      0x144 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006017d78                jo_fs_open
+ .text.jo_fs_lz_next_raw_byte
+                0x0000000006017ebc       0x58 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.jo_fs_lz_read
+                0x0000000006017f14      0x38c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.jo_fs_read_next_bytes
+                0x00000000060182a0      0x10c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x00000000060182a0                jo_fs_read_next_bytes
+ .text.jo_fs_seek_forward
+                0x00000000060183ac       0xd0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x00000000060183ac                jo_fs_seek_forward
+ .text.jo_audio_channel_status.part.0.lto_priv.160
+                0x000000000601847c       0x30 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x000000000601847c                jo_audio_channel_status.part.0.lto_priv.160
+ .text.jo_audio_free_resident
+                0x00000000060184ac       0x1c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x00000000060184ac                jo_audio_free_resident
+ .text.jo_audio_free_pcm
+                0x00000000060184c8       0x7c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x00000000060184c8                jo_audio_free_pcm
+ .text.jo_audio_start_slots.lto_priv.159
+                0x0000000006018544      0x108 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006018544                jo_audio_start_slots.lto_priv.159
+ .text.jo_audio_channel_off
+                0x000000000601864c       0x88 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .text.jo_audio_stop_channel
+                0x00000000060186d4       0x44 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x00000000060186d4                jo_audio_stop_channel
+ .text.jo_audio_reserve_sound_ram.lto_priv.384
+                0x0000000006018718       0xd4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006018718                jo_audio_reserve_sound_ram.lto_priv.384
+ .text.jo_audio_key_on.lto_priv.158
+                0x00000000060187ec      0x100 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x00000000060187ec                jo_audio_key_on.lto_priv.158
+ .text.jo_audio_stop_cd
+                0x00000000060188ec       0x3c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x00000000060188ec                jo_audio_stop_cd
+ .text.alu_base_cycles.lto_priv.157
+                0x0000000006018928       0x40 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006018928                alu_base_cycles.lto_priv.157
+ .text.board_step
+                0x0000000006018968      0x220 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006018968                board_step
+ .text.fp416.lto_priv.344
+                0x0000000006018b88      0x588 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans2.ltrans.o
+                0x0000000006018b88                fp416.lto_priv.344
+ .text.fp415.lto_priv.343
+                0x0000000006019110      0xad8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans2.ltrans.o
+                0x0000000006019110                fp415.lto_priv.343
+ .text.fp414.lto_priv.342
+                0x0000000006019be8      0xc60 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans2.ltrans.o
+                0x0000000006019be8                fp414.lto_priv.342
+ .text.fp413.lto_priv.341
+                0x000000000601a848      0xa70 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans2.ltrans.o
+                0x000000000601a848                fp413.lto_priv.341
+ .text.fp412.lto_priv.340
+                0x000000000601b2b8      0x458 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans2.ltrans.o
+                0x000000000601b2b8                fp412.lto_priv.340
+ .text.fp411_generic
+                0x000000000601b710      0x3d4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans2.ltrans.o
+ .text.fp411.lto_priv.339
+                0x000000000601bae4      0x464 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans2.ltrans.o
+                0x000000000601bae4                fp411.lto_priv.339
+ .text.fp410.lto_priv.338
+                0x000000000601bf48     0x1548 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans2.ltrans.o
+                0x000000000601bf48                fp410.lto_priv.338
+ .text.fp408_generic
+                0x000000000601d490      0xed8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans3.ltrans.o
+ .text.fp408.lto_priv.336
+                0x000000000601e368      0xcac /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans3.ltrans.o
+                0x000000000601e368                fp408.lto_priv.336
+ .text.fp407.lto_priv.335
+                0x000000000601f014      0x7ac /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans3.ltrans.o
+                0x000000000601f014                fp407.lto_priv.335
+ .text.camera_ram_shift.lto_priv.352
+                0x000000000601f7c0       0xf4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans3.ltrans.o
+                0x000000000601f7c0                camera_ram_shift.lto_priv.352
+ .text.fp410_generic.lto_priv.353
+                0x000000000601f8b4     0x1830 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans3.ltrans.o
+                0x000000000601f8b4                fp410_generic.lto_priv.353
+ .text.fp409_generic
+                0x00000000060210e4     0x1764 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans3.ltrans.o
+ .text.fp409.lto_priv.337
+                0x0000000006022848     0x1468 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans3.ltrans.o
+                0x0000000006022848                fp409.lto_priv.337
+ .text.fp406.lto_priv.334
+                0x0000000006023cb0      0x6a0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans4.ltrans.o
+                0x0000000006023cb0                fp406.lto_priv.334
+ .text.fp405_generic
+                0x0000000006024350     0x18b0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans4.ltrans.o
+ .text.fp405.lto_priv.333
+                0x0000000006025c00     0x15d4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans4.ltrans.o
+                0x0000000006025c00                fp405.lto_priv.333
+ .text.fp404_generic
+                0x00000000060271d4      0x224 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans4.ltrans.o
+ .text.fp404.lto_priv.332
+                0x00000000060273f8      0x290 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans4.ltrans.o
+                0x00000000060273f8                fp404.lto_priv.332
+ .text.fp400.lto_priv.331
+                0x0000000006027688      0xd8c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans4.ltrans.o
+                0x0000000006027688                fp400.lto_priv.331
+ .text.fp399.lto_priv.330
+                0x0000000006028414     0x15e0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans4.ltrans.o
+                0x0000000006028414                fp399.lto_priv.330
+ .text.fp393_actor_ram
+                0x00000000060299f4       0x3c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans5.ltrans.o
+ .text.fp388.lto_priv.327
+                0x0000000006029a30      0x200 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans5.ltrans.o
+                0x0000000006029a30                fp388.lto_priv.327
+ .text.fp398.lto_priv.329
+                0x0000000006029c30      0xb30 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans5.ltrans.o
+                0x0000000006029c30                fp398.lto_priv.329
+ .text.fp393_generic
+                0x000000000602a760      0xeb8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans5.ltrans.o
+ .text.fp393.lto_priv.328
+                0x000000000602b618      0xd70 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans5.ltrans.o
+                0x000000000602b618                fp393.lto_priv.328
+ .text.fp347.lto_priv.326
+                0x000000000602c388      0x54c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans5.ltrans.o
+                0x000000000602c388                fp347.lto_priv.326
+ .text.fp346.lto_priv.325
+                0x000000000602c8d4      0xaf0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans5.ltrans.o
+                0x000000000602c8d4                fp346.lto_priv.325
+ .text.fp330_generic
+                0x000000000602d3c4      0x6b4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans5.ltrans.o
+ .text.fp330.lto_priv.324
+                0x000000000602da78      0x6d0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans5.ltrans.o
+                0x000000000602da78                fp330.lto_priv.324
+ .text.fp325_generic
+                0x000000000602e148       0xac /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans5.ltrans.o
+ .text.fp325.lto_priv.323
+                0x000000000602e1f4       0xdc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans5.ltrans.o
+                0x000000000602e1f4                fp325.lto_priv.323
+ .text.fp324.lto_priv.322
+                0x000000000602e2d0      0xd00 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans5.ltrans.o
+                0x000000000602e2d0                fp324.lto_priv.322
+ .text.fp323.lto_priv.321
+                0x000000000602efd0      0xae8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans5.ltrans.o
+                0x000000000602efd0                fp323.lto_priv.321
+ .text.fp315.lto_priv.317
+                0x000000000602fab8      0x438 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans6.ltrans.o
+                0x000000000602fab8                fp315.lto_priv.317
+ .text.fp310_generic
+                0x000000000602fef0       0xd8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans6.ltrans.o
+ .text.fp310.lto_priv.312
+                0x000000000602ffc8      0x110 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans6.ltrans.o
+                0x000000000602ffc8                fp310.lto_priv.312
+ .text.fp322.lto_priv.320
+                0x00000000060300d8      0xad8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans6.ltrans.o
+                0x00000000060300d8                fp322.lto_priv.320
+ .text.fp321.lto_priv.319
+                0x0000000006030bb0      0xc3c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans6.ltrans.o
+                0x0000000006030bb0                fp321.lto_priv.319
+ .text.fp320.lto_priv.318
+                0x00000000060317ec      0xad0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans6.ltrans.o
+                0x00000000060317ec                fp320.lto_priv.318
+ .text.fp314.lto_priv.316
+                0x00000000060322bc      0xb0c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans6.ltrans.o
+                0x00000000060322bc                fp314.lto_priv.316
+ .text.fp313.lto_priv.315
+                0x0000000006032dc8      0xb04 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans6.ltrans.o
+                0x0000000006032dc8                fp313.lto_priv.315
+ .text.fp312_generic
+                0x00000000060338cc      0x608 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans6.ltrans.o
+ .text.fp312.lto_priv.314
+                0x0000000006033ed4      0x59c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans6.ltrans.o
+                0x0000000006033ed4                fp312.lto_priv.314
+ .text.fp311_generic
+                0x0000000006034470      0xc90 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans6.ltrans.o
+ .text.fp311.lto_priv.313
+                0x0000000006035100      0xb1c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans6.ltrans.o
+                0x0000000006035100                fp311.lto_priv.313
+ .text.fp274.lto_priv.309
+                0x0000000006035c1c      0x9d0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans7.ltrans.o
+                0x0000000006035c1c                fp274.lto_priv.309
+ .text.fp271_generic
+                0x00000000060365ec      0x8ec /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans7.ltrans.o
+ .text.fp271.lto_priv.306
+                0x0000000006036ed8      0x8bc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans7.ltrans.o
+                0x0000000006036ed8                fp271.lto_priv.306
+ .text.fp276_generic
+                0x0000000006037794      0xc2c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans7.ltrans.o
+ .text.fp276.lto_priv.311
+                0x00000000060383c0      0xaac /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans7.ltrans.o
+                0x00000000060383c0                fp276.lto_priv.311
+ .text.fp275.lto_priv.310
+                0x0000000006038e6c      0x7f4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans7.ltrans.o
+                0x0000000006038e6c                fp275.lto_priv.310
+ .text.fp273_generic
+                0x0000000006039660      0x4dc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans7.ltrans.o
+ .text.fp273.lto_priv.308
+                0x0000000006039b3c      0x448 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans7.ltrans.o
+                0x0000000006039b3c                fp273.lto_priv.308
+ .text.fp272.lto_priv.307
+                0x0000000006039f84      0x9f4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans7.ltrans.o
+                0x0000000006039f84                fp272.lto_priv.307
+ .text.fp270_generic
+                0x000000000603a978      0x71c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans7.ltrans.o
+ .text.fp270.lto_priv.305
+                0x000000000603b094      0x73c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans7.ltrans.o
+                0x000000000603b094                fp270.lto_priv.305
+ .text.fp268.lto_priv.304
+                0x000000000603b7d0      0x52c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans7.ltrans.o
+                0x000000000603b7d0                fp268.lto_priv.304
+ .text.fp267.lto_priv.303
+                0x000000000603bcfc      0xc68 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans8.ltrans.o
+                0x000000000603bcfc                fp267.lto_priv.303
+ .text.fp266.lto_priv.302
+                0x000000000603c964      0x700 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans8.ltrans.o
+                0x000000000603c964                fp266.lto_priv.302
+ .text.fp263_generic
+                0x000000000603d064      0x3e0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans8.ltrans.o
+ .text.fp263.lto_priv.301
+                0x000000000603d444      0x374 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans8.ltrans.o
+                0x000000000603d444                fp263.lto_priv.301
+ .text.fp262_generic
+                0x000000000603d7b8      0x964 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans8.ltrans.o
+ .text.fp262.lto_priv.300
+                0x000000000603e11c      0x8f4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans8.ltrans.o
+                0x000000000603e11c                fp262.lto_priv.300
+ .text.fp261.lto_priv.299
+                0x000000000603ea10      0x2fc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans8.ltrans.o
+                0x000000000603ea10                fp261.lto_priv.299
+ .text.fp259_generic
+                0x000000000603ed0c      0xc98 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans8.ltrans.o
+ .text.fp259.lto_priv.298
+                0x000000000603f9a4      0xb68 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans8.ltrans.o
+                0x000000000603f9a4                fp259.lto_priv.298
+ .text.fp258_generic
+                0x000000000604050c      0x794 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans8.ltrans.o
+ .text.fp258.lto_priv.297
+                0x0000000006040ca0      0x768 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans8.ltrans.o
+                0x0000000006040ca0                fp258.lto_priv.297
+ .text.fp257_generic
+                0x0000000006041408      0x7c4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans8.ltrans.o
+ .text.fp257.lto_priv.296
+                0x0000000006041bcc      0x7e0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans8.ltrans.o
+                0x0000000006041bcc                fp257.lto_priv.296
+ .text.fp243.lto_priv.295
+                0x00000000060423ac      0x24c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans8.ltrans.o
+                0x00000000060423ac                fp243.lto_priv.295
+ .text.fp233.lto_priv.290
+                0x00000000060425f8       0x58 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x00000000060425f8                fp233.lto_priv.290
+ .text.fp108.lto_priv.266
+                0x0000000006042650       0xe4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x0000000006042650                fp108.lto_priv.266
+ .text.fp202.lto_priv.285
+                0x0000000006042734      0x1fc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x0000000006042734                fp202.lto_priv.285
+ .text.fp157.lto_priv.283
+                0x0000000006042930      0x198 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x0000000006042930                fp157.lto_priv.283
+ .text.fp136.lto_priv.281
+                0x0000000006042ac8       0xc4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x0000000006042ac8                fp136.lto_priv.281
+ .text.fp135.lto_priv.280
+                0x0000000006042b8c      0x114 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x0000000006042b8c                fp135.lto_priv.280
+ .text.fp113_generic
+                0x0000000006042ca0      0x6cc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+ .text.fp113.lto_priv.269
+                0x000000000604336c      0x6c8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x000000000604336c                fp113.lto_priv.269
+ .text.fp130.lto_priv.278
+                0x0000000006043a34       0x84 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x0000000006043a34                fp130.lto_priv.278
+ .text.fp115.lto_priv.271
+                0x0000000006043ab8      0x5f4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x0000000006043ab8                fp115.lto_priv.271
+ .text.fp111.lto_priv.268
+                0x00000000060440ac      0x128 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x00000000060440ac                fp111.lto_priv.268
+ .text.fp237_generic
+                0x00000000060441d4      0x5a8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+ .text.fp237.lto_priv.294
+                0x000000000604477c      0x584 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x000000000604477c                fp237.lto_priv.294
+ .text.fp236.lto_priv.293
+                0x0000000006044d00      0x660 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x0000000006044d00                fp236.lto_priv.293
+ .text.fp235.lto_priv.292
+                0x0000000006045360      0xa5c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x0000000006045360                fp235.lto_priv.292
+ .text.fp234.lto_priv.291
+                0x0000000006045dbc      0x448 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x0000000006045dbc                fp234.lto_priv.291
+ .text.fp231.lto_priv.289
+                0x0000000006046204      0x1f8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x0000000006046204                fp231.lto_priv.289
+ .text.fp211.lto_priv.288
+                0x00000000060463fc      0x30c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x00000000060463fc                fp211.lto_priv.288
+ .text.fp210.lto_priv.287
+                0x0000000006046708      0x150 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x0000000006046708                fp210.lto_priv.287
+ .text.fp205.lto_priv.286
+                0x0000000006046858      0x66c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x0000000006046858                fp205.lto_priv.286
+ .text.fp161.lto_priv.284
+                0x0000000006046ec4      0x2dc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x0000000006046ec4                fp161.lto_priv.284
+ .text.fp140.lto_priv.282
+                0x00000000060471a0      0x2dc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x00000000060471a0                fp140.lto_priv.282
+ .text.fp133.lto_priv.279
+                0x000000000604747c      0x2dc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x000000000604747c                fp133.lto_priv.279
+ .text.fp129.lto_priv.277
+                0x0000000006047758      0x4fc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x0000000006047758                fp129.lto_priv.277
+ .text.fp121.lto_priv.276
+                0x0000000006047c54      0x5f4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x0000000006047c54                fp121.lto_priv.276
+ .text.fp120.lto_priv.275
+                0x0000000006048248      0x258 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x0000000006048248                fp120.lto_priv.275
+ .text.fp119.lto_priv.274
+                0x00000000060484a0      0x1e0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x00000000060484a0                fp119.lto_priv.274
+ .text.fp117.lto_priv.273
+                0x0000000006048680      0x418 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x0000000006048680                fp117.lto_priv.273
+ .text.fp116.lto_priv.272
+                0x0000000006048a98      0x198 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x0000000006048a98                fp116.lto_priv.272
+ .text.fp114.lto_priv.270
+                0x0000000006048c30      0x4b0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x0000000006048c30                fp114.lto_priv.270
+ .text.fp110.lto_priv.267
+                0x00000000060490e0      0x754 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x00000000060490e0                fp110.lto_priv.267
+ .text.fp92.lto_priv.265
+                0x0000000006049834      0x144 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x0000000006049834                fp92.lto_priv.265
+ .text.fp90.lto_priv.264
+                0x0000000006049978      0x144 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x0000000006049978                fp90.lto_priv.264
+ .text.fp243_generic.lto_priv.354
+                0x0000000006049abc      0x248 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+                0x0000000006049abc                fp243_generic.lto_priv.354
+ .text.fp50.lto_priv.249
+                0x0000000006049d04       0x8c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans10.ltrans.o
+                0x0000000006049d04                fp50.lto_priv.249
+ .text.fp87.lto_priv.263
+                0x0000000006049d90      0x14c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans10.ltrans.o
+                0x0000000006049d90                fp87.lto_priv.263
+ .text.fp69.lto_priv.260
+                0x0000000006049edc       0x8c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans10.ltrans.o
+                0x0000000006049edc                fp69.lto_priv.260
+ .text.fp65.lto_priv.259
+                0x0000000006049f68       0xb8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans10.ltrans.o
+                0x0000000006049f68                fp65.lto_priv.259
+ .text.fp81.lto_priv.262
+                0x000000000604a020      0x190 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans10.ltrans.o
+                0x000000000604a020                fp81.lto_priv.262
+ .text.fp72.lto_priv.261
+                0x000000000604a1b0       0x8c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans10.ltrans.o
+                0x000000000604a1b0                fp72.lto_priv.261
+ .text.fp59.lto_priv.258
+                0x000000000604a23c       0xa8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans10.ltrans.o
+                0x000000000604a23c                fp59.lto_priv.258
+ .text.fp58.lto_priv.257
+                0x000000000604a2e4      0x544 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans10.ltrans.o
+                0x000000000604a2e4                fp58.lto_priv.257
+ .text.fp57.lto_priv.256
+                0x000000000604a828      0xd50 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans10.ltrans.o
+                0x000000000604a828                fp57.lto_priv.256
+ .text.fp56.lto_priv.255
+                0x000000000604b578     0x1210 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans10.ltrans.o
+                0x000000000604b578                fp56.lto_priv.255
+ .text.fp55.lto_priv.254
+                0x000000000604c788      0x50c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans10.ltrans.o
+                0x000000000604c788                fp55.lto_priv.254
+ .text.fp54.lto_priv.253
+                0x000000000604cc94      0x6cc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans10.ltrans.o
+                0x000000000604cc94                fp54.lto_priv.253
+ .text.fp53.lto_priv.252
+                0x000000000604d360     0x1274 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans10.ltrans.o
+                0x000000000604d360                fp53.lto_priv.252
+ .text.fp52.lto_priv.251
+                0x000000000604e5d4      0x7b0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans10.ltrans.o
+                0x000000000604e5d4                fp52.lto_priv.251
+ .text.fp51.lto_priv.250
+                0x000000000604ed84     0x1864 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans10.ltrans.o
+                0x000000000604ed84                fp51.lto_priv.250
+ .text.fp16.lto_priv.232
+                0x00000000060505e8      0xe04 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans11.ltrans.o
+                0x00000000060505e8                fp16.lto_priv.232
+ .text.fp49.lto_priv.248
+                0x00000000060513ec     0x1138 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans11.ltrans.o
+                0x00000000060513ec                fp49.lto_priv.248
+ .text.fp17.lto_priv.233
+                0x0000000006052524       0x7c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans11.ltrans.o
+                0x0000000006052524                fp17.lto_priv.233
+ .text.fp46.lto_priv.247
+                0x00000000060525a0      0x19c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans11.ltrans.o
+                0x00000000060525a0                fp46.lto_priv.247
+ .text.fp19.lto_priv.234
+                0x000000000605273c      0x468 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans11.ltrans.o
+                0x000000000605273c                fp19.lto_priv.234
+ .text.fp45.lto_priv.246
+                0x0000000006052ba4      0x33c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans11.ltrans.o
+                0x0000000006052ba4                fp45.lto_priv.246
+ .text.fp44.lto_priv.245
+                0x0000000006052ee0      0x424 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans11.ltrans.o
+                0x0000000006052ee0                fp44.lto_priv.245
+ .text.fp43.lto_priv.244
+                0x0000000006053304      0x6dc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans11.ltrans.o
+                0x0000000006053304                fp43.lto_priv.244
+ .text.fp42.lto_priv.243
+                0x00000000060539e0      0x2c8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans11.ltrans.o
+                0x00000000060539e0                fp42.lto_priv.243
+ .text.fp41.lto_priv.242
+                0x0000000006053ca8      0x62c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans11.ltrans.o
+                0x0000000006053ca8                fp41.lto_priv.242
+ .text.fp38.lto_priv.239
+                0x00000000060542d4      0x790 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans11.ltrans.o
+                0x00000000060542d4                fp38.lto_priv.239
+ .text.fp30.lto_priv.238
+                0x0000000006054a64       0xfc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans11.ltrans.o
+                0x0000000006054a64                fp30.lto_priv.238
+ .text.fp24.lto_priv.237
+                0x0000000006054b60       0x60 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans11.ltrans.o
+                0x0000000006054b60                fp24.lto_priv.237
+ .text.fp40.lto_priv.241
+                0x0000000006054bc0      0x638 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans11.ltrans.o
+                0x0000000006054bc0                fp40.lto_priv.241
+ .text.fp39.lto_priv.240
+                0x00000000060551f8      0xe18 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans11.ltrans.o
+                0x00000000060551f8                fp39.lto_priv.240
+ .text.fp23.lto_priv.236
+                0x0000000006056010       0x7c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans11.ltrans.o
+                0x0000000006056010                fp23.lto_priv.236
+ .text.fp20.lto_priv.235
+                0x000000000605608c      0x484 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans11.ltrans.o
+                0x000000000605608c                fp20.lto_priv.235
+ .text.fp13.lto_priv.229
+                0x0000000006056510      0x43c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans12.ltrans.o
+                0x0000000006056510                fp13.lto_priv.229
+ .text.fp15.lto_priv.231
+                0x000000000605694c     0x1164 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans12.ltrans.o
+                0x000000000605694c                fp15.lto_priv.231
+ .text.fp14.lto_priv.230
+                0x0000000006057ab0      0xe88 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans12.ltrans.o
+                0x0000000006057ab0                fp14.lto_priv.230
+ .text.fp12.lto_priv.228
+                0x0000000006058938     0x1538 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans12.ltrans.o
+                0x0000000006058938                fp12.lto_priv.228
+ .text.fp8.lto_priv.226
+                0x0000000006059e70       0x84 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans12.ltrans.o
+                0x0000000006059e70                fp8.lto_priv.226
+ .text.fp11_generic
+                0x0000000006059ef4      0x420 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans12.ltrans.o
+ .text.fp11.lto_priv.227
+                0x000000000605a314      0x3f8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans12.ltrans.o
+                0x000000000605a314                fp11.lto_priv.227
+ .text.fp6.lto_priv.225
+                0x000000000605a70c      0xeb4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans12.ltrans.o
+                0x000000000605a70c                fp6.lto_priv.225
+ .text.fp5.lto_priv.224
+                0x000000000605b5c0     0x1200 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans13.ltrans.o
+                0x000000000605b5c0                fp5.lto_priv.224
+ .text.fp4_generic
+                0x000000000605c7c0     0x16b4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans13.ltrans.o
+ .text.fp4.lto_priv.223
+                0x000000000605de74     0x1458 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans13.ltrans.o
+                0x000000000605de74                fp4.lto_priv.223
+ .text.fp3.lto_priv.222
+                0x000000000605f2cc      0xd70 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans13.ltrans.o
+                0x000000000605f2cc                fp3.lto_priv.222
+ .text.fp6_generic.lto_priv.360
+                0x000000000606003c     0x10e0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans13.ltrans.o
+                0x000000000606003c                fp6_generic.lto_priv.360
+ .text.er_perf_add
+                0x000000000606111c       0x28 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.er_perf_frame
+                0x0000000006061144       0x9c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.repeating_track
+                0x00000000060611e0       0x1c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.range_loop
+                0x00000000060611fc       0x54 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.range_end
+                0x0000000006061250       0x54 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.range_track
+                0x00000000060612a4       0x14 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.er34_audio_read_be
+                0x00000000060612b8       0x20 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.er_audio_be32
+                0x00000000060612d8       0x1e /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x00000000060612f6        0x2 
+ .text.font_source
+                0x00000000060612f8       0x4c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.valid_resident_index
+                0x0000000006061344       0xf8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.erov_crc32
+                0x000000000606143c       0x5c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.unpack   0x0000000006061498       0xdc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.er567_bench_freeze
+                0x0000000006061574        0x6 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x000000000606157a        0x2 
+ .text.er_raster_begin
+                0x000000000606157c       0x78 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.commit_foreground
+                0x00000000060615f4      0x128 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.layout   0x000000000606171c      0x180 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.release_foreground
+                0x000000000606189c       0x34 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.er_video_columns
+                0x00000000060618d0       0x90 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.er_video_late_raster_lines
+                0x0000000006061960      0x1b0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.er567_bench_joined
+                0x0000000006061b10       0xac /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.er567_bench_can_launch
+                0x0000000006061bbc       0x24 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.held     0x0000000006061be0       0x20 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.down     0x0000000006061c00       0x20 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.logic_clock_sample
+                0x0000000006061c20       0x50 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.logic_clock_reset
+                0x0000000006061c70       0x40 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.er34_audio_command
+                0x0000000006061cb0       0x9a /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x0000000006061d4a        0x2 
+ .text.silence_effects
+                0x0000000006061d4c       0x24 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.audio_effect
+                0x0000000006061d70      0x118 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.audio_stop
+                0x0000000006061e88       0x48 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.extend_rom_cache.part.0
+                0x0000000006061ed0       0x38 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.video_phase
+                0x0000000006061f08       0xd8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.er13_load_phase_code.part.2
+                0x0000000006061fe0      0x69c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.load_exact
+                0x000000000606267c       0x5c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.read_bank
+                0x00000000060626d8       0x58 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.write_bank
+                0x0000000006062730       0x28 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.video_blank
+                0x0000000006062758      0x5a8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+                0x0000000006062758                video_blank
+ .text.assets_reset_video
+                0x0000000006062d00       0x4c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.assets_release_phase
+                0x0000000006062d4c      0x1d4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.assets_init
+                0x0000000006062f20       0xd8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.ending_hud_span
+                0x0000000006062ff8      0x1f8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.suspend_music
+                0x00000000060631f0      0x13c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.audio_before_read
+                0x000000000606332c       0x2c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.start_range
+                0x0000000006063358      0x138 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.resume_music
+                0x0000000006063490      0x120 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.update_music
+                0x00000000060635b0       0x6c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.audio_start
+                0x000000000606361c       0x68 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.video_capture_phase567_rows
+                0x0000000006063684       0x80 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.video_capture_state
+                0x0000000006063704      0x4fc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.copy_bytes
+                0x0000000006063c00      0x128 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.er_disc_resolve
+                0x0000000006063d28      0x29c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.install_bank
+                0x0000000006063fc4      0x448 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.phase34_prepare_sound
+                0x000000000606440c       0xb0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.er_disc_read
+                0x00000000060644bc      0x138 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.audio_load_file
+                0x00000000060645f4      0x31c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.er_disc_size
+                0x0000000006064910       0x58 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.er_disc_load
+                0x0000000006064968       0x40 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.load_graphic_exact
+                0x00000000060649a8       0x24 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.load_vram
+                0x00000000060649cc      0x11c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.assets_enter_phase34.part.5
+                0x0000000006064ae8      0x524 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.phase34_install
+                0x000000000606500c      0x144 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.diagnostic_install
+                0x0000000006065150       0x34 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.from_disc
+                0x0000000006065184       0xd0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.background_pattern
+                0x0000000006065254       0xe4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.prepare_foreground
+                0x0000000006065338      0x224 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.video_reset
+                0x000000000606555c      0x108 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.er567_bench_input
+                0x0000000006065664      0x1ac /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.diagnostic_text
+                0x0000000006065810       0x78 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.diagnostic_number
+                0x0000000006065888       0x8c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.diagnostic_resource
+                0x0000000006065914       0x94 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.draw_diagnostics
+                0x00000000060659a8      0x18c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.draw_ui_centered
+                0x0000000006065b34       0x88 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.menu_frame
+                0x0000000006065bbc       0x24 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.draw_ending_hud
+                0x0000000006065be0      0x1cc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.video_world
+                0x0000000006065dac     0x188c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.er567_bench_hold
+                0x0000000006067638       0x84 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.logic_on_slave
+                0x00000000060676bc      0x134 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.phase34_completed_frame
+                0x00000000060677f0       0x98 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.prepare_active_sprite.lto_priv.356
+                0x0000000006067888      0x148 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+                0x0000000006067888                prepare_active_sprite.lto_priv.356
+ .text.clear_unused_sprites.lto_priv.355
+                0x00000000060679d0      0x118 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+                0x00000000060679d0                clear_unused_sprites.lto_priv.355
+ .text.irq.lto_priv.351
+                0x0000000006067ae8       0x34 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+                0x0000000006067ae8                irq.lto_priv.351
+ .text.put      0x0000000006067b1c      0x404 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.fw2.lto_priv.219
+                0x0000000006067f20       0x60 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+                0x0000000006067f20                fw2.lto_priv.219
+ .text.fw4_slow
+                0x0000000006067f80       0xbc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.fw4.lto_priv.220
+                0x000000000606803c       0x5c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+                0x000000000606803c                fw4.lto_priv.220
+ .text.write32  0x0000000006068098       0x3c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.write16  0x00000000060680d4       0x14 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.write8   0x00000000060680e8       0x28 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.fw1.lto_priv.218
+                0x0000000006068110       0x3c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+                0x0000000006068110                fw1.lto_priv.218
+ .text.assets_boot
+                0x000000000606814c      0x6d4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.load_game
+                0x0000000006068820      0x190 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.er_unpack_page
+                0x00000000060689b0       0xd4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+                0x00000000060689b0                er_unpack_page
+ .text.er_rom16.lto_priv.151
+                0x0000000006068a84       0x4c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+                0x0000000006068a84                er_rom16.lto_priv.151
+ .text.read16   0x0000000006068ad0      0x2ec /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.fr2_slow
+                0x0000000006068dbc       0x60 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.fr2.lto_priv.164
+                0x0000000006068e1c       0x64 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+                0x0000000006068e1c                fr2.lto_priv.164
+ .text.palette_loop.lto_priv.359
+                0x0000000006068e80      0x308 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+                0x0000000006068e80                palette_loop.lto_priv.359
+ .text.sprite_chain_34_1.lto_priv.357
+                0x0000000006069188      0x264 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+                0x0000000006069188                sprite_chain_34_1.lto_priv.357
+ .text.sprite_chain_28_0.lto_priv.358
+                0x00000000060693ec      0x268 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+                0x00000000060693ec                sprite_chain_28_0.lto_priv.358
+ .text.fr1_slow
+                0x0000000006069654       0x68 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.fr1.lto_priv.216
+                0x00000000060696bc       0x64 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+                0x00000000060696bc                fr1.lto_priv.216
+ .text.fr4_slow
+                0x0000000006069720       0x80 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.fr4.lto_priv.217
+                0x00000000060697a0       0x5c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+                0x00000000060697a0                fr4.lto_priv.217
+ .text.fp3_generic.lto_priv.361
+                0x00000000060697fc      0xdac /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+                0x00000000060697fc                fp3_generic.lto_priv.361
+ .text.fp0.lto_priv.221
+                0x000000000606a5a8      0x26c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+                0x000000000606a5a8                fp0.lto_priv.221
+ .text.read32   0x000000000606a814       0x30 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.read8    0x000000000606a844       0x28 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.load_title_art
+                0x000000000606a86c      0x488 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+                0x000000000606a86c                load_title_art
+ .text.video_menu
+                0x000000000606acf4      0x1bc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+                0x000000000606acf4                video_menu
+ .text.enter.lto_priv.346
+                0x000000000606aeb0       0x20 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+                0x000000000606aeb0                enter.lto_priv.346
+ .text.diagnostic_begin
+                0x000000000606aed0      0x140 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.title_again
+                0x000000000606b010       0x5c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.music_command
+                0x000000000606b06c      0x364 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .text.frame.lto_priv.166
+                0x000000000606b3d0      0x8d4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+                0x000000000606b3d0                frame.lto_priv.166
+ .text.phase34_play_sound
+                0x000000000606bca4      0x164 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *(.strings)
+                0x000000000606be08                __etext = .
+
+.rodata         0x000000000606be20     0xb444
+ *(.rodata)
+ .rodata        0x000000000606be20        0x9 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x000000000606be29        0x3 
+ .rodata        0x000000000606be2c      0x100 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_clz.o)
+                0x000000000606be2c                __clz_tab
+ *(.rodata.*)
+ .rodata.counts.3415
+                0x000000000606bf2c        0x5 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ *fill*         0x000000000606bf31        0x1 
+ .rodata.dividers.1477
+                0x000000000606bf32        0x8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ *fill*         0x000000000606bf3a        0x2 
+ .rodata.idle_program.2456
+                0x000000000606bf3c        0xa /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ *fill*         0x000000000606bf46        0x2 
+ .rodata.__jo_bits
+                0x000000000606bf48       0x80 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .rodata.regs.3372
+                0x000000000606bfc8       0x14 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .rodata.CSWTCH.3
+                0x000000000606bfdc       0x19 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ *fill*         0x000000000606bff5        0x3 
+ .rodata.CSWTCH.69
+                0x000000000606bff8        0x8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .rodata.CSWTCH.68
+                0x000000000606c000       0x20 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .rodata.CSWTCH.157
+                0x000000000606c020       0x14 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .rodata.CSWTCH.39
+                0x000000000606c034        0xc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .rodata.lea_ea_cycles
+                0x000000000606c040       0x1c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .rodata.jmp_ea_cycles
+                0x000000000606c05c       0x1c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .rodata.CSWTCH.151
+                0x000000000606c078       0x10 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .rodata.CSWTCH.77
+                0x000000000606c088        0xc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .rodata.m68k_ea_cycle_table.lto_priv.152
+                0x000000000606c094       0x60 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .rodata.CSWTCH.149
+                0x000000000606c0f4       0x14 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .rodata.er11_metadata
+                0x000000000606c108      0x200 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .rodata.er09_sizes
+                0x000000000606c308        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .rodata.er_legacy_masks
+                0x000000000606c30c        0x8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .rodata.er_legacy_buckets_16
+                0x000000000606c314      0xd08 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .rodata.er16_pages
+                0x000000000606d01c      0x684 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .rodata.er13_overlay_context
+                0x000000000606d6a0       0x30 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .rodata.er15_offsets_fp410.35928
+                0x000000000606d6d0      0x3ec /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans2.ltrans.o
+ .rodata.er15_offsets_fp407.33201
+                0x000000000606dabc      0x146 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans3.ltrans.o
+ .rodata.er15_offsets_fp408.33757
+                0x000000000606dc02      0x398 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans3.ltrans.o
+ .rodata.er15_offsets_fp409.34692
+                0x000000000606df9a      0x3c8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans3.ltrans.o
+ .rodata.er15_offsets_fp399.29460
+                0x000000000606e362      0x36c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans4.ltrans.o
+ .rodata.er15_offsets_fp405.32296
+                0x000000000606e6ce      0x3c4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans4.ltrans.o
+ .rodata.er15_offsets_fp323.26818
+                0x000000000606ea92      0x35c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans5.ltrans.o
+ .rodata.er15_offsets_fp393.28784
+                0x000000000606edee      0x1cc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans5.ltrans.o
+ .rodata.er15_offsets_fp311.24407
+                0x000000000606efba      0x3fc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans6.ltrans.o
+ .rodata.er15_offsets_fp322.26522
+                0x000000000606f3b6      0x3aa /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans6.ltrans.o
+ .rodata.er15_offsets_fp276.23562
+                0x000000000606f760      0x22c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans7.ltrans.o
+ .rodata.er15_offsets_fp259.18982
+                0x000000000606f98c      0x316 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans8.ltrans.o
+ .rodata.er15_offsets_fp267.20471
+                0x000000000606fca2      0x3d8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans8.ltrans.o
+ .rodata.er15_offsets_fp51.11876
+                0x000000000607007a      0x2e0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans10.ltrans.o
+ .rodata.er15_offsets_fp52.12608
+                0x000000000607035a      0x1b4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans10.ltrans.o
+ .rodata.er15_offsets_fp53.12808
+                0x000000000607050e      0x2ac /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans10.ltrans.o
+ .rodata.er15_offsets_fp54.13307
+                0x00000000060707ba      0x3d2 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans10.ltrans.o
+ .rodata.er15_offsets_fp56.13656
+                0x0000000006070b8c      0x33c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans10.ltrans.o
+ .rodata.er15_offsets_fp57.14138
+                0x0000000006070ec8      0x1dc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans10.ltrans.o
+ .rodata.er15_offsets_fp16.8867
+                0x00000000060710a4      0x3fa /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans11.ltrans.o
+ .rodata.er15_offsets_fp19.9380
+                0x000000000607149e      0x3d4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans11.ltrans.o
+ .rodata.er15_offsets_fp39.9892
+                0x0000000006071872      0x3e4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans11.ltrans.o
+ .rodata.er15_offsets_fp41.10715
+                0x0000000006071c56      0x160 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans11.ltrans.o
+ .rodata.er15_offsets_fp49.11378
+                0x0000000006071db6      0x37e /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans11.ltrans.o
+ .rodata.er15_offsets_fp6.5962
+                0x0000000006072134      0x362 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans12.ltrans.o
+ .rodata.er15_offsets_fp12.6873
+                0x0000000006072496      0x3e4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans12.ltrans.o
+ .rodata.er15_offsets_fp14.7766
+                0x000000000607287a      0x3fe /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans12.ltrans.o
+ .rodata.er15_offsets_fp15.8235
+                0x0000000006072c78      0x3ea /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans12.ltrans.o
+ .rodata.er15_offsets_fp4.4052
+                0x0000000006073062      0x3c4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans13.ltrans.o
+ .rodata.er15_offsets_fp5.4827
+                0x0000000006073426      0x3e6 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans13.ltrans.o
+ .rodata.er13_load_phase_code.part.2.str1.4
+                0x000000000607380c        0xa /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x0000000006073816        0x2 
+ .rodata.assets_init.str1.4
+                0x0000000006073818       0x18 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .rodata.assets_enter_phase34.part.5.str1.4
+                0x0000000006073830       0x54 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .rodata.background_pattern.str1.4
+                0x0000000006073884        0xb /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x000000000607388f        0x1 
+ .rodata.diagnostic_resource.str1.4
+                0x0000000006073890        0xa /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+                                          0xe (size before relaxing)
+ *fill*         0x000000000607389a        0x2 
+ .rodata.draw_diagnostics.str1.4
+                0x000000000607389c       0x8c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .rodata.menu_frame.str1.4
+                0x0000000006073928       0x19 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x0000000006073941        0x3 
+ .rodata.video_world.str1.4
+                0x0000000006073944        0xb /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x000000000607394f        0x1 
+ .rodata.assets_boot.str1.4
+                0x0000000006073950       0x76 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x00000000060739c6        0x2 
+ .rodata.load_game.str1.4
+                0x00000000060739c8       0x2f /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x00000000060739f7        0x1 
+ .rodata.load_title_art.str1.4
+                0x00000000060739f8       0x19 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x0000000006073a11        0x3 
+ .rodata.music_command.str1.4
+                0x0000000006073a14       0x4f /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x0000000006073a63        0x1 
+ .rodata.frame.lto_priv.166.str1.4
+                0x0000000006073a64       0x20 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .rodata.er567_audio_switches
+                0x0000000006073a84        0x6 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x0000000006073a8a        0x2 
+ .rodata.backend.5455
+                0x0000000006073a8c       0x10 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .rodata.backend.5528
+                0x0000000006073a9c       0x10 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .rodata.flame_columns
+                0x0000000006073aac        0x8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .rodata.stage_records
+                0x0000000006073ab4      0x5e8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .rodata.bias.5466
+                0x000000000607409c        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .rodata.er_color_delta_offsets
+                0x00000000060740a0        0x8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .rodata.er34_color_blocks
+                0x00000000060740a8      0x4c8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .rodata.er34_color_index
+                0x0000000006074570      0x400 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .rodata.str1.4
+                0x0000000006074970      0x328 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+                                        0x326 (size before relaxing)
+ .rodata.labels.5830
+                0x0000000006074c98       0x1c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .rodata.er_s3_banks
+                0x0000000006074cb4       0x90 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .rodata.er_s4_banks
+                0x0000000006074d44       0x60 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .rodata.er_s5_banks
+                0x0000000006074da4       0xc0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .rodata.er_s6_banks
+                0x0000000006074e64       0x90 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .rodata.stage_archive
+                0x0000000006074ef4        0xd /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x0000000006074f01        0x3 
+ .rodata.er567_music_loops
+                0x0000000006074f04       0x30 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .rodata.loops  0x0000000006074f34        0x8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .rodata.er567_audio_banks
+                0x0000000006074f3c       0xb4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .rodata.er567_audio_bank_count
+                0x0000000006074ff0        0x3 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x0000000006074ff3        0x1 
+ .rodata.er34_audio_banks
+                0x0000000006074ff4       0x50 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .rodata.wiring
+                0x0000000006075044      0x220 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .rodata.port_table
+                0x0000000006075264     0x2000 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+
+.rela.dyn       0x0000000006077264        0x0
+ .relaJO_START  0x0000000006077264        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/start.o
+ .rela.text.jo_core_init.constprop.3
+                0x0000000006077264        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/start.o
+ .rela.text.jo_add_memory_zone
+                0x0000000006077264        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/start.o
+ .rela.text.load_game
+                0x0000000006077264        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/start.o
+
+.tors           0x0000000006077270        0x0
+                0x0000000006077270                ___ctors = .
+ *(.ctors)
+                0x0000000006077270                ___ctors_end = .
+                0x0000000006077270                ___dtors = .
+ *(.dtors)
+                0x0000000006077270                ___dtors_end = .
+
+.data           0x0000000006077270       0x38
+ *(.data)
+ *(.data.*)
+ .data.__jo_smpc_port_end
+                0x0000000006077270        0x2 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ *fill*         0x0000000006077272        0x2 
+ .data.jo_core_scu_mask.lto_priv.183
+                0x0000000006077274        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006077274                jo_core_scu_mask.lto_priv.183
+ .data.__jo_audio_alloc_next.lto_priv.211
+                0x0000000006077278        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006077278                __jo_audio_alloc_next.lto_priv.211
+ .data.__jo_audio_resident_start.lto_priv.209
+                0x000000000607727c        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x000000000607727c                __jo_audio_resident_start.lto_priv.209
+ .data.__jo_vdp1_frame.lto_priv.378
+                0x0000000006077280        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006077280                __jo_vdp1_frame.lto_priv.378
+ .data.diagnostic_boot_phase.lto_priv.379
+                0x0000000006077284        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006077284                diagnostic_boot_phase.lto_priv.379
+ .data.game_phase.lto_priv.375
+                0x0000000006077288        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .data.menu     0x000000000607728c        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x000000000607728d        0x3 
+ .data.game_phase.lto_priv.376
+                0x0000000006077290        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .data.bg_atlas_bytes
+                0x0000000006077294        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .data.cold_sprite_file
+                0x0000000006077298        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .data.rom_cache_slots
+                0x000000000607729c        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .data.asset_phase
+                0x00000000060772a0        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .data.sector_file
+                0x00000000060772a4        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+                0x00000000060772a8                __edata = .
+                0x00000000060772a8                ___jo_low_work_ram_load = ALIGN (__edata, 0x4)
+
+JO_LOW_WORK_RAM
+                0x0000000000200000        0x0 load address 0x00000000060772a8
+                0x0000000000200000                ___jo_low_work_ram_start = .
+ *(JO_LOW_WORK_RAM)
+ *(JO_LOW_WORK_RAM.*)
+                0x0000000000200000                . = ALIGN (0x4)
+                0x0000000000200000                ___jo_low_work_ram_end = .
+
+.bss            0x00000000060772b0    0x6c410
+                0x00000000060772b0                __bstart = .
+ *(.bss)
+ *(.bss.*)
+ .bss.__jo_core_frame_open
+                0x00000000060772b0        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x00000000060772b0                __jo_core_frame_open
+ *fill*         0x00000000060772b1        0x3 
+ .bss.__jo_vdp2_rparams.lto_priv.195
+                0x00000000060772b4      0x100 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x00000000060772b4                __jo_vdp2_rparams.lto_priv.195
+ .bss.__jo_vdp2_frame_states.lto_priv.192
+                0x00000000060773b4      0x4a0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x00000000060773b4                __jo_vdp2_frame_states.lto_priv.192
+ .bss.__jo_vdp2_frame_first.lto_priv.191
+                0x0000000006077854        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006077854                __jo_vdp2_frame_first.lto_priv.191
+ .bss.__jo_vdp2_frame_count.lto_priv.190
+                0x0000000006077858        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006077858                __jo_vdp2_frame_count.lto_priv.190
+ .bss.__jo_vdp2_frame_rparams
+                0x000000000607785c        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ *fill*         0x000000000607785d        0x3 
+ .bss.__jo_vdp2_frame_dirty
+                0x0000000006077860        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .bss.__jo_time_microseconds
+                0x0000000006077864        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .bss.__jo_time_previous
+                0x0000000006077868        0x2 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ *fill*         0x000000000607786a        0x2 
+ .bss.__jo_time_ticks
+                0x000000000607786c        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .bss.__jo_vdp1_pending_clear_full
+                0x0000000006077870        0x2 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .bss.__jo_vdp1_pending_clear_top
+                0x0000000006077872        0x2 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .bss.__jo_vdp1_pending_clear
+                0x0000000006077874        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .bss.__jo_smpc_gun_found.lto_priv.201
+                0x0000000006077878        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006077878                __jo_smpc_gun_found.lto_priv.201
+ .bss.__jo_smpc_intback_gun_ports.lto_priv.188
+                0x0000000006077879        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006077879                __jo_smpc_intback_gun_ports.lto_priv.188
+ .bss.__jo_smpc_intback_ireg0.lto_priv.186
+                0x000000000607787a        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x000000000607787a                __jo_smpc_intback_ireg0.lto_priv.186
+ *fill*         0x000000000607787b        0x1 
+ .bss.__jo_smpc_intback_buffer
+                0x000000000607787c      0x200 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .bss.__jo_smpc_intback_length.lto_priv.185
+                0x0000000006077a7c        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006077a7c                __jo_smpc_intback_length.lto_priv.185
+ .bss.__jo_smpc_gun_ports.lto_priv.187
+                0x0000000006077a80        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006077a80                __jo_smpc_gun_ports.lto_priv.187
+ *fill*         0x0000000006077a81        0x3 
+ .bss.er_row_dirty
+                0x0000000006077a84       0x10 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006077a84                er_row_dirty
+ .bss.pal_generation
+                0x0000000006077a94        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006077a94                pal_generation
+ .bss.er_pal_dirty
+                0x0000000006077a98        0x8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006077a98                er_pal_dirty
+ .bss.map_dirty
+                0x0000000006077aa0       0x20 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006077aa0                map_dirty
+ .bss.map_pages.lto_priv.362
+                0x0000000006077ac0      0x2c0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006077ac0                map_pages.lto_priv.362
+ .bss.__jo_smpc_status
+                0x0000000006077d80       0x14 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .bss.__jo_fs_data_end_fad.lto_priv.178
+                0x0000000006077d94        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006077d94                __jo_fs_data_end_fad.lto_priv.178
+ .bss.__jo_fs_dir.lto_priv.203
+                0x0000000006077d98      0x500 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006077d98                __jo_fs_dir.lto_priv.203
+ .bss.__jo_cd_sector_buffer.lto_priv.179
+                0x0000000006078298      0x800 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006078298                __jo_cd_sector_buffer.lto_priv.179
+ .bss.__jo_fs_dir_count.lto_priv.204
+                0x0000000006078a98        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006078a98                __jo_fs_dir_count.lto_priv.204
+ .bss.__jo_cd_initialized.lto_priv.206
+                0x0000000006078a9c        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006078a9c                __jo_cd_initialized.lto_priv.206
+ *fill*         0x0000000006078a9d        0x3 
+ .bss.__jo_fs_handles.lto_priv.205
+                0x0000000006078aa0       0x14 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006078aa0                __jo_fs_handles.lto_priv.205
+ .bss.__jo_fs_background_jobs.lto_priv.177
+                0x0000000006078ab4       0x1c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006078ab4                __jo_fs_background_jobs.lto_priv.177
+ .bss.__jo_fs_background_job_count
+                0x0000000006078ad0        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006078ad0                __jo_fs_background_job_count
+ .bss.__jo_audio_effect_mix.lto_priv.213
+                0x0000000006078ad4        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006078ad4                __jo_audio_effect_mix.lto_priv.213
+ .bss.__jo_audio_music_sound_ram.lto_priv.208
+                0x0000000006078ad8        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006078ad8                __jo_audio_music_sound_ram.lto_priv.208
+ .bss.__jo_audio_pending_count.lto_priv.214
+                0x0000000006078adc        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006078adc                __jo_audio_pending_count.lto_priv.214
+ .bss.__jo_a0_segments
+                0x0000000006078ae0       0x60 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .bss.__jo_b0_segments
+                0x0000000006078b40       0x60 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .bss.__jo_b1_segments
+                0x0000000006078ba0       0xc0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .bss.back_color
+                0x0000000006078c60        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .bss.screen_flags
+                0x0000000006078c64        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .bss.__jo_vdp2_tvmd.lto_priv.189
+                0x0000000006078c68        0x2 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006078c68                __jo_vdp2_tvmd.lto_priv.189
+ *fill*         0x0000000006078c6a        0x2 
+ .bss.__jo_vdp2_dirty
+                0x0000000006078c6c       0x14 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .bss.__jo_vdp2_displayed_screens
+                0x0000000006078c80        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .bss.__jo_vdp2_screens
+                0x0000000006078c84       0xdc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .bss.__jo_vdp2_shadow
+                0x0000000006078d60      0x120 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .bss.__jo_vdp1_erase_measure_field
+                0x0000000006078e80        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .bss.__jo_vdp1_erase_measure
+                0x0000000006078e84        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ *fill*         0x0000000006078e85        0x3 
+ .bss.__jo_vdp1_erase_lines
+                0x0000000006078e88        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .bss.__jo_vdp1_windows
+                0x0000000006078e8c       0x60 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .bss.__jo_vdp1_frames_done
+                0x0000000006078eec        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .bss.__jo_vdp1_frames_sent
+                0x0000000006078ef0        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .bss.__jo_vdp1_next_shown_field.lto_priv.196
+                0x0000000006078ef4        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006078ef4                __jo_vdp1_next_shown_field.lto_priv.196
+ .bss.__jo_vdp1_shown_field.lto_priv.193
+                0x0000000006078ef8        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006078ef8                __jo_vdp1_shown_field.lto_priv.193
+ .bss.__jo_vdp1_shown_tag.lto_priv.194
+                0x0000000006078efc        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006078efc                __jo_vdp1_shown_tag.lto_priv.194
+ .bss.__jo_vdp1_taken_tag.lto_priv.199
+                0x0000000006078f00        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006078f00                __jo_vdp1_taken_tag.lto_priv.199
+ .bss.__jo_vdp1_pending_tag.lto_priv.198
+                0x0000000006078f04        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006078f04                __jo_vdp1_pending_tag.lto_priv.198
+ .bss.__jo_vdp1_building_tag.lto_priv.377
+                0x0000000006078f08        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006078f08                __jo_vdp1_building_tag.lto_priv.377
+ .bss.__jo_vdp1_vblank_fields.lto_priv.170
+                0x0000000006078f0c        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006078f0c                __jo_vdp1_vblank_fields.lto_priv.170
+ .bss.__jo_vdp1_flip_field.lto_priv.200
+                0x0000000006078f10        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006078f10                __jo_vdp1_flip_field.lto_priv.200
+ .bss.__jo_vdp1_pending_table.lto_priv.197
+                0x0000000006078f14        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006078f14                __jo_vdp1_pending_table.lto_priv.197
+ .bss.__jo_vdp1_next_table
+                0x0000000006078f18        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .bss.__jo_smpc_intback_busy.lto_priv.184
+                0x0000000006078f1c        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006078f1c                __jo_smpc_intback_busy.lto_priv.184
+ *fill*         0x0000000006078f1d        0x1 
+ .bss.__jo_smpc_previous_pressed.lto_priv.202
+                0x0000000006078f1e       0x3c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006078f1e                __jo_smpc_previous_pressed.lto_priv.202
+ *fill*         0x0000000006078f5a        0x2 
+ .bss.__jo_smpc_peripherals
+                0x0000000006078f5c      0x2d0 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006078f5c                __jo_smpc_peripherals
+ .bss.__jo_core_last_synch_vblank.lto_priv.169
+                0x000000000607922c        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x000000000607922c                __jo_core_last_synch_vblank.lto_priv.169
+ .bss.__jo_slave_last_idle_ticks.lto_priv.175
+                0x0000000006079230        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006079230                __jo_slave_last_idle_ticks.lto_priv.175
+ .bss.__jo_slave_user_added.lto_priv.173
+                0x0000000006079234        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006079234                __jo_slave_user_added.lto_priv.173
+ .bss.__jo_slave_master_waiting.lto_priv.171
+                0x0000000006079238        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006079238                __jo_slave_master_waiting.lto_priv.171
+ .bss.__jo_slave_idle_ticks.lto_priv.174
+                0x000000000607923c        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x000000000607923c                __jo_slave_idle_ticks.lto_priv.174
+ .bss.__jo_slave_user_done.lto_priv.172
+                0x0000000006079240        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006079240                __jo_slave_user_done.lto_priv.172
+ .bss.__jo_slave_queue_tail.lto_priv.182
+                0x0000000006079244        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006079244                __jo_slave_queue_tail.lto_priv.182
+ .bss.__jo_slave_queue_head.lto_priv.181
+                0x0000000006079248        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006079248                __jo_slave_queue_head.lto_priv.181
+ .bss.__jo_slave_running.lto_priv.180
+                0x000000000607924c        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x000000000607924c                __jo_slave_running.lto_priv.180
+ .bss.__slave_callbacks
+                0x0000000006079250       0x14 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006079250                __slave_callbacks
+ .bss.global_memory.3445
+                0x0000000006079264    0x18000 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .bss.__callbacks.lto_priv.167
+                0x0000000006091264       0x14 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006091264                __callbacks.lto_priv.167
+ .bss.__vblank_callbacks.lto_priv.168
+                0x0000000006091278       0x14 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006091278                __vblank_callbacks.lto_priv.168
+ .bss.__jo_audio_cache_next
+                0x000000000609128c        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .bss.__jo_audio_cache.lto_priv.210
+                0x0000000006091290      0x300 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006091290                __jo_audio_cache.lto_priv.210
+ .bss.__jo_core_vblank_count
+                0x0000000006091590        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006091590                __jo_core_vblank_count
+ .bss.__jo_audio_channels.lto_priv.207
+                0x0000000006091594      0x150 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006091594                __jo_audio_channels.lto_priv.207
+ .bss.phase34_runner.lto_priv.383
+                0x00000000060916e4       0x58 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x00000000060916e4                phase34_runner.lto_priv.383
+ .bss.vblank.lto_priv.215
+                0x000000000609173c        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x000000000609173c                vblank.lto_priv.215
+ *fill*         0x000000000609173d        0x3 
+ .bss.er_pages  0x0000000006091740      0x800 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006091740                er_pages
+ .bss.cpu       0x0000000006091f40      0x140 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x0000000006091f40                cpu
+ .bss.__jo_vdp1_current_window
+                0x0000000006092080        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ .bss.irqr.lto_priv.366
+                0x0000000006092084        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006092084                irqr.lto_priv.366
+ .bss.irqmode.lto_priv.365
+                0x0000000006092085        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006092085                irqmode.lto_priv.365
+ .bss.raster.lto_priv.367
+                0x0000000006092086        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006092086                raster.lto_priv.367
+ .bss.irqv.lto_priv.368
+                0x0000000006092087        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006092087                irqv.lto_priv.368
+ .bss.raster_visible_rows.lto_priv.374
+                0x0000000006092088      0x800 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006092088                raster_visible_rows.lto_priv.374
+ .bss.line.lto_priv.364
+                0x0000000006092888        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006092888                line.lto_priv.364
+ .bss.raster_recording.lto_priv.363
+                0x000000000609288c        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x000000000609288c                raster_recording.lto_priv.363
+ *fill*         0x000000000609288d        0x3 
+ .bss.board     0x0000000006092890     0xd058 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x0000000006092890                board
+ .bss.raster_frame.lto_priv.369
+                0x000000000609f8e8      0x226 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x000000000609f8e8                raster_frame.lto_priv.369
+ *fill*         0x000000000609fb0e        0x2 
+ .bss.er13_overlay_executor
+                0x000000000609fb10        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x000000000609fb10                er13_overlay_executor
+ .bss.__jo_audio_cd.lto_priv.371
+                0x000000000609fb14       0x14 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x000000000609fb14                __jo_audio_cd.lto_priv.371
+ .bss.__jo_audio_pending_regs
+                0x000000000609fb28       0x30 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .bss.__jo_audio_pending_slot
+                0x000000000609fb58        0x2 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ *fill*         0x000000000609fb5a        0x2 
+ .bss.__jo_fs_stat_vblanks
+                0x000000000609fb5c        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .bss.__jo_fs_stat_files
+                0x000000000609fb60        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .bss.__jo_smpc_gun_latch_port
+                0x000000000609fb64        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ *fill*         0x000000000609fb65        0x3 
+ .bss.__jo_vdp1_next_shown_tag
+                0x000000000609fb68        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .bss.__jo_vdp2_rparams_dirty
+                0x000000000609fb6c        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ *fill*         0x000000000609fb6d        0x3 
+ .bss.__jo_vdp2_frame_applied
+                0x000000000609fb70        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .bss.__jo_vdp2_hidden_fields
+                0x000000000609fb74        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .bss.__jo_smpc_intback_frames
+                0x000000000609fb78        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .bss.__jo_vdp1_vblank_erase_on
+                0x000000000609fb79        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ *fill*         0x000000000609fb7a        0x2 
+ .bss.__jo_slave_queue.lto_priv.382
+                0x000000000609fb7c       0x40 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x000000000609fb7c                __jo_slave_queue.lto_priv.382
+ .bss.__jo_core_reset_keys_frames
+                0x000000000609fbbc        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .bss.__jo_core_cd_tray_reported
+                0x000000000609fbc0        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .bss.__jo_core_cd_disc_seen
+                0x000000000609fbc1        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ *fill*         0x000000000609fbc2        0x2 
+ .bss.__jo_fs_stat_bytes
+                0x000000000609fbc4        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .bss.__jo_cd_take_idle
+                0x000000000609fbc8        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .bss.__jo_cd_play_end_fad.lto_priv.373
+                0x000000000609fbcc        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x000000000609fbcc                __jo_cd_play_end_fad.lto_priv.373
+ .bss.__jo_cd_play_next_fad
+                0x000000000609fbd0        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .bss.__jo_cd_stream_owner
+                0x000000000609fbd4        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ *fill*         0x000000000609fbd5        0x3 
+ .bss.__jo_slave_callbacks_removed_count
+                0x000000000609fbd8        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .bss.__jo_slave_callbacks_removed
+                0x000000000609fbdc       0x20 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .bss.__jo_vdp1_frame_field
+                0x000000000609fbfc        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .bss.jo_input_gun_pending
+                0x000000000609fc00        0xc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .bss.jo_inputs
+                0x000000000609fc0c      0x120 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x000000000609fc0c                jo_inputs
+ .bss.jo_input_reported_pull
+                0x000000000609fd2c       0x18 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .bss.jo_input_pull
+                0x000000000609fd44       0x18 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .bss.jo_input_reported_push
+                0x000000000609fd5c       0x18 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .bss.jo_input_push
+                0x000000000609fd74       0x18 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .bss.__jo_core_fps_frames
+                0x000000000609fd8c        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .bss.__jo_core_late_frames
+                0x000000000609fd90        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .bss.__jo_core_fps_vblank
+                0x000000000609fd94        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .bss.__jo_core_frame_finalized.lto_priv.380
+                0x000000000609fd98        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x000000000609fd98                __jo_core_frame_finalized.lto_priv.380
+ *fill*         0x000000000609fd99        0x3 
+ .bss.__jo_core_music_update
+                0x000000000609fd9c        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x000000000609fd9c                __jo_core_music_update
+ .bss.__jo_slave_callbacks_running
+                0x000000000609fda0        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ *fill*         0x000000000609fda1        0x3 
+ .bss.__jo_memory_zone_index
+                0x000000000609fda4        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+ .bss.memory_zones.lto_priv.370
+                0x000000000609fda8       0x90 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+                0x000000000609fda8                memory_zones.lto_priv.370
+ .bss.logic_field_span
+                0x000000000609fe38        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.er16_cadence_trace
+                0x000000000609fe3c        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.resources
+                0x000000000609fe40        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x000000000609fe41        0x3 
+ .bss.logic_completed_vblank
+                0x000000000609fe44        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.er567_bench_ending_seen
+                0x000000000609fe48        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.er567_benchmark
+                0x000000000609fe4c       0x28 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.losing    0x000000000609fe74        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.confirmed_clear
+                0x000000000609fe75        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x000000000609fe76        0x2 
+ .bss.logic_timer_invalid
+                0x000000000609fe78        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.logic_microseconds
+                0x000000000609fe7c        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.logic_timer_wraps
+                0x000000000609fe80        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.logic_elapsed_frt
+                0x000000000609fe84        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.logic_clock_valid
+                0x000000000609fe88        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.working_logic
+                0x000000000609fe89        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x000000000609fe8a        0x2 
+ .bss.logic_finished
+                0x000000000609fe8c        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.logic_system
+                0x000000000609fe90        0x2 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.logic_pad
+                0x000000000609fe92        0x2 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.timing    0x000000000609fe94        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.extra_credits_b
+                0x000000000609fe98        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.extra_credits_a
+                0x000000000609fe9c        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.paused    0x000000000609fea0        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x000000000609fea1        0x3 
+ .bss.phase34_io_retries
+                0x000000000609fea4        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.coins     0x000000000609fea8        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.setup_time
+                0x000000000609feac        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.last_vblank
+                0x000000000609feb0        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.audio_tick
+                0x000000000609feb4        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.demo      0x000000000609feb8        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x000000000609feb9        0x3 
+ .bss.screen    0x000000000609febc        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.age       0x000000000609fec0        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.flame_generation
+                0x000000000609fec4        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.shown_flame_generation
+                0x000000000609fec8        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.shown_foreground_flags
+                0x000000000609fecc        0x2 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x000000000609fece        0x2 
+ .bss.temporary
+                0x000000000609fed0      0x44c /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.flame_views
+                0x00000000060a031c        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.map_shadow
+                0x00000000060a0320     0x3000 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.bank_shadow
+                0x00000000060a3320        0x6 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.palette_colors
+                0x00000000060a3326     0x2000 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x00000000060a5326        0x2 
+ .bss.palette_dirty
+                0x00000000060a5328      0x400 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.hud_row_counts
+                0x00000000060a5728       0x1e /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x00000000060a5746        0x2 
+ .bss.hud_count
+                0x00000000060a5748        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.hud       0x00000000060a574c     0x1680 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.pending_view
+                0x00000000060a6dcc        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.dirty     0x00000000060a6dd0        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.mirror    0x00000000060a6dd1        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x00000000060a6dd2        0x2 
+ .bss.epoch     0x00000000060a6dd4        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.frame_state
+                0x00000000060a6dd8        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.shown_palette
+                0x00000000060a6ddc        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.train     0x00000000060a6de0        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x00000000060a6de1        0x3 
+ .bss.presented_states
+                0x00000000060a6de4        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.omitted_states
+                0x00000000060a6de8        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.displayed_tick
+                0x00000000060a6dec        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.diagnostic_panel
+                0x00000000060a6df0        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.video_clock
+                0x00000000060a6df4        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.bank_hidden
+                0x00000000060a6df8        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x00000000060a6df9        0x3 
+ .bss.title_header
+                0x00000000060a6dfc       0x40 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.views     0x00000000060a6e3c     0x7c90 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.render_tick
+                0x00000000060aeacc        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.victim_slot
+                0x00000000060aead0        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.victim_page
+                0x00000000060aead4       0x60 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.next_slot
+                0x00000000060aeb34        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.stamp     0x00000000060aeb38      0x578 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.slot_group
+                0x00000000060af0b0      0x2bc /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.group_slot
+                0x00000000060af36c     0x2800 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.expanded  0x00000000060b1b6c      0x400 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.rom_next_slot
+                0x00000000060b1f6c        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.misses    0x00000000060b1f70        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.extra_patterns
+                0x00000000060b1f74        0x2 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x00000000060b1f76        0x2 
+ .bss.er13_overlay_resident
+                0x00000000060b1f78       0x28 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.rom_extra
+                0x00000000060b1fa0        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.bg_index  0x00000000060b1fa4     0x6000 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.sprite_index
+                0x00000000060b7fa4     0x5000 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.spr_work  0x00000000060bcfa4    0x249ec /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.sprite_ram
+                0x00000000060e1990        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.sector_bytes
+                0x00000000060e1994        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.sector_data
+                0x00000000060e1998      0x800 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.sector_number
+                0x00000000060e2198        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.cached_range
+                0x00000000060e219c        0x8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.cached_member
+                0x00000000060e21a4       0x10 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.reading_batch
+                0x00000000060e21b4        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x00000000060e21b5        0x3 
+ .bss.resident_section
+                0x00000000060e21b8        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.arena     0x00000000060e21bc        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.music_paused
+                0x00000000060e21c0        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x00000000060e21c1        0x3 
+ .bss.cd_range  0x00000000060e21c4       0x10 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.active_track
+                0x00000000060e21d4        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.track_started
+                0x00000000060e21d8        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x00000000060e21d9        0x3 
+ .bss.channel_effect
+                0x00000000060e21dc        0xe /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x00000000060e21ea        0x2 
+ .bss.voice     0x00000000060e21ec        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.effects   0x00000000060e21f0     0x1000 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.incomplete_bank
+                0x00000000060e31f0        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.oki_effect_control
+                0x00000000060e31f1        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x00000000060e31f2        0x2 
+ .bss.resident_phase
+                0x00000000060e31f4        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.music_pending
+                0x00000000060e31f8        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x00000000060e31f9        0x3 
+ .bss.er_perf   0x00000000060e31fc       0xa8 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.bmask     0x00000000060e32a4        0x2 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.bx        0x00000000060e32a6        0x2 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.banks     0x00000000060e32a8      0x200 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.bank      0x00000000060e34a8        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.latched   0x00000000060e34a9        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.latchdata
+                0x00000000060e34aa        0x2 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.latchaddr
+                0x00000000060e34ac        0x2 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.region    0x00000000060e34ae        0x1 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *fill*         0x00000000060e34af        0x1 
+ .bss.lookup.2174
+                0x00000000060e34b0      0x200 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ .bss.lookup_key.2175
+                0x00000000060e36b0        0x4 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+ *(COMMON)
+                0x00000000060e36b4                . = ALIGN (0x4)
+                0x00000000060e36c0                . = ALIGN (0x10)
+ *fill*         0x00000000060e36b4        0xc 
+                0x00000000060e36c0                __bend = .
+                0x00000000060e36c0                _end = .
+
+JO_WORK         0x00000000060e4000     0xf9a8
+                0x00000000060e4000                __jo_work_start = .
+ *(JO_WORK_ALIGNED)
+ JO_WORK_ALIGNED
+                0x00000000060e4000     0x3018 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+ *(SORT_BY_ALIGNMENT(JO_WORK))
+ *fill*         0x00000000060e7018        0x8 
+ JO_WORK        0x00000000060e7020     0xc988 /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+                0x00000000060f39a8                . = ALIGN (0x4)
+                0x00000000060f39a8                __jo_work_end = .
+
+/DISCARD/
+ *(.comment)
+ *(.eh_frame)
+ *(.eh_frame_hdr)
+                0x0000000000000001                ASSERT ((__jo_work_end <= 0x60fbc00), Program too big: the program and the engine work area overlap the stack at 0x060FBC00)
+LOAD /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/start.o
+LOAD /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/bootstrap/sdk/jo_engine/link_warnings.o
+LOAD /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans0.ltrans.o
+LOAD /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans1.ltrans.o
+LOAD /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans2.ltrans.o
+LOAD /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans3.ltrans.o
+LOAD /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans4.ltrans.o
+LOAD /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans5.ltrans.o
+LOAD /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans6.ltrans.o
+LOAD /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans7.ltrans.o
+LOAD /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans8.ltrans.o
+LOAD /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans9.ltrans.o
+LOAD /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans10.ltrans.o
+LOAD /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans11.ltrans.o
+LOAD /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans12.ltrans.o
+LOAD /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans13.ltrans.o
+LOAD /tmp/cliffhanger-r07/bench/combined_f7/tmp/ccV5Lxgd.ltrans14.ltrans.o
+LOAD /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a
+LOAD /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a
+LOAD /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc-Os-4-200.a
+LOAD /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/../../../../sh-none-elf/lib/libc.a
+LOAD /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a
+LOAD /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc-Os-4-200.a
+OUTPUT(game.elf elf32-sh)
+
+.debug_info     0x0000000000000000     0x2a72
+ .debug_info    0x0000000000000000      0x982 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/../../../../sh-none-elf/lib/libc.a(lib_a-memcmp.o)
+ .debug_info    0x0000000000000982      0x779 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_divdi3.o)
+ .debug_info    0x00000000000010fb      0x77d /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_moddi3.o)
+ .debug_info    0x0000000000001878      0x73b /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_udivdi3.o)
+ .debug_info    0x0000000000001fb3      0x74e /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_umoddi3.o)
+ .debug_info    0x0000000000002701      0x371 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_clz.o)
+
+.debug_abbrev   0x0000000000000000      0xb3b
+ .debug_abbrev  0x0000000000000000      0x1e7 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/../../../../sh-none-elf/lib/libc.a(lib_a-memcmp.o)
+ .debug_abbrev  0x00000000000001e7      0x220 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_divdi3.o)
+ .debug_abbrev  0x0000000000000407      0x222 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_moddi3.o)
+ .debug_abbrev  0x0000000000000629      0x218 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_udivdi3.o)
+ .debug_abbrev  0x0000000000000841      0x22b /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_umoddi3.o)
+ .debug_abbrev  0x0000000000000a6c       0xcf /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_clz.o)
+
+.debug_loc      0x0000000000000000     0x1e4b
+ .debug_loc     0x0000000000000000       0xde /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/../../../../sh-none-elf/lib/libc.a(lib_a-memcmp.o)
+ .debug_loc     0x00000000000000de      0x696 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_divdi3.o)
+ .debug_loc     0x0000000000000774      0x71e /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_moddi3.o)
+ .debug_loc     0x0000000000000e92      0x824 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_udivdi3.o)
+ .debug_loc     0x00000000000016b6      0x795 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_umoddi3.o)
+
+.debug_aranges  0x0000000000000000       0xb8
+ .debug_aranges
+                0x0000000000000000       0x20 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/../../../../sh-none-elf/lib/libc.a(lib_a-memcmp.o)
+ .debug_aranges
+                0x0000000000000020       0x20 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_divdi3.o)
+ .debug_aranges
+                0x0000000000000040       0x20 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_moddi3.o)
+ .debug_aranges
+                0x0000000000000060       0x20 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_udivdi3.o)
+ .debug_aranges
+                0x0000000000000080       0x20 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_umoddi3.o)
+ .debug_aranges
+                0x00000000000000a0       0x18 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_clz.o)
+
+.debug_line     0x0000000000000000      0xe1c
+ .debug_line    0x0000000000000000      0x182 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/../../../../sh-none-elf/lib/libc.a(lib_a-memcmp.o)
+ .debug_line    0x0000000000000182      0x2d0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_divdi3.o)
+ .debug_line    0x0000000000000452      0x333 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_moddi3.o)
+ .debug_line    0x0000000000000785      0x29e /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_udivdi3.o)
+ .debug_line    0x0000000000000a23      0x305 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_umoddi3.o)
+ .debug_line    0x0000000000000d28       0xf4 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_clz.o)
+
+.debug_str      0x0000000000000000      0xa19
+ .debug_str     0x0000000000000000      0x4d7 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/../../../../sh-none-elf/lib/libc.a(lib_a-memcmp.o)
+                                        0x529 (size before relaxing)
+ .debug_str     0x00000000000004d7      0x4c7 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_divdi3.o)
+                                        0x58f (size before relaxing)
+ .debug_str     0x000000000000099e        0x9 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_moddi3.o)
+                                        0x58f (size before relaxing)
+ .debug_str     0x00000000000009a7        0xa /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_udivdi3.o)
+                                        0x590 (size before relaxing)
+ .debug_str     0x00000000000009b1        0xa /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_umoddi3.o)
+                                        0x590 (size before relaxing)
+ .debug_str     0x00000000000009bb       0x5e /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_clz.o)
+                                        0x50d (size before relaxing)
+
+.debug_frame    0x0000000000000000       0x20
+ .debug_frame   0x0000000000000000       0x20 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/../../../../sh-none-elf/lib/libc.a(lib_a-memcmp.o)
+
+.debug_ranges   0x0000000000000000      0x2a8
+ .debug_ranges  0x0000000000000000       0x90 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_divdi3.o)
+ .debug_ranges  0x0000000000000090       0xa0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_moddi3.o)
+ .debug_ranges  0x0000000000000130       0xb8 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_udivdi3.o)
+ .debug_ranges  0x00000000000001e8       0xc0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_umoddi3.o)

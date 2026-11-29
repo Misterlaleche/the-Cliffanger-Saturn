@@ -1,0 +1,29 @@
+/tmp/cliffhanger-r07/bench/split_f7/diagnostic/main_diagnostic.c: In function 'gameplay':
+/tmp/cliffhanger-r07/bench/split_f7/diagnostic/main_diagnostic.c:397:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   if(held(JO_KEY_UP))p&=~1;if(held(JO_KEY_DOWN))p&=~2;
+   ^~
+/tmp/cliffhanger-r07/bench/split_f7/diagnostic/main_diagnostic.c:397:28: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   if(held(JO_KEY_UP))p&=~1;if(held(JO_KEY_DOWN))p&=~2;
+                            ^~
+/tmp/cliffhanger-r07/bench/split_f7/diagnostic/main_diagnostic.c:398:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   if(held(JO_KEY_LEFT))p&=~4;if(held(JO_KEY_RIGHT))p&=~8;
+   ^~
+/tmp/cliffhanger-r07/bench/split_f7/diagnostic/main_diagnostic.c:398:30: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   if(held(JO_KEY_LEFT))p&=~4;if(held(JO_KEY_RIGHT))p&=~8;
+                              ^~
+/tmp/cliffhanger-r07/bench/split_f7/diagnostic/main_diagnostic.c:399:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   if(held(JO_KEY_A))p&=~16;if(held(JO_KEY_B))p&=~32;
+   ^~
+/tmp/cliffhanger-r07/bench/split_f7/diagnostic/main_diagnostic.c:399:28: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   if(held(JO_KEY_A))p&=~16;if(held(JO_KEY_B))p&=~32;
+                            ^~
+At top level:
+/tmp/cliffhanger-r07/bench/split_f7/diagnostic/main_diagnostic.c:95:12: warning: 'opt_index' defined but not used [-Wunused-function]
+ static int opt_index(const Switch *s){int n=0;while(n+1<s->count && (dip&s->mask)!=s->bits[n])++n;return n;}
+            ^~~~~~~~~
+/tmp/cliffhanger-r07/bench/split_f7/diagnostic/main_diagnostic.c:47:14: warning: 'cadence_memory' defined but not used [-Wunused-variable]
+ static void *cadence_memory;
+              ^~~~~~~~~~~~~~
+/tmp/cliffhanger-r07/bench/split_f7/diagnostic/main_diagnostic.c:19:21: warning: 'options' defined but not used [-Wunused-const-variable=]
+ static const Switch options[]={
+                     ^~~~~~~

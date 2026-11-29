@@ -1,0 +1,7 @@
+{
+  "report_json_sha256": "1d88c22e141c085c350de7b5b91e9b5033778a6cf576b907b5dc5cf1781d233d",
+  "report_md_sha256": "31c052ba429f30be519c3019dc48bf8bcc4b351297b93abeeedfcbc9e7de0bf1",
+  "control_receipt_sha256": "fd69eab6541cec9197479db6cd3530e4808a85cda6acef66d2478cef1d87a252",
+  "cleanup_candidates_sha256": "35ab533ed8f121359501081a1fdd0b554dceda97a71909fbdc9aac8ed7d11d5c",
+  "passed": true
+}

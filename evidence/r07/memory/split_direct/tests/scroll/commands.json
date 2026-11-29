@@ -1,0 +1,67 @@
+[
+  {
+    "command": [
+      "cc",
+      "-O2",
+      "-std=gnu99",
+      "-DER_TRANSLATE",
+      "-DER13_OVERLAY_HOST_TEST",
+      "-DER567_TEST_TRACE",
+      "-DER567_TEST_FUSION",
+      "-I/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic",
+      "-I/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/include",
+      "-I/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/tools/phase567_perf",
+      "-c",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/phase34_overlay.c",
+      "-o",
+      "/tmp/tmprym7ezo4/frozen.o"
+    ],
+    "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "objcopy",
+      "--redefine-sym",
+      "erov_entry=er567_frozen_overlay",
+      "/tmp/tmprym7ezo4/frozen.o"
+    ],
+    "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "cc",
+      "-O2",
+      "-std=gnu99",
+      "-DER_TRANSLATE",
+      "-DER13_OVERLAY_HOST_TEST",
+      "-DER567_TEST_TRACE",
+      "-DER567_TEST_FUSION",
+      "-I/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic",
+      "-I/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/include",
+      "-I/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/tools/phase567_perf",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/tools/phase567_perf/scroll_fusion_differential.c",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/tools/phase567_perf/scroll_fusion_r04.c",
+      "/tmp/cliffhanger-r07/memory/split_direct/phase567/cpu/er567_overlay.c",
+      "/tmp/tmprym7ezo4/frozen.o",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/m68k.c",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_arith.c",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_bit.c",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_control.c",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_logic.c",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_move.c",
+      "-o",
+      "/tmp/tmprym7ezo4/scroll_fusion"
+    ],
+    "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "/tmp/tmprym7ezo4/scroll_fusion"
+    ],
+    "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
+    "returncode": 0
+  }
+]

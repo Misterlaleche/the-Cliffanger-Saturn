@@ -1,0 +1,56 @@
+{
+  "integration.json": {
+    "sha256": "6234848c1e9f5fdf166d11fc494e5f45a4367fa0fab7ae2af02c13eedfa037f1",
+    "contents": {
+      "variant": "public nonactor selector split plus pinned actor instruction words",
+      "status": "integrated for final verification, adoption pending",
+      "files": [
+        {
+          "path": "phase567/cpu/er567_overlay.c",
+          "r06_sha256": "f3dd16c2df9a1ed526dad3a21effc44480736a6f9bc28e233f2f2487e7d42185",
+          "previous_sha256": "a14e48170905b7b444ba181f50f8fe350d60140bdc47481b23e91851165c734b",
+          "sha256": "a14e48170905b7b444ba181f50f8fe350d60140bdc47481b23e91851165c734b",
+          "bytes": 2933
+        },
+        {
+          "path": "phase567/cpu/er567_actor_full.inc",
+          "r06_sha256": "fe902f64d96eb5649979f20af7e2713a44f8bf75cba84889bcf8b3a8dcb77b8f",
+          "previous_sha256": "fe902f64d96eb5649979f20af7e2713a44f8bf75cba84889bcf8b3a8dcb77b8f",
+          "sha256": "5ec0e2cd9f15e2fdcf8503e600adac07f6e21bd25453b19a9833d1164818b2bb",
+          "bytes": 6318
+        },
+        {
+          "path": "phase567/cpu/er567_actor_words.inc",
+          "r06_sha256": null,
+          "previous_sha256": null,
+          "sha256": "16907675b22e66f7149d901bc52355c8c2f2fc35c31a32eea61ed60a8ca58faa",
+          "bytes": 1385
+        },
+        {
+          "path": "tools/phase567_perf/gen_actor_words.py",
+          "r06_sha256": null,
+          "previous_sha256": null,
+          "sha256": "fb2e55a1d7795fa617a42fdfb58892c6fc2e6b3bf02059c5fd1a937934e19ecb",
+          "bytes": 2043
+        },
+        {
+          "path": "tools/phase567_perf/actor_words_probe.c",
+          "r06_sha256": null,
+          "previous_sha256": null,
+          "sha256": "a78f964c01cda02d5657c3cc2f7b171597b13b5fb57a648d39e5abb7f114ce0b",
+          "bytes": 2572
+        },
+        {
+          "path": "tests/test_stage567_actor_words.py",
+          "r06_sha256": null,
+          "previous_sha256": null,
+          "sha256": "cf93c95bfb038fad346d5b99f2610faf3cb6e8bb732670ad888d83a7e79b3697",
+          "bytes": 4975
+        }
+      ],
+      "expected_overlay_sha256": "f36f3efce777ed76b09232146983038b49b1ab71c474d92c401fd023423b27e6",
+      "expected_overlay_bytes": 24216,
+      "margin_bytes": 360
+    }
+  }
+}

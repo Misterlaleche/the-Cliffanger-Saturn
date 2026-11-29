@@ -1,0 +1,93 @@
+[
+  {
+    "command": [
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/sh-none-elf-gcc-8.2.0",
+      "-m2",
+      "-mb",
+      "-std=gnu99",
+      "-O2",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-common",
+      "-fno-stack-protector",
+      "-fno-unwind-tables",
+      "-fno-asynchronous-unwind-tables",
+      "-fno-ident",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-DNDEBUG",
+      "-DER_SATURN",
+      "-I/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/WINDOWS/sh-elf/include",
+      "-I/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic",
+      "-c",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/phase34_overlay.c",
+      "-o",
+      "/tmp/cliffhanger-r07/memory/combined/build/phase34_overlay.o"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/sh-none-elf-objcopy",
+      "--redefine-sym",
+      "_erov_entry=_er567_frozen_overlay",
+      "/tmp/cliffhanger-r07/memory/combined/build/phase34_overlay.o",
+      "/tmp/cliffhanger-r07/memory/combined/build/frozen_overlay.o"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/sh-none-elf-gcc-8.2.0",
+      "-m2",
+      "-mb",
+      "-std=gnu99",
+      "-O2",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-common",
+      "-fno-stack-protector",
+      "-fno-unwind-tables",
+      "-fno-asynchronous-unwind-tables",
+      "-fno-ident",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-DNDEBUG",
+      "-DER_SATURN",
+      "-I/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/WINDOWS/sh-elf/include",
+      "-I/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic",
+      "-c",
+      "/tmp/cliffhanger-r07/memory/combined/phase567/cpu/er567_overlay.c",
+      "-o",
+      "/tmp/cliffhanger-r07/memory/combined/build/er567_overlay.o"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/sh-none-elf-gcc-8.2.0",
+      "-m2",
+      "-mb",
+      "-nostdlib",
+      "/tmp/cliffhanger-r07/memory/combined/build/er567_overlay.o",
+      "/tmp/cliffhanger-r07/memory/combined/build/frozen_overlay.o",
+      "-lgcc",
+      "-Wl,-T,/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/tools/phase2_overlay/overlay.ld",
+      "-Wl,--emit-relocs,--gc-sections,--build-id=none",
+      "-Wl,--defsym,OVERLAY_LINK_BASE=0x1000000",
+      "-Wl,-Map,/tmp/cliffhanger-r07/memory/combined/build/phase567_overlay.map",
+      "-o",
+      "/tmp/cliffhanger-r07/memory/combined/build/phase567_overlay.elf"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/tools/phase2_overlay/pack_overlay.py",
+      "/tmp/cliffhanger-r07/memory/combined/build/phase567_overlay.elf",
+      "/tmp/cliffhanger-r07/memory/combined/build/S2CPU.BIN"
+    ],
+    "returncode": 0
+  }
+]

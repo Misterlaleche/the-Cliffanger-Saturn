@@ -1,0 +1,35 @@
+{
+  "files": {
+    "phase567/cpu/er567_actor_full.inc": {
+      "bytes": 6318,
+      "git_blob_sha": "cff208ec6b24d7d8d7036bcfdd22aa7ee4dd66c5",
+      "sha256": "5ec0e2cd9f15e2fdcf8503e600adac07f6e21bd25453b19a9833d1164818b2bb"
+    },
+    "phase567/cpu/er567_actor_words.inc": {
+      "bytes": 1385,
+      "git_blob_sha": "a0d6063ba6ad5855a9e23213cb6ef72a80fcf71f",
+      "sha256": "16907675b22e66f7149d901bc52355c8c2f2fc35c31a32eea61ed60a8ca58faa"
+    },
+    "phase567/cpu/er567_overlay.c": {
+      "bytes": 2933,
+      "git_blob_sha": "04e5bea08965c75bf21638c662b6e26fef5aaa47",
+      "sha256": "a14e48170905b7b444ba181f50f8fe350d60140bdc47481b23e91851165c734b"
+    },
+    "tests/test_stage567_actor_words.py": {
+      "bytes": 4975,
+      "git_blob_sha": "690ae244f12ea2e85856d050a3959d8924d80a5e",
+      "sha256": "cf93c95bfb038fad346d5b99f2610faf3cb6e8bb732670ad888d83a7e79b3697"
+    },
+    "tools/phase567_perf/actor_words_probe.c": {
+      "bytes": 2572,
+      "git_blob_sha": "ece74a464f0d2093e44f1c338fb8addeeea87bed",
+      "sha256": "a78f964c01cda02d5657c3cc2f7b171597b13b5fb57a648d39e5abb7f114ce0b"
+    },
+    "tools/phase567_perf/gen_actor_words.py": {
+      "bytes": 2043,
+      "git_blob_sha": "ad1cb7c4a9a8257a38cb93f3a19fe287e7575bc1",
+      "sha256": "fb2e55a1d7795fa617a42fdfb58892c6fc2e6b3bf02059c5fd1a937934e19ecb"
+    }
+  },
+  "format": "edrandy-r07-integrated-files-1"
+}

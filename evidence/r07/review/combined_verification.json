@@ -1,0 +1,14 @@
+{
+  "exact_A_plus_B": true,
+  "combined_manifest": {
+    "file_bytes": 24216,
+    "memory_bytes": 23988,
+    "required_block_bytes": 24216,
+    "context_abi_version": 3,
+    "context_bytes": 48,
+    "entry_offset": 0,
+    "package_sha256": "f36f3efce777ed76b09232146983038b49b1ab71c474d92c401fd023423b27e6"
+  },
+  "verified_input_hashes": 22,
+  "frozen_original_matches_A": true
+}

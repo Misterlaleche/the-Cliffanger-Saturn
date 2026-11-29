@@ -1,0 +1,113 @@
+{
+  "base_r06_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "branch": "checkpoint/r07-rendimiento-20261129",
+  "expected_parent_sha": "9d0293255f759e2ef538429827c405714d16f093",
+  "final_inputs_complete": true,
+  "format": "edrandy-r07-staging-status-1",
+  "gate_evidence": {
+    "actor_words_red_green_oracle": {
+      "new_tests": 4,
+      "passed": true
+    },
+    "adoption_decision": {
+      "passed": true,
+      "receipt": "evidence/r07/final_documents/adoption_decision.json"
+    },
+    "bench/combined_f5": {
+      "linked_source_receipt": "evidence/r07/bench/combined_f5/rebuild_receipt.json",
+      "overlay_sha256": "f36f3efce777ed76b09232146983038b49b1ab71c474d92c401fd023423b27e6",
+      "passed": true
+    },
+    "bench/combined_f6": {
+      "linked_source_receipt": "evidence/r07/bench/combined_f6/rebuild_receipt.json",
+      "overlay_sha256": "f36f3efce777ed76b09232146983038b49b1ab71c474d92c401fd023423b27e6",
+      "passed": true
+    },
+    "bench/combined_f7": {
+      "linked_source_receipt": "evidence/r07/bench/combined_f7/rebuild_receipt.json",
+      "overlay_sha256": "f36f3efce777ed76b09232146983038b49b1ab71c474d92c401fd023423b27e6",
+      "passed": true
+    },
+    "bench/combined_production": {
+      "linked_source_receipt": "evidence/r07/bench/combined_production/rebuild_receipt.json",
+      "overlay_sha256": "f36f3efce777ed76b09232146983038b49b1ab71c474d92c401fd023423b27e6",
+      "passed": true
+    },
+    "bench/split_f7": {
+      "linked_source_receipt": "evidence/r07/bench/split_f7/rebuild_receipt.json",
+      "overlay_sha256": "cce738de1e7e4ba12ba0a99b4c80aa58a5e3d95c19e348ed2372ef4bd114d979",
+      "passed": true
+    },
+    "bench/split_f7_retry": {
+      "linked_source_receipt": "evidence/r07/bench/split_f7_retry/rebuild_receipt.json",
+      "overlay_sha256": "cce738de1e7e4ba12ba0a99b4c80aa58a5e3d95c19e348ed2372ef4bd114d979",
+      "passed": true
+    },
+    "diagnostic_profile_linkage": {
+      "passed": true,
+      "receipt": "evidence/r07/profile/native_linkage_check.json"
+    },
+    "diagnostic_profile_state": {
+      "passed": true,
+      "receipt": "evidence/r07/profile/profile_result.json"
+    },
+    "final_source_audit": {
+      "passed": true,
+      "receipt": "evidence/r07/final_source_audit/report.json"
+    },
+    "final_summary": {
+      "passed": true,
+      "receipt": "evidence/r07/final_documents/final_summary.json"
+    },
+    "independent_combination_review": {
+      "passed": true,
+      "receipt": "evidence/r07/review/combined_verification.json"
+    },
+    "independent_final_review": {
+      "passed": true,
+      "receipt": "evidence/r07/review/final_review.json"
+    },
+    "independent_source_review": {
+      "passed": true,
+      "receipt": "evidence/r07/review/independent_checks.json"
+    },
+    "original_full_suite": {
+      "passed": true,
+      "receipt": "evidence/r07/final_tests/summary.json"
+    },
+    "profile/build01": {
+      "linked_source_receipt": "evidence/r07/profile/build01/rebuild_receipt.json",
+      "overlay_sha256": "c941847c99624e6b12bcf348cdf26deb12ae6e424e2bd90d22b29cee02e204f2",
+      "passed": true
+    },
+    "profile_literal_command_qualification": {
+      "passed": true,
+      "receipt": "evidence/r07/profile/environment_qualification.json"
+    },
+    "seven_original_strict_native_comparisons": {
+      "comparisons": 7,
+      "passed": true
+    },
+    "six_host_routes": {
+      "passed": true,
+      "receipt": "evidence/r07/routes/summary.json"
+    },
+    "six_integrated_files": {
+      "added": 4,
+      "cumulative_source_files": 37,
+      "passed": true,
+      "replaced": 2
+    },
+    "split_retry_original_build_linkage": {
+      "original_receipt": "evidence/r07/bench/split_f7/rebuild_receipt.json",
+      "original_receipt_sha256": "f6b05acaf1adb949ddeb105a04ed918db8e03fe824ef5be1a7668956d299fe94",
+      "passed": true,
+      "retry_receipt": "evidence/r07/bench/split_f7_retry/rebuild_receipt.json"
+    }
+  },
+  "pending_inputs": [],
+  "publication_performed": false,
+  "repository": "Misterlaleche/the-Cliffanger-Saturn",
+  "scope": "UTF-8 text staging only; final ZIP additionally requires a verified Git receipt matching this exact tree.",
+  "status": "PREPARED_LOCALLY_NOT_PUBLISHED"
+}

@@ -1,0 +1,10 @@
+--- a/phase567/cpu/er567_overlay.c
++++ b/phase567/cpu/er567_overlay.c
+@@ -27,6 +27,7 @@
+ 
+ #include "er567_actor_full.inc"
+ 
++__attribute__((optimize("Os")))
+ int er567_selected(u32 pc,const Er13OverlayContext *ctx)
+ {
+  /* Most screened PCs still belong to the frozen generic path. Reject their

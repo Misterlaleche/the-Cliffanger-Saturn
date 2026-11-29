@@ -1,0 +1,6 @@
+test_virtual_members_cannot_read_neighbors_and_legacy_files_still_load (test_stage567_disc.DiscRanges.test_virtual_members_cannot_read_neighbors_and_legacy_files_still_load) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.112s
+
+OK

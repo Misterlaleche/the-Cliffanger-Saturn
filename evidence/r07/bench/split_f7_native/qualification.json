@@ -1,0 +1,7 @@
+{
+  "literal_ffspeed_token": "10.0",
+  "original_strict_comparator_claim": false,
+  "qualified_timing_evidence": false,
+  "reason": "First split attempt used literal 10.0. Retained as historical, unqualified evidence; use split_f7_native_retry for strict comparisons.",
+  "role": "historical_unqualified"
+}

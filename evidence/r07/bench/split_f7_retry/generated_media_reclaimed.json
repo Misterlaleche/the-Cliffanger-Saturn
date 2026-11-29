@@ -1,0 +1,21 @@
+{
+  "scope": "Only completed internal diagnostic BIN/ISO; all reproducibility inputs and native evidence retained",
+  "build": "/tmp/cliffhanger-r07/bench/split_f7_retry",
+  "native": "/tmp/cliffhanger-r07/bench/split_f7_native_retry",
+  "recorded_at_utc": "2026-11-29T11:31:39.545761+00:00",
+  "rebuild_receipt_sha256": "836a1ea7b0461aac91422cb93ce11a6fefc5c6ac9a2e20f92abe5eb48a4cba89",
+  "iso_receipt_sha256": "5b6cf873ff386d734fcbd0f24687cde71b16f4b1dcd3d2c17122abc955673d1c",
+  "native_summary_sha256": "ed0b53b8e3c35e8a5705babd67367d6c6ebf3437f8e6e8031c0470580d4040aa",
+  "deleted_files": {
+    "game.bin": {
+      "bytes": 280835856,
+      "sha256": "af00935f7497c8984249ddfd16d8bf7fb59f256cbbfacd63fee393929d551694"
+    },
+    "game.iso": {
+      "bytes": 35565568,
+      "sha256": "851452be09f26c97490951e831b4531541ce8f0f8fbd525335b059e4e3bdfca1"
+    }
+  },
+  "logical_bytes": 316401424,
+  "only_named_media_absent": true
+}

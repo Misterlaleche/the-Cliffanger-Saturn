@@ -1,0 +1,18 @@
+{
+  "decision": "adopted_as_incremental_source_checkpoint",
+  "variant": "public nonactor selector split plus pinned actor instruction words",
+  "basis": "Improve the slowest measured F7 window and recover overlay capacity; retain and report the complete three-window tradeoff.",
+  "phase_presentation_change_percent_vs_r06": {
+    "5": -0.061012812690675045,
+    "6": 0.0652315720808927,
+    "7": 2.1897810218978186
+  },
+  "no_cross_phase_average": true,
+  "target_53_to_55_states_per_second_achieved": false,
+  "physical_saturn_tested": false,
+  "new_playable_release": false,
+  "main_merge": false,
+  "original_gates_preserved": true,
+  "independent_final_review_sha256": "d69efe66c0d75bcf53b5e2663ea9396380768333e6d3e17e97c889f5f98c083c",
+  "package_sha256": "f36f3efce777ed76b09232146983038b49b1ab71c474d92c401fd023423b27e6"
+}

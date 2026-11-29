@@ -1,0 +1,52 @@
+{
+  "checked_utc": "2026-11-29T11:23:42.751030+00:00",
+  "checks": {
+    "all_accepted_r06_receipts_copies_and_originals_unchanged": true,
+    "all_prepared_diagnostic_inputs_unchanged": true,
+    "all_production_files_unchanged": true,
+    "compiled_sources_still_accepted_r06": true,
+    "linkage_actor_f7_native": true,
+    "linkage_native01": true,
+    "profile_decoder_passed": true
+  },
+  "format": "r07-r06-native-profile-linkage-and-source-identity-1",
+  "passed": true,
+  "production_files_checked": 17594,
+  "production_root": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
+  "profile_inputs_sha256": "b31bdc162637b672a9ae935c9c29e9d8c8fcb562a5d3618da7fcaf11f09a8b12",
+  "profile_result_sha256": "6322898572e4b9588bf1f088ebd4b0f362c19cd99d61bdfda60b0648686a413e",
+  "runs": [
+    {
+      "capture_sha256": "1f79a721877752ec17de4b5b1e18d8ce50196a013943d09ffadc644424549504",
+      "checks": {
+        "export_capture_basename": true,
+        "export_capture_matches_actual": true,
+        "export_elf_matches_actual": true,
+        "export_erb_filename": true,
+        "export_erb_matches_actual": true,
+        "summary_elf_input_matches_actual": true
+      },
+      "elf_sha256": "fbfdec6479adb6cab60d9800a415aa9ec1a1287f921600b63c174c55bc48884e",
+      "erb_sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+      "export_receipt_sha256": "704dff2949eb712545d72641adc816a62d5ca150ae44f9b17123a09f4a0604cf",
+      "native_directory": "/tmp/cliffhanger-r07/profile/native01"
+    },
+    {
+      "capture_sha256": "f70b1b90b3c2336d88ff2e59117083867861feaf22d6a0e766d9ab5b8acf3c1f",
+      "checks": {
+        "export_capture_basename": true,
+        "export_capture_matches_actual": true,
+        "export_elf_matches_actual": true,
+        "export_erb_filename": true,
+        "export_erb_matches_actual": true,
+        "summary_elf_input_matches_actual": true
+      },
+      "elf_sha256": "4979ffc6de0cc12f9ccc1ee864d93a0f3a374250a9dee52333d41437bdc38d1e",
+      "erb_sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+      "export_receipt_sha256": "9b285aacf728742a92177cbf8a8616cce735dbdeea7e5acebadc9ee4ee7b9f40",
+      "native_directory": "/tmp/cliffhanger-r06/bench/actor_f7_native"
+    }
+  ],
+  "scope": "Read-only export linkage, accepted-control identity and complete production input identity after exact native profile qualification. No built input changed.",
+  "source_identity_sha256": "6f624fda8bba80a81f56ac7f70a3de8718825f8d115dfc2995f7062249880002"
+}

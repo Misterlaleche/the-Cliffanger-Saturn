@@ -1,0 +1,66 @@
+[
+  {
+    "command": [
+      "cc",
+      "-O2",
+      "-DER_TRANSLATE",
+      "-DER13_OVERLAY_HOST_TEST",
+      "-DER567_TEST_TRACE",
+      "-I/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic",
+      "-I/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/include",
+      "/tmp/cliffhanger-r07/memory/collision_support/tools/phase567_perf/collision_differential.c",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/phase34_overlay.c",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/m68k.c",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_arith.c",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_bit.c",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_control.c",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_logic.c",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_move.c",
+      "-Wl,--wrap=er_fast",
+      "-o",
+      "/tmp/tmpxf047q_v/collision"
+    ],
+    "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "/tmp/tmpxf047q_v/collision",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/54382_active.erb",
+      "54382",
+      "55282"
+    ],
+    "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "/tmp/tmpxf047q_v/collision",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/68400_sample.erb",
+      "68400",
+      "69300"
+    ],
+    "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "/tmp/tmpxf047q_v/collision",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/79200_sample.erb",
+      "79200",
+      "80100"
+    ],
+    "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
+    "returncode": 0
+  },
+  {
+    "command": [
+      "/tmp/tmpxf047q_v/collision",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/cold/70500_sample.erb",
+      "70500",
+      "70618"
+    ],
+    "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
+    "returncode": 0
+  }
+]

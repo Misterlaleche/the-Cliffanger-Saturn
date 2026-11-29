@@ -1,0 +1,110 @@
+{
+  "accepted_r06_package_sha256": "c941847c99624e6b12bcf348cdf26deb12ae6e424e2bd90d22b29cee02e204f2",
+  "variants": {
+    "baseline": {
+      "metrics": {
+        "image_bytes": 24268,
+        "memory_bytes": 24268,
+        "executable_bytes": 22484,
+        "relocation_count": 41,
+        "file_bytes": 24496,
+        "required_block_bytes": 24496,
+        "margin_bytes": 80
+      },
+      "package_sha256": "c941847c99624e6b12bcf348cdf26deb12ae6e424e2bd90d22b29cee02e204f2"
+    },
+    "selected_os": {
+      "metrics": {
+        "image_bytes": 24056,
+        "memory_bytes": 24056,
+        "executable_bytes": 22272,
+        "relocation_count": 43,
+        "file_bytes": 24292,
+        "required_block_bytes": 24292,
+        "margin_bytes": 284
+      },
+      "package_sha256": "16df88a679fe899edfa84fd620941de2e10b1eb38a81b330b32e4dbe79484c02"
+    },
+    "collision_noinline": {
+      "metrics": {
+        "image_bytes": 24076,
+        "memory_bytes": 24076,
+        "executable_bytes": 22292,
+        "relocation_count": 42,
+        "file_bytes": 24308,
+        "required_block_bytes": 24308,
+        "margin_bytes": 268
+      },
+      "package_sha256": "0a02eaba8b01152f0f145176938746f142a45324fe65e553632ea4341d648ebd"
+    },
+    "split_direct": {
+      "metrics": {
+        "image_bytes": 23732,
+        "memory_bytes": 23732,
+        "executable_bytes": 21948,
+        "relocation_count": 38,
+        "file_bytes": 23948,
+        "required_block_bytes": 23948,
+        "margin_bytes": 628
+      },
+      "package_sha256": "cce738de1e7e4ba12ba0a99b4c80aa58a5e3d95c19e348ed2372ef4bd114d979"
+    }
+  },
+  "recommended": "split_direct",
+  "changed_cpu_files": [
+    "er567_overlay.c"
+  ],
+  "original_tests": {
+    "actor_full": {
+      "test_count": 2,
+      "failure_count": 0,
+      "error_count": 0,
+      "passed": true,
+      "original_test_source": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/tests/test_stage567_actor_full.py"
+    },
+    "actor_prefix": {
+      "test_count": 3,
+      "failure_count": 0,
+      "error_count": 0,
+      "passed": true,
+      "original_test_source": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/tests/test_stage567_actor_prefix.py"
+    },
+    "scroll": {
+      "test_count": 2,
+      "failure_count": 0,
+      "error_count": 0,
+      "passed": true,
+      "original_test_source": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/tests/test_stage567_scroll_fusion.py"
+    },
+    "cpu": {
+      "test_count": 2,
+      "failure_count": 0,
+      "error_count": 0,
+      "passed": true,
+      "original_test_source": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/tests/test_stage567_cpu.py"
+    },
+    "map": {
+      "test_count": 2,
+      "failure_count": 0,
+      "error_count": 0,
+      "passed": true,
+      "original_test_source": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/tests/test_stage567_map_cpu.py"
+    },
+    "collision": {
+      "test_count": 2,
+      "failure_count": 0,
+      "error_count": 0,
+      "passed": true,
+      "original_test_source": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/tests/test_stage567_collision_cpu.py"
+    }
+  },
+  "test_count": 13,
+  "native_measurement_performed": false,
+  "source_root_unchanged": true,
+  "baseline_copy_unchanged": true,
+  "frozen_original_sha256": "3216de6dbd6a89bf6849308564c7b3c090f7c5eea10720170ba3ff85e45d2eca",
+  "frozen_renamed_sha256": "0534ffca0f039ccc58e8d5da2e8ca134c719646ac4db424bfb9e52002fdc3924",
+  "candidate_overlay_sha256": "a14e48170905b7b444ba181f50f8fe350d60140bdc47481b23e91851165c734b",
+  "patch_sha256": "e224e7cefeec821ca8dbd243775d1ea63e3033c02886a882d7e1b568792dca81",
+  "candidate_package_sha256": "cce738de1e7e4ba12ba0a99b4c80aa58a5e3d95c19e348ed2372ef4bd114d979"
+}

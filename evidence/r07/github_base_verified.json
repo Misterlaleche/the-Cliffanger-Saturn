@@ -1,0 +1,19 @@
+{
+  "repository": "Misterlaleche/the-Cliffanger-Saturn",
+  "r06": {
+    "branch": "checkpoint/r06-rendimiento-20261129",
+    "sha": "9d0293255f759e2ef538429827c405714d16f093"
+  },
+  "main": {
+    "branch": "main",
+    "sha": "f1fc6385537b7a6024e6a8574ec8f10af276f0d5"
+  },
+  "r05": {
+    "branch": "checkpoint/r05-rendimiento-20261129",
+    "sha": "9c562f32795bc307633048497ab1714c04797efb"
+  },
+  "new_branch": "checkpoint/r07-rendimiento-20261129",
+  "new_branch_search_found": false,
+  "r06_tree_expected": "d7327d408545fe871089d359ed9894dd9be5d17f",
+  "purpose": "Read-only remote head verification before R07 checkpoint creation."
+}

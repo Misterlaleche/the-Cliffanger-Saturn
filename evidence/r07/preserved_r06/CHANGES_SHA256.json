@@ -1,0 +1,140 @@
+{
+  "base": "R04 complete source/reference union plus preserved R05 checkpoint",
+  "files": {
+    "README_R05.md": {
+      "bytes": 12883,
+      "sha256": "25753e92eb82733fdd35d6bf4c644a0bdca498797fbd1601034d1606ad6128fc"
+    },
+    "README_R06.md": {
+      "bytes": 13926,
+      "sha256": "8b700cde3ceebed21344427efd66411ce50b89f5942005c4316270c8ae3ea6e0"
+    },
+    "docs/r05_actor_prefix.md": {
+      "bytes": 6247,
+      "sha256": "8533963c6badff843e2fff6015c5d03545dd461e97de78df7d08b978bbe7a801"
+    },
+    "docs/r05_collision_dispatch.md": {
+      "bytes": 4029,
+      "sha256": "cfa4ba65d6bda42ef8728ba467bc1e6a93c2a00c6c1c1c16bf8b54581f8b9f66"
+    },
+    "docs/r05_scroll_fusion.md": {
+      "bytes": 4215,
+      "sha256": "fbaf27688fdeca64d1e1f0e4bf92ce8b456670301710e372bbc4e3bef7a72cc5"
+    },
+    "docs/r06_collision_compact.md": {
+      "bytes": 3785,
+      "sha256": "d5048234cc6a031926d57e501e46d8691b106f4bb6808746a8426f79f5378968"
+    },
+    "phase567/cpu/er567_actor_full.inc": {
+      "bytes": 6292,
+      "sha256": "fe902f64d96eb5649979f20af7e2713a44f8bf75cba84889bcf8b3a8dcb77b8f"
+    },
+    "phase567/cpu/er567_actor_full_data.inc": {
+      "bytes": 930,
+      "sha256": "f470cf8b12ac13994bc135dedb67414ac7f4de9ab92eccadaf9ba3b7a5b2928f"
+    },
+    "phase567/cpu/er567_actor_prefix.inc": {
+      "bytes": 1173,
+      "sha256": "7d079f1f8f3214288d4ca3217dc676e6f8a322d8c231307ab218247625902ea8"
+    },
+    "phase567/cpu/er567_board.c": {
+      "bytes": 957,
+      "sha256": "712728fd82f29de2f8ea1abdbd2f9347b787ee13f4dbcbb28b649a3048bca753"
+    },
+    "phase567/cpu/er567_collision.inc": {
+      "bytes": 10819,
+      "sha256": "9286e401e9762c84a66b64a17b553fe6654b135171f81c6bc7524e45d605cae3"
+    },
+    "phase567/cpu/er567_collision_compact.inc": {
+      "bytes": 6724,
+      "sha256": "faeb38854cc453136b1f5447d6fea3e7785e3d857d56430184d1faa02aac1108"
+    },
+    "phase567/cpu/er567_collision_dispatch.inc": {
+      "bytes": 4300,
+      "sha256": "27f04568870b945899c78e794bea2f9cab6aa8c6f5a30624c9ebbdc0170cd688"
+    },
+    "phase567/cpu/er567_overlay.c": {
+      "bytes": 2796,
+      "sha256": "f3dd16c2df9a1ed526dad3a21effc44480736a6f9bc28e233f2f2487e7d42185"
+    },
+    "phase567/cpu/er567_scroll.inc": {
+      "bytes": 5724,
+      "sha256": "939bf4ab4e467da21aac5f8d0b06478c30ff2eab0eb8a60ef82cb62d7822760d"
+    },
+    "tests/test_stage567_actor_full.py": {
+      "bytes": 3277,
+      "sha256": "2262e83c28c969d77831e57bdd5eefab16fdce98e41fb6987121f4a64e3a1391"
+    },
+    "tests/test_stage567_actor_prefix.py": {
+      "bytes": 4632,
+      "sha256": "47226657fc0535a5843bbbef33b3ca2edc17c657d56a28db776db9fb820c937b"
+    },
+    "tests/test_stage567_collision_compact.py": {
+      "bytes": 9308,
+      "sha256": "75ba91f298eb8902e3de39e54320992086bb5ecaf8275de1fe66f965ed4ad946"
+    },
+    "tests/test_stage567_collision_dispatch.py": {
+      "bytes": 5384,
+      "sha256": "52cd97f91dc21fd7b7d65b65ed63472a431904a9429ea4c36c0663763ddcefea"
+    },
+    "tests/test_stage567_scroll_fusion.py": {
+      "bytes": 3144,
+      "sha256": "32b47fc9513274bf1025de94746d0193d1d328e3c3519bddd76ff32bfc3127ee"
+    },
+    "tools/phase567_perf/actor_full_design.md": {
+      "bytes": 6287,
+      "sha256": "090aa7b92666ee9ee5cff030804e3950aee772d8ce0dff2df4e715b4315032d1"
+    },
+    "tools/phase567_perf/actor_full_differential.c": {
+      "bytes": 13081,
+      "sha256": "d38997cef6e627b3b363628ed45fd044191386fc68fb504b5496a679a28114d1"
+    },
+    "tools/phase567_perf/actor_full_original_pcs.inc": {
+      "bytes": 931,
+      "sha256": "f56e13f86444834e69281ac9f34e288031523a3db29825d22ccac3ad03558558"
+    },
+    "tools/phase567_perf/actor_prefix_differential.c": {
+      "bytes": 7462,
+      "sha256": "efd64f4e6bc673c3873d504831fdf20d4005e28fc7aced4754879c7d9eb3c505"
+    },
+    "tools/phase567_perf/actor_prefix_gateway.c": {
+      "bytes": 3332,
+      "sha256": "96d7be7f031135c53898724c904b3115ed121527ffd831742ec0bafe81e41768"
+    },
+    "tools/phase567_perf/fixtures/actor_full_world_v3.json": {
+      "bytes": 1828,
+      "sha256": "eeea3db719c6a9a720dd31e9c5228a8204796c30e429070ae72f1acfa7d0a514"
+    },
+    "tools/phase567_perf/fixtures/actor_prefix_world_v3.json": {
+      "bytes": 720,
+      "sha256": "011267ed963eaa946b39786cd8cba7b5e809098bc81c8cfec1d4953f160fe911"
+    },
+    "tools/phase567_perf/fixtures/er567_scroll_r04.inc": {
+      "bytes": 4990,
+      "sha256": "68f8688338b47d2eaa4f1868ddc4646b7743b92ac3e3e197e126096cadbc0d19"
+    },
+    "tools/phase567_perf/fixtures/er567_scroll_r04.json": {
+      "bytes": 339,
+      "sha256": "3e889d92e865addb9103b568f48f4e83d4430ca34e6a38557a4289a515fbb8b6"
+    },
+    "tools/phase567_perf/gen_collision_compact.py": {
+      "bytes": 4144,
+      "sha256": "c0230b1bc1ea460a8943d79d5c0003d5f2288c16a1f884582f047e7d53b58375"
+    },
+    "tools/phase567_perf/gen_collision_dispatch.py": {
+      "bytes": 6147,
+      "sha256": "c71743a2c67a26ec7cc35315625641d52adf841cc7b89a5947ae6dbe6b196da5"
+    },
+    "tools/phase567_perf/scroll_fusion_differential.c": {
+      "bytes": 8612,
+      "sha256": "d35fe705450bf9867db8a87326f5d602bb19f959f9b603e6d89458cea5373337"
+    },
+    "tools/phase567_perf/scroll_fusion_r04.c": {
+      "bytes": 321,
+      "sha256": "66e23b4c5b2817a02459167f4c2e2adb8c6922fbab4515c09edffa847b71e1ad"
+    }
+  },
+  "format": "edrandy-r06-incremental-union-1",
+  "r05_commit": "9c562f32795bc307633048497ab1714c04797efb",
+  "scope": "All cumulative project-relative files under changes/. Fourteen integrated R06 files are separately pinned by R06_FILES_SHA256.json."
+}

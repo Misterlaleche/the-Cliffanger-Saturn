@@ -1,0 +1,50 @@
+{
+  "accepted_link_object_count": 60,
+  "accepted_link_objects_unchanged": true,
+  "accepted_r06_middle_bytes": 2368,
+  "all_production_files_unchanged": true,
+  "checker_fix": "Match the single leading underscore used by SH C symbols, as the original NativeReader does.",
+  "diagnostic_input_pins_unchanged": true,
+  "diagnostic_middle_bytes": 1104,
+  "diagnostic_object_sha256": "69554db1eed2891e4c1b1b142746d9c6d6ac1a5afd20cd791266dce172ff922b",
+  "disc_built": false,
+  "elf": "/tmp/cliffhanger-r07/profile/static01/game.elf",
+  "elf_sha256": "fbfdec6479adb6cab60d9800a415aa9ec1a1287f921600b63c174c55bc48884e",
+  "emulator_run": false,
+  "format": "r07-r06-profile-static-final-verification-1",
+  "memory_admission": {
+    "auxiliary_bytes": 33360,
+    "diagnostic_phase1_trace_disabled": true,
+    "engine_work_end": "0x60f39a8",
+    "engine_work_start": "0x60e4000",
+    "legacy_phase1_trace_omitted": true,
+    "middle_bytes": 1104,
+    "passed": true,
+    "program_end": "0x60e3bb0",
+    "remaining_middle_auxiliary": [
+      0,
+      6060
+    ],
+    "scope": "Linked WRAM admission; actual allocation is checked separately in native F5 observations.",
+    "snapshot_allocation_bytes": 27300,
+    "trace_allocation_bytes": 0
+  },
+  "prior_failed_receipt": "/tmp/cliffhanger-r07/profile/static01/static_receipt.json",
+  "prior_failed_receipt_sha256": "c0dd44dcf8ab13dc0bb4dfb5dc0117415944a4d0f4202a9a2d9ce83130a69617",
+  "production_files_checked": 17594,
+  "profile_abi": {
+    "address": "0x6077544",
+    "bytes": 576,
+    "category_count": 28,
+    "invalid_binary_payloads_rejected": 3,
+    "symbol": "er567_native_profile",
+    "typed_zero_initializer_passed": true
+  },
+  "profile_inputs_sha256": "96651a79cb0a3597407a220a2f78d96b595fad3ce351ad3de0db1ce3cbce928a",
+  "resident_delta_bytes": 1264,
+  "scope": "Existing static link rechecked after fixing only SH ELF symbol prefix normalization. No diagnostic C, accepted object or ELF was edited or rebuilt. Full original build and exact native equality still required.",
+  "source_identity_sha256": "6f624fda8bba80a81f56ac7f70a3de8718825f8d115dfc2995f7062249880002",
+  "status": "STATIC_PASS_NATIVE_NOT_RUN",
+  "verification_script_sha256": "024dac006d9d96d51c2aabd0cf0694fbf15978986ade6784216bdebfd45a2724",
+  "verified_utc": "2026-11-29T11:16:53.614237+00:00"
+}

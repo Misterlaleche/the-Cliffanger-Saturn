@@ -1,0 +1,9 @@
+test_a_different_or_truncated_rom_does_not_overwrite_output (test_stage567_actor_words.Stage567ActorWords.test_a_different_or_truncated_rom_does_not_overwrite_output) ... ok
+test_compiled_words_match_the_independent_original_rom_fixture (test_stage567_actor_words.Stage567ActorWords.test_compiled_words_match_the_independent_original_rom_fixture) ... ok
+test_instruction_words_do_not_resolve_rom_repeatedly (test_stage567_actor_words.Stage567ActorWords.test_instruction_words_do_not_resolve_rom_repeatedly) ... ok
+test_live_indexed_data_is_read_even_inside_the_instruction_interval (test_stage567_actor_words.Stage567ActorWords.test_live_indexed_data_is_read_even_inside_the_instruction_interval) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 14.366s
+
+OK

@@ -1,0 +1,13 @@
+/* World-v3 62B56..62C67, 77 admitted original heads.
+ * Zero tags reject every extension word. Source and boundary fixture:
+ * tools/phase567_perf/fixtures/actor_full_world_v3.json. */
+enum { ER567_ACT_NONE=0, ER567_ACT_MOVE_W, ER567_ACT_MOVE_B, ER567_ACT_STORE, ER567_ACT_IMM, ER567_ACT_EXT, ER567_ACT_SHIFT, ER567_ACT_ADD_L, ER567_ACT_AND_W, ER567_ACT_SUB_W, ER567_ACT_SWAP, ER567_ACT_TST_REG, ER567_ACT_LEA, ER567_ACT_INDEX, ER567_ACT_CMP, ER567_ACT_BRANCH, ER567_ACT_NEG, ER567_ACT_TST_MEM, ER567_ACT_MOVEQ, ER567_ACT_NOP, ER567_ACT_ADD_W, ER567_ACT_RTS };
+static const u8 er567_actor_tags[] = {
+ 3,0,0,1,0,5,6,7,0,8,0,0,1,0,9,0,15,3,0,1,
+ 0,5,6,7,0,8,0,0,1,0,9,0,15,3,0,1,0,10,1,0,
+ 11,15,3,12,0,1,0,13,0,5,6,13,0,14,0,15,15,16,14,0,
+ 0,15,16,7,0,8,0,0,4,0,4,0,0,17,0,15,15,4,0,4,
+ 0,0,17,0,15,4,0,4,0,0,15,4,0,4,0,0,14,0,15,15,
+ 16,14,0,0,15,16,7,0,8,0,0,18,12,0,19,2,0,8,0,1,
+ 0,8,0,20,13,0,0,20,0,0,17,0,15,20,0,0,21,
+};

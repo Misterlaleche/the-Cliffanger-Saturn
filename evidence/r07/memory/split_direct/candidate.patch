@@ -1,0 +1,45 @@
+--- a/phase567/cpu/er567_overlay.c
++++ b/phase567/cpu/er567_overlay.c
+@@ -27,19 +27,26 @@
+ 
+ #include "er567_actor_full.inc"
+ 
+-int er567_selected(u32 pc,const Er13OverlayContext *ctx)
++/* The public entry owns the whole actor range before this selector. Keep
++ * the direct legacy-prefix interface below without retaining it in the image. */
++static int er567_selected_nonactor(u32 pc,const Er13OverlayContext *ctx)
+ {
+- /* Most screened PCs still belong to the frozen generic path. Reject their
+-  * ranges before touching CPU/phase state, including old phase-3/4 entries. */
+  if(!((pc>=0x518u&&pc<0xdbeu)||(pc>=0x5d1e0u&&pc<0x5d360u)||
+-      (pc>=0x5d38eu&&pc<0x5dd8eu)||(pc>=0x5de40u&&pc<0x5dedau)||
+-      pc==0x62b56u||pc==0x62b5cu||pc==0x62b7cu))return 0;
++      (pc>=0x5d38eu&&pc<0x5dd8eu)||(pc>=0x5de40u&&pc<0x5dedau)))return 0;
+  if(!er567_ready(pc,ctx))return 0;
+  if(pc>=0x518u&&pc<0xdbeu)return er567_collision(ctx,pc);
+  if(pc>=0x5d1e0u&&pc<0x5d360u)return er567_scroll_word(ctx,pc);
+  if(pc>=0x5d38eu&&pc<0x5dd8eu)return er567_scroll_long(ctx,pc);
+- if(pc>=0x5de40u&&pc<0x5dedau)return er567_map_pairs(ctx,pc);
+- return er567_actor_prefix(ctx,pc);
++ return er567_map_pairs(ctx,pc);
++}
++
++int er567_selected(u32 pc,const Er13OverlayContext *ctx)
++{
++ if(pc==0x62b56u||pc==0x62b5cu||pc==0x62b7cu){
++  if(!er567_ready(pc,ctx))return 0;
++  return er567_actor_prefix(ctx,pc);
++ }
++ return er567_selected_nonactor(pc,ctx);
+ }
+ 
+ __attribute__((used,section(".text.erov_entry")))
+@@ -54,7 +61,7 @@
+   if(er567_actor_full(pc,ctx))return 1;
+   return er567_frozen_overlay(pc,ctx,opcode,pending);
+  }
+- if(!pending && er567_selected(pc,ctx))return 1;
++ if(!pending && er567_selected_nonactor(pc,ctx))return 1;
+ #endif
+  return er567_frozen_overlay(pc,ctx,opcode,pending);
+ }

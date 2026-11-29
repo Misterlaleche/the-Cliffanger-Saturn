@@ -1,0 +1,7 @@
+test_map_loop_original_cpu_bus_and_budgets (test_stage567_map_cpu.Stage567MapCPU.test_map_loop_original_cpu_bus_and_budgets) ... ok
+test_original_map_loop_metadata (test_stage567_map_cpu.Stage567MapCPU.test_original_map_loop_metadata) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 17.470s
+
+OK

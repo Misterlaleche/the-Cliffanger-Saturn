@@ -1,0 +1,7 @@
+test_fused_scroll_preserves_cpu_bus_and_source_callback_boundaries (r07_original_scroll.Stage567ScrollFusion.test_fused_scroll_preserves_cpu_bus_and_source_callback_boundaries) ... ok
+test_original_scroll_fixture_is_pinned (r07_original_scroll.Stage567ScrollFusion.test_original_scroll_fixture_is_pinned) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 17.394s
+
+OK

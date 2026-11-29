@@ -1,0 +1,47 @@
+{
+  "format": "r07-exact-r04-route-execution-1",
+  "started_utc": "2026-11-29T11:32:17.542394+00:00",
+  "finished_utc": "2026-11-29T11:32:41.375942+00:00",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "/tmp/cliffhanger-r05/verify_routes_r05.py",
+    "--project",
+    "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
+    "--control",
+    "/tmp/cliffhanger-r05/current_profile/replay",
+    "--control-receipt",
+    "/tmp/cliffhanger-r05/current_profile/receipt.json",
+    "--output",
+    "/tmp/cliffhanger-r07/routes",
+    "--candidate-label",
+    "R07 selector split plus pinned actor words"
+  ],
+  "environment": {
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "returncode": 0,
+  "disk_available_at_start_bytes": 350474240,
+  "before_sha256": {
+    "/tmp/cliffhanger-r05/current_profile/replay": "9f82f6b2a644593e2e4f14b9b775a148b1fb89e23db188c375316b3f3ab6cbab",
+    "/tmp/cliffhanger-r05/current_profile/receipt.json": "ec7c9b9a03e80d3e5f6a9d282607da0279a915f54f1c84873bc4c35b18e6f1a5",
+    "/tmp/cliffhanger-r05/verify_routes_r05.py": "ed9b8a91d8dfe5ec8a20946139ac428b9abc982b32b29b942b08f54766347fc7",
+    "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/tools/phase567_perf/replay.c": "343cc4636c9f807dbff2eab837d3fdae2d9d8c94483cf3b02635fb3c8f7f1c37",
+    "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/tools/phase567_perf/host_build.py": "8a82a42f698b618c914f48c1c87e03dfd36dbb2c4434beb6e0c0f8e098a3e894",
+    "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/tools/phase567_perf/compare_routes.py": "9a152a4f6bc9d1c3627df9d7aa4eb2e22725e76ac1c2328413314f9cb0f8906c"
+  },
+  "after_sha256": {
+    "/tmp/cliffhanger-r05/current_profile/replay": "9f82f6b2a644593e2e4f14b9b775a148b1fb89e23db188c375316b3f3ab6cbab",
+    "/tmp/cliffhanger-r05/current_profile/receipt.json": "ec7c9b9a03e80d3e5f6a9d282607da0279a915f54f1c84873bc4c35b18e6f1a5",
+    "/tmp/cliffhanger-r05/verify_routes_r05.py": "ed9b8a91d8dfe5ec8a20946139ac428b9abc982b32b29b942b08f54766347fc7",
+    "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/tools/phase567_perf/replay.c": "343cc4636c9f807dbff2eab837d3fdae2d9d8c94483cf3b02635fb3c8f7f1c37",
+    "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/tools/phase567_perf/host_build.py": "8a82a42f698b618c914f48c1c87e03dfd36dbb2c4434beb6e0c0f8e098a3e894",
+    "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/tools/phase567_perf/compare_routes.py": "9a152a4f6bc9d1c3627df9d7aa4eb2e22725e76ac1c2328413314f9cb0f8906c"
+  },
+  "driver_comparator_control_unchanged": true,
+  "preflight_receipt_sha256": "8cef82c26bf0437d2613afe03165f6e83fc77a810c7f5a003639008c10448775",
+  "stdout_sha256": "4363c8b3ab7d362eaf2e98960f815bc4bfbad47f8cb35c00a685fa41ff3f2f37",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "scope_note": "Original unchanged driver contains inherited R05 wording in per-route scope fields. Actual R07 identity is fixed by candidate label, source pins and candidate binary; comparator output is retained unchanged.",
+  "native_runs_performed": false,
+  "source_root_edits_performed": false
+}

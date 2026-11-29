@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "checks": {
+    "final_erb_bytes": true,
+    "cpu_state": true,
+    "board_state_including_input_sound": true,
+    "input_hash": true,
+    "completed_jobs": true,
+    "terminal_tick": true,
+    "terminal_displayed_tick": true,
+    "checkpoint": true,
+    "measurement": true,
+    "fixed_measurement_contract": true,
+    "invalid_clock_zero": true,
+    "omitted_states_zero": true,
+    "actual_runtime_cache_full": true,
+    "accepted_r06_overlay": true,
+    "accepted_r06_overlay_bytes": true,
+    "accepted_r06_compiled_sources": true,
+    "original_memory_admission": true,
+    "exactly_one_adapter_compile_replaced": true,
+    "production_sources_unchanged": true,
+    "no_emulated_memory_writes": true,
+    "no_savestate_loads": true,
+    "same_actual_runtime_and_bios": true,
+    "export_receipt_cpu_board_fields": true,
+    "nonempty_profile": true,
+    "nonoverlapping_inner_intervals_fit_logic_total": true
+  },
+  "totals": {
+    "calls": 304213,
+    "declines": 34414,
+    "frt_ticks": 23880187,
+    "measured_fast_inner_ms": 28434.971202575685,
+    "measured_fast_inner_ms_per_job": 47.391618670959474,
+    "instrumented_logic_total_ms": 36491,
+    "instrumented_logic_ms_per_job": 60.818333333333335,
+    "unassigned_instrumented_logic_ms_per_job": 13.426714662373858,
+    "accepted_r06_uninstrumented_logic_ms_per_job": 53.70333333333333
+  }
+}

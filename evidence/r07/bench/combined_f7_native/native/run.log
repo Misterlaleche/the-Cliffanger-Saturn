@@ -1,0 +1,241 @@
+Starting Mednafen 1.32.1
+ Build information:
+   Compiled with gcc 16.2.1 20260810
+   Compiled against zlib 1.3.2, running with zlib 1.3.2(flags=0x000000a9)
+   Compiled against SDL 2.32.72(SDL-release-2.32.72-0-g50b45c4), running with SDL 2.32.72(SDL-release-2.32.72-0-g50b45c4)
+   Running with libFLAC 1.5.0
+ Base directory: /tmp/cliffhanger-r07/bench/combined_f7_native/native
+ Emulation modules: apple2 nes snes gb gba pce lynx md pcfx ngp psx ss ssfplay vb wswan sms gg sasplay snes_faust pce_fast demo cdplay
+ Opening lockfile...
+ Loading settings from "/tmp/cliffhanger-r07/bench/combined_f7_native/native/mednafen.cfg"...
+  Loaded 0 valid settings and 0 unknown settings.
+ Initializing joysticks...
+ Loading "/tmp/cliffhanger-r07/bench/combined_f7/game.cue"...
+  Loading SBI file "/tmp/cliffhanger-r07/bench/combined_f7/game.sbi"...
+   Error: Error opening file "/tmp/cliffhanger-r07/bench/combined_f7/game.sbi" for reading: No such file or directory
+
+   CD 1 TOC:
+    Disc Type: 0x00 (CD-DA or Mode 1)
+    First Track:  1
+    Last Track:  13
+    Track  1, MSF: 00:02:00, LBA:      0  DATA
+    Track  2, MSF: 03:57:41, LBA:  17666  AUDIO
+    Track  3, MSF: 05:40:56, LBA:  25406  AUDIO
+    Track  4, MSF: 07:17:71, LBA:  32696  AUDIO
+    Track  5, MSF: 07:23:32, LBA:  33107  AUDIO
+    Track  6, MSF: 07:29:64, LBA:  33589  AUDIO
+    Track  7, MSF: 07:49:04, LBA:  35029  AUDIO
+    Track  8, MSF: 12:37:47, LBA:  56672  AUDIO
+    Track  9, MSF: 14:08:47, LBA:  63497  AUDIO
+    Track 10, MSF: 16:33:31, LBA:  74356  AUDIO
+    Track 11, MSF: 17:57:10, LBA:  80635  AUDIO
+    Track 12, MSF: 19:09:06, LBA:  86031  AUDIO
+    Track 13, MSF: 22:47:02, LBA: 102377  AUDIO
+    Leadout: 119703  AUDIO
+
+ Using module: ss(Sega Saturn)
+  Loading override settings from "/tmp/cliffhanger-r07/bench/combined_f7_native/native/ss.cfg"...
+   Failed: Error opening file "/tmp/cliffhanger-r07/bench/combined_f7_native/native/ss.cfg" for reading: No such file or directory
+  Loading override settings from "/tmp/cliffhanger-r07/bench/combined_f7_native/native/pgconfig/game.ss.cfg"...
+   Failed: Error opening file "/tmp/cliffhanger-r07/bench/combined_f7_native/native/pgconfig/game.ss.cfg" for reading: No such file or directory
+
+  SGID: ER-SAT-R07
+  SGNAME: THE CLIFFHANGER EDWARD RANDY R07
+  SGAREA: JTUE
+  CPU Cache Emulation Mode: Full
+  Region: 0x4
+  Cart: None
+
+  Displayed scanlines: [0,239]
+  Correct Aspect Ratio: Disabled
+  Show H Overscan: Enabled
+  H Blend: Disabled
+
+  Multitap on Saturn Port 1: Disabled
+  Multitap on Saturn Port 2: Disabled
+
+ Loading cheats from "/tmp/cliffhanger-r07/bench/combined_f7_native/native/cheats/ss.cht"...
+  Error opening file "/tmp/cliffhanger-r07/bench/combined_f7_native/native/cheats/ss.cht" for reading: No such file or directory
+ Initializing video...
+  Driver: Software SDL
+  Display Mode: 1024 x 768 x 24 bpp @ 60Hz  (Window: 352 x 240)
+  Fullscreen: No
+  Special Scaler: None
+  Scanlines: Off
+  Destination Rectangle: X=0, Y=0, W=352, H=240
+ER_HOST_DELIVERY {"id":0,"sequence":1,"type":512,"scan":0,"host_seconds":0.500926}
+ER_HOST_DELIVERY {"id":1,"sequence":2,"type":768,"scan":62,"host_seconds":1.886724}
+ER_HOST_DELIVERY {"id":2,"sequence":3,"type":769,"scan":62,"host_seconds":2.060798}
+ER_HOST_DELIVERY {"id":3,"sequence":4,"type":768,"scan":62,"host_seconds":2.604316}
+ER_HOST_DELIVERY {"id":4,"sequence":5,"type":769,"scan":62,"host_seconds":2.744730}
+ER_HOST_DELIVERY {"id":5,"sequence":6,"type":768,"scan":62,"host_seconds":3.293680}
+ER_HOST_DELIVERY {"id":6,"sequence":7,"type":769,"scan":62,"host_seconds":3.437560}
+ER_HOST_DELIVERY {"id":7,"sequence":8,"type":768,"scan":62,"host_seconds":3.981014}
+ER_HOST_DELIVERY {"id":8,"sequence":9,"type":769,"scan":62,"host_seconds":4.153450}
+ER_HOST_DELIVERY {"id":9,"sequence":10,"type":768,"scan":62,"host_seconds":4.696867}
+ER_HOST_DELIVERY {"id":10,"sequence":11,"type":769,"scan":62,"host_seconds":4.869402}
+ER_HOST_DELIVERY {"id":11,"sequence":12,"type":768,"scan":62,"host_seconds":5.414799}
+ER_HOST_DELIVERY {"id":12,"sequence":13,"type":769,"scan":62,"host_seconds":5.592499}
+ER_HOST_DELIVERY {"id":13,"sequence":14,"type":768,"scan":62,"host_seconds":6.137064}
+ER_HOST_DELIVERY {"id":14,"sequence":15,"type":769,"scan":62,"host_seconds":6.307465}
+ER_HOST_DELIVERY {"id":15,"sequence":16,"type":768,"scan":62,"host_seconds":6.851721}
+ER_HOST_DELIVERY {"id":16,"sequence":17,"type":769,"scan":62,"host_seconds":7.021103}
+ER_HOST_DELIVERY {"id":17,"sequence":18,"type":768,"scan":62,"host_seconds":7.571105}
+ER_HOST_DELIVERY {"id":18,"sequence":19,"type":769,"scan":62,"host_seconds":7.745476}
+ER_HOST_DELIVERY {"id":19,"sequence":20,"type":768,"scan":62,"host_seconds":8.289927}
+ER_HOST_DELIVERY {"id":20,"sequence":21,"type":769,"scan":62,"host_seconds":8.446267}
+ER_HOST_DELIVERY {"id":21,"sequence":22,"type":768,"scan":62,"host_seconds":8.990727}
+ER_HOST_DELIVERY {"id":22,"sequence":23,"type":769,"scan":62,"host_seconds":9.180576}
+ER_HOST_DELIVERY {"id":23,"sequence":24,"type":768,"scan":62,"host_seconds":9.729439}
+ER_HOST_DELIVERY {"id":24,"sequence":25,"type":769,"scan":62,"host_seconds":9.908003}
+ER_HOST_DELIVERY {"id":25,"sequence":26,"type":768,"scan":62,"host_seconds":10.454731}
+ER_HOST_DELIVERY {"id":26,"sequence":27,"type":769,"scan":62,"host_seconds":10.624935}
+ER_HOST_DELIVERY {"id":27,"sequence":28,"type":768,"scan":62,"host_seconds":11.169593}
+ER_HOST_DELIVERY {"id":28,"sequence":29,"type":769,"scan":62,"host_seconds":11.328040}
+ER_HOST_DELIVERY {"id":29,"sequence":30,"type":768,"scan":62,"host_seconds":11.885386}
+ER_HOST_DELIVERY {"id":30,"sequence":31,"type":769,"scan":62,"host_seconds":12.068757}
+ER_HOST_DELIVERY {"id":31,"sequence":32,"type":768,"scan":62,"host_seconds":12.612808}
+ER_HOST_DELIVERY {"id":32,"sequence":33,"type":769,"scan":62,"host_seconds":12.776920}
+ER_HOST_DELIVERY {"id":33,"sequence":34,"type":768,"scan":62,"host_seconds":13.320242}
+ER_HOST_DELIVERY {"id":34,"sequence":35,"type":769,"scan":62,"host_seconds":13.485529}
+ER_HOST_DELIVERY {"id":35,"sequence":36,"type":768,"scan":62,"host_seconds":14.037326}
+ER_HOST_DELIVERY {"id":36,"sequence":37,"type":769,"scan":62,"host_seconds":14.203855}
+ER_HOST_DELIVERY {"id":37,"sequence":38,"type":768,"scan":62,"host_seconds":14.747109}
+ER_HOST_DELIVERY {"id":38,"sequence":39,"type":769,"scan":62,"host_seconds":14.945933}
+ER_HOST_DELIVERY {"id":39,"sequence":40,"type":768,"scan":62,"host_seconds":15.489608}
+ER_HOST_DELIVERY {"id":40,"sequence":41,"type":769,"scan":62,"host_seconds":15.725707}
+ER_HOST_DELIVERY {"id":41,"sequence":42,"type":768,"scan":62,"host_seconds":16.270747}
+ER_HOST_DELIVERY {"id":42,"sequence":43,"type":769,"scan":62,"host_seconds":16.483398}
+ER_HOST_DELIVERY {"id":43,"sequence":44,"type":768,"scan":62,"host_seconds":17.027778}
+ER_HOST_DELIVERY {"id":44,"sequence":45,"type":769,"scan":62,"host_seconds":17.284299}
+ER_HOST_DELIVERY {"id":45,"sequence":46,"type":768,"scan":62,"host_seconds":17.833045}
+ER_HOST_DELIVERY {"id":46,"sequence":47,"type":769,"scan":62,"host_seconds":18.130131}
+ER_HOST_DELIVERY {"id":47,"sequence":48,"type":768,"scan":62,"host_seconds":18.673951}
+ER_HOST_DELIVERY {"id":48,"sequence":49,"type":769,"scan":62,"host_seconds":18.896931}
+ER_HOST_DELIVERY {"id":49,"sequence":50,"type":768,"scan":62,"host_seconds":19.440257}
+ER_HOST_DELIVERY {"id":50,"sequence":51,"type":769,"scan":62,"host_seconds":19.697261}
+ER_HOST_DELIVERY {"id":51,"sequence":52,"type":768,"scan":62,"host_seconds":20.241620}
+ER_HOST_DELIVERY {"id":52,"sequence":53,"type":769,"scan":62,"host_seconds":20.502119}
+ER_HOST_DELIVERY {"id":53,"sequence":54,"type":768,"scan":62,"host_seconds":21.047571}
+ER_HOST_DELIVERY {"id":54,"sequence":55,"type":769,"scan":62,"host_seconds":21.344810}
+ER_HOST_DELIVERY {"id":55,"sequence":56,"type":768,"scan":62,"host_seconds":21.891637}
+ER_HOST_DELIVERY {"id":56,"sequence":57,"type":769,"scan":62,"host_seconds":22.175680}
+ER_HOST_DELIVERY {"id":57,"sequence":58,"type":768,"scan":62,"host_seconds":22.718985}
+ER_HOST_DELIVERY {"id":58,"sequence":59,"type":769,"scan":62,"host_seconds":23.009130}
+ER_HOST_DELIVERY {"id":59,"sequence":60,"type":768,"scan":62,"host_seconds":23.552704}
+ER_HOST_DELIVERY {"id":60,"sequence":61,"type":769,"scan":62,"host_seconds":23.809974}
+ER_HOST_DELIVERY {"id":61,"sequence":62,"type":768,"scan":62,"host_seconds":24.356690}
+ER_HOST_DELIVERY {"id":62,"sequence":63,"type":769,"scan":62,"host_seconds":24.639574}
+ER_HOST_DELIVERY {"id":63,"sequence":64,"type":768,"scan":62,"host_seconds":25.186498}
+ER_HOST_DELIVERY {"id":64,"sequence":65,"type":769,"scan":62,"host_seconds":25.493071}
+ER_HOST_DELIVERY {"id":65,"sequence":66,"type":768,"scan":62,"host_seconds":26.036620}
+ER_HOST_DELIVERY {"id":66,"sequence":67,"type":769,"scan":62,"host_seconds":26.337897}
+ER_HOST_DELIVERY {"id":67,"sequence":68,"type":768,"scan":62,"host_seconds":26.882543}
+ER_HOST_DELIVERY {"id":68,"sequence":69,"type":769,"scan":62,"host_seconds":27.180977}
+ER_HOST_DELIVERY {"id":69,"sequence":70,"type":768,"scan":62,"host_seconds":27.724577}
+ER_HOST_DELIVERY {"id":70,"sequence":71,"type":769,"scan":62,"host_seconds":28.022497}
+ER_HOST_DELIVERY {"id":71,"sequence":72,"type":768,"scan":62,"host_seconds":28.566971}
+ER_HOST_DELIVERY {"id":72,"sequence":73,"type":769,"scan":62,"host_seconds":28.858032}
+ER_HOST_DELIVERY {"id":73,"sequence":74,"type":768,"scan":62,"host_seconds":29.402572}
+ER_HOST_DELIVERY {"id":74,"sequence":75,"type":769,"scan":62,"host_seconds":29.698880}
+ER_HOST_DELIVERY {"id":75,"sequence":76,"type":768,"scan":62,"host_seconds":30.242468}
+ER_HOST_DELIVERY {"id":76,"sequence":77,"type":769,"scan":62,"host_seconds":30.529348}
+ER_HOST_DELIVERY {"id":77,"sequence":78,"type":768,"scan":62,"host_seconds":31.074895}
+ER_HOST_DELIVERY {"id":78,"sequence":79,"type":769,"scan":62,"host_seconds":31.405181}
+ER_HOST_DELIVERY {"id":79,"sequence":80,"type":768,"scan":62,"host_seconds":31.948778}
+ER_HOST_DELIVERY {"id":80,"sequence":81,"type":769,"scan":62,"host_seconds":32.244827}
+ER_HOST_DELIVERY {"id":81,"sequence":82,"type":768,"scan":62,"host_seconds":32.789274}
+ER_HOST_DELIVERY {"id":82,"sequence":83,"type":769,"scan":62,"host_seconds":33.081316}
+ER_HOST_DELIVERY {"id":83,"sequence":84,"type":768,"scan":62,"host_seconds":33.625735}
+ER_HOST_DELIVERY {"id":84,"sequence":85,"type":769,"scan":62,"host_seconds":33.952041}
+ER_HOST_DELIVERY {"id":100000,"sequence":86,"type":768,"scan":43,"host_seconds":33.952097}
+ER_HOST_DELIVERY {"id":85,"sequence":87,"type":768,"scan":66,"host_seconds":34.499349}
+ER_HOST_DELIVERY {"id":86,"sequence":88,"type":769,"scan":66,"host_seconds":34.560614}
+ER_HOST_DELIVERY {"id":87,"sequence":89,"type":768,"scan":62,"host_seconds":35.105885}
+ER_HOST_DELIVERY {"id":88,"sequence":90,"type":769,"scan":62,"host_seconds":35.449493}
+ER_HOST_DELIVERY {"id":89,"sequence":91,"type":768,"scan":62,"host_seconds":35.994970}
+ER_HOST_DELIVERY {"id":90,"sequence":92,"type":769,"scan":62,"host_seconds":36.290543}
+ER_HOST_DELIVERY {"id":91,"sequence":93,"type":768,"scan":62,"host_seconds":36.839597}
+ER_HOST_DELIVERY {"id":92,"sequence":94,"type":769,"scan":62,"host_seconds":37.181165}
+ER_HOST_DELIVERY {"id":93,"sequence":95,"type":768,"scan":62,"host_seconds":37.724801}
+ER_HOST_DELIVERY {"id":94,"sequence":96,"type":769,"scan":62,"host_seconds":38.019717}
+ER_HOST_DELIVERY {"id":95,"sequence":97,"type":768,"scan":62,"host_seconds":38.563304}
+ER_HOST_DELIVERY {"id":96,"sequence":98,"type":769,"scan":62,"host_seconds":38.880428}
+ER_HOST_DELIVERY {"id":97,"sequence":99,"type":768,"scan":62,"host_seconds":39.423467}
+ER_HOST_DELIVERY {"id":98,"sequence":100,"type":769,"scan":62,"host_seconds":39.727849}
+ER_HOST_DELIVERY {"id":99,"sequence":101,"type":768,"scan":62,"host_seconds":40.271341}
+ER_HOST_DELIVERY {"id":100,"sequence":102,"type":769,"scan":62,"host_seconds":40.585382}
+ER_HOST_DELIVERY {"id":101,"sequence":103,"type":768,"scan":62,"host_seconds":41.109615}
+ER_HOST_DELIVERY {"id":102,"sequence":104,"type":769,"scan":62,"host_seconds":41.409107}
+ER_HOST_DELIVERY {"id":103,"sequence":105,"type":768,"scan":62,"host_seconds":41.953559}
+ER_HOST_DELIVERY {"id":104,"sequence":106,"type":769,"scan":62,"host_seconds":42.253748}
+ER_HOST_DELIVERY {"id":105,"sequence":107,"type":768,"scan":62,"host_seconds":42.800463}
+ER_HOST_DELIVERY {"id":106,"sequence":108,"type":769,"scan":62,"host_seconds":43.111897}
+ER_HOST_DELIVERY {"id":107,"sequence":109,"type":768,"scan":62,"host_seconds":43.655670}
+ER_HOST_DELIVERY {"id":108,"sequence":110,"type":769,"scan":62,"host_seconds":43.958804}
+ER_HOST_DELIVERY {"id":109,"sequence":111,"type":768,"scan":62,"host_seconds":44.501975}
+ER_HOST_DELIVERY {"id":110,"sequence":112,"type":769,"scan":62,"host_seconds":44.803665}
+ER_HOST_DELIVERY {"id":111,"sequence":113,"type":768,"scan":62,"host_seconds":45.347929}
+ER_HOST_DELIVERY {"id":112,"sequence":114,"type":769,"scan":62,"host_seconds":45.652644}
+ER_HOST_DELIVERY {"id":113,"sequence":115,"type":768,"scan":62,"host_seconds":46.196295}
+ER_HOST_DELIVERY {"id":114,"sequence":116,"type":769,"scan":62,"host_seconds":46.484373}
+ER_HOST_DELIVERY {"id":115,"sequence":117,"type":768,"scan":62,"host_seconds":47.028796}
+ER_HOST_DELIVERY {"id":116,"sequence":118,"type":769,"scan":62,"host_seconds":47.301918}
+ER_HOST_DELIVERY {"id":117,"sequence":119,"type":768,"scan":62,"host_seconds":47.851631}
+ER_HOST_DELIVERY {"id":118,"sequence":120,"type":769,"scan":62,"host_seconds":48.220127}
+ER_HOST_DELIVERY {"id":119,"sequence":121,"type":768,"scan":62,"host_seconds":48.763896}
+ER_HOST_DELIVERY {"id":120,"sequence":122,"type":769,"scan":62,"host_seconds":49.023285}
+ER_HOST_DELIVERY {"id":121,"sequence":123,"type":768,"scan":62,"host_seconds":49.568227}
+ER_HOST_DELIVERY {"id":122,"sequence":124,"type":769,"scan":62,"host_seconds":49.904553}
+ER_HOST_DELIVERY {"id":123,"sequence":125,"type":768,"scan":62,"host_seconds":50.448369}
+ER_HOST_DELIVERY {"id":124,"sequence":126,"type":769,"scan":62,"host_seconds":50.748374}
+ER_HOST_DELIVERY {"id":125,"sequence":127,"type":768,"scan":62,"host_seconds":51.294106}
+ER_HOST_DELIVERY {"id":126,"sequence":128,"type":769,"scan":62,"host_seconds":51.604348}
+ER_HOST_DELIVERY {"id":127,"sequence":129,"type":768,"scan":62,"host_seconds":52.159741}
+ER_HOST_DELIVERY {"id":128,"sequence":130,"type":769,"scan":62,"host_seconds":52.465038}
+ER_HOST_DELIVERY {"id":129,"sequence":131,"type":768,"scan":62,"host_seconds":53.010393}
+ER_HOST_DELIVERY {"id":130,"sequence":132,"type":769,"scan":62,"host_seconds":53.271862}
+ER_HOST_DELIVERY {"id":131,"sequence":133,"type":768,"scan":62,"host_seconds":53.817473}
+ER_HOST_DELIVERY {"id":132,"sequence":134,"type":769,"scan":62,"host_seconds":54.170346}
+ER_HOST_DELIVERY {"id":133,"sequence":135,"type":768,"scan":62,"host_seconds":54.714911}
+ER_HOST_DELIVERY {"id":134,"sequence":136,"type":769,"scan":62,"host_seconds":55.073454}
+ER_HOST_DELIVERY {"id":135,"sequence":137,"type":768,"scan":62,"host_seconds":55.618512}
+ER_HOST_DELIVERY {"id":136,"sequence":138,"type":769,"scan":62,"host_seconds":55.960598}
+ER_HOST_DELIVERY {"id":137,"sequence":139,"type":768,"scan":62,"host_seconds":56.508239}
+ER_HOST_DELIVERY {"id":138,"sequence":140,"type":769,"scan":62,"host_seconds":56.839271}
+ER_HOST_DELIVERY {"id":139,"sequence":141,"type":768,"scan":62,"host_seconds":57.386519}
+ER_HOST_DELIVERY {"id":140,"sequence":142,"type":769,"scan":62,"host_seconds":57.700739}
+ER_HOST_DELIVERY {"id":141,"sequence":143,"type":768,"scan":62,"host_seconds":58.251706}
+ER_HOST_DELIVERY {"id":142,"sequence":144,"type":769,"scan":62,"host_seconds":58.584264}
+ER_HOST_DELIVERY {"id":143,"sequence":145,"type":768,"scan":62,"host_seconds":59.134035}
+ER_HOST_DELIVERY {"id":144,"sequence":146,"type":769,"scan":62,"host_seconds":59.451347}
+ER_HOST_DELIVERY {"id":145,"sequence":147,"type":768,"scan":62,"host_seconds":59.995527}
+ER_HOST_DELIVERY {"id":146,"sequence":148,"type":769,"scan":62,"host_seconds":60.364688}
+ER_HOST_DELIVERY {"id":147,"sequence":149,"type":768,"scan":62,"host_seconds":60.910033}
+ER_HOST_DELIVERY {"id":148,"sequence":150,"type":769,"scan":62,"host_seconds":61.200035}
+ER_HOST_DELIVERY {"id":149,"sequence":151,"type":768,"scan":62,"host_seconds":61.745049}
+ER_HOST_DELIVERY {"id":150,"sequence":152,"type":769,"scan":62,"host_seconds":62.059136}
+ER_HOST_DELIVERY {"id":151,"sequence":153,"type":768,"scan":62,"host_seconds":62.603842}
+ER_HOST_DELIVERY {"id":152,"sequence":154,"type":769,"scan":62,"host_seconds":62.899604}
+ER_HOST_DELIVERY {"id":153,"sequence":155,"type":768,"scan":62,"host_seconds":63.443795}
+ER_HOST_DELIVERY {"id":154,"sequence":156,"type":769,"scan":62,"host_seconds":63.747144}
+ER_HOST_DELIVERY {"id":155,"sequence":157,"type":768,"scan":62,"host_seconds":64.290708}
+ER_HOST_DELIVERY {"id":156,"sequence":158,"type":769,"scan":62,"host_seconds":64.614699}
+ER_HOST_DELIVERY {"id":157,"sequence":159,"type":768,"scan":62,"host_seconds":65.159952}
+ER_HOST_DELIVERY {"id":158,"sequence":160,"type":769,"scan":62,"host_seconds":65.452718}
+ER_HOST_DELIVERY {"id":159,"sequence":161,"type":768,"scan":62,"host_seconds":65.996878}
+ER_HOST_DELIVERY {"id":160,"sequence":162,"type":769,"scan":62,"host_seconds":66.292055}
+ER_HOST_DELIVERY {"id":161,"sequence":163,"type":768,"scan":62,"host_seconds":66.837906}
+ER_HOST_DELIVERY {"id":162,"sequence":164,"type":769,"scan":62,"host_seconds":67.125449}
+ER_HOST_DELIVERY {"id":163,"sequence":165,"type":768,"scan":62,"host_seconds":67.670274}
+ER_HOST_DELIVERY {"id":164,"sequence":166,"type":769,"scan":62,"host_seconds":67.966161}
+ER_HOST_DELIVERY {"id":165,"sequence":167,"type":768,"scan":62,"host_seconds":68.511851}
+ER_HOST_DELIVERY {"id":166,"sequence":168,"type":769,"scan":62,"host_seconds":68.820067}
+ER_HOST_DELIVERY {"id":167,"sequence":169,"type":768,"scan":62,"host_seconds":69.364990}
+ER_HOST_DELIVERY {"id":168,"sequence":170,"type":769,"scan":62,"host_seconds":69.619504}
+ER_HOST_DELIVERY {"id":100001,"sequence":171,"type":769,"scan":43,"host_seconds":69.619530}
+ER_HOST_DELIVERY {"id":169,"sequence":172,"type":768,"scan":66,"host_seconds":69.660676}
+ER_HOST_DELIVERY {"id":170,"sequence":173,"type":769,"scan":66,"host_seconds":69.721355}
+ER_HOST_DELIVERY {"id":171,"sequence":174,"type":768,"scan":62,"host_seconds":69.761360}
+ER_HOST_DELIVERY {"id":172,"sequence":175,"type":769,"scan":62,"host_seconds":70.058652}
+ER_HOST_DELIVERY {"id":173,"sequence":176,"type":256,"scan":0,"host_seconds":70.099307}
