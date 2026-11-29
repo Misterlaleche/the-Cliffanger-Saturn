@@ -1,0 +1,180 @@
+#!/usr/bin/env python3
+"""Connect ROM-pinned native blocks to the accepted R06 generic CPU batch.
+
+This pass preserves the original instruction implementation and single-step
+entry verbatim. Native inner blocks obey the same retire/decline protocol;
+the containing batch alone owns translator priority and fault synchronization.
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import importlib.util
+import json
+from pathlib import Path
+import re
+
+FAST_SHA256 = "ab418ab892402c73ddccc90231efb0981e5da1e5bd8634c3340a0fd43e82ef1c"
+MEMBERSHIP_SHA256 = "8916733fd547c46e2dbca99905eea122598568de62f90a68acf8c3c024902a03"
+FAMILIES = ("actor", "geometry")
+
+
+def sha(text):
+    return hashlib.sha256(text.encode()).hexdigest()
+
+
+def once(source, old, new):
+    if source.count(old) != 1:
+        raise ValueError("Non-unique native integration anchor: " + old)
+    return source.replace(old, new, 1)
+
+
+def families_checked(families):
+    families = tuple(families)
+    if not families or len(set(families)) != len(families) or any(f not in FAMILIES for f in families):
+        raise ValueError("Unknown, duplicate or empty native families")
+    return tuple(f for f in FAMILIES if f in families)
+
+
+def integrate_fast(original, families):
+    families = families_checked(families)
+    if sha(original) != FAST_SHA256:
+        raise ValueError("R06 generic executor SHA256 pin mismatch")
+    hooks = []
+    for family in families:
+        hooks.extend([
+            "  if(er_native_" + family + "_candidate(pc)){",
+            "   int native_result=er_native_" + family + "_run(pc);",
+            "   /* A rejected preflight must reach the core only once. */",
+            "   if(!native_result)break;",
+            "   progressed=1;pc=cpu.pc;",
+            "   if(native_result==ER11_PREFIX_REJECT)break;",
+            "   goto er_native_retired;",
+            "  }",
+        ])
+    source = once(original, '#include "fast_fault.inc"',
+                  '#include "../../project/logic/fast_fault.inc"')
+    source = once(source, " int progressed=0;\n do{",
+                  " int progressed=0;\n goto er_native_probe;\n do{")
+    source = once(source, "  /* This admitted instruction set changes only CCR, registers and Work RAM.",
+                  "er_native_retired:\n  /* This admitted instruction set changes only CCR, registers and Work RAM.")
+    source = once(source, "     er_legacy_candidate(pc)||\n", "")
+    source = once(source, " }while(1);\n if(progressed)er09_sync_fault(cpu.ppc,cpu.ir);",
+                  "  /* The existing coarse membership lookup also marks native buckets.\n"
+                  "   * Exact native probes are paid only at entry or after a positive hit. */\n"
+                  "  if(!er_native_batch_candidate(pc))continue;\n"
+                  "  if(er_legacy_candidate(pc))break;\n"
+                  "er_native_probe:\n" + "\n".join(hooks) + "\n"
+                  " }while(1);\n if(progressed)er09_sync_fault(cpu.ppc,cpu.ir);")
+    return source
+
+
+def integrate_membership(original, heads):
+    """Reuse the existing coarse lookup while preserving its old predicate.
+
+    A changed byte has a constant override in the legacy-only selector. This
+    keeps all old boundary bits exact without allocating a duplicate table.
+    """
+    if sha(original) != MEMBERSHIP_SHA256:
+        raise ValueError("R06 legacy membership SHA256 pin mismatch")
+    match = re.search(r"er_legacy_buckets_16\[3336\]\s*=\s*\{([^}]+)\}", original, re.S)
+    if match is None:
+        raise ValueError("Missing original membership table")
+    before = [int(value, 0) for value in re.findall(r"0x[0-9a-fA-F]+|\b\d+\b", match[1])]
+    if len(before) != 3336:
+        raise ValueError("Original membership table size differs")
+    after = before.copy()
+    heads = tuple(sorted(set(heads)))
+    if not heads:
+        raise ValueError("No native heads selected")
+    for pc in heads:
+        if pc & 1 or not 0 <= pc < 0x68400:
+            raise ValueError("Native head outside supported membership domain")
+        index, mask = pc >> 7, 1 << ((pc >> 4) & 7)
+        if before[index] & mask:
+            raise ValueError("Native head intersects original translator priority")
+        after[index] |= mask
+    changed = [index for index, (a, b) in enumerate(zip(before, after)) if a != b]
+    lines = [
+        "/* Generated combined batch membership. Original legacy decisions are",
+        " * preserved by constant byte overrides; no second 3336-byte table. */",
+        "#ifndef ER_NATIVE_BATCH_MEMBERSHIP_INCLUDED",
+        "#define ER_NATIVE_BATCH_MEMBERSHIP_INCLUDED 1",
+        "static const unsigned char er_legacy_masks[8]={1,2,4,8,16,32,64,128};",
+        "static const unsigned char er_native_batch_buckets_16[3336]={",
+    ]
+    lines += [" " + ",".join("0x%02x" % byte for byte in after[start:start+16]) + ","
+              for start in range(0, len(after), 16)]
+    lines += ["};", "static __attribute__((always_inline)) inline int er_native_batch_candidate(unsigned pc)",
+              "{", " if(pc>=0x68400u)return 0;",
+              " return er_native_batch_buckets_16[pc>>7]&er_legacy_masks[(pc>>4)&7u];", "}",
+              "static inline int er_legacy_candidate(unsigned pc)", "{",
+              " if(pc>=0x68400u)return 0;", " switch(pc>>7){"]
+    for value in sorted({before[index] for index in changed}):
+        lines += [" case 0x%xu:" % index for index in changed if before[index] == value]
+        lines += (["  return 0;"] if value == 0 else
+                  ["  return 0x%02xu&er_legacy_masks[(pc>>4)&7u];" % value])
+    lines += [" default:return er_native_batch_candidate(pc);", " }", "}", "#endif", ""]
+    proof = {"original_sha256": sha(original), "table_bytes": len(after),
+             "head_count": len(heads), "changed_byte_indices": changed,
+             "original_byte_overrides": {str(index): before[index] for index in changed},
+             "original_priority_preserved": True,
+             "added_buckets": sorted({pc >> 4 for pc in heads}),
+             "lookup_policy": "One existing coarse lookup per retirement; exact native probes only on hit or initial entry"}
+    return "\n".join(lines), proof
+
+
+def load_module(path, name):
+    spec = importlib.util.spec_from_file_location(name, path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def generate(root, output, families=("actor",), check=False):
+    root, output = Path(root).resolve(), Path(output).resolve()
+    families = families_checked(families)
+    unifier = load_module(root / "tools/native_cpu/unify_pages.py", "native_aot_unifier")
+    # Verify each component without changing the active Board selection.
+    unified = unifier.generate(root, root, check=True)
+    component_receipts = {}
+    for family in families:
+        generator = root / ("tools/native_cpu/gen_" + family + "_aot.py")
+        component = load_module(generator, "native_aot_component_" + family)
+        component_receipts[family] = component.generate(root, root, check=True)
+    original_fast = (root / "project/logic/fast_cpu.inc").read_text()
+    fast = integrate_fast(original_fast, families)
+    heads = [pc for manifest in component_receipts.values() for pc in manifest["head_pcs"]]
+    membership, membership_proof = integrate_membership(
+        (root / "project/logic/legacy_membership.inc").read_text(), heads)
+    board = unifier.board_include((root / "project/logic/board.c").read_text())
+    board = once(board, '#include "../../project/logic/legacy_membership.inc"',
+                 '#include "er_aot_membership.inc"')
+    includes = ['#include "er_native_' + family + '_decl.inc"' for family in families]
+    includes += ['#include "er_aot_fast.inc"']
+    includes += ['#include "er_native_' + family + '_aot.inc"' for family in families]
+    board = once(board, '#include "../../project/logic/fast_cpu.inc"', "\n".join(includes))
+    wrapper = unifier.canonical_wrapper((root / "phase567/cpu/er567_board.c").read_text())
+    wrapper = once(wrapper, '#include "../../project/logic/board.c"', '#include "er_aot_board.inc"')
+    files = {"phase567/cpu/er_aot_fast.inc": fast,
+             "phase567/cpu/er_aot_membership.inc": membership,
+             "phase567/cpu/er_aot_board.inc": board,
+             "phase567/cpu/er567_board.c": wrapper}
+    receipt = {
+        "format": "edrandy-native-block-integration-1",
+        "families": list(families),
+        "original_fast_cpu_sha256": sha(original_fast),
+        "unified_translated_sha256": unified["output_sha256"],
+        "instruction_primitive_and_single_step_unchanged": True,
+        "generic_run_compiler_attribute": "Original Os",
+        "protocol": {"0": "No retirement; break batch without retry",
+                     "1": "Retired progress; original successor boundary checks",
+                     "3": "Retired progress followed by rejection/device; end batch"},
+        "fault_synchronization": "Exactly once in containing er09_run if any progress",
+        "membership_proof": membership_proof,
+        "component_manifests": component_receipts,
+        "generated_files_sha256": {name: sha(content) for name, content in files.items()},
+        "performance_claim": "None until ordinary link and paired native measurements pass",
+    }
+    files["tools/native_cpu/native_aot_policy.json"] = json.dumps(receipt, indent=2) + "\n"
+    # Validate every output before publishing any of them in check mode.

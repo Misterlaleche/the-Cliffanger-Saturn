@@ -1,0 +1,58 @@
+{
+  "status": "post-restart regeneration, no C compilation or native run",
+  "input_root": "/workspace/scratch/5ff592c17efa/native_recovery/work",
+  "output_root": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source",
+  "components": {
+    "gen_aot_semantics": {
+      "generator_sha256": "4d00e622c86bad8975ddfaf6a5b4b08163e91116163ee15f64369472e33d36bb",
+      "check_pass": true,
+      "generated_files_sha256": {
+        "phase567/cpu/er_native_semantics.inc": "979c744fa54ad3b1915dcc80ad6b32284afb4895ae4ee55da0bc2e330295a94f"
+      }
+    },
+    "gen_actor_aot": {
+      "generator_sha256": "387dcdc9ab362f5298f2fda1fd3d0000db89434350b6c4be11f0c4ecf3d0394d",
+      "check_pass": true,
+      "generated_files_sha256": {
+        "phase567/cpu/er_native_actor_decl.inc": "0315c0e8ca60e4494dbb88404dd138038b7b0e541bc092cb2386f1e0d6852e57",
+        "phase567/cpu/er_native_actor_aot.inc": "06ccfcf694ffc1078ac04910456fa1448e588d5943d8787f170d7884ea113078"
+      }
+    },
+    "gen_geometry_aot": {
+      "generator_sha256": "575d386b0bf2e908cc92c6d7fe5b064a260ca457ac2828e78c240177af65120c",
+      "check_pass": true,
+      "generated_files_sha256": {
+        "phase567/cpu/er_native_geometry_decl.inc": "e5cfa8f1f81fb131c080420a9db9faf0ce050687694b5f90a1cc6384f2fc201b",
+        "phase567/cpu/er_native_geometry_aot.inc": "9247df97ed25d12399ef34b9d7cb84e82c03c56c085c4aa453c744992ba84b64"
+      }
+    }
+  },
+  "historical_output_comparisons": {
+    "phase567/cpu/er_native_actor_aot.inc": {
+      "expected": "06ccfcf694ffc1078ac04910456fa1448e588d5943d8787f170d7884ea113078",
+      "actual": "06ccfcf694ffc1078ac04910456fa1448e588d5943d8787f170d7884ea113078",
+      "exact": true
+    },
+    "phase567/cpu/er_native_actor_decl.inc": {
+      "expected": "0315c0e8ca60e4494dbb88404dd138038b7b0e541bc092cb2386f1e0d6852e57",
+      "actual": "0315c0e8ca60e4494dbb88404dd138038b7b0e541bc092cb2386f1e0d6852e57",
+      "exact": true
+    },
+    "phase567/cpu/er_native_geometry_aot.inc": {
+      "expected": "9247df97ed25d12399ef34b9d7cb84e82c03c56c085c4aa453c744992ba84b64",
+      "actual": "9247df97ed25d12399ef34b9d7cb84e82c03c56c085c4aa453c744992ba84b64",
+      "exact": true
+    },
+    "phase567/cpu/er_native_geometry_decl.inc": {
+      "expected": "e5cfa8f1f81fb131c080420a9db9faf0ce050687694b5f90a1cc6384f2fc201b",
+      "actual": "e5cfa8f1f81fb131c080420a9db9faf0ce050687694b5f90a1cc6384f2fc201b",
+      "exact": true
+    },
+    "phase567/cpu/er_native_semantics.inc": {
+      "expected": "979c744fa54ad3b1915dcc80ad6b32284afb4895ae4ee55da0bc2e330295a94f",
+      "actual": "979c744fa54ad3b1915dcc80ad6b32284afb4895ae4ee55da0bc2e330295a94f",
+      "exact": true
+    }
+  },
+  "python_sources_parse": true
+}

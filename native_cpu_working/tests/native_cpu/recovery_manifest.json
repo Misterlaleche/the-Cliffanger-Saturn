@@ -1,0 +1,64 @@
+{
+  "record_kind": "source_recovery_manifest",
+  "recovered_on": "2026-11-29",
+  "compilers_run_during_recovery": false,
+  "differential_tests_run_during_recovery": false,
+  "source_files": [
+    {
+      "path": "run_actor_differential.py",
+      "recovered_sha256": "438e2c4fe0f96a82b35e9ab7d2373786c10a1786df00a7820fbb06328e416edf",
+      "historical_green_sha256": "438e2c4fe0f96a82b35e9ab7d2373786c10a1786df00a7820fbb06328e416edf",
+      "byte_exact_match": true,
+      "size_bytes": 10481
+    },
+    {
+      "path": "run_geometry_differential.py",
+      "recovered_sha256": "50e11fb32a1a42a422edbe29d0743703d22addaccd01817081c9065c821f5293",
+      "historical_green_sha256": "50e11fb32a1a42a422edbe29d0743703d22addaccd01817081c9065c821f5293",
+      "byte_exact_match": true,
+      "size_bytes": 10520
+    },
+    {
+      "path": "actor_differential.c",
+      "recovered_sha256": "4954cac64878c883ddcc4de1981d7810701c79ca4fa6d77bd562f1ef94b07204",
+      "historical_green_sha256": "4954cac64878c883ddcc4de1981d7810701c79ca4fa6d77bd562f1ef94b07204",
+      "byte_exact_match": true,
+      "size_bytes": 20509
+    },
+    {
+      "path": "geometry_differential.c",
+      "recovered_sha256": "0693b30c8562fd6ff3b0048743ce96fdbc1100edbdc437483bb695ed5286a5a3",
+      "historical_green_sha256": "0693b30c8562fd6ff3b0048743ce96fdbc1100edbdc437483bb695ed5286a5a3",
+      "byte_exact_match": true,
+      "size_bytes": 21584
+    }
+  ],
+  "historical_summary": {
+    "exact_primitive_cases": 251322,
+    "original_core_cases": 222406,
+    "retired_instructions": 665286,
+    "explicit_chunk_boundary_cases": 20,
+    "failures": 0,
+    "chunk_leak_runtime_red_observed": false
+  },
+  "documents": [
+    {
+      "path": "README_SEMANTIC_TESTS.md",
+      "sha256": "79706cccd9ffbddf6d3041ab5254fc6bda8569972ab6be3c1e2283eaeffe231b",
+      "restored_from_retained_write": true,
+      "historical_hash_available": false
+    },
+    {
+      "path": "README_CHUNK_TESTS.md",
+      "sha256": "bcf58fa8b8a265fc8e1776f0243b97524d36ba42119e91c3f7fd709b5d0feb7c",
+      "restored_from_retained_write": true,
+      "historical_hash_available": false
+    },
+    {
+      "path": "RECOVERY.md",
+      "sha256": "0abf2692c2e42d16e91230098d1f58db94840a8f4d336e3023a3b3eb4e000266",
+      "restored_from_retained_write": false,
+      "historical_hash_available": false
+    }
+  ]
+}

@@ -1,0 +1,1040 @@
+{
+  "admission_proof": {
+    "extension_fetches": "unchanged original ER09_FETCH16 calls inside er_aot_instruction",
+    "fault_sync_owner": "original er09_run",
+    "legacy_membership_intersections": [],
+    "opcode_identity": "whole immutable PROGRAM.BIN SHA256 pin",
+    "pending_stream_intersections": [],
+    "phase2_priority_intersections": [],
+    "polling_priority_intersections": [],
+    "raster_priority_intersections": [],
+    "readiness_owner": "original er09_run"
+  },
+  "chunking": {
+    "chunks": [
+      {
+        "first_pc": 394512,
+        "function": "er_native_actor_chunk_0",
+        "head_count": 32,
+        "head_pcs": [
+          394512,
+          394516,
+          394522,
+          394528,
+          394532,
+          394534,
+          394538,
+          394540,
+          394544,
+          394546,
+          394550,
+          394556,
+          394558,
+          394562,
+          394564,
+          394570,
+          394576,
+          394580,
+          394584,
+          394586,
+          394588,
+          394590,
+          394594,
+          394598,
+          394602,
+          394606,
+          394610,
+          394614,
+          394618,
+          394624,
+          394626,
+          394630
+        ],
+        "index": 0,
+        "last_pc": 394630
+      },
+      {
+        "first_pc": 394634,
+        "function": "er_native_actor_chunk_1",
+        "head_count": 30,
+        "head_pcs": [
+          394634,
+          394636,
+          394642,
+          394646,
+          394650,
+          394652,
+          394658,
+          394666,
+          394668,
+          394674,
+          394680,
+          394686,
+          394688,
+          394694,
+          394698,
+          394704,
+          394710,
+          394712,
+          394718,
+          394720,
+          394726,
+          394728,
+          394732,
+          394734,
+          394738,
+          394740,
+          394746,
+          394750,
+          394754,
+          394758
+        ],
+        "index": 1,
+        "last_pc": 394758
+      },
+      {
+        "first_pc": 395530,
+        "function": "er_native_actor_chunk_2",
+        "head_count": 16,
+        "head_pcs": [
+          395530,
+          395534,
+          395538,
+          395540,
+          395542,
+          395546,
+          395548,
+          395550,
+          395554,
+          395558,
+          395564,
+          395568,
+          395572,
+          395576,
+          395578,
+          395582
+        ],
+        "index": 2,
+        "last_pc": 395582
+      }
+    ],
+    "control_transfers_exit": true,
+    "emitter": "tools/native_cpu/native_chunks.py",
+    "emitter_sha256": "f9c2aaae41bda6c835da602555238c4289bd1ab5a838dd3ab9d969bb194839db",
+    "fault_sync": "unchanged single final synchronization in enclosing generic batch",
+    "maximum_heads_per_chunk": 32,
+    "normal_cross_chunk_edges": [],
+    "prior_progress_decline_result": 3,
+    "private_transition_result": 4,
+    "public_results": [
+      0,
+      1,
+      3
+    ],
+    "region_boundaries_preserved": true,
+    "transition_budget": "checked positive after original retirement before private result4"
+  },
+  "format_version": 1,
+  "generated_files_sha256": {
+    "phase567/cpu/er_native_actor_aot.inc": "06ccfcf694ffc1078ac04910456fa1448e588d5943d8787f170d7884ea113078",
+    "phase567/cpu/er_native_actor_decl.inc": "0315c0e8ca60e4494dbb88404dd138038b7b0e541bc092cb2386f1e0d6852e57"
+  },
+  "generator": "tools/native_cpu/gen_actor_aot.py",
+  "generator_sha256": "387dcdc9ab362f5298f2fda1fd3d0000db89434350b6c4be11f0c4ecf3d0394d",
+  "head_count": 78,
+  "head_pcs": [
+    394512,
+    394516,
+    394522,
+    394528,
+    394532,
+    394534,
+    394538,
+    394540,
+    394544,
+    394546,
+    394550,
+    394556,
+    394558,
+    394562,
+    394564,
+    394570,
+    394576,
+    394580,
+    394584,
+    394586,
+    394588,
+    394590,
+    394594,
+    394598,
+    394602,
+    394606,
+    394610,
+    394614,
+    394618,
+    394624,
+    394626,
+    394630,
+    394634,
+    394636,
+    394642,
+    394646,
+    394650,
+    394652,
+    394658,
+    394666,
+    394668,
+    394674,
+    394680,
+    394686,
+    394688,
+    394694,
+    394698,
+    394704,
+    394710,
+    394712,
+    394718,
+    394720,
+    394726,
+    394728,
+    394732,
+    394734,
+    394738,
+    394740,
+    394746,
+    394750,
+    394754,
+    394758,
+    395530,
+    395534,
+    395538,
+    395540,
+    395542,
+    395546,
+    395548,
+    395550,
+    395554,
+    395558,
+    395564,
+    395568,
+    395572,
+    395576,
+    395578,
+    395582
+  ],
+  "input_sha256": {
+    "project/cd/PROGRAM.BIN": "899cda0a02f78a2adca384162d868a86c0523e904f99f68b64bcdab308538ffe",
+    "project/logic/fast_cpu.inc": "ab418ab892402c73ddccc90231efb0981e5da1e5bd8634c3340a0fd43e82ef1c",
+    "project/logic/fast_fault.inc": "ddb3f41d5f4ef3b04858b18d6501f8509ff736e5644e9d4ea12549d59f640cd8",
+    "project/logic/legacy_membership.inc": "8916733fd547c46e2dbca99905eea122598568de62f90a68acf8c3c024902a03"
+  },
+  "instructions": [
+    {
+      "bytes": "266d0020",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 9837,
+      "pc": 394512,
+      "successors": [
+        394516
+      ]
+    },
+    {
+      "bytes": "376d00040004",
+      "control_exit": false,
+      "length": 6,
+      "opcode": 14189,
+      "pc": 394516,
+      "successors": [
+        394522
+      ]
+    },
+    {
+      "bytes": "376d00080006",
+      "control_exit": false,
+      "length": 6,
+      "opcode": 14189,
+      "pc": 394522,
+      "successors": [
+        394528
+      ]
+    },
+    {
+      "bytes": "4eba031a",
+      "control_exit": true,
+      "length": 4,
+      "opcode": 20154,
+      "pc": 394528,
+      "successors": [
+        394532
+      ]
+    },
+    {
+      "bytes": "4e71",
+      "control_exit": false,
+      "length": 2,
+      "opcode": 20081,
+      "pc": 394532,
+      "successors": [
+        394534
+      ]
+    },
+    {
+      "bytes": "4a6d0014",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 19053,
+      "pc": 394534,
+      "successors": [
+        394538
+      ]
+    },
+    {
+      "bytes": "6706",
+      "control_exit": false,
+      "length": 2,
+      "opcode": 26374,
+      "pc": 394538,
+      "successors": [
+        394540,
+        394546
+      ]
+    },
+    {
+      "bytes": "4eba01f6",
+      "control_exit": true,
+      "length": 4,
+      "opcode": 20154,
+      "pc": 394540,
+      "successors": [
+        394544
+      ]
+    },
+    {
+      "bytes": "4e71",
+      "control_exit": false,
+      "length": 2,
+      "opcode": 20081,
+      "pc": 394544,
+      "successors": [
+        394546
+      ]
+    },
+    {
+      "bytes": "0fed0011",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 4077,
+      "pc": 394546,
+      "successors": [
+        394550
+      ]
+    },
+    {
+      "bytes": "0c6d00240026",
+      "control_exit": false,
+      "length": 6,
+      "opcode": 3181,
+      "pc": 394550,
+      "successors": [
+        394556
+      ]
+    },
+    {
+      "bytes": "671c",
+      "control_exit": false,
+      "length": 2,
+      "opcode": 26396,
+      "pc": 394556,
+      "successors": [
+        394558,
+        394586
+      ]
+    },
+    {
+      "bytes": "4a2d0025",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 18989,
+      "pc": 394558,
+      "successors": [
+        394562
+      ]
+    },
+    {
+      "bytes": "6716",
+      "control_exit": false,
+      "length": 2,
+      "opcode": 26390,
+      "pc": 394562,
+      "successors": [
+        394564,
+        394586
+      ]
+    },
+    {
+      "bytes": "3b6d002e0004",
+      "control_exit": false,
+      "length": 6,
+      "opcode": 15213,
+      "pc": 394564,
+      "successors": [
+        394570
+      ]
+    },
+    {
+      "bytes": "3b6d00320008",
+      "control_exit": false,
+      "length": 6,
+      "opcode": 15213,
+      "pc": 394570,
+      "successors": [
+        394576
+      ]
+    },
+    {
+      "bytes": "27470004",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 10055,
+      "pc": 394576,
+      "successors": [
+        394580
+      ]
+    },
+    {
+      "bytes": "0fad0011",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 4013,
+      "pc": 394580,
+      "successors": [
+        394584
+      ]
+    },
+    {
+      "bytes": "601c",
+      "control_exit": false,
+      "length": 2,
+      "opcode": 24604,
+      "pc": 394584,
+      "successors": [
+        394586,
+        394614
+      ]
+    },
+    {
+      "bytes": "4280",
+      "control_exit": false,
+      "length": 2,
+      "opcode": 17024,
+      "pc": 394586,
+      "successors": [
+        394588
+      ]
+    },
+    {
+      "bytes": "4281",
+      "control_exit": false,
+      "length": 2,
+      "opcode": 17025,
+      "pc": 394588,
+      "successors": [
+        394590
+      ]
+    },
+    {
+      "bytes": "302d0004",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 12333,
+      "pc": 394590,
+      "successors": [
+        394594
+      ]
+    },
+    {
+      "bytes": "322d0008",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 12845,
+      "pc": 394594,
+      "successors": [
+        394598
+      ]
+    },
+    {
+      "bytes": "906b0004",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 36971,
+      "pc": 394598,
+      "successors": [
+        394602
+      ]
+    },
+    {
+      "bytes": "926b0006",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 37483,
+      "pc": 394602,
+      "successors": [
+        394606
+      ]
+    },
+    {
+      "bytes": "37400004",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 14144,
+      "pc": 394606,
+      "successors": [
+        394610
+      ]
+    },
+    {
+      "bytes": "37410006",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 14145,
+      "pc": 394610,
+      "successors": [
+        394614
+      ]
+    },
+    {
+      "bytes": "36ad0004",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 13997,
+      "pc": 394614,
+      "successors": [
+        394618
+      ]
+    },
+    {
+      "bytes": "376d00080002",
+      "control_exit": false,
+      "length": 6,
+      "opcode": 14189,
+      "pc": 394618,
+      "successors": [
+        394624
+      ]
+    },
+    {
+      "bytes": "224b",
+      "control_exit": false,
+      "length": 2,
+      "opcode": 8779,
+      "pc": 394624,
+      "successors": [
+        394626
+      ]
+    },
+    {
+      "bytes": "322d0038",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 12845,
+      "pc": 394626,
+      "successors": [
+        394630
+      ]
+    },
+    {
+      "bytes": "4eba0c26",
+      "control_exit": true,
+      "length": 4,
+      "opcode": 20154,
+      "pc": 394630,
+      "successors": [
+        394634
+      ]
+    },
+    {
+      "bytes": "4e71",
+      "control_exit": false,
+      "length": 2,
+      "opcode": 20081,
+      "pc": 394634,
+      "successors": [
+        394636
+      ]
+    },
+    {
+      "bytes": "0c6d00240026",
+      "control_exit": false,
+      "length": 6,
+      "opcode": 3181,
+      "pc": 394636,
+      "successors": [
+        394642
+      ]
+    },
+    {
+      "bytes": "670000ac",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 26368,
+      "pc": 394642,
+      "successors": [
+        394646,
+        394816
+      ]
+    },
+    {
+      "bytes": "41fa07fa",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 16890,
+      "pc": 394646,
+      "successors": [
+        394650
+      ]
+    },
+    {
+      "bytes": "4e71",
+      "control_exit": false,
+      "length": 2,
+      "opcode": 20081,
+      "pc": 394650,
+      "successors": [
+        394652
+      ]
+    },
+    {
+      "bytes": "43f900189000",
+      "control_exit": false,
+      "length": 6,
+      "opcode": 17401,
+      "pc": 394652,
+      "successors": [
+        394658
+      ]
+    },
+    {
+      "bytes": "0cad001941b00020",
+      "control_exit": false,
+      "length": 8,
+      "opcode": 3245,
+      "pc": 394658,
+      "successors": [
+        394666
+      ]
+    },
+    {
+      "bytes": "661a",
+      "control_exit": false,
+      "length": 2,
+      "opcode": 26138,
+      "pc": 394666,
+      "successors": [
+        394668,
+        394694
+      ]
+    },
+    {
+      "bytes": "d1fc00000020",
+      "control_exit": false,
+      "length": 6,
+      "opcode": 53756,
+      "pc": 394668,
+      "successors": [
+        394674
+      ]
+    },
+    {
+      "bytes": "d3fc000000c0",
+      "control_exit": false,
+      "length": 6,
+      "opcode": 54268,
+      "pc": 394674,
+      "successors": [
+        394680
+      ]
+    },
+    {
+      "bytes": "0c6d001c0026",
+      "control_exit": false,
+      "length": 6,
+      "opcode": 3181,
+      "pc": 394680,
+      "successors": [
+        394686
+      ]
+    },
+    {
+      "bytes": "6606",
+      "control_exit": false,
+      "length": 2,
+      "opcode": 26118,
+      "pc": 394686,
+      "successors": [
+        394688,
+        394694
+      ]
+    },
+    {
+      "bytes": "d1fc00000020",
+      "control_exit": false,
+      "length": 6,
+      "opcode": 53756,
+      "pc": 394688,
+      "successors": [
+        394694
+      ]
+    },
+    {
+      "bytes": "302b000c",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 12331,
+      "pc": 394694,
+      "successors": [
+        394698
+      ]
+    },
+    {
+      "bytes": "2b700000000c",
+      "control_exit": false,
+      "length": 6,
+      "opcode": 11120,
+      "pc": 394698,
+      "successors": [
+        394704
+      ]
+    },
+    {
+      "bytes": "082b0004000d",
+      "control_exit": false,
+      "length": 6,
+      "opcode": 2091,
+      "pc": 394704,
+      "successors": [
+        394710
+      ]
+    },
+    {
+      "bytes": "6608",
+      "control_exit": false,
+      "length": 2,
+      "opcode": 26120,
+      "pc": 394710,
+      "successors": [
+        394712,
+        394720
+      ]
+    },
+    {
+      "bytes": "1b7c00000010",
+      "control_exit": false,
+      "length": 6,
+      "opcode": 7036,
+      "pc": 394712,
+      "successors": [
+        394718
+      ]
+    },
+    {
+      "bytes": "6006",
+      "control_exit": false,
+      "length": 2,
+      "opcode": 24582,
+      "pc": 394718,
+      "successors": [
+        394720,
+        394726
+      ]
+    },
+    {
+      "bytes": "1b7c00200010",
+      "control_exit": false,
+      "length": 6,
+      "opcode": 7036,
+      "pc": 394720,
+      "successors": [
+        394726
+      ]
+    },
+    {
+      "bytes": "7000",
+      "control_exit": false,
+      "length": 2,
+      "opcode": 28672,
+      "pc": 394726,
+      "successors": [
+        394728
+      ]
+    },
+    {
+      "bytes": "102d0024",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 4141,
+      "pc": 394728,
+      "successors": [
+        394732
+      ]
+    },
+    {
+      "bytes": "6718",
+      "control_exit": false,
+      "length": 2,
+      "opcode": 26392,
+      "pc": 394732,
+      "successors": [
+        394734,
+        394758
+      ]
+    },
+    {
+      "bytes": "41fa0018",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 16890,
+      "pc": 394734,
+      "successors": [
+        394738
+      ]
+    },
+    {
+      "bytes": "4e71",
+      "control_exit": false,
+      "length": 2,
+      "opcode": 20081,
+      "pc": 394738,
+      "successors": [
+        394740
+      ]
+    },
+    {
+      "bytes": "2d7000004010",
+      "control_exit": false,
+      "length": 6,
+      "opcode": 11632,
+      "pc": 394740,
+      "successors": [
+        394746
+      ]
+    },
+    {
+      "bytes": "2d494014",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 11593,
+      "pc": 394746,
+      "successors": [
+        394750
+      ]
+    },
+    {
+      "bytes": "3d474018",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 15687,
+      "pc": 394750,
+      "successors": [
+        394754
+      ]
+    },
+    {
+      "bytes": "1b470024",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 6983,
+      "pc": 394754,
+      "successors": [
+        394758
+      ]
+    },
+    {
+      "bytes": "4e75",
+      "control_exit": true,
+      "length": 2,
+      "opcode": 20085,
+      "pc": 394758,
+      "successors": [
+        394760
+      ]
+    },
+    {
+      "bytes": "536d002c",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 21357,
+      "pc": 395530,
+      "successors": [
+        395534
+      ]
+    },
+    {
+      "bytes": "302d002e",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 12333,
+      "pc": 395534,
+      "successors": [
+        395538
+      ]
+    },
+    {
+      "bytes": "48c0",
+      "control_exit": false,
+      "length": 2,
+      "opcode": 18624,
+      "pc": 395538,
+      "successors": [
+        395540
+      ]
+    },
+    {
+      "bytes": "e188",
+      "control_exit": false,
+      "length": 2,
+      "opcode": 57736,
+      "pc": 395540,
+      "successors": [
+        395542
+      ]
+    },
+    {
+      "bytes": "322d0032",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 12845,
+      "pc": 395542,
+      "successors": [
+        395546
+      ]
+    },
+    {
+      "bytes": "48c1",
+      "control_exit": false,
+      "length": 2,
+      "opcode": 18625,
+      "pc": 395546,
+      "successors": [
+        395548
+      ]
+    },
+    {
+      "bytes": "e189",
+      "control_exit": false,
+      "length": 2,
+      "opcode": 57737,
+      "pc": 395548,
+      "successors": [
+        395550
+      ]
+    },
+    {
+      "bytes": "d1ad0004",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 53677,
+      "pc": 395550,
+      "successors": [
+        395554
+      ]
+    },
+    {
+      "bytes": "d3ad0008",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 54189,
+      "pc": 395554,
+      "successors": [
+        395558
+      ]
+    },
+    {
+      "bytes": "026d01ff0008",
+      "control_exit": false,
+      "length": 6,
+      "opcode": 621,
+      "pc": 395558,
+      "successors": [
+        395564
+      ]
+    },
+    {
+      "bytes": "302d0026",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 12333,
+      "pc": 395564,
+      "successors": [
+        395568
+      ]
+    },
+    {
+      "bytes": "0240003c",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 576,
+      "pc": 395568,
+      "successors": [
+        395572
+      ]
+    },
+    {
+      "bytes": "41fa000a",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 16890,
+      "pc": 395572,
+      "successors": [
+        395576
+      ]
+    },
+    {
+      "bytes": "4e71",
+      "control_exit": false,
+      "length": 2,
+      "opcode": 20081,
+      "pc": 395576,
+      "successors": [
+        395578
+      ]
+    },
+    {
+      "bytes": "20700000",
+      "control_exit": false,
+      "length": 4,
+      "opcode": 8304,
+      "pc": 395578,
+      "successors": [
+        395582
+      ]
+    },
+    {
+      "bytes": "4ed0",
+      "control_exit": true,
+      "length": 2,
+      "opcode": 20176,
+      "pc": 395582,
+      "successors": [
+        395584
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "end_exclusive": 394760,
+      "head_count": 62,
+      "start": 394512
+    },
+    {
+      "end_exclusive": 395584,
+      "head_count": 16,
+      "start": 395530
+    }
+  ],
+  "return_protocol": {
+    "0": "no progress; stop without retry",
+    "1": "progress; original generic post-retirement checks",
+    "3": "progress; stop at rejection or device boundary"
+  }
+}

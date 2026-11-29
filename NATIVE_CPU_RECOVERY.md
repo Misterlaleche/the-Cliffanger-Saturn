@@ -4,9 +4,17 @@ Fecha: 2026-11-29. Base exacta: `9d0293255f759e2ef538429827c405714d16f093`.
 
 ## Estado de esta rama
 
-Esta rama continúa R06 y no modifica main. Este primer commit conserva el estado de investigación tras un reinicio del entorno que vació /tmp y /dev/shm. **No contiene todavía el código nuevo recuperado ni una mejora final aceptada.**
+Esta rama continúa R06 y no modifica main. Este primer commit conserva el estado de investigación tras un reinicio del entorno que vació /tmp y /dev/shm. Los fuentes recuperados se encuentran ahora en `native_cpu_working/`. La integración y la mejora final de rendimiento siguen pendientes de aceptación.
 
 Las cifras de los experimentos nuevos que aparecen a continuación fueron observadas y comunicadas durante la sesión anterior al reinicio. Sus recibos, ejecutables y estados finales estaban en los directorios temporales perdidos. Por tanto, este documento es un registro de sesión; no sustituye los recibos primarios ni permite reproducir por sí solo esas verificaciones. Los resultados que se reconstruyan se deberán volver a verificar y documentar por separado.
+
+## Recuperación posterior al reinicio
+
+Se han recuperado los generadores de actores, geometría y semántica, el emisor de fragmentos y los cuatro ficheros de las pruebas diferenciales. Los cinco includes de producción se han regenerado desde R06 y coinciden con sus SHA-256 anteriores al reinicio. Véanse `native_cpu_working/delivery.json` y `native_cpu_working/regeneration_verified.json`.
+
+Las comparaciones históricas reconstruidas están marcadas como históricas. No se presentan como nuevas ejecuciones. La unificación de páginas y la publicación final todavía se están recuperando.
+
+El primer control nativo nuevo de R06 después del reinicio ha completado 600 trabajos + 40 de calentamiento: 53.7033333333 ms de lógica y 18.3141139143 estados nuevos/s. Su ERB final vuelve a tener SHA-256 `be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e`. Esta repetición confirma el control; no demuestra todavía el rendimiento del candidato.
 
 ## Objetivo y condiciones
 

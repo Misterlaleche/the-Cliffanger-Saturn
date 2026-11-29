@@ -1,0 +1,11 @@
+{
+  "status": "Original and intermediate geometry generators match historical SHA256; latest recovered by the exact recorded deterministic transformation",
+  "original_sha256": "77b74a130e30218abd130f65850fed5e698586b53c910f5d69c0be57811b0c3d",
+  "semantic_sha256": "fcda5a361643492ba50eec0aa1d86d8d1b3fb5b4dfc532b11287f115e21de1dc",
+  "latest_sha256": "575d386b0bf2e908cc92c6d7fe5b064a260ca457ac2828e78c240177af65120c",
+  "historical_generated_output_hashes": {
+    "phase567/cpu/er_native_geometry_aot.inc": "9247df97ed25d12399ef34b9d7cb84e82c03c56c085c4aa453c744992ba84b64",
+    "phase567/cpu/er_native_geometry_decl.inc": "e5cfa8f1f81fb131c080420a9db9faf0ce050687694b5f90a1cc6384f2fc201b"
+  },
+  "original_input_files_required": "Root is recovering pinned R06 separately; no source-pin bypass and no compilation performed."
+}

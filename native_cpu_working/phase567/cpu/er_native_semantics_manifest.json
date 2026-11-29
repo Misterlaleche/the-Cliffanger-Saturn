@@ -1,0 +1,176 @@
+{
+  "allowed_transformations": [
+    "rename listed C function identifiers",
+    "replace function storage/inline attributes"
+  ],
+  "attribute_policy": "static __attribute__((always_inline)) inline",
+  "fault_sync_owner": "original enclosing er09_run",
+  "format_version": 1,
+  "function_count": 15,
+  "generated_files_sha256": {
+    "phase567/cpu/er_native_semantics.inc": "979c744fa54ad3b1915dcc80ad6b32284afb4895ae4ee55da0bc2e330295a94f"
+  },
+  "generator": "tools/native_cpu/gen_aot_semantics.py",
+  "generator_sha256": "4d00e622c86bad8975ddfaf6a5b4b08163e91116163ee15f64369472e33d36bb",
+  "identifier_mapping": {
+    "er09_ar": "er_aot_ar",
+    "er09_condition": "er_aot_condition",
+    "er09_control": "er_aot_control",
+    "er09_control_cost": "er_aot_control_cost",
+    "er09_ea": "er_aot_ea",
+    "er09_instruction": "er_aot_instruction",
+    "er09_mask": "er_aot_mask",
+    "er09_math": "er_aot_math",
+    "er09_nz": "er_aot_nz",
+    "er09_read": "er_aot_read",
+    "er09_span": "er_aot_span",
+    "er09_write": "er_aot_write",
+    "er10_operand": "er_aot_operand",
+    "er10_read_value": "er_aot_read_value",
+    "er10_resolve": "er_aot_resolve"
+  },
+  "input_sha256": {
+    "project/logic/fast_cpu.inc": "ab418ab892402c73ddccc90231efb0981e5da1e5bd8634c3340a0fd43e82ef1c"
+  },
+  "inverse_proof": [
+    {
+      "emitted_definition_sha256": "10b81d08f9d80111fb326f21e503cdea9aefa34fd57c47e0437bf057dab61811",
+      "emitted_name": "er_aot_mask",
+      "inverse_definition_sha256": "735841e8cc20567c4892371d632b8b0c5aa739e16c46aa70dcc5469a9148ac3c",
+      "inverse_exact": true,
+      "original_definition_sha256": "735841e8cc20567c4892371d632b8b0c5aa739e16c46aa70dcc5469a9148ac3c",
+      "original_name": "er09_mask"
+    },
+    {
+      "emitted_definition_sha256": "74f1ede247f399c23bdcddd3f28b8e6f63ef1468adaff0024645b54fad908f85",
+      "emitted_name": "er_aot_nz",
+      "inverse_definition_sha256": "6331c664f451c00e32d3e30c900225d3c3102ecb8de0bbb8f08aac42a7b3f671",
+      "inverse_exact": true,
+      "original_definition_sha256": "6331c664f451c00e32d3e30c900225d3c3102ecb8de0bbb8f08aac42a7b3f671",
+      "original_name": "er09_nz"
+    },
+    {
+      "emitted_definition_sha256": "f7798f53f1194bf1152d1dfc0fc86a6f10b7fab1960f88fcba80a2eb0b9e0a00",
+      "emitted_name": "er_aot_math",
+      "inverse_definition_sha256": "e6dd30f78661171e2ab756c771b5ec1f22f48b5c4fba3403d3003728bd7b1514",
+      "inverse_exact": true,
+      "original_definition_sha256": "e6dd30f78661171e2ab756c771b5ec1f22f48b5c4fba3403d3003728bd7b1514",
+      "original_name": "er09_math"
+    },
+    {
+      "emitted_definition_sha256": "ee9b4cbee145e5fd0c1484cbfa9e0858b21a7847058c779b388b1c201aa2f24f",
+      "emitted_name": "er_aot_condition",
+      "inverse_definition_sha256": "866c1edb364ee799dd70058b1e93f7a81df86055e393e5e0b5bc2ce47c2ab9ad",
+      "inverse_exact": true,
+      "original_definition_sha256": "866c1edb364ee799dd70058b1e93f7a81df86055e393e5e0b5bc2ce47c2ab9ad",
+      "original_name": "er09_condition"
+    },
+    {
+      "emitted_definition_sha256": "a8463eecbc71a21f2e08ab33d684a80558301ffca0c5750f2a880895787b776d",
+      "emitted_name": "er_aot_span",
+      "inverse_definition_sha256": "83642a3db66f9708d317ba6fb7197ab93369c80750c606db888123ad2127b139",
+      "inverse_exact": true,
+      "original_definition_sha256": "83642a3db66f9708d317ba6fb7197ab93369c80750c606db888123ad2127b139",
+      "original_name": "er09_span"
+    },
+    {
+      "emitted_definition_sha256": "05312e92f9d13dbef14795ec6e9f2d196ce0271060f158f59aaead9029386125",
+      "emitted_name": "er_aot_ar",
+      "inverse_definition_sha256": "90e97de32c5a2f1a704fe3b6c7b4ddb6c467aa1f10594dd7d538964abc42b719",
+      "inverse_exact": true,
+      "original_definition_sha256": "90e97de32c5a2f1a704fe3b6c7b4ddb6c467aa1f10594dd7d538964abc42b719",
+      "original_name": "er09_ar"
+    },
+    {
+      "emitted_definition_sha256": "663099d67532dbcf32b243c7b5ee07b33b7e4802b87c23b811f382c2cfa8bed8",
+      "emitted_name": "er_aot_resolve",
+      "inverse_definition_sha256": "c0f1d293fe04b4eb7530e001c07488bfc48a2de10b08cc2ac6dc42d7ce075e15",
+      "inverse_exact": true,
+      "original_definition_sha256": "c0f1d293fe04b4eb7530e001c07488bfc48a2de10b08cc2ac6dc42d7ce075e15",
+      "original_name": "er10_resolve"
+    },
+    {
+      "emitted_definition_sha256": "bdbb3b5856d8a491a5b4fcb3b447cad2e52670b7b28315eb60d1148421582071",
+      "emitted_name": "er_aot_ea",
+      "inverse_definition_sha256": "91005e8fdb2f16d13a1fa48572f048505555b5ea94f04af2275f622ff1966421",
+      "inverse_exact": true,
+      "original_definition_sha256": "91005e8fdb2f16d13a1fa48572f048505555b5ea94f04af2275f622ff1966421",
+      "original_name": "er09_ea"
+    },
+    {
+      "emitted_definition_sha256": "4e81ce639f43c2545fb64f5b763310c3652439d4ab9e36887e392c6fa9bf9095",
+      "emitted_name": "er_aot_read_value",
+      "inverse_definition_sha256": "bb44edc60317360038589c1ef89ef3c7d053897c2581d16a56a752dda48f2bd5",
+      "inverse_exact": true,
+      "original_definition_sha256": "bb44edc60317360038589c1ef89ef3c7d053897c2581d16a56a752dda48f2bd5",
+      "original_name": "er10_read_value"
+    },
+    {
+      "emitted_definition_sha256": "408dee630aa8c118a6b265958908c44c36c11c03a27c4748d2b2c441319f5f3d",
+      "emitted_name": "er_aot_read",
+      "inverse_definition_sha256": "efec92784151409004124d63f6249361ac9ca940ef9c2147c85ea38837f7f0d4",
+      "inverse_exact": true,
+      "original_definition_sha256": "efec92784151409004124d63f6249361ac9ca940ef9c2147c85ea38837f7f0d4",
+      "original_name": "er09_read"
+    },
+    {
+      "emitted_definition_sha256": "513ee6840b220e3ea5ee662db8e0fbae7049bfe5debc535ba511c47c59effce2",
+      "emitted_name": "er_aot_operand",
+      "inverse_definition_sha256": "5c609b04abea59f005bcfc8dc97b8df8cfb751a4798f81136fe1792be2450d53",
+      "inverse_exact": true,
+      "original_definition_sha256": "5c609b04abea59f005bcfc8dc97b8df8cfb751a4798f81136fe1792be2450d53",
+      "original_name": "er10_operand"
+    },
+    {
+      "emitted_definition_sha256": "520d3405b5e41e22530b4c183f309bc1516a97e224cd59e3febbf1203eee9b91",
+      "emitted_name": "er_aot_write",
+      "inverse_definition_sha256": "a6f9a42145a768d69b88cecaf924ac8121b37a3032d8b7beab095c8e298d84fe",
+      "inverse_exact": true,
+      "original_definition_sha256": "a6f9a42145a768d69b88cecaf924ac8121b37a3032d8b7beab095c8e298d84fe",
+      "original_name": "er09_write"
+    },
+    {
+      "emitted_definition_sha256": "e0f0f31f45d8a2297367ff8c7870411e62941ba0d1934536af2762130931b28a",
+      "emitted_name": "er_aot_control",
+      "inverse_definition_sha256": "d988948e43283b73575d0ce8808af9c43b2799394b9a86d82b348c909048272c",
+      "inverse_exact": true,
+      "original_definition_sha256": "d988948e43283b73575d0ce8808af9c43b2799394b9a86d82b348c909048272c",
+      "original_name": "er09_control"
+    },
+    {
+      "emitted_definition_sha256": "05565f9d90b2ca41d37ee87e63324aa6c4f7678a6e85988cc843266eef4a41a8",
+      "emitted_name": "er_aot_control_cost",
+      "inverse_definition_sha256": "2da60d3c66924553d6e1d79b2ed0116dedf39c3f84339116a38d2134baf324d3",
+      "inverse_exact": true,
+      "original_definition_sha256": "2da60d3c66924553d6e1d79b2ed0116dedf39c3f84339116a38d2134baf324d3",
+      "original_name": "er09_control_cost"
+    },
+    {
+      "emitted_definition_sha256": "e27e8ffbd99def4a16c5dafb1b77a0c7592803bec34c91676029da5aac8c6646",
+      "emitted_name": "er_aot_instruction",
+      "inverse_definition_sha256": "16556db0e2a370a5d9b783a147a5542bcc8e010cb8055c4af9ee8046ab0af6ec",
+      "inverse_exact": true,
+      "original_definition_sha256": "16556db0e2a370a5d9b783a147a5542bcc8e010cb8055c4af9ee8046ab0af6ec",
+      "original_name": "er09_instruction"
+    }
+  ],
+  "runtime_entry_contract": "unchanged native 0/1/3 protocol; original er09_ready admission",
+  "shared_originals": [
+    "Er09Ea",
+    "Er11EaMeta",
+    "er11_metadata",
+    "er09_sizes",
+    "ER09_FETCH16",
+    "ER09_R1",
+    "ER09_R2",
+    "ER09_R4",
+    "ER09_W1",
+    "ER09_W2",
+    "ER09_W4",
+    "fnz2",
+    "er11_stream",
+    "er12_deco_write_word",
+    "er13_stream_enter",
+    "er13_overlay_executor"
+  ]
+}

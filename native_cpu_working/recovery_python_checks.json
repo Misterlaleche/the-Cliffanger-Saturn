@@ -1,0 +1,22 @@
+{
+  "scope": "Fresh post-restart Python-only generator/proof tests; C-compiling tests deliberately not invoked",
+  "argv": [
+    "python3",
+    "-B",
+    "-m",
+    "unittest",
+    "-v",
+    "test_aot_semantics",
+    "test_actor_generator",
+    "test_native_chunks.NativeChunkContract.test_real_regions_are_bounded_and_preserve_every_entry",
+    "test_native_chunks.NativeChunkContract.test_real_generators_reproduce_without_writing",
+    "test_geometry_generator.GeometryGeneratorTests.test_reproduces_150_exact_observed_heads_without_mutating_check",
+    "test_geometry_generator.GeometryGeneratorTests.test_refuses_each_changed_semantic_input_before_publishing",
+    "test_geometry_generator.GeometryGeneratorTests.test_refuses_changed_output_without_overwriting"
+  ],
+  "cwd": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/tests/native_cpu",
+  "source_root": "/workspace/scratch/5ff592c17efa/native_recovery/work",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "test_check_detects_tampered_output_without_overwriting_it (test_aot_semantics.SemanticAdapterContract.test_check_detects_tampered_output_without_overwriting_it) ... ok\ntest_cycle_and_memory_guard_mutations_fail_structural_proof (test_aot_semantics.SemanticAdapterContract.test_cycle_and_memory_guard_mutations_fail_structural_proof) ... ok\ntest_exact_inverse_proof_and_nonwriting_reproduction (test_aot_semantics.SemanticAdapterContract.test_exact_inverse_proof_and_nonwriting_reproduction) ... ok\ntest_inline_attribute_mutation_fails_proof (test_aot_semantics.SemanticAdapterContract.test_inline_attribute_mutation_fails_proof) ... ok\ntest_original_helper_binding_cannot_hide_behind_inverse_renaming (test_aot_semantics.SemanticAdapterContract.test_original_helper_binding_cannot_hide_behind_inverse_renaming) ... ok\ntest_pinned_source_drift_is_rejected_before_publication (test_aot_semantics.SemanticAdapterContract.test_pinned_source_drift_is_rejected_before_publication) ... ok\ntest_check_rejects_tampered_native_output_without_overwriting (test_actor_generator.ActorGenerator.test_check_rejects_tampered_native_output_without_overwriting) ... ok\ntest_pinned_regions_reproduce_and_check_without_writing (test_actor_generator.ActorGenerator.test_pinned_regions_reproduce_and_check_without_writing) ... ok\ntest_rom_or_semantic_primitive_drift_rejected_before_publication (test_actor_generator.ActorGenerator.test_rom_or_semantic_primitive_drift_rejected_before_publication) ... ok\ntest_truncated_rom_rejected_before_publication (test_actor_generator.ActorGenerator.test_truncated_rom_rejected_before_publication) ... ok\ntest_real_regions_are_bounded_and_preserve_every_entry (test_native_chunks.NativeChunkContract.test_real_regions_are_bounded_and_preserve_every_entry) ... ok\ntest_real_generators_reproduce_without_writing (test_native_chunks.NativeChunkContract.test_real_generators_reproduce_without_writing) ... ok\ntest_reproduces_150_exact_observed_heads_without_mutating_check (test_geometry_generator.GeometryGeneratorTests.test_reproduces_150_exact_observed_heads_without_mutating_check) ... ok\ntest_refuses_each_changed_semantic_input_before_publishing (test_geometry_generator.GeometryGeneratorTests.test_refuses_each_changed_semantic_input_before_publishing) ... ok\ntest_refuses_changed_output_without_overwriting (test_geometry_generator.GeometryGeneratorTests.test_refuses_changed_output_without_overwriting) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 0.358s\n\nOK\n"
+}

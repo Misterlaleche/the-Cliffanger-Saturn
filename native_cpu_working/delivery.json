@@ -1,0 +1,288 @@
+{
+  "format": "native-recovery-delivery-1",
+  "root": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source",
+  "frozen": true,
+  "original_control_sources_modified": false,
+  "c_compilers_run_during_recovery": false,
+  "fresh_python_tests_passed": 15,
+  "all_five_regenerated_includes_match_history": true,
+  "files": [
+    {
+      "path": "RECOVERY.md",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/RECOVERY.md",
+      "bytes": 4253,
+      "sha256": "a6f842cd9e898e03ee2b610fdd8a375026946db906c53be17b383bc4941215b2",
+      "kind": "documentation"
+    },
+    {
+      "path": "actor_generator_recovery.json",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/actor_generator_recovery.json",
+      "bytes": 941,
+      "sha256": "d595a75963244acd63e6b9149e710f765c4ee25e45d3110e79f4b5207a4c26b3",
+      "kind": "recovery_evidence"
+    },
+    {
+      "path": "geometry_generator_recovery.json",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/geometry_generator_recovery.json",
+      "bytes": 830,
+      "sha256": "af501db615bf3a368dd85cba017928f739746bc33115a7b1eb36023701e51ec2",
+      "kind": "recovery_evidence"
+    },
+    {
+      "path": "phase567/cpu/er_native_actor_aot.inc",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/phase567/cpu/er_native_actor_aot.inc",
+      "bytes": 21389,
+      "sha256": "06ccfcf694ffc1078ac04910456fa1448e588d5943d8787f170d7884ea113078",
+      "kind": "product"
+    },
+    {
+      "path": "phase567/cpu/er_native_actor_decl.inc",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/phase567/cpu/er_native_actor_decl.inc",
+      "bytes": 1595,
+      "sha256": "0315c0e8ca60e4494dbb88404dd138038b7b0e541bc092cb2386f1e0d6852e57",
+      "kind": "product"
+    },
+    {
+      "path": "phase567/cpu/er_native_actor_manifest.json",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/phase567/cpu/er_native_actor_manifest.json",
+      "bytes": 19220,
+      "sha256": "439d317a8151c2a0dc1d0d57b211ee291a70cf2114b4a14cad1ca87180091b74",
+      "kind": "product"
+    },
+    {
+      "path": "phase567/cpu/er_native_geometry_aot.inc",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/phase567/cpu/er_native_geometry_aot.inc",
+      "bytes": 39882,
+      "sha256": "9247df97ed25d12399ef34b9d7cb84e82c03c56c085c4aa453c744992ba84b64",
+      "kind": "product"
+    },
+    {
+      "path": "phase567/cpu/er_native_geometry_decl.inc",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/phase567/cpu/er_native_geometry_decl.inc",
+      "bytes": 829,
+      "sha256": "e5cfa8f1f81fb131c080420a9db9faf0ce050687694b5f90a1cc6384f2fc201b",
+      "kind": "product"
+    },
+    {
+      "path": "phase567/cpu/er_native_semantics.inc",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/phase567/cpu/er_native_semantics.inc",
+      "bytes": 18934,
+      "sha256": "979c744fa54ad3b1915dcc80ad6b32284afb4895ae4ee55da0bc2e330295a94f",
+      "kind": "product"
+    },
+    {
+      "path": "phase567/cpu/er_native_semantics_manifest.json",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/phase567/cpu/er_native_semantics_manifest.json",
+      "bytes": 8151,
+      "sha256": "b6712723e607158fb7f894dc517ab534692cebc0cd5e1057d3095da334af12d7",
+      "kind": "product"
+    },
+    {
+      "path": "recovery_originals/gen_actor_aot.py",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/recovery_originals/gen_actor_aot.py",
+      "bytes": 13615,
+      "sha256": "b92d17cc16aedbfa959c1df0887ba97de94ddc10eefd50c16c1277c640583bc0",
+      "kind": "recovery_evidence"
+    },
+    {
+      "path": "recovery_originals/gen_actor_semantic.py",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/recovery_originals/gen_actor_semantic.py",
+      "bytes": 13623,
+      "sha256": "17cd686a32ff6839e9c6cf79d17df0a3c9121aadedeed2f5f64af5ceb5ae81a8",
+      "kind": "recovery_evidence"
+    },
+    {
+      "path": "recovery_originals/gen_geometry_aot.py",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/recovery_originals/gen_geometry_aot.py",
+      "bytes": 12006,
+      "sha256": "77b74a130e30218abd130f65850fed5e698586b53c910f5d69c0be57811b0c3d",
+      "kind": "recovery_evidence"
+    },
+    {
+      "path": "recovery_originals/gen_geometry_semantic.py",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/recovery_originals/gen_geometry_semantic.py",
+      "bytes": 12014,
+      "sha256": "fcda5a361643492ba50eec0aa1d86d8d1b3fb5b4dfc532b11287f115e21de1dc",
+      "kind": "recovery_evidence"
+    },
+    {
+      "path": "recovery_python_checks.json",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/recovery_python_checks.json",
+      "bytes": 3536,
+      "sha256": "830e59980dd2d0f43b0950fd6983c04df58a586ad2a97ead89c2a9b0ee019a56",
+      "kind": "recovery_evidence"
+    },
+    {
+      "path": "recovery_python_checks.log",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/recovery_python_checks.log",
+      "bytes": 2531,
+      "sha256": "25736e263e31dfde395bf7258d74060a85f7434a85336d4dd3b309db17d2613e",
+      "kind": "recovery_evidence"
+    },
+    {
+      "path": "regeneration_verified.json",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/regeneration_verified.json",
+      "bytes": 2715,
+      "sha256": "19723e6eacc0d5bf49a52314512c5b7a65fbd5eff0decacdfc02d93347221a4a",
+      "kind": "recovery_evidence"
+    },
+    {
+      "path": "tests/native_cpu/README_CHUNK_TESTS.md",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/tests/native_cpu/README_CHUNK_TESTS.md",
+      "bytes": 2936,
+      "sha256": "bcf58fa8b8a265fc8e1776f0243b97524d36ba42119e91c3f7fd709b5d0feb7c",
+      "kind": "documentation"
+    },
+    {
+      "path": "tests/native_cpu/README_SEMANTIC_TESTS.md",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/tests/native_cpu/README_SEMANTIC_TESTS.md",
+      "bytes": 2822,
+      "sha256": "79706cccd9ffbddf6d3041ab5254fc6bda8569972ab6be3c1e2283eaeffe231b",
+      "kind": "documentation"
+    },
+    {
+      "path": "tests/native_cpu/RECOVERY.md",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/tests/native_cpu/RECOVERY.md",
+      "bytes": 2420,
+      "sha256": "0abf2692c2e42d16e91230098d1f58db94840a8f4d336e3023a3b3eb4e000266",
+      "kind": "documentation"
+    },
+    {
+      "path": "tests/native_cpu/actor_differential.c",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/tests/native_cpu/actor_differential.c",
+      "bytes": 20509,
+      "sha256": "4954cac64878c883ddcc4de1981d7810701c79ca4fa6d77bd562f1ef94b07204",
+      "kind": "product"
+    },
+    {
+      "path": "tests/native_cpu/geometry_differential.c",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/tests/native_cpu/geometry_differential.c",
+      "bytes": 21584,
+      "sha256": "0693b30c8562fd6ff3b0048743ce96fdbc1100edbdc437483bb695ed5286a5a3",
+      "kind": "product"
+    },
+    {
+      "path": "tests/native_cpu/historical_actor_chunked_green.json",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/tests/native_cpu/historical_actor_chunked_green.json",
+      "bytes": 4607,
+      "sha256": "e6f45190e82addf6b4c4b618a6ce94a30a3fe1f1a90e153ba7502c613c239ca9",
+      "kind": "recovery_evidence"
+    },
+    {
+      "path": "tests/native_cpu/historical_geometry_chunk_leak_status.json",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/tests/native_cpu/historical_geometry_chunk_leak_status.json",
+      "bytes": 1000,
+      "sha256": "db04d91b0833b1154830b782f4de8a147275adddb8be34b9e96cc3ad8ca76015",
+      "kind": "recovery_evidence"
+    },
+    {
+      "path": "tests/native_cpu/historical_geometry_chunked_green.json",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/tests/native_cpu/historical_geometry_chunked_green.json",
+      "bytes": 4644,
+      "sha256": "17a52c1396725c9926a910a9f57dd6f3b188e5a372087b93fa53fce7183f6452",
+      "kind": "recovery_evidence"
+    },
+    {
+      "path": "tests/native_cpu/recovery_manifest.json",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/tests/native_cpu/recovery_manifest.json",
+      "bytes": 2351,
+      "sha256": "48505b1943a93d44156e83a86aa552becc40f120c527a79f70bc0d06fd5e0169",
+      "kind": "recovery_evidence"
+    },
+    {
+      "path": "tests/native_cpu/run_actor_differential.py",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/tests/native_cpu/run_actor_differential.py",
+      "bytes": 10481,
+      "sha256": "438e2c4fe0f96a82b35e9ab7d2373786c10a1786df00a7820fbb06328e416edf",
+      "kind": "product"
+    },
+    {
+      "path": "tests/native_cpu/run_geometry_differential.py",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/tests/native_cpu/run_geometry_differential.py",
+      "bytes": 10520,
+      "sha256": "50e11fb32a1a42a422edbe29d0743703d22addaccd01817081c9065c821f5293",
+      "kind": "product"
+    },
+    {
+      "path": "tests/native_cpu/test_actor_generator.py",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/tests/native_cpu/test_actor_generator.py",
+      "bytes": 4695,
+      "sha256": "32af7da498c259a9934288f9a52ccad26e6eecca4c0dc285090f5fe2ca0d0823",
+      "kind": "product"
+    },
+    {
+      "path": "tests/native_cpu/test_aot_semantics.py",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/tests/native_cpu/test_aot_semantics.py",
+      "bytes": 5066,
+      "sha256": "4fcc332c2109379af5b83892cee07c5886087fa5616912bba4d3d971aae4396c",
+      "kind": "product"
+    },
+    {
+      "path": "tests/native_cpu/test_geometry_generator.py",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/tests/native_cpu/test_geometry_generator.py",
+      "bytes": 4446,
+      "sha256": "875cc519d1866a45dd027d540873bd986d7f8332ce36d0fe48cac14715f35a46",
+      "kind": "product"
+    },
+    {
+      "path": "tests/native_cpu/test_native_chunks.py",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/tests/native_cpu/test_native_chunks.py",
+      "bytes": 6233,
+      "sha256": "9c5b6c25b3808cc03ccda15681f946a25ef6eedb8e74033b17c8eba2b929ca9b",
+      "kind": "product"
+    },
+    {
+      "path": "tools/native_cpu/apply_native_aot.recovered_fragment.txt",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/tools/native_cpu/apply_native_aot.recovered_fragment.txt",
+      "bytes": 9458,
+      "sha256": "dea73e3a1699ae3efd5ef88008bd7fafb78519262ea7e317700f8f5370ecf53a",
+      "kind": "recovery_evidence"
+    },
+    {
+      "path": "tools/native_cpu/gen_actor_aot.py",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/tools/native_cpu/gen_actor_aot.py",
+      "bytes": 11846,
+      "sha256": "387dcdc9ab362f5298f2fda1fd3d0000db89434350b6c4be11f0c4ecf3d0394d",
+      "kind": "product"
+    },
+    {
+      "path": "tools/native_cpu/gen_aot_semantics.py",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/tools/native_cpu/gen_aot_semantics.py",
+      "bytes": 8933,
+      "sha256": "4d00e622c86bad8975ddfaf6a5b4b08163e91116163ee15f64369472e33d36bb",
+      "kind": "product"
+    },
+    {
+      "path": "tools/native_cpu/gen_geometry_aot.py",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/tools/native_cpu/gen_geometry_aot.py",
+      "bytes": 11289,
+      "sha256": "575d386b0bf2e908cc92c6d7fe5b064a260ca457ac2828e78c240177af65120c",
+      "kind": "product"
+    },
+    {
+      "path": "tools/native_cpu/geometry_aot_manifest.json",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/tools/native_cpu/geometry_aot_manifest.json",
+      "bytes": 8647,
+      "sha256": "8ebaaf963d18758cadda3851924b1b20b22ca0608859e8e1b1ab3a37cd03109e",
+      "kind": "recovery_evidence"
+    },
+    {
+      "path": "tools/native_cpu/native_chunks.py",
+      "source": "/workspace/scratch/5ff592c17efa/native_recovery/actor_source/tools/native_cpu/native_chunks.py",
+      "bytes": 5877,
+      "sha256": "f9c2aaae41bda6c835da602555238c4289bd1ab5a838dd3ab9d969bb194839db",
+      "kind": "product"
+    }
+  ],
+  "pending": [
+    "Runtime negative private4-leak probe",
+    "Original production LTO link and linked-size check",
+    "Native route-state parity and paired performance measurement"
+  ],
+  "historical_runtime_counts_not_rerun": {
+    "exact_cases": 251322,
+    "core_matches": 222406,
+    "retired_instructions": 665286,
+    "failures": 0
+  }
+}

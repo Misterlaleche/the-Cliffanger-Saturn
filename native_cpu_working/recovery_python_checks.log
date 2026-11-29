@@ -1,0 +1,20 @@
+test_check_detects_tampered_output_without_overwriting_it (test_aot_semantics.SemanticAdapterContract.test_check_detects_tampered_output_without_overwriting_it) ... ok
+test_cycle_and_memory_guard_mutations_fail_structural_proof (test_aot_semantics.SemanticAdapterContract.test_cycle_and_memory_guard_mutations_fail_structural_proof) ... ok
+test_exact_inverse_proof_and_nonwriting_reproduction (test_aot_semantics.SemanticAdapterContract.test_exact_inverse_proof_and_nonwriting_reproduction) ... ok
+test_inline_attribute_mutation_fails_proof (test_aot_semantics.SemanticAdapterContract.test_inline_attribute_mutation_fails_proof) ... ok
+test_original_helper_binding_cannot_hide_behind_inverse_renaming (test_aot_semantics.SemanticAdapterContract.test_original_helper_binding_cannot_hide_behind_inverse_renaming) ... ok
+test_pinned_source_drift_is_rejected_before_publication (test_aot_semantics.SemanticAdapterContract.test_pinned_source_drift_is_rejected_before_publication) ... ok
+test_check_rejects_tampered_native_output_without_overwriting (test_actor_generator.ActorGenerator.test_check_rejects_tampered_native_output_without_overwriting) ... ok
+test_pinned_regions_reproduce_and_check_without_writing (test_actor_generator.ActorGenerator.test_pinned_regions_reproduce_and_check_without_writing) ... ok
+test_rom_or_semantic_primitive_drift_rejected_before_publication (test_actor_generator.ActorGenerator.test_rom_or_semantic_primitive_drift_rejected_before_publication) ... ok
+test_truncated_rom_rejected_before_publication (test_actor_generator.ActorGenerator.test_truncated_rom_rejected_before_publication) ... ok
+test_real_regions_are_bounded_and_preserve_every_entry (test_native_chunks.NativeChunkContract.test_real_regions_are_bounded_and_preserve_every_entry) ... ok
+test_real_generators_reproduce_without_writing (test_native_chunks.NativeChunkContract.test_real_generators_reproduce_without_writing) ... ok
+test_reproduces_150_exact_observed_heads_without_mutating_check (test_geometry_generator.GeometryGeneratorTests.test_reproduces_150_exact_observed_heads_without_mutating_check) ... ok
+test_refuses_each_changed_semantic_input_before_publishing (test_geometry_generator.GeometryGeneratorTests.test_refuses_each_changed_semantic_input_before_publishing) ... ok
+test_refuses_changed_output_without_overwriting (test_geometry_generator.GeometryGeneratorTests.test_refuses_changed_output_without_overwriting) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.358s
+
+OK
