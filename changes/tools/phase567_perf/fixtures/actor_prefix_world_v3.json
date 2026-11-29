@@ -1,0 +1,39 @@
+{
+  "program_sha256": "899cda0a02f78a2adca384162d868a86c0523e904f99f68b64bcdab308538ffe",
+  "source_listing": "evidence/r04/profile/hotspots/ghidra/range_062b00.asm.txt",
+  "sequences": [
+    {
+      "start": 404310,
+      "bytes": "1b7c00010011302d002048c0e188d1ad0004026d01ff0004",
+      "heads": [
+        404310,
+        404316
+      ]
+    },
+    {
+      "start": 404348,
+      "bytes": "302d002248c0e188d1ad0008026d01ff0008",
+      "heads": [
+        404348
+      ]
+    }
+  ],
+  "original_instruction_boundaries": [
+    404310,
+    404316,
+    404320,
+    404322,
+    404324,
+    404328,
+    404348,
+    404352,
+    404354,
+    404356,
+    404360
+  ],
+  "admitted_heads": [
+    404310,
+    404316,
+    404348
+  ]
+}

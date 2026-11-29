@@ -1,0 +1,39 @@
+{
+  "host": {
+    "cases": 1364,
+    "matched": 1071,
+    "safe_declines": 293,
+    "guards": 25,
+    "core_pins": 3
+  },
+  "portable_fixture_and_gateway_passed": true,
+  "overlay_required_bytes": 23972,
+  "overlay_headroom_bytes": 604,
+  "overlay_package_sha256": "1210463d1c3f1add3e34dbb419593055bb5608b6475ebd645d4e696b5d16ef29",
+  "gateway_function_bytes": {
+    "control": 88,
+    "candidate": 104
+  },
+  "gateway_code_delta_bytes": 16,
+  "program_end_delta_bytes": 0,
+  "memory_admission": {
+    "program_end": "0x60e3f90",
+    "engine_work_start": "0x60e4000",
+    "engine_work_end": "0x60f39a8",
+    "middle_bytes": 112,
+    "auxiliary_bytes": 33360,
+    "trace_allocation_bytes": 0,
+    "snapshot_allocation_bytes": 27300,
+    "diagnostic_phase1_trace_disabled": false,
+    "legacy_phase1_trace_omitted": true,
+    "passed": true,
+    "remaining_middle_auxiliary": [
+      0,
+      6060
+    ],
+    "scope": "Linked WRAM admission; actual allocation is checked separately in native F5 observations."
+  },
+  "immutable_inputs_unchanged": true,
+  "production_sources_unchanged": true,
+  "native_decision": "pending parent"
+}

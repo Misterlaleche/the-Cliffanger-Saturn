@@ -1,0 +1,65 @@
+--- a/phase567/cpu/er567_actor_prefix.inc
++++ b/phase567/cpu/er567_actor_prefix.inc
+@@ -0,0 +1,24 @@
++/* Pinned World-v3 actor prefixes: 62b56/62b5c -> 62b6e and 62b7c -> 62b8e.
++ * The selector admits only these three heads. A short budget or noncanonical
++ * actor span declines before any data access or architectural mutation. */
++static int er567_actor_prefix(const Er13OverlayContext *ctx,unsigned pc)
++{
++ M68kCpu*c=ctx->cpu;unsigned actor=c->a_regs[5].l,sr=c->sr;
++ int first=pc==0x62b56u,y=pc==0x62b7cu;
++ if(c->cycles_remaining<=(first?80:64)||!er567_ram_span(actor,0x24u))return 0;
++ if(first)er567_col_w1(ctx,actor+0x11u,1);
++ unsigned source=(u32)(s32)(s16)er567_r2(ctx,actor+0x20u+(y?2u:0u));
++ source<<=8;c->d_regs[0].l=source;
++ unsigned address=actor+(y?8u:4u),old=er567_r4(ctx,address),sum=old+source;
++ er567_w4(ctx,address,sum);
++ /* The original ANDI is WORD sized: low 16 bits survive, and only the
++  * masked high word determines Z. Preserve its read after the ADD write. */
++ unsigned high=er567_r2(ctx,address)&0x1ffu;
++ er567_w2(ctx,address,high);
++ unsigned next=y?0x62b8eu:0x62b6eu;
++ c->pc=next;c->ppc=next-6;c->ir=0x026d;
++ c->sr=(sr&~31u)|((sum<old)?16u:0u)|(high?0u:4u);
++ c->fault_pc=next-2;c->fault_pc_valid=1;
++ c->cycles_remaining-=first?100:84;
++ return 1;
++}
+--- a/phase567/cpu/er567_overlay.c
++++ b/phase567/cpu/er567_overlay.c
+@@ -7,6 +7,7 @@
+ #undef er567_map_pairs
+ #include "er567_map_continuation.inc"
+ #include "er567_collision.inc"
++#include "er567_actor_prefix.inc"
+ 
+ static int er567_ready(u32 pc,const Er13OverlayContext *ctx)
+ {
+@@ -29,13 +30,14 @@
+  /* Most screened PCs still belong to the frozen generic path. Reject their
+   * ranges before touching CPU/phase state, including old phase-3/4 entries. */
+  if(!((pc>=0x518u&&pc<0xdbeu)||(pc>=0x5d1e0u&&pc<0x5d360u)||
+-      (pc>=0x5d38eu&&pc<0x5dd8eu)||(pc>=0x5de40u&&pc<0x5dedau)))return 0;
++      (pc>=0x5d38eu&&pc<0x5dd8eu)||(pc>=0x5de40u&&pc<0x5dedau)||
++      pc==0x62b56u||pc==0x62b5cu||pc==0x62b7cu))return 0;
+  if(!er567_ready(pc,ctx))return 0;
+  if(pc>=0x518u&&pc<0xdbeu)return er567_collision(ctx,pc);
+  if(pc>=0x5d1e0u&&pc<0x5d360u)return er567_scroll_word(ctx,pc);
+  if(pc>=0x5d38eu&&pc<0x5dd8eu)return er567_scroll_long(ctx,pc);
+  if(pc>=0x5de40u&&pc<0x5dedau)return er567_map_pairs(ctx,pc);
+- return 0;
++ return er567_actor_prefix(ctx,pc);
+ }
+ 
+ __attribute__((used,section(".text.erov_entry")))
+--- a/phase567/cpu/er567_board.c
++++ b/phase567/cpu/er567_board.c
+@@ -13,7 +13,7 @@
+ int er_fast(unsigned pc)
+ {
+ #if defined(ER_SATURN) || defined(ER13_OVERLAY_HOST_TEST)
+- if((pc-0x518u<=0x8a4u || pc-0x5d1e0u<=0xd3cu) &&
++ if((pc-0x518u<=0x8a4u || pc-0x5d1e0u<=0xd3cu || pc-0x62b56u<=0x26u) &&
+     er13_overlay_executor &&
+     er13_overlay_executor(pc,&er13_overlay_context,0,0))return 1;
+ #endif

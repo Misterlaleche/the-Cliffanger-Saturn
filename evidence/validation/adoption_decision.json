@@ -1,0 +1,113 @@
+{
+  "format": "r05-final-adoption-1",
+  "date": "2026-11-29",
+  "accepted": true,
+  "selected_optimizations": [
+    "dense_collision_dispatch",
+    "long_scroll_fusion",
+    "actor_prefix"
+  ],
+  "unit_tests": 186,
+  "modules": 40,
+  "unit_suite_passed": true,
+  "full_host_state_comparisons": 46770,
+  "host_routes_passed": true,
+  "all_three_native_pairs_passed_without_renderer_path_exception": true,
+  "physical_saturn_tested": false,
+  "production_memory_gate": {
+    "program_end": "0x60e3f90",
+    "engine_work_start": "0x60e4000",
+    "engine_work_end": "0x60f39a8",
+    "middle_bytes": 112,
+    "auxiliary_bytes": 33360,
+    "trace_allocation_bytes": 0,
+    "snapshot_allocation_bytes": 27300,
+    "diagnostic_phase1_trace_disabled": false,
+    "legacy_phase1_trace_omitted": true,
+    "passed": true,
+    "remaining_middle_auxiliary": [
+      0,
+      6060
+    ],
+    "scope": "Linked WRAM admission; actual allocation is checked separately in native F5 observations."
+  },
+  "overlay_required_bytes": 23972,
+  "overlay_margin_bytes": 604,
+  "overlay_sha256": "1210463d1c3f1add3e34dbb419593055bb5608b6475ebd645d4e696b5d16ef29",
+  "actor_incremental_logic_cost_ms": {
+    "5": 0.09499999999999886,
+    "6": 0.0,
+    "7": -0.30333333333333456
+  },
+  "decision": "Retain the modest F7 reduction, accepting +0.095 ms in F5 and unchanged F6 relative to two optimizations; all three measured windows improve relative to R04. Full actor routine remains generic beyond the selected prefix.",
+  "source_sha256": {
+    "phase567/cpu/er567_actor_prefix.inc": "7d079f1f8f3214288d4ca3217dc676e6f8a322d8c231307ab218247625902ea8",
+    "phase567/cpu/er567_board.c": "8ae189beaba10bc04b19a578cf0ca04bf8058d0ec4c2682cf2256330ca8aa4ed",
+    "phase567/cpu/er567_overlay.c": "2f41c46e95600c4a71fe14d8531a238e4132bace744e84f55cd20ae8187b3670"
+  },
+  "native": [
+    {
+      "passed": true,
+      "phase": 5,
+      "completed_jobs": 600,
+      "warmup_jobs": 40,
+      "control_logic_ms": 46.975,
+      "candidate_logic_ms": 44.531666666666666,
+      "logic_reduction_percent": 5.201348234876713,
+      "control_presented_per_second": 20.893866863846988,
+      "candidate_presented_per_second": 22.021879308030137,
+      "presentation_increase_percent": 5.39877300613496,
+      "final_erb_sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+      "exact_final_cpu_board_inputs_match": true,
+      "same_diagnostic_sources": true,
+      "same_runtime_and_bios": true,
+      "same_native_observer_and_configuration": true,
+      "physical_saturn_tested": false,
+      "control": "/tmp/cliffhanger-r05/bench/r04_f5_native",
+      "candidate": "/tmp/cliffhanger-r05/bench/r05_actor_f5_native",
+      "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
+    },
+    {
+      "passed": true,
+      "phase": 6,
+      "completed_jobs": 600,
+      "warmup_jobs": 40,
+      "control_logic_ms": 42.205,
+      "candidate_logic_ms": 41.495,
+      "logic_reduction_percent": 1.682265134462746,
+      "control_presented_per_second": 23.173443042020097,
+      "candidate_presented_per_second": 23.553584824205462,
+      "presentation_increase_percent": 1.640419947506544,
+      "final_erb_sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+      "exact_final_cpu_board_inputs_match": true,
+      "same_diagnostic_sources": true,
+      "same_runtime_and_bios": true,
+      "same_native_observer_and_configuration": true,
+      "physical_saturn_tested": false,
+      "control": "/tmp/cliffhanger-r05/bench/r04_f6_native",
+      "candidate": "/tmp/cliffhanger-r05/bench/r05_actor_f6_native",
+      "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
+    },
+    {
+      "passed": true,
+      "phase": 7,
+      "completed_jobs": 600,
+      "warmup_jobs": 40,
+      "control_logic_ms": 60.78666666666667,
+      "candidate_logic_ms": 59.545,
+      "logic_reduction_percent": 2.0426628646633027,
+      "control_presented_per_second": 16.20571705286191,
+      "candidate_presented_per_second": 16.54178030971849,
+      "presentation_increase_percent": 2.0737327188939947,
+      "final_erb_sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+      "exact_final_cpu_board_inputs_match": true,
+      "same_diagnostic_sources": true,
+      "same_runtime_and_bios": true,
+      "same_native_observer_and_configuration": true,
+      "physical_saturn_tested": false,
+      "control": "/tmp/cliffhanger-r05/bench/r04_f7_native",
+      "candidate": "/tmp/cliffhanger-r05/bench/r05_actor_f7_native",
+      "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
+    }
+  ]
+}

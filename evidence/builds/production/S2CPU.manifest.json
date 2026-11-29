@@ -7,23 +7,23 @@
   "header_bytes": 64,
   "alignment": 4,
   "link_base": 16777216,
-  "image_bytes": 23256,
-  "memory_bytes": 23256,
+  "image_bytes": 23808,
+  "memory_bytes": 23808,
   "entry_offset": 0,
-  "executable_bytes": 19828,
+  "executable_bytes": 20380,
   "context_abi_version": 3,
   "context_bytes": 48,
-  "file_bytes": 23412,
-  "required_block_bytes": 23412,
+  "file_bytes": 23972,
+  "required_block_bytes": 23972,
   "max_block_bytes": 24576,
   "allocator_header_bytes_excluded": 8,
-  "total_heap_cost_with_allocator_header": 23420,
-  "payload_crc32": "0xca21c11e",
-  "package_crc32": "0x4c1431f6",
-  "package_sha256": "9e9119e7a7709a4c945b72085f0b9242f43ebb78387e3d4862e117db681d5376",
-  "linked_image_sha256": "86c5d6c2eba438f0aba248b71ecc3a5499736c4f474eaa575933c36762dc6165",
-  "initial_memory_sha256": "86c5d6c2eba438f0aba248b71ecc3a5499736c4f474eaa575933c36762dc6165",
-  "relocation_count": 23,
+  "total_heap_cost_with_allocator_header": 23980,
+  "payload_crc32": "0x8692fe7",
+  "package_crc32": "0x50837b4b",
+  "package_sha256": "1210463d1c3f1add3e34dbb419593055bb5608b6475ebd645d4e696b5d16ef29",
+  "linked_image_sha256": "872250740a12a8067992c19e2e59b7c7a442821424bf8d7b47576326c51ef807",
+  "initial_memory_sha256": "872250740a12a8067992c19e2e59b7c7a442821424bf8d7b47576326c51ef807",
+  "relocation_count": 25,
   "relocations": [
     {
       "offset": 60,
@@ -33,8 +33,8 @@
       "symbol_section": ".text",
       "explicit_addend": 0,
       "type": "R_SH_DIR32",
-      "record_offset": 24164,
-      "symbol_record_offset": 23672
+      "record_offset": 24716,
+      "symbol_record_offset": 24224
     },
     {
       "offset": 64,
@@ -44,30 +44,30 @@
       "symbol_section": ".text",
       "explicit_addend": 0,
       "type": "R_SH_DIR32",
-      "record_offset": 24176,
-      "symbol_record_offset": 23768
+      "record_offset": 24728,
+      "symbol_record_offset": 24320
     },
     {
       "offset": 116,
-      "target_offset": 8360,
-      "linked_value": 16785576,
+      "target_offset": 8912,
+      "linked_value": 16786128,
       "symbol": "",
       "symbol_section": ".text",
       "explicit_addend": 0,
       "type": "R_SH_DIR32",
-      "record_offset": 24188,
-      "symbol_record_offset": 23400
+      "record_offset": 24740,
+      "symbol_record_offset": 23952
     },
     {
       "offset": 120,
-      "target_offset": 14592,
-      "linked_value": 16791808,
+      "target_offset": 15144,
+      "linked_value": 16792360,
       "symbol": "",
       "symbol_section": ".text",
       "explicit_addend": 0,
       "type": "R_SH_DIR32",
-      "record_offset": 24200,
-      "symbol_record_offset": 23400
+      "record_offset": 24752,
+      "symbol_record_offset": 23952
     },
     {
       "offset": 568,
@@ -77,213 +77,235 @@
       "symbol_section": ".text",
       "explicit_addend": 0,
       "type": "R_SH_DIR32",
-      "record_offset": 24212,
-      "symbol_record_offset": 23720
+      "record_offset": 24764,
+      "symbol_record_offset": 24272
     },
     {
-      "offset": 2288,
-      "target_offset": 19932,
-      "linked_value": 16797148,
-      "symbol": "",
-      "symbol_section": ".rodata",
-      "explicit_addend": 0,
-      "type": "R_SH_DIR32",
-      "record_offset": 24224,
-      "symbol_record_offset": 23416
-    },
-    {
-      "offset": 2292,
-      "target_offset": 21040,
-      "linked_value": 16798256,
-      "symbol": "",
-      "symbol_section": ".rodata",
-      "explicit_addend": 0,
-      "type": "R_SH_DIR32",
-      "record_offset": 24236,
-      "symbol_record_offset": 23416
-    },
-    {
-      "offset": 2432,
+      "offset": 2220,
       "target_offset": 1344,
       "linked_value": 16778560,
       "symbol": "",
       "symbol_section": ".text",
       "explicit_addend": 0,
       "type": "R_SH_DIR32",
-      "record_offset": 24248,
-      "symbol_record_offset": 23400
+      "record_offset": 24776,
+      "symbol_record_offset": 23952
     },
     {
-      "offset": 3612,
+      "offset": 2664,
+      "target_offset": 20484,
+      "linked_value": 16797700,
+      "symbol": "",
+      "symbol_section": ".rodata",
+      "explicit_addend": 0,
+      "type": "R_SH_DIR32",
+      "record_offset": 24788,
+      "symbol_record_offset": 23968
+    },
+    {
+      "offset": 2668,
+      "target_offset": 21592,
+      "linked_value": 16798808,
+      "symbol": "",
+      "symbol_section": ".rodata",
+      "explicit_addend": 0,
+      "type": "R_SH_DIR32",
+      "record_offset": 24800,
+      "symbol_record_offset": 23968
+    },
+    {
+      "offset": 2684,
       "target_offset": 1344,
       "linked_value": 16778560,
       "symbol": "",
       "symbol_section": ".text",
       "explicit_addend": 0,
       "type": "R_SH_DIR32",
-      "record_offset": 24260,
-      "symbol_record_offset": 23400
+      "record_offset": 24812,
+      "symbol_record_offset": 23952
     },
     {
-      "offset": 4116,
+      "offset": 4060,
+      "target_offset": 1344,
+      "linked_value": 16778560,
+      "symbol": "",
+      "symbol_section": ".text",
+      "explicit_addend": 0,
+      "type": "R_SH_DIR32",
+      "record_offset": 24824,
+      "symbol_record_offset": 23952
+    },
+    {
+      "offset": 4488,
+      "target_offset": 1344,
+      "linked_value": 16778560,
+      "symbol": "",
+      "symbol_section": ".text",
+      "explicit_addend": 0,
+      "type": "R_SH_DIR32",
+      "record_offset": 24836,
+      "symbol_record_offset": 23952
+    },
+    {
+      "offset": 5084,
       "target_offset": 1256,
       "linked_value": 16778472,
       "symbol": "",
       "symbol_section": ".text",
       "explicit_addend": 0,
       "type": "R_SH_DIR32",
-      "record_offset": 24272,
-      "symbol_record_offset": 23400
+      "record_offset": 24848,
+      "symbol_record_offset": 23952
     },
     {
-      "offset": 4576,
+      "offset": 5456,
       "target_offset": 1256,
       "linked_value": 16778472,
       "symbol": "",
       "symbol_section": ".text",
       "explicit_addend": 0,
       "type": "R_SH_DIR32",
-      "record_offset": 24284,
-      "symbol_record_offset": 23400
+      "record_offset": 24860,
+      "symbol_record_offset": 23952
     },
     {
-      "offset": 4956,
-      "target_offset": 19456,
-      "linked_value": 16796672,
+      "offset": 5832,
+      "target_offset": 1256,
+      "linked_value": 16778472,
+      "symbol": "",
+      "symbol_section": ".text",
+      "explicit_addend": 0,
+      "type": "R_SH_DIR32",
+      "record_offset": 24872,
+      "symbol_record_offset": 23952
+    },
+    {
+      "offset": 6436,
+      "target_offset": 1256,
+      "linked_value": 16778472,
+      "symbol": "",
+      "symbol_section": ".text",
+      "explicit_addend": 0,
+      "type": "R_SH_DIR32",
+      "record_offset": 24884,
+      "symbol_record_offset": 23952
+    },
+    {
+      "offset": 6444,
+      "target_offset": 20008,
+      "linked_value": 16797224,
       "symbol": "___ashlsi3_r0",
       "symbol_section": ".text",
       "explicit_addend": 0,
       "type": "R_SH_DIR32",
-      "record_offset": 24296,
-      "symbol_record_offset": 23784
+      "record_offset": 24896,
+      "symbol_record_offset": 24336
     },
     {
-      "offset": 5368,
-      "target_offset": 1256,
-      "linked_value": 16778472,
-      "symbol": "",
-      "symbol_section": ".text",
-      "explicit_addend": 0,
-      "type": "R_SH_DIR32",
-      "record_offset": 24308,
-      "symbol_record_offset": 23400
-    },
-    {
-      "offset": 5748,
-      "target_offset": 1256,
-      "linked_value": 16778472,
-      "symbol": "",
-      "symbol_section": ".text",
-      "explicit_addend": 0,
-      "type": "R_SH_DIR32",
-      "record_offset": 24320,
-      "symbol_record_offset": 23400
-    },
-    {
-      "offset": 6196,
-      "target_offset": 1256,
-      "linked_value": 16778472,
-      "symbol": "",
-      "symbol_section": ".text",
-      "explicit_addend": 0,
-      "type": "R_SH_DIR32",
-      "record_offset": 24332,
-      "symbol_record_offset": 23400
-    },
-    {
-      "offset": 6524,
-      "target_offset": 1256,
-      "linked_value": 16778472,
-      "symbol": "",
-      "symbol_section": ".text",
-      "explicit_addend": 0,
-      "type": "R_SH_DIR32",
-      "record_offset": 24344,
-      "symbol_record_offset": 23400
-    },
-    {
-      "offset": 7016,
-      "target_offset": 1256,
-      "linked_value": 16778472,
-      "symbol": "",
-      "symbol_section": ".text",
-      "explicit_addend": 0,
-      "type": "R_SH_DIR32",
-      "record_offset": 24356,
-      "symbol_record_offset": 23400
-    },
-    {
-      "offset": 7020,
-      "target_offset": 19644,
-      "linked_value": 16796860,
+      "offset": 6448,
+      "target_offset": 20196,
+      "linked_value": 16797412,
       "symbol": "___lshrsi3_r0",
       "symbol_section": ".text",
       "explicit_addend": 0,
       "type": "R_SH_DIR32",
-      "record_offset": 24368,
-      "symbol_record_offset": 23688
+      "record_offset": 24908,
+      "symbol_record_offset": 24240
     },
     {
-      "offset": 7044,
+      "offset": 6804,
+      "target_offset": 1256,
+      "linked_value": 16778472,
+      "symbol": "",
+      "symbol_section": ".text",
+      "explicit_addend": 0,
+      "type": "R_SH_DIR32",
+      "record_offset": 24920,
+      "symbol_record_offset": 23952
+    },
+    {
+      "offset": 7248,
+      "target_offset": 1256,
+      "linked_value": 16778472,
+      "symbol": "",
+      "symbol_section": ".text",
+      "explicit_addend": 0,
+      "type": "R_SH_DIR32",
+      "record_offset": 24932,
+      "symbol_record_offset": 23952
+    },
+    {
+      "offset": 7824,
+      "target_offset": 1256,
+      "linked_value": 16778472,
+      "symbol": "",
+      "symbol_section": ".text",
+      "explicit_addend": 0,
+      "type": "R_SH_DIR32",
+      "record_offset": 24944,
+      "symbol_record_offset": 23952
+    },
+    {
+      "offset": 7848,
       "target_offset": 1344,
       "linked_value": 16778560,
       "symbol": "",
       "symbol_section": ".text",
       "explicit_addend": 0,
       "type": "R_SH_DIR32",
-      "record_offset": 24380,
-      "symbol_record_offset": 23400
+      "record_offset": 24956,
+      "symbol_record_offset": 23952
     },
     {
-      "offset": 7412,
+      "offset": 8204,
       "target_offset": 1344,
       "linked_value": 16778560,
       "symbol": "",
       "symbol_section": ".text",
       "explicit_addend": 0,
       "type": "R_SH_DIR32",
-      "record_offset": 24392,
-      "symbol_record_offset": 23400
+      "record_offset": 24968,
+      "symbol_record_offset": 23952
     },
     {
-      "offset": 7892,
+      "offset": 8644,
       "target_offset": 1344,
       "linked_value": 16778560,
       "symbol": "",
       "symbol_section": ".text",
       "explicit_addend": 0,
       "type": "R_SH_DIR32",
-      "record_offset": 24404,
-      "symbol_record_offset": 23400
+      "record_offset": 24980,
+      "symbol_record_offset": 23952
     },
     {
-      "offset": 8316,
+      "offset": 8908,
       "target_offset": 1344,
       "linked_value": 16778560,
       "symbol": "",
       "symbol_section": ".text",
       "explicit_addend": 0,
       "type": "R_SH_DIR32",
-      "record_offset": 24416,
-      "symbol_record_offset": 23400
+      "record_offset": 24992,
+      "symbol_record_offset": 23952
     },
     {
-      "offset": 10964,
-      "target_offset": 19644,
-      "linked_value": 16796860,
+      "offset": 11516,
+      "target_offset": 20196,
+      "linked_value": 16797412,
       "symbol": "___lshrsi3_r0",
       "symbol_section": ".text",
       "explicit_addend": 0,
       "type": "R_SH_DIR32",
-      "record_offset": 24428,
-      "symbol_record_offset": 23688
+      "record_offset": 25004,
+      "symbol_record_offset": 24240
     }
   ],
   "sections": [
     {
       "name": ".text",
       "offset": 0,
-      "bytes": 19828,
+      "bytes": 20380,
       "elf_type": 1,
       "elf_flags": 6,
       "mutable": false,
@@ -291,7 +313,7 @@
     },
     {
       "name": ".rodata",
-      "offset": 19828,
+      "offset": 20380,
       "bytes": 3426,
       "elf_type": 1,
       "elf_flags": 2,
@@ -301,7 +323,7 @@
   ],
   "named_undefined_symbols": [],
   "relocation_note": "Apply delta to linked DIR32 words. SH retained RELA addends do not alone reconstruct section-relative linked words.",
-  "elf": "/tmp/cliffhanger-r05/bench/r05_production/resources/phase567_overlay.elf",
-  "elf_sha256": "76ff326320d8c4541bb7913838b082fe8c271739254cb3b7c7692f0bb358e251",
+  "elf": "/tmp/cliffhanger-r05/bench/r05_actor_production/resources/phase567_overlay.elf",
+  "elf_sha256": "940a0272dd767be02f9273f95d1dc66a1400f163d53026d5c10e2852bdddc52a",
   "packager_sha256": "595c5cf959a0ea4959a940ab77c94659881533f54eaf7f9cf92524356606b676"
 }

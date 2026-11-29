@@ -1,9 +1,10 @@
 # R05: selección precalculada de instrucciones de colisión
 
 Esta nota documenta el **primer candidato, sólo con dispatch de colisiones**.
-Sus tamaños y hash corresponden a esa etapa. El checkpoint combinado incorpora
-también la fusión de scroll y se describe en `README_R05.md` y
-`docs/r05_scroll_fusion.md`; su bloque final ocupa 23.412 bytes.
+Sus tamaños y hash corresponden a esa etapa. El checkpoint final incorpora
+también la fusión de scroll y los prefijos de actores, descritos en
+`README_R05.md`, `docs/r05_scroll_fusion.md` y `docs/r05_actor_prefix.md`.
+El bloque final de las tres optimizaciones ocupa 23.972 bytes.
 
 ## Diseño y alcance
 

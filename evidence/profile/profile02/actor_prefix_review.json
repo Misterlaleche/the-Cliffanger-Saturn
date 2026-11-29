@@ -1,0 +1,26 @@
+{
+  "review": "read-only independent actor prefix review",
+  "source_sha256": {
+    "er567_actor_prefix.inc": "7d079f1f8f3214288d4ca3217dc676e6f8a322d8c231307ab218247625902ea8",
+    "er567_overlay.c": "2f41c46e95600c4a71fe14d8531a238e4132bace744e84f55cd20ae8187b3670",
+    "er567_board.c": "8ae189beaba10bc04b19a578cf0ca04bf8058d0ec4c2682cf2256330ca8aa4ed"
+  },
+  "matches_observed_green_inputs": {
+    "er567_actor_prefix.inc": true,
+    "er567_overlay.c": true,
+    "er567_board.c": true
+  },
+  "observed_green_stdout_sha256": "c78964f8375cb7ee8d5a24266dcbb9c9bc2726056593d9820f00280588c076b1",
+  "observed_green_stdout": "core_pin pc=62b56 next=62b6e ppc=62b68 ir=26d fault=62b6c valid=1 sr=2714 debt=-19 bus=8\ncore_pin pc=62b5c next=62b6e ppc=62b68 ir=26d fault=62b6c valid=1 sr=2714 debt=-19 bus=7\ncore_pin pc=62b7c next=62b8e ppc=62b88 ir=26d fault=62b8c valid=1 sr=2714 debt=-19 bus=7\n{\"cases\":1364,\"matched\":1071,\"safe_declines\":293,\"guards\":25,\"core_pins\":3}\n",
+  "legacy_membership_sha256": "8916733fd547c46e2dbca99905eea122598568de62f90a68acf8c3c024902a03",
+  "gateway_even_pcs": 20,
+  "legacy_candidates": [],
+  "static_findings": [],
+  "remaining_gates": [
+    "overlay memory gate",
+    "resident relink margin",
+    "full joined-state route comparison",
+    "uninstrumented native A/B and final native equivalence"
+  ],
+  "scope": "No candidate source modified and no performance claim. Existing author tests read, not rerun."
+}

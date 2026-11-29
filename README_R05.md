@@ -2,8 +2,9 @@
 
 Fecha: 29 de noviembre de 2026. Base: R04 de siete fases.
 
-Este checkpoint incorpora dos optimizaciones comprobadas de CPU: selección
-precalculada de instrucciones de colisión y fusión de grupos de scroll largo.
+Este checkpoint incorpora tres optimizaciones comprobadas de CPU: selección
+precalculada de instrucciones de colisión, fusión de grupos de scroll largo
+y ejecución especializada de prefijos de movimiento de actores.
 Mejora las tres ventanas nativas medidas y conserva sus estados finales. El
 objetivo de 53–55 estados nuevos por segundo **todavía no se ha alcanzado**.
 
@@ -17,14 +18,14 @@ son segundos de ejecución del ordenador anfitrión.
 
 | Ventana | Lógica R04 | Lógica R05 | Reducción del coste | Estados nuevos/s R04 | Estados nuevos/s R05 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| F5, checkpoint 54382 | 46,9750 ms | 44,4367 ms | 5,4036 % | 20,8939 | 22,0761 |
+| F5, checkpoint 54382 | 46,9750 ms | 44,5317 ms | 5,2013 % | 20,8939 | 22,0219 |
 | F6, checkpoint 68400 | 42,2050 ms | 41,4950 ms | 1,6823 % | 23,1734 | 23,5536 |
-| F7 inicial, checkpoint 76201 | 60,7867 ms | 59,8483 ms | 1,5436 % | 16,2057 | 16,4584 |
+| F7 inicial, checkpoint 76201 | 60,7867 ms | 59,5450 ms | 2,0427 % | 16,2057 | 16,5418 |
 
 Las comparaciones completas están en
-`evidence/native/r05_fusion_f5/paired_r04_comparison.json`,
-`evidence/native/r05_fusion_f6/paired_r04_comparison.json` y
-`evidence/native/r05_fusion_f7/paired_r04_comparison.json` del paquete de
+`evidence/native/r05_actor_f5/paired_r04_comparison.json`,
+`evidence/native/r05_actor_f6/paired_r04_comparison.json` y
+`evidence/native/r05_actor_f7/paired_r04_comparison.json` del paquete de
 evidencia. Incluyen hashes de ERB final, campos observados de CPU/Board,
 entradas, número de trabajos, presentaciones, runtime y diagnóstico.
 
@@ -55,14 +56,25 @@ sobrevive al grupo. El camino individual continúa atendiendo presupuestos
 cortos y entradas parciales. Se verifica contra el intérprete original y un
 fixture independiente de R04. Véase `docs/r05_scroll_fusion.md`.
 
+Los prefijos de actores admiten tres cabezas exactas de la ROM original:
+`0x62B56`, `0x62B5C` y `0x62B7C`. Ejecutan grupos de cinco o seis instrucciones
+que integran velocidad y posición; conservan las escrituras intermedias,
+flags, deuda y fault PC originales. Los presupuestos cortos y las direcciones
+no admitidas siguen por el ejecutor anterior. El gateway añade 16 bytes de
+código residente, absorbidos por la alineación de esta construcción. Véase
+`docs/r05_actor_prefix.md`.
+
 El candidato sólo de colisiones era ligeramente más rápido en F5 y F6. La
 fusión añade 0,0933 ms y 0,0350 ms, respectivamente, en esas ventanas, y ahorra
 0,6283 ms adicionales en F7. Se mantiene por la mejora en la fase más lenta.
-El resultado combinado de la tabla anterior es el que se entrega.
+El prefijo de actores ahorra otros 0,3033 ms en F7, añade 0,0950 ms en F5 y
+deja F6 igual frente a la etapa de dos optimizaciones. Se adopta con ese
+compromiso explícito. El resultado de las tres optimizaciones de la tabla
+anterior es el que se entrega; los checkpoints intermedios quedan conservados.
 
 ## Validación y memoria
 
-- **183 pruebas aprobadas en 39 módulos**, con la suite original y las ocho
+- **186 pruebas aprobadas en 40 módulos**, con la suite original y las once
   pruebas nuevas. Cada módulo se ejecuta en un proceso nuevo, sin omitir
   pruebas ni modificar fixtures. El recibo final marca `complete: true`.
 - **46.770 comparaciones exactas** de estados host de 56.744 bytes frente al
@@ -75,14 +87,26 @@ El resultado combinado de la tabla anterior es el que se entrega.
 - El test ampliado de scroll conserva 45.811 casos originales y añade 243
   casos dirigidos, 512 de valores/CCR y 28 de callbacks. Las revisiones
   independientes no encontraron defectos bloqueantes.
+- El prefijo de actores supera 1.364 casos, con 1.071 admisiones equivalentes,
+  293 rechazos intactos, 25 guardas y tres comprobaciones explícitas del core.
+  Su gateway se comprueba con once entradas y seis fronteras, incluidos los
+  protocolos anteriores de fallback, desinstalación y pending.
 - La auditoría de los **17.564 archivos** del manifiesto R04 no encuentra
-  ausencias y sólo detecta dos archivos existentes modificados:
-  `phase567/cpu/er567_collision.inc` y `phase567/cpu/er567_scroll.inc`.
+  ausencias: 17.560 son idénticos y sólo cuatro archivos existentes cambian,
+  dentro de `phase567/cpu/`: `er567_collision.inc`, `er567_scroll.inc`,
+  `er567_board.c` y `er567_overlay.c`.
 - La compilación normal y las tres compilaciones diagnósticas pasan sus
-  gates originales. El bloque de overlay requiere **23.412 / 24.576 bytes**:
-  quedan **1.164 bytes**. ABI3 y contexto de 48 bytes permanecen iguales.
+  gates originales. El bloque de overlay requiere **23.972 / 24.576 bytes**:
+  quedan **604 bytes**. Su imagen de memoria ocupa 23.808 bytes. ABI3 y el
+  contexto de 48 bytes permanecen iguales.
   La construcción normal conserva 112 bytes entre programa y área del motor;
   el área auxiliar admite el snapshot de 27.300 bytes y deja 6.060 bytes.
+
+SHA256 del paquete final del overlay:
+
+```text
+1210463d1c3f1add3e34dbb419593055bb5608b6475ebd645d4e696b5d16ef29
+```
 
 El núcleo 68000, la lógica congelada de R04, el SDK, los constructores,
 recursos, renderizador y audio mantienen los hashes originales. Los nuevos
@@ -102,7 +126,10 @@ El segundo perfil diagnóstico de F7 distingue 27 grupos de entradas al
 despachador. El bloque de actores `0x62B56–0x62FFF` acumula 10,9329 ms por
 actualización, y `0x60510–0x60FFF` acumula 4,6104 ms, en ese build instrumentado.
 El primero representa aproximadamente el 20,02 % del tiempo medido dentro de
-`er_fast`. Son los siguientes candidatos de investigación.
+`er_fast`. Una traza adicional delimita sus lotes a la rutina
+`0x62B56–0x62C66`: no tiene loop interno; la repetición viene del recorrido de
+actores llamador. El nuevo prefijo sólo cubre una parte pequeña. El cuerpo
+restante de esa rutina y el segundo grupo son los siguientes candidatos.
 
 Estos valores incluyen lotes completos clasificados por su PC inicial: no son
 costes exclusivos de las instrucciones que caen dentro del rango. La
@@ -114,6 +141,8 @@ para priorizar y no se usa como evidencia de ganancia de producción.
 El perfil conserva el candidato sólo de colisiones, anterior a la fusión, y
 su estado final coincide con R04. Sus fuentes, categorías, recibos, ELF,
 capturas y limitaciones se conservan en `evidence/profile/profile02/`.
+No se ha vuelto a atribuir ese coste completo al código final: los ahorros
+aceptados proceden de los A/B de la tabla, y no de restar tiempos instrumentados.
 
 ## Cómo aplicar el checkpoint
 
@@ -127,7 +156,7 @@ dos paquetes base en el mismo árbol:
 
 Sobre una copia de ese árbol, copiar el contenido de `changes/` conservando
 las rutas relativas. `CHANGES_SHA256.json` identifica exactamente los archivos
-de la ampliación. Los originales de los dos archivos sustituidos y los
+de la ampliación. Los originales de los cuatro archivos sustituidos y los
 patches se incluyen en la evidencia, para revisar o revertir esos cambios.
 Los manifiestos históricos R04 se conservan con sus hashes originales.
 
@@ -137,6 +166,7 @@ Desde la raíz del proyecto resultante:
 python3 tools/phase567_perf/gen_collision_dispatch.py
 python3 -m unittest discover -s tests -p test_stage567_collision_dispatch.py -v
 python3 -m unittest discover -s tests -p test_stage567_scroll_fusion.py -v
+python3 -m unittest discover -s tests -p test_stage567_actor_prefix.py -v
 python3 tools/phase567_perf/build_overlay.py /tmp/edrandy-r05-overlay
 python3 build_late_perf.py --output /tmp/edrandy-r05-production
 ```
@@ -156,6 +186,11 @@ hash antes de compararlo con el candidato recién compilado. Para otro sistema
 host, hay que reconstruir y fijar un control desde los paquetes R04 antes de
 aplicar los cambios.
 
+Si el extractor no conserva el permiso de ejecución, aplicarlo al control
+incluido con `chmod +x evidence/r04_control/replay`. El ZIP registra los
+permisos de los archivos. El argumento opcional `--candidate-label` identifica
+la variante de código en el resumen sin cambiar la comparación de estados.
+
 El CLI histórico `tools/phase567_perf/compare_routes.py` utiliza un control
 con `ER567_DISABLE_CPU`: es otra comparación, no sustituye al control R04 de
 este checkpoint.
@@ -174,10 +209,20 @@ python3 tools/phase567_perf/run_benchmark.py \
 
 Los checkpoints de F5 y F6 son `54382_active` y `68400_sample`.
 `verification_tools/compare_native.py` compara las observaciones y ERB antes
-de calcular diferencias de tiempo. Se conservan resúmenes, estados finales,
+de calcular diferencias de tiempo. Valida también que los recibos de comando
+y resumen concuerden y que runtime, BIOS, observadores y opciones coincidan
+por función, aunque cambien las rutas. Sus pruebas rechazan identidades
+discordantes, un observador cambiado o un ERB distinto incluso si queda un
+archivo final antiguo. Se conservan resúmenes, estados finales,
 fuentes diagnósticas, mapas, ELF y recibos de las construcciones de control y
 candidatas. Los discos temporales de diagnóstico se pueden reconstruir; no
 forman parte de esta entrega. La BIOS y el runtime son dependencias externas.
+
+Un ensayo de actores en un snapshot reubicado pasó los estados, pero el
+comparador rechazó el hash literal del wrapper de renderer por la ruta de su
+include. Se conserva como exploratorio. La entrega usa tres nuevas mediciones
+desde el ROOT original, con los hashes literales coincidentes y sin excepciones
+en las comprobaciones de comparación.
 
 La igualdad validada y la mejora medida cubren lo descrito aquí. El siguiente
 salto hacia 53–55 estados nuevos por segundo requiere reducir mucho más el

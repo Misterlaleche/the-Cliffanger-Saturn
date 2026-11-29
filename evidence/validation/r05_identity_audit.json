@@ -1,17 +1,65 @@
 {
-  "checked": 17564,
-  "missing": [],
-  "changed": [
+  "format": "edrandy-r05-actor-identity-audit-1",
+  "root": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
+  "manifest": "FILES_R04_SHA256.json",
+  "manifest_sha256": "0a43addbc58f7d01a99fd936db3f28377cae108af03a65ab194bbf633e420f16",
+  "manifest_format": "edrandy-r04-complete-source-union-1",
+  "manifest_unchanged_during_audit": true,
+  "started_at_utc": "2026-11-29T06:53:39.356145+00:00",
+  "finished_at_utc": "2026-11-29T06:53:45.787735+00:00",
+  "seconds": 6.432,
+  "expected_files": 17564,
+  "manifest_files": 17564,
+  "verified_files": 17564,
+  "matching_files": 17560,
+  "verified_bytes": 1552417190,
+  "modified_files_count": 4,
+  "modified_files": [
+    {
+      "path": "phase567/cpu/er567_board.c",
+      "before_sha256": "6d0b611b543e4ef31f5d49941a285b5545c101deb3f5005bf4f66e7b59822648",
+      "after_sha256": "8ae189beaba10bc04b19a578cf0ca04bf8058d0ec4c2682cf2256330ca8aa4ed",
+      "before_bytes": 934,
+      "after_bytes": 956,
+      "expected_change": true
+    },
     {
       "path": "phase567/cpu/er567_collision.inc",
-      "r04": "ad590eadc7e91db0bfea8ee5c6b1321b553f06dd1a606ecf0c2dd3b96a3e0bc0",
-      "current": "54099059bfdb3a3ee0f6a4755cc11cb90dfdba9dbfed37b1ab97e11fcf47b90e"
+      "before_sha256": "ad590eadc7e91db0bfea8ee5c6b1321b553f06dd1a606ecf0c2dd3b96a3e0bc0",
+      "after_sha256": "54099059bfdb3a3ee0f6a4755cc11cb90dfdba9dbfed37b1ab97e11fcf47b90e",
+      "before_bytes": 10760,
+      "after_bytes": 10843,
+      "expected_change": true
+    },
+    {
+      "path": "phase567/cpu/er567_overlay.c",
+      "before_sha256": "3735b6a4966bd63c851b70bcd2909d09a37362fe7b652df355a4ff77f22ed0e5",
+      "after_sha256": "2f41c46e95600c4a71fe14d8531a238e4132bace744e84f55cd20ae8187b3670",
+      "before_bytes": 2187,
+      "after_bytes": 2295,
+      "expected_change": true
     },
     {
       "path": "phase567/cpu/er567_scroll.inc",
-      "r04": "68f8688338b47d2eaa4f1868ddc4646b7743b92ac3e3e197e126096cadbc0d19",
-      "current": "939bf4ab4e467da21aac5f8d0b06478c30ff2eab0eb8a60ef82cb62d7822760d"
+      "before_sha256": "68f8688338b47d2eaa4f1868ddc4646b7743b92ac3e3e197e126096cadbc0d19",
+      "after_sha256": "939bf4ab4e467da21aac5f8d0b06478c30ff2eab0eb8a60ef82cb62d7822760d",
+      "before_bytes": 4990,
+      "after_bytes": 5724,
+      "expected_change": true
     }
   ],
-  "passed": true
+  "expected_modified_files": [
+    "phase567/cpu/er567_board.c",
+    "phase567/cpu/er567_collision.inc",
+    "phase567/cpu/er567_overlay.c",
+    "phase567/cpu/er567_scroll.inc"
+  ],
+  "unexpected_modified_files": [],
+  "expected_modified_files_not_observed": [],
+  "missing_files": [],
+  "errors": [],
+  "changed_during_audit": [],
+  "complete": true,
+  "passed": true,
+  "scope": "All files pinned by the R04 manifest; new files outside that manifest are permitted and are not evaluated by this audit. No production files were written and no builds or tests were launched."
 }

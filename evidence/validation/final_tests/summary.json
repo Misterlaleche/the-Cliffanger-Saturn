@@ -1,153 +1,22 @@
 {
+  "format": "r05-actor-complete-suite-1",
   "passed": true,
   "complete": true,
-  "modules": 39,
-  "expected_modules": 39,
-  "tests": 183,
-  "runner": "Separate unchanged unittest discovery process for each module; no skips or fixture changes.",
+  "modules": 40,
+  "expected_modules": 40,
+  "tests": 186,
+  "expected_tests": 186,
+  "all_completed_modules_passed": true,
+  "failed_modules": [],
+  "skipped": 0,
+  "production_source_unchanged": true,
+  "test_sources_unchanged": true,
+  "seconds": 199.144,
+  "runner": "Each test*.py in tests, phase34/tests, phase567/tests, phase567/reference runs in a separate /usr/bin/python3 -B -m unittest discover process. No skips or fixture changes.",
   "results": [
     {
-      "module": "phase34/tests/test_module.py",
-      "source_sha256": "9023b8df70e0e90d9973a3f9992f3b6c17e22201540ec05386b7aa09f159687c",
-      "command": [
-        "/usr/bin/python3",
-        "-B",
-        "-m",
-        "unittest",
-        "discover",
-        "-s",
-        "phase34/tests",
-        "-p",
-        "test_module.py",
-        "-v"
-      ],
-      "exit_code": 0,
-      "tests": 2,
-      "seconds": 0.614,
-      "log": "phase34_tests_test_module.py.log"
-    },
-    {
-      "module": "phase34/tests/test_route.py",
-      "source_sha256": "46e7e32bebec18ae901ea24fac5323555e9eed235a681a4ec666a2b14d1198be",
-      "command": [
-        "/usr/bin/python3",
-        "-B",
-        "-m",
-        "unittest",
-        "discover",
-        "-s",
-        "phase34/tests",
-        "-p",
-        "test_route.py",
-        "-v"
-      ],
-      "exit_code": 0,
-      "tests": 3,
-      "seconds": 0.084,
-      "log": "phase34_tests_test_route.py.log"
-    },
-    {
-      "module": "phase34/tests/test_stage_assets.py",
-      "source_sha256": "d767e9a447577a77b769601d251ae9b9cf1fd957a34ee80afd9cd151cd247bee",
-      "command": [
-        "/usr/bin/python3",
-        "-B",
-        "-m",
-        "unittest",
-        "discover",
-        "-s",
-        "phase34/tests",
-        "-p",
-        "test_stage_assets.py",
-        "-v"
-      ],
-      "exit_code": 0,
-      "tests": 7,
-      "seconds": 16.822,
-      "log": "phase34_tests_test_stage_assets.py.log"
-    },
-    {
-      "module": "phase34/tests/test_stage_audio.py",
-      "source_sha256": "5f1060b1ddc3fe70ddeb3f8f4d5bf53802c75debcaeee3180550429fcadec649",
-      "command": [
-        "/usr/bin/python3",
-        "-B",
-        "-m",
-        "unittest",
-        "discover",
-        "-s",
-        "phase34/tests",
-        "-p",
-        "test_stage_audio.py",
-        "-v"
-      ],
-      "exit_code": 0,
-      "tests": 11,
-      "seconds": 2.689,
-      "log": "phase34_tests_test_stage_audio.py.log"
-    },
-    {
-      "module": "phase567/reference/test_reference.py",
-      "source_sha256": "93a2ef8a5202422b8683dc26f0fc061e620b78fcd234dd9ca4f9d39833ba153d",
-      "command": [
-        "/usr/bin/python3",
-        "-B",
-        "-m",
-        "unittest",
-        "discover",
-        "-s",
-        "phase567/reference",
-        "-p",
-        "test_reference.py",
-        "-v"
-      ],
-      "exit_code": 0,
-      "tests": 4,
-      "seconds": 0.794,
-      "log": "phase567_reference_test_reference.py.log"
-    },
-    {
-      "module": "phase567/tests/test_audio_backend.py",
-      "source_sha256": "a007ddf682230f2932a3be7098d40cbe423ccda640febc988bd91ff184acb183",
-      "command": [
-        "/usr/bin/python3",
-        "-B",
-        "-m",
-        "unittest",
-        "discover",
-        "-s",
-        "phase567/tests",
-        "-p",
-        "test_audio_backend.py",
-        "-v"
-      ],
-      "exit_code": 0,
-      "tests": 13,
-      "seconds": 1.857,
-      "log": "phase567_tests_test_audio_backend.py.log"
-    },
-    {
-      "module": "phase567/tests/test_stage_audio.py",
-      "source_sha256": "e74d3d53d8e65106734ca78ab16f56777b3995d5fc3995bd0b034911cf837ba8",
-      "command": [
-        "/usr/bin/python3",
-        "-B",
-        "-m",
-        "unittest",
-        "discover",
-        "-s",
-        "phase567/tests",
-        "-p",
-        "test_stage_audio.py",
-        "-v"
-      ],
-      "exit_code": 0,
-      "tests": 11,
-      "seconds": 2.575,
-      "log": "phase567_tests_test_stage_audio.py.log"
-    },
-    {
       "module": "tests/test_audio_bank.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "8c3fcd2af4f2ec2486b7cc3fb117fdfda9a0934f7e3dbbbd305a6da4cd2052f8",
       "command": [
         "/usr/bin/python3",
@@ -163,11 +32,17 @@
       ],
       "exit_code": 0,
       "tests": 2,
-      "seconds": 0.11,
-      "log": "tests_test_audio_bank.py.log"
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 0.121,
+      "log": "tests_test_audio_bank.py.log",
+      "log_sha256": "32bf090372218a95ba872e73b40d1dc4b6af96118ccd776b29483ee4bd70dcec",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_logic_clock.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "1a6d7adf5e485053daec21b537ab5e4b8a7e33b2de45df1996c0c23f16fa4d99",
       "command": [
         "/usr/bin/python3",
@@ -183,11 +58,17 @@
       ],
       "exit_code": 0,
       "tests": 5,
-      "seconds": 0.121,
-      "log": "tests_test_logic_clock.py.log"
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 0.126,
+      "log": "tests_test_logic_clock.py.log",
+      "log_sha256": "bb4a9035c10f5f4a9ba3d74d9baf5ee7001481acb778740446090c8af48e17b2",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_phase2_assets.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "3c7030e0bd0f2410a4ed4e63801b9aaaaea439070360c2f6e0abdf9ffae244b1",
       "command": [
         "/usr/bin/python3",
@@ -203,11 +84,17 @@
       ],
       "exit_code": 0,
       "tests": 13,
-      "seconds": 3.847,
-      "log": "tests_test_phase2_assets.py.log"
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 3.423,
+      "log": "tests_test_phase2_assets.py.log",
+      "log_sha256": "c1ef58805b63f2b43b6bfc150806de59021eb0bca81e72d146a8aaa32c2b63a6",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_phase34_audio_backend.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "c2eb98186a809cde6f8bef392f6984e81a811e0012b0eea676f0bfb44a4727bb",
       "command": [
         "/usr/bin/python3",
@@ -223,11 +110,17 @@
       ],
       "exit_code": 0,
       "tests": 4,
-      "seconds": 0.636,
-      "log": "tests_test_phase34_audio_backend.py.log"
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 0.595,
+      "log": "tests_test_phase34_audio_backend.py.log",
+      "log_sha256": "f44820c8e5ec32d593bf0b80aba48eca20e39bb20e4043a5d41f67cc96bf0dcc",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_phase34_build_gates.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "4255bed06c9fcf565fb7ce0d64495c989755f93072f841fc7a7636ee52e6e6ab",
       "command": [
         "/usr/bin/python3",
@@ -243,11 +136,17 @@
       ],
       "exit_code": 0,
       "tests": 2,
-      "seconds": 0.102,
-      "log": "tests_test_phase34_build_gates.py.log"
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 0.072,
+      "log": "tests_test_phase34_build_gates.py.log",
+      "log_sha256": "9fab5d19a2a5cb0e9e444f92abb37073e061d7b9ad3583eada2bae84f2c3cc16",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_phase34_cpu.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "cb3d4945a75c91d9565d423a4dd36bb8a24b55adc1ff0694c0fe2bcaf8bd255d",
       "command": [
         "/usr/bin/python3",
@@ -263,11 +162,17 @@
       ],
       "exit_code": 0,
       "tests": 3,
-      "seconds": 33.312,
-      "log": "tests_test_phase34_cpu.py.log"
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 30.227,
+      "log": "tests_test_phase34_cpu.py.log",
+      "log_sha256": "795822d4f401fa86977f528ce72ec4acd6ad601d1acef3683a94c9c3c8c2a17d",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_phase34_cpu_color.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "31fd8ec93fa7c2dc6dbf157929f8de554685b07c205f389bc84a1a7b0b6574b9",
       "command": [
         "/usr/bin/python3",
@@ -283,11 +188,17 @@
       ],
       "exit_code": 0,
       "tests": 1,
-      "seconds": 0.265,
-      "log": "tests_test_phase34_cpu_color.py.log"
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 0.261,
+      "log": "tests_test_phase34_cpu_color.py.log",
+      "log_sha256": "bdf50c9a6a3153b9de8e099a4cfc8cb40d4b9e61709e0233a9cfeaf0750ddbe9",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_phase34_graphics.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "b53c3d740e1146b82d5c43f53a3cbffcd4da90244d47df419ab5f95a251bfdd0",
       "command": [
         "/usr/bin/python3",
@@ -303,11 +214,17 @@
       ],
       "exit_code": 0,
       "tests": 4,
-      "seconds": 1.287,
-      "log": "tests_test_phase34_graphics.py.log"
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 1.473,
+      "log": "tests_test_phase34_graphics.py.log",
+      "log_sha256": "8927be442221cc7673ce3d7df6962c8618e455be41a98d854cd09b960e18fe90",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_phase34_main_adapter.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "78fee2d4708e322d822f27b057e66009249aa2e5e7c916e237eb613e64e098e4",
       "command": [
         "/usr/bin/python3",
@@ -323,11 +240,17 @@
       ],
       "exit_code": 0,
       "tests": 1,
-      "seconds": 0.158,
-      "log": "tests_test_phase34_main_adapter.py.log"
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 0.138,
+      "log": "tests_test_phase34_main_adapter.py.log",
+      "log_sha256": "6154be605ace08a7f59632ac8fca53e4c26019e46ebdf778271e80c861e696fa",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_phase34_native_controller.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "91216416757b87010b7271256357d2973e38b182fa825b1a33a5e4a5aa6c3062",
       "command": [
         "/usr/bin/python3",
@@ -343,11 +266,17 @@
       ],
       "exit_code": 0,
       "tests": 8,
-      "seconds": 0.083,
-      "log": "tests_test_phase34_native_controller.py.log"
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 0.079,
+      "log": "tests_test_phase34_native_controller.py.log",
+      "log_sha256": "34d0c565a12b3d0e10040c1a30b7c333a14c2fa485ef87f23e700f13785ff67d",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_phase34_runner.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "87559f612cb31a458283b89798a26ab95c555db8f74ea00a51305ced4d76f4a4",
       "command": [
         "/usr/bin/python3",
@@ -363,11 +292,17 @@
       ],
       "exit_code": 0,
       "tests": 1,
-      "seconds": 0.319,
-      "log": "tests_test_phase34_runner.py.log"
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 0.285,
+      "log": "tests_test_phase34_runner.py.log",
+      "log_sha256": "f26d76d7e0c2e0df49cfc7328ff4d0ca69d83d29705c510676b90d2c1a5d46a9",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_raster_lines.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "d4ba3c4870b7b41c7f1b2727bb16398e14babac6c7e0a91341de8100c12ad057",
       "command": [
         "/usr/bin/python3",
@@ -383,11 +318,17 @@
       ],
       "exit_code": 0,
       "tests": 3,
-      "seconds": 0.119,
-      "log": "tests_test_raster_lines.py.log"
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 0.098,
+      "log": "tests_test_raster_lines.py.log",
+      "log_sha256": "bbecbee5a6afaa06f588346435117d4b4188468056e596d7f6e4f75a4dfe2704",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_render_memory.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "f0323311bdff802b17105e18c10dea3f70798a2c1a7b12ba39efad922dc9d429",
       "command": [
         "/usr/bin/python3",
@@ -403,11 +344,17 @@
       ],
       "exit_code": 0,
       "tests": 8,
-      "seconds": 0.679,
-      "log": "tests_test_render_memory.py.log"
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 0.568,
+      "log": "tests_test_render_memory.py.log",
+      "log_sha256": "f43c5b3b513a1f8ee369feca684582bb4987c6ebac8f41663cb28ce55f87d444",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_rom_cache.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "890417983ff98a056e85498baa036125badfb58fa90d5764365b9cf198d08ded",
       "command": [
         "/usr/bin/python3",
@@ -423,11 +370,17 @@
       ],
       "exit_code": 0,
       "tests": 5,
+      "skipped": 0,
+      "unittest_status": "OK",
       "seconds": 0.505,
-      "log": "tests_test_rom_cache.py.log"
+      "log": "tests_test_rom_cache.py.log",
+      "log_sha256": "cfcc5bf8f3cec690cc6546462f80a1c0a7dbeebf1d47338bef209bffa85d6b62",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_scene.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "1e69f553a4be5bb46ed9d4eaf2d04657c304bdac4831ac735697907c9aa1a48c",
       "command": [
         "/usr/bin/python3",
@@ -443,11 +396,17 @@
       ],
       "exit_code": 0,
       "tests": 4,
-      "seconds": 0.09,
-      "log": "tests_test_scene.py.log"
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 0.126,
+      "log": "tests_test_scene.py.log",
+      "log_sha256": "c06ffcc771a8e03620dda4773d7e269646591764bc7fdba8cd107452a8e6a690",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_sprite_cache.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "b1b18adcf42d64efbdfbc87b7e7af985ae053cf5e17d1f812842c5da291b15f8",
       "command": [
         "/usr/bin/python3",
@@ -463,11 +422,43 @@
       ],
       "exit_code": 0,
       "tests": 5,
-      "seconds": 0.092,
-      "log": "tests_test_sprite_cache.py.log"
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 0.097,
+      "log": "tests_test_sprite_cache.py.log",
+      "log_sha256": "8277e0c78afeb2e5848087f453e467799d075c5a4b14614e5d3ff49a016c76aa",
+      "source_unchanged": true,
+      "passed": true
+    },
+    {
+      "module": "tests/test_stage567_actor_prefix.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
+      "source_sha256": "47226657fc0535a5843bbbef33b3ca2edc17c657d56a28db776db9fb820c937b",
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_stage567_actor_prefix.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "tests": 3,
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 25.607,
+      "log": "tests_test_stage567_actor_prefix.py.log",
+      "log_sha256": "7d28cab17ee4a4c2296d46ba1973063f8f3f1c4bf95bb36720ffee7ec1c3ac0b",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_stage567_collision_cpu.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "861decc42b09fd568a64e28f7d3cb9966fe9bcd827a00693a25596f977258f27",
       "command": [
         "/usr/bin/python3",
@@ -483,11 +474,17 @@
       ],
       "exit_code": 0,
       "tests": 2,
-      "seconds": 38.257,
-      "log": "tests_test_stage567_collision_cpu.py.log"
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 33.969,
+      "log": "tests_test_stage567_collision_cpu.py.log",
+      "log_sha256": "9f619b80d417445e8a87cae619fb03435189ca6e784a085429a43610b4b5365f",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_stage567_collision_dispatch.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "52cd97f91dc21fd7b7d65b65ed63472a431904a9429ea4c36c0663763ddcefea",
       "command": [
         "/usr/bin/python3",
@@ -503,11 +500,17 @@
       ],
       "exit_code": 0,
       "tests": 6,
-      "seconds": 0.266,
-      "log": "tests_test_stage567_collision_dispatch.py.log"
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 0.236,
+      "log": "tests_test_stage567_collision_dispatch.py.log",
+      "log_sha256": "6edec91c22ec35ebefaed95d2794704f099f7be512a94579c1cb1c161e5c3588",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_stage567_cpu.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "4525faf56f50ef2cd27c97ffdaf676a81baaa810aa273df7ff3110f7b9b60052",
       "command": [
         "/usr/bin/python3",
@@ -523,11 +526,17 @@
       ],
       "exit_code": 0,
       "tests": 2,
-      "seconds": 18.405,
-      "log": "tests_test_stage567_cpu.py.log"
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 15.907,
+      "log": "tests_test_stage567_cpu.py.log",
+      "log_sha256": "de858e18980ceb48576be2dd002097babaf63f5f9bee72bbd978ac79b0757c12",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_stage567_diagnostic.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "82cf3ee38543c19193f2a30f2946ea2f424d35fc67491a39011b765be60eaf4b",
       "command": [
         "/usr/bin/python3",
@@ -543,11 +552,17 @@
       ],
       "exit_code": 0,
       "tests": 2,
-      "seconds": 0.088,
-      "log": "tests_test_stage567_diagnostic.py.log"
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 0.076,
+      "log": "tests_test_stage567_diagnostic.py.log",
+      "log_sha256": "8cab8a1b3324b0894f9e343887f2247489f809c844642b04afc210bb112a8936",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_stage567_disc.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "b530d43941367c41259d8820f2137e55635b730a1d7ac0715dc8ba0ce9f491b5",
       "command": [
         "/usr/bin/python3",
@@ -563,11 +578,17 @@
       ],
       "exit_code": 0,
       "tests": 1,
+      "skipped": 0,
+      "unittest_status": "OK",
       "seconds": 0.175,
-      "log": "tests_test_stage567_disc.py.log"
+      "log": "tests_test_stage567_disc.py.log",
+      "log_sha256": "55fff06c013187a159c70fbd8ebb9764988f20fe2acbd87b02ebee40ca0eed01",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_stage567_gateway.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "71a240be7e99a0df8b58ae0ea1803fc89a391f7f6029e516ae45e65f1e72418e",
       "command": [
         "/usr/bin/python3",
@@ -583,11 +604,17 @@
       ],
       "exit_code": 0,
       "tests": 1,
-      "seconds": 11.074,
-      "log": "tests_test_stage567_gateway.py.log"
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 10.978,
+      "log": "tests_test_stage567_gateway.py.log",
+      "log_sha256": "6466328cf8561eed0461f40d1aeed6b700152d7492bcf84c88eee7fb362a5625",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_stage567_graphics.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "8982b0bc5be96818d7b0c2c617063bbc5f899b1b7e9904580a4ba31c91284706",
       "command": [
         "/usr/bin/python3",
@@ -603,11 +630,17 @@
       ],
       "exit_code": 0,
       "tests": 12,
-      "seconds": 17.205,
-      "log": "tests_test_stage567_graphics.py.log"
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 17.424,
+      "log": "tests_test_stage567_graphics.py.log",
+      "log_sha256": "fa2e964c76ca4dde6f760021bd790d74a91888a6cd3c6add7ce24cd33e4bf9f6",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_stage567_map_cpu.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "b48fb8f9bf4f9d27fe4bfcd5cb472fa41f48bc791b7e6e97690fffffcfe11c04",
       "command": [
         "/usr/bin/python3",
@@ -623,11 +656,17 @@
       ],
       "exit_code": 0,
       "tests": 2,
-      "seconds": 14.564,
-      "log": "tests_test_stage567_map_cpu.py.log"
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 15.269,
+      "log": "tests_test_stage567_map_cpu.py.log",
+      "log_sha256": "4a4deef57570d81511e826a0e220499660b44bd39b9ce37bc350b3c9b8e374e7",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_stage567_native_controller.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "4abe61432d84a8f2f84d3570a02b9419b8047bd965feba5c8b0576ba2d2afb4e",
       "command": [
         "/usr/bin/python3",
@@ -643,11 +682,17 @@
       ],
       "exit_code": 0,
       "tests": 3,
-      "seconds": 0.058,
-      "log": "tests_test_stage567_native_controller.py.log"
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 0.064,
+      "log": "tests_test_stage567_native_controller.py.log",
+      "log_sha256": "1e438578b603fc90d6188b14b3279fec7204e4bc1214dffba10ab14573fc6b6f",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_stage567_overlay_build.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "cc07431cffb9e5b88aed18dc318aa68d99abc59c371f232602cb68447de729d2",
       "command": [
         "/usr/bin/python3",
@@ -663,11 +708,17 @@
       ],
       "exit_code": 0,
       "tests": 1,
-      "seconds": 4.182,
-      "log": "tests_test_stage567_overlay_build.py.log"
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 4.176,
+      "log": "tests_test_stage567_overlay_build.py.log",
+      "log_sha256": "853c6ea83d60fbf0a0e9b4c5b27c3d2d850166adf4e25d11aa3e040c613b4228",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_stage567_pack.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "b13ee625b78cb351d97e1fb225f7f9ed7feb40c9b59e23ff898402c86cfc0cc1",
       "command": [
         "/usr/bin/python3",
@@ -683,11 +734,17 @@
       ],
       "exit_code": 0,
       "tests": 6,
+      "skipped": 0,
+      "unittest_status": "OK",
       "seconds": 0.105,
-      "log": "tests_test_stage567_pack.py.log"
+      "log": "tests_test_stage567_pack.py.log",
+      "log_sha256": "df0815c425a815b5302bebd67083509cff85ecf54d8fbb65df663aaf2e67e75b",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_stage567_perf_benchmark.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "1b0a932095594ad1d8be0367665a1f1e51772b2e245c6ade4fc23a66ba3e243e",
       "command": [
         "/usr/bin/python3",
@@ -703,11 +760,17 @@
       ],
       "exit_code": 0,
       "tests": 17,
-      "seconds": 1.91,
-      "log": "tests_test_stage567_perf_benchmark.py.log"
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 2.035,
+      "log": "tests_test_stage567_perf_benchmark.py.log",
+      "log_sha256": "3a4ca357cf7d01ff33db9def3b506c80fa62b209ec43b85b8807f6b8beeaacb1",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_stage567_resources.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "48d9481c90b944b56cc84a2b67a439b9aeb9492f0cf43f391f54d625e86c1726",
       "command": [
         "/usr/bin/python3",
@@ -723,11 +786,17 @@
       ],
       "exit_code": 0,
       "tests": 1,
-      "seconds": 0.097,
-      "log": "tests_test_stage567_resources.py.log"
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 0.072,
+      "log": "tests_test_stage567_resources.py.log",
+      "log_sha256": "5f435e8341b1da232d0d84eca22c0ca87e9cbdf1f935a55e781c606b503343d6",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_stage567_scroll_fusion.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "32b47fc9513274bf1025de94746d0193d1d328e3c3519bddd76ff32bfc3127ee",
       "command": [
         "/usr/bin/python3",
@@ -743,11 +812,17 @@
       ],
       "exit_code": 0,
       "tests": 2,
-      "seconds": 15.568,
-      "log": "tests_test_stage567_scroll_fusion.py.log"
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 15.368,
+      "log": "tests_test_stage567_scroll_fusion.py.log",
+      "log_sha256": "ec88834a1efd127a55debfdca76659dff7d00ec98dbea948016e7bed03ff6bbc",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_stage567_sequence.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "87c1a857785e2d8fb9476cdba059ef30989f60b131040d38d751d5f313849b88",
       "command": [
         "/usr/bin/python3",
@@ -763,11 +838,17 @@
       ],
       "exit_code": 0,
       "tests": 1,
-      "seconds": 0.315,
-      "log": "tests_test_stage567_sequence.py.log"
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 0.303,
+      "log": "tests_test_stage567_sequence.py.log",
+      "log_sha256": "213a069215d3f8986231eabc306faad44cc5e397a574ba0dc9623a062717e67c",
+      "source_unchanged": true,
+      "passed": true
     },
     {
       "module": "tests/test_viewport.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
       "source_sha256": "185526bbdbd1d3d769d546f0ed9b8cf38931444060d00241a9964774b8ca6bdc",
       "command": [
         "/usr/bin/python3",
@@ -783,8 +864,195 @@
       ],
       "exit_code": 0,
       "tests": 4,
-      "seconds": 0.168,
-      "log": "tests_test_viewport.py.log"
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 0.179,
+      "log": "tests_test_viewport.py.log",
+      "log_sha256": "a67d420e5f9f44e085afcf692b8db6a84962435c36cb45101e8c5fbdad3b6965",
+      "source_unchanged": true,
+      "passed": true
+    },
+    {
+      "module": "phase34/tests/test_module.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
+      "source_sha256": "9023b8df70e0e90d9973a3f9992f3b6c17e22201540ec05386b7aa09f159687c",
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "phase34/tests",
+        "-p",
+        "test_module.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "tests": 2,
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 0.461,
+      "log": "phase34_tests_test_module.py.log",
+      "log_sha256": "6c24fb73c07b38ec90d9f2b6172372cf9c53747e43805786c6e9e2542f0bbea2",
+      "source_unchanged": true,
+      "passed": true
+    },
+    {
+      "module": "phase34/tests/test_route.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
+      "source_sha256": "46e7e32bebec18ae901ea24fac5323555e9eed235a681a4ec666a2b14d1198be",
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "phase34/tests",
+        "-p",
+        "test_route.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "tests": 3,
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 0.061,
+      "log": "phase34_tests_test_route.py.log",
+      "log_sha256": "55889861c5c611652c4d4a70c58b9d356b4bf8c2dfc484585b4c45c0e6e220c6",
+      "source_unchanged": true,
+      "passed": true
+    },
+    {
+      "module": "phase34/tests/test_stage_assets.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
+      "source_sha256": "d767e9a447577a77b769601d251ae9b9cf1fd957a34ee80afd9cd151cd247bee",
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "phase34/tests",
+        "-p",
+        "test_stage_assets.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "tests": 7,
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 11.593,
+      "log": "phase34_tests_test_stage_assets.py.log",
+      "log_sha256": "2fcf215a364c49311f14ad9659b7d5ccc4f7dc77ba1bc271ee6122db577c1505",
+      "source_unchanged": true,
+      "passed": true
+    },
+    {
+      "module": "phase34/tests/test_stage_audio.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
+      "source_sha256": "5f1060b1ddc3fe70ddeb3f8f4d5bf53802c75debcaeee3180550429fcadec649",
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "phase34/tests",
+        "-p",
+        "test_stage_audio.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "tests": 11,
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 2.53,
+      "log": "phase34_tests_test_stage_audio.py.log",
+      "log_sha256": "b94205c9e1c460f495bb38daef20a3dbb9928ae49e025f9faf65846c9d11cbca",
+      "source_unchanged": true,
+      "passed": true
+    },
+    {
+      "module": "phase567/tests/test_audio_backend.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
+      "source_sha256": "a007ddf682230f2932a3be7098d40cbe423ccda640febc988bd91ff184acb183",
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "phase567/tests",
+        "-p",
+        "test_audio_backend.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "tests": 13,
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 1.681,
+      "log": "phase567_tests_test_audio_backend.py.log",
+      "log_sha256": "6a5533af8adff66b5a46272ada42c1bc300785c9dda1817398457552a1fbb6ec",
+      "source_unchanged": true,
+      "passed": true
+    },
+    {
+      "module": "phase567/tests/test_stage_audio.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
+      "source_sha256": "e74d3d53d8e65106734ca78ab16f56777b3995d5fc3995bd0b034911cf837ba8",
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "phase567/tests",
+        "-p",
+        "test_stage_audio.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "tests": 11,
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 2.034,
+      "log": "phase567_tests_test_stage_audio.py.log",
+      "log_sha256": "015a63cc5e45c1c6d7aeba52bc8e98d7b3defc4259d006b226b342ea16d1e05c",
+      "source_unchanged": true,
+      "passed": true
+    },
+    {
+      "module": "phase567/reference/test_reference.py",
+      "cwd": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
+      "source_sha256": "93a2ef8a5202422b8683dc26f0fc061e620b78fcd234dd9ca4f9d39833ba153d",
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "phase567/reference",
+        "-p",
+        "test_reference.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "tests": 4,
+      "skipped": 0,
+      "unittest_status": "OK",
+      "seconds": 0.613,
+      "log": "phase567_reference_test_reference.py.log",
+      "log_sha256": "456348e9fcfdc25b48ee0dcb3f4a5874c5aae4eff6e4864f58fef75a6cd8d067",
+      "source_unchanged": true,
+      "passed": true
     }
   ]
 }

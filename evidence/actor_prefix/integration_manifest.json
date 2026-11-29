@@ -1,0 +1,32 @@
+{
+  "format": "r05-actor-prefix-portable-integration-1",
+  "native_decision": "pending parent route and native A/B decision",
+  "production_code": {
+    "phase567/cpu/er567_actor_prefix.inc": "7d079f1f8f3214288d4ca3217dc676e6f8a322d8c231307ab218247625902ea8",
+    "phase567/cpu/er567_board.c": "8ae189beaba10bc04b19a578cf0ca04bf8058d0ec4c2682cf2256330ca8aa4ed",
+    "phase567/cpu/er567_overlay.c": "2f41c46e95600c4a71fe14d8531a238e4132bace744e84f55cd20ae8187b3670"
+  },
+  "tests_and_documentation": {
+    "docs/r05_actor_prefix.md": "50b8c93475535dd9d336d9118ddb102a34e54b5cb6d4b6894b3a5c315a09cb92",
+    "tests/test_stage567_actor_prefix.py": "47226657fc0535a5843bbbef33b3ca2edc17c657d56a28db776db9fb820c937b",
+    "tools/phase567_perf/actor_prefix_differential.c": "efd64f4e6bc673c3873d504831fdf20d4005e28fc7aced4754879c7d9eb3c505",
+    "tools/phase567_perf/actor_prefix_gateway.c": "f33f31cfd3bb7bdf7990bea80c88c7deda25716e56c6898ae53282a1ec71ccdf",
+    "tools/phase567_perf/fixtures/actor_prefix_world_v3.json": "011267ed963eaa946b39786cd8cba7b5e809098bc81c8cfec1d4953f160fe911"
+  },
+  "expected_control_sha256": {
+    "phase567/cpu/er567_actor_prefix.inc": null,
+    "phase567/cpu/er567_board.c": "6d0b611b543e4ef31f5d49941a285b5545c101deb3f5005bf4f66e7b59822648",
+    "phase567/cpu/er567_overlay.c": "3735b6a4966bd63c851b70bcd2909d09a37362fe7b652df355a4ff77f22ed0e5"
+  },
+  "original_oracle_sha256": "0c51f55f32c2f2883e6e4c3e25256f76fdcfdd1c6e5b43b05aa915a14d11838b",
+  "original_gateway_test_sha256": "71a240be7e99a0df8b58ae0ea1803fc89a391f7f6029e516ae45e65f1e72418e",
+  "unchanged_gates_sha256": {
+    "build_late_perf.py": "93ee4a672ca5cdc823565385882ecedd18bde4255a2d58016ce2f89c7ebdcd88",
+    "tools/phase567_perf/build_overlay.py": "271b8a266f551f60fafd70d3e9f38219b4e4f6b57fc2eed9512b7e805b4d05ce"
+  },
+  "portable_validation": {
+    "differential": "portable_green/differential/3.stdout.log",
+    "gateway": "portable_green/gateway/1.stdout.log",
+    "all_passed": true
+  }
+}

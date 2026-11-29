@@ -3,7 +3,7 @@
   "source_unchanged_during_validation": true,
   "frames": 46770,
   "control": "Original R04",
-  "candidate": "R05 dense collision dispatch and long-scroll fusion",
+  "candidate": "R05 collision dispatch, scroll fusion and actor prefix",
   "cases": [
     {
       "format": "edrandy-r04-route-comparison-1",
@@ -44,14 +44,14 @@
           "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/54382_active.erb",
           "54382",
           "93776",
-          "/tmp/cliffhanger-r05/routes_fusion/54382_active/control_entries.tsv"
+          "/tmp/cliffhanger-r05/routes_actor/54382_active/control_entries.tsv"
         ],
         "candidate": [
-          "/tmp/cliffhanger-r05/routes_fusion/candidate",
+          "/tmp/cliffhanger-r05/routes_actor/candidate",
           "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/54382_active.erb",
           "54382",
           "93776",
-          "/tmp/cliffhanger-r05/routes_fusion/54382_active/candidate_entries.tsv"
+          "/tmp/cliffhanger-r05/routes_actor/54382_active/candidate_entries.tsv"
         ]
       },
       "scope": "Full joined host state: original R04 versus R05. Not SH2 timing.",
@@ -97,14 +97,14 @@
           "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/68400_sample.erb",
           "68400",
           "69300",
-          "/tmp/cliffhanger-r05/routes_fusion/68400_sample/control_entries.tsv"
+          "/tmp/cliffhanger-r05/routes_actor/68400_sample/control_entries.tsv"
         ],
         "candidate": [
-          "/tmp/cliffhanger-r05/routes_fusion/candidate",
+          "/tmp/cliffhanger-r05/routes_actor/candidate",
           "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/68400_sample.erb",
           "68400",
           "69300",
-          "/tmp/cliffhanger-r05/routes_fusion/68400_sample/candidate_entries.tsv"
+          "/tmp/cliffhanger-r05/routes_actor/68400_sample/candidate_entries.tsv"
         ]
       },
       "scope": "Full joined host state: original R04 versus R05. Not SH2 timing.",
@@ -150,14 +150,14 @@
           "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/76201_active.erb",
           "76201",
           "77101",
-          "/tmp/cliffhanger-r05/routes_fusion/76201_active/control_entries.tsv"
+          "/tmp/cliffhanger-r05/routes_actor/76201_active/control_entries.tsv"
         ],
         "candidate": [
-          "/tmp/cliffhanger-r05/routes_fusion/candidate",
+          "/tmp/cliffhanger-r05/routes_actor/candidate",
           "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/76201_active.erb",
           "76201",
           "77101",
-          "/tmp/cliffhanger-r05/routes_fusion/76201_active/candidate_entries.tsv"
+          "/tmp/cliffhanger-r05/routes_actor/76201_active/candidate_entries.tsv"
         ]
       },
       "scope": "Full joined host state: original R04 versus R05. Not SH2 timing.",
@@ -203,14 +203,14 @@
           "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/79200_sample.erb",
           "79200",
           "80100",
-          "/tmp/cliffhanger-r05/routes_fusion/79200_sample/control_entries.tsv"
+          "/tmp/cliffhanger-r05/routes_actor/79200_sample/control_entries.tsv"
         ],
         "candidate": [
-          "/tmp/cliffhanger-r05/routes_fusion/candidate",
+          "/tmp/cliffhanger-r05/routes_actor/candidate",
           "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/79200_sample.erb",
           "79200",
           "80100",
-          "/tmp/cliffhanger-r05/routes_fusion/79200_sample/candidate_entries.tsv"
+          "/tmp/cliffhanger-r05/routes_actor/79200_sample/candidate_entries.tsv"
         ]
       },
       "scope": "Full joined host state: original R04 versus R05. Not SH2 timing.",
@@ -256,14 +256,14 @@
           "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/cold/70500_sample.erb",
           "70500",
           "71400",
-          "/tmp/cliffhanger-r05/routes_fusion/cold_70500_sample/control_entries.tsv"
+          "/tmp/cliffhanger-r05/routes_actor/cold_70500_sample/control_entries.tsv"
         ],
         "candidate": [
-          "/tmp/cliffhanger-r05/routes_fusion/candidate",
+          "/tmp/cliffhanger-r05/routes_actor/candidate",
           "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/cold/70500_sample.erb",
           "70500",
           "71400",
-          "/tmp/cliffhanger-r05/routes_fusion/cold_70500_sample/candidate_entries.tsv"
+          "/tmp/cliffhanger-r05/routes_actor/cold_70500_sample/candidate_entries.tsv"
         ]
       },
       "scope": "Full joined host state: original R04 versus R05. Not SH2 timing.",
@@ -309,14 +309,14 @@
           "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/90000_sample.erb",
           "90000",
           "93776",
-          "/tmp/cliffhanger-r05/routes_fusion/90000_sample/control_entries.tsv"
+          "/tmp/cliffhanger-r05/routes_actor/90000_sample/control_entries.tsv"
         ],
         "candidate": [
-          "/tmp/cliffhanger-r05/routes_fusion/candidate",
+          "/tmp/cliffhanger-r05/routes_actor/candidate",
           "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/90000_sample.erb",
           "90000",
           "93776",
-          "/tmp/cliffhanger-r05/routes_fusion/90000_sample/candidate_entries.tsv"
+          "/tmp/cliffhanger-r05/routes_actor/90000_sample/candidate_entries.tsv"
         ]
       },
       "scope": "Full joined host state: original R04 versus R05. Not SH2 timing.",

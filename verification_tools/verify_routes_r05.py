@@ -15,6 +15,7 @@ def main():
     p.add_argument('--control', type=Path, required=True)
     p.add_argument('--control-receipt', type=Path, required=True)
     p.add_argument('--output', type=Path, required=True)
+    p.add_argument('--candidate-label', default='R05 current candidate')
     a = p.parse_args()
     root = a.project.resolve()
     sys.path.insert(0, str(root))
@@ -56,7 +57,7 @@ def main():
     summary = {'passed':stable and len(reports)==len(cases) and all(r['passed'] for r in reports),
                'source_unchanged_during_validation':stable,
                'frames':sum(r['frames'] for r in reports), 'control':'Original R04',
-               'candidate':'R05 dense collision dispatch and long-scroll fusion', 'cases':reports}
+               'candidate':a.candidate_label, 'cases':reports}
     (output/'summary.json').write_text(json.dumps(summary,indent=2)+'\n')
     print(json.dumps({k:v for k,v in summary.items() if k!='cases'}),flush=True)
     return 0 if summary['passed'] else 1

@@ -1,5 +1,9 @@
 # R05: fusión exacta de los grupos de scroll largo
 
+Esta nota conserva las medidas de la etapa intermedia con colisiones y
+scroll. La entrega final también incluye el prefijo de actores y requiere
+23.972 bytes; sus resultados finales están en `README_R05.md`.
+
 El bloque original de ROM `0x5D38E–0x5DD8C` contiene grupos de tres
 instrucciones: lectura de un long en D1, suma de D1 al destino y aplicación de
 la máscara `0x003FFFFF` al destino. Hay 128 grupos directos y 128 inversos.

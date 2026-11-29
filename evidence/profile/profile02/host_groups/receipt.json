@@ -1,0 +1,102 @@
+{
+  "format": "r05-host-generic-batch-coverage-1",
+  "scope": "Instruction retirement coverage and exact entry/exit PCs inside two inclusive generic er_fast groups; guest charged cycles are not native timings.",
+  "window": {
+    "checkpoint": 76201,
+    "warmup": 40,
+    "measured_jobs": 600,
+    "first_board_tick": 76241,
+    "end_board_tick": 76841
+  },
+  "input_sha256": {
+    "/tmp/cliffhanger-r05/native_profile/profile02/source_snapshot/project/logic/board.c": "f86468822b7035cb5c4dc1475b0819a7f745b49332f3b536ea78e770183ff466",
+    "/tmp/cliffhanger-r05/native_profile/profile02/source_snapshot/project/logic/fast_cpu.inc": "ab418ab892402c73ddccc90231efb0981e5da1e5bd8634c3340a0fd43e82ef1c",
+    "/tmp/cliffhanger-r05/native_profile/profile02/source_snapshot/phase567/cpu/er567_board.c": "6d0b611b543e4ef31f5d49941a285b5545c101deb3f5005bf4f66e7b59822648",
+    "/tmp/cliffhanger-r05/native_profile/profile02/source_snapshot/tools/phase567_perf/replay.c": "343cc4636c9f807dbff2eab837d3fdae2d9d8c94483cf3b02635fb3c8f7f1c37",
+    "/tmp/cliffhanger-r05/native_profile/profile02/source_snapshot/tools/phase567_perf/host_build.py": "8a82a42f698b618c914f48c1c87e03dfd36dbb2c4434beb6e0c0f8e098a3e894"
+  },
+  "input_unchanged": true,
+  "temporary_source_sha256": {
+    "/tmp/cliffhanger-r05/native_profile/profile02/host_groups/replay_trace.c": "2810c53fbf169a5cdd3d1a0f4666212c0b1eca03dda9eef0120194d11337551e",
+    "/tmp/cliffhanger-r05/native_profile/profile02/host_groups/adapter_trace.c": "cd05fbcc7b51e6e9ac56a28e813c691c91c716adc02f64f74fded9a5b2057346",
+    "/tmp/cliffhanger-r05/native_profile/profile02/host_groups/board_trace.c": "7b9d5701a343f8eb4e2fb28492e6453be3085478f9cd1165c9974d7060014645",
+    "/tmp/cliffhanger-r05/native_profile/profile02/host_groups/fast_cpu_trace.inc": "dc822d5f2d408e0ebdb507e974f41891857a9e10169c0a7b04dec734373b6f98"
+  },
+  "compile_commands": [
+    [
+      "cc",
+      "-O2",
+      "-std=gnu99",
+      "-DER_TRANSLATE",
+      "-DER13_OVERLAY_HOST_TEST",
+      "-DER567_TEST_TRACE",
+      "-I/tmp/cliffhanger-r05/native_profile/profile02/source_snapshot/project/logic",
+      "-I/tmp/cliffhanger-r05/native_profile/profile02/source_snapshot/project/logic/core/include",
+      "-UER567_TEST_TRACE",
+      "-DER_EXPORT",
+      "-c",
+      "/tmp/cliffhanger-r05/native_profile/profile02/source_snapshot/project/logic/phase34_overlay.c",
+      "-o",
+      "/tmp/cliffhanger-r05/native_profile/profile02/host_groups/replay_trace.frozen.o"
+    ],
+    [
+      "objcopy",
+      "--redefine-sym",
+      "erov_entry=er567_frozen_overlay",
+      "/tmp/cliffhanger-r05/native_profile/profile02/host_groups/replay_trace.frozen.o"
+    ],
+    [
+      "cc",
+      "-O2",
+      "-std=gnu99",
+      "-DER_TRANSLATE",
+      "-DER13_OVERLAY_HOST_TEST",
+      "-DER567_TEST_TRACE",
+      "-I/tmp/cliffhanger-r05/native_profile/profile02/source_snapshot/project/logic",
+      "-I/tmp/cliffhanger-r05/native_profile/profile02/source_snapshot/project/logic/core/include",
+      "-UER567_TEST_TRACE",
+      "-DER_EXPORT",
+      "/tmp/cliffhanger-r05/native_profile/profile02/host_groups/replay_trace.c",
+      "/tmp/cliffhanger-r05/native_profile/profile02/source_snapshot/phase567/cpu/er567_overlay.c",
+      "/tmp/cliffhanger-r05/native_profile/profile02/host_groups/replay_trace.frozen.o",
+      "/tmp/cliffhanger-r05/native_profile/profile02/source_snapshot/project/logic/core/src/m68k/m68k.c",
+      "/tmp/cliffhanger-r05/native_profile/profile02/source_snapshot/project/logic/core/src/m68k/ops_arith.c",
+      "/tmp/cliffhanger-r05/native_profile/profile02/source_snapshot/project/logic/core/src/m68k/ops_bit.c",
+      "/tmp/cliffhanger-r05/native_profile/profile02/source_snapshot/project/logic/core/src/m68k/ops_control.c",
+      "/tmp/cliffhanger-r05/native_profile/profile02/source_snapshot/project/logic/core/src/m68k/ops_logic.c",
+      "/tmp/cliffhanger-r05/native_profile/profile02/source_snapshot/project/logic/core/src/m68k/ops_move.c",
+      "-o",
+      "/tmp/cliffhanger-r05/native_profile/profile02/host_groups/replay_trace"
+    ]
+  ],
+  "instrumented_binary_sha256": "ed7150e2ee5b5d0565ddbc16d26ed956b34f317839403495606fb9a7bb4ae5ff",
+  "control_binary_sha256": "9f82f6b2a644593e2e4f14b9b775a148b1fb89e23db188c375316b3f3ab6cbab",
+  "checkpoint_sha256": "431000eafe0cbf683c3d12e61394f65b2d01c4ec0ee0d4200cc506667f59bdd6",
+  "instrumented": {
+    "command": [
+      "/tmp/cliffhanger-r05/native_profile/profile02/host_groups/replay_trace",
+      "/tmp/cliffhanger-r05/native_profile/profile02/source_snapshot/evidence/r03/route/76201_active.erb",
+      "76201",
+      "76841",
+      "/tmp/cliffhanger-r05/native_profile/profile02/host_groups/coverage.tsv"
+    ],
+    "state_stream_sha256": "3df6fb7a41297b3f0f0248311a8f9f7ce1803b104f4e5e06d67b29b2bc22aebd",
+    "state_stream_bytes": 36316346,
+    "exit_status": 0
+  },
+  "control_r04": {
+    "command": [
+      "/tmp/cliffhanger-r05/current_profile/replay",
+      "/tmp/cliffhanger-r05/native_profile/profile02/source_snapshot/evidence/r03/route/76201_active.erb",
+      "76201",
+      "76841",
+      "/tmp/cliffhanger-r05/native_profile/profile02/host_groups/control_entries.tsv"
+    ],
+    "state_stream_sha256": "3df6fb7a41297b3f0f0248311a8f9f7ce1803b104f4e5e06d67b29b2bc22aebd",
+    "state_stream_bytes": 36316346,
+    "exit_status": 0
+  },
+  "exact_state_stream_match": true,
+  "coverage_sha256": "8738ececf179fc1da9249a25f1ff73e5c40c5d385d541052218b3c7a39b49165",
+  "elapsed_seconds": 14.455428321001818
+}

@@ -38,20 +38,21 @@
     "project/logic/core/src/m68k/ops_arith.c": "0a331a6e6fc3778be6ad689f822c0d54420663c693989d37afa3d5cb3404e99e",
     "project/logic/core/src/m68k/m68k_internal.h": "90be1b52d99224cbbfd16d33645696758198d3fe0c45e3bc6dba1b1365f5ffd8",
     "project/logic/core/src/m68k/m68k.c": "f6e0f82a46557a3e76198fef51d9a9313cf830ba418780c184e46e992c70378b",
+    "phase567/cpu/er567_actor_prefix.inc": "7d079f1f8f3214288d4ca3217dc676e6f8a322d8c231307ab218247625902ea8",
     "phase567/cpu/er567_collision_dispatch.inc": "27f04568870b945899c78e794bea2f9cab6aa8c6f5a30624c9ebbdc0170cd688",
     "phase567/cpu/er567_scroll.inc": "939bf4ab4e467da21aac5f8d0b06478c30ff2eab0eb8a60ef82cb62d7822760d",
-    "phase567/cpu/er567_overlay.c": "3735b6a4966bd63c851b70bcd2909d09a37362fe7b652df355a4ff77f22ed0e5",
+    "phase567/cpu/er567_overlay.c": "2f41c46e95600c4a71fe14d8531a238e4132bace744e84f55cd20ae8187b3670",
     "phase567/cpu/er567_map_continuation.inc": "4e6f4c2639e8c4b8494898a25723bc7cba1bd815455db59c34ae81b4d2a51fa6",
     "phase567/cpu/er567_collision_words.inc": "44189d9f81d16112c1f78d433fff7d649a558eb7e8e488c983badbb1e9b4c0a4",
     "phase567/cpu/er567_collision.inc": "54099059bfdb3a3ee0f6a4755cc11cb90dfdba9dbfed37b1ab97e11fcf47b90e",
-    "phase567/cpu/er567_board.c": "6d0b611b543e4ef31f5d49941a285b5545c101deb3f5005bf4f66e7b59822648",
+    "phase567/cpu/er567_board.c": "8ae189beaba10bc04b19a578cf0ca04bf8058d0ec4c2682cf2256330ca8aa4ed",
     "phase567/cpu/INTEGRACION_R04.md": "04672085165b4be024ec5215e7c6bb91e8f319031313d63661a835ac5111bd75",
     "tools/phase567_perf/replay.c": "343cc4636c9f807dbff2eab837d3fdae2d9d8c94483cf3b02635fb3c8f7f1c37",
     "tools/phase567_perf/host_build.py": "8a82a42f698b618c914f48c1c87e03dfd36dbb2c4434beb6e0c0f8e098a3e894",
     "tools/phase567_perf/compare_routes.py": "9a152a4f6bc9d1c3627df9d7aa4eb2e22725e76ac1c2328413314f9cb0f8906c"
   },
-  "candidate_binary_sha256": "ef4a886ef91d609b7e5902d59988a0f0fe9d2e178a4346dd60a4b5626b1a67d2",
+  "candidate_binary_sha256": "4e738bc2107bfbf1b8b39c04632570906c75734ec1b302e64c0129d8881d7d58",
   "control_binary_sha256": "9f82f6b2a644593e2e4f14b9b775a148b1fb89e23db188c375316b3f3ab6cbab",
   "control_receipt_sha256": "ec7c9b9a03e80d3e5f6a9d282607da0279a915f54f1c84873bc4c35b18e6f1a5",
-  "driver_sha256": "5f28701a26b409f4de34f5c29c453cf386a21a6801cceb5548d6cc8c71c688ca"
+  "driver_sha256": "ed9b8a91d8dfe5ec8a20946139ac428b9abc982b32b29b942b08f54766347fc7"
 }
