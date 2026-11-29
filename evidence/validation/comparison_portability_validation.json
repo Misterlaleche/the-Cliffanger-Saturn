@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "checks": [
+    "actual_pair",
+    "relocated_paths_and_renamed_bios",
+    "changed_bios_rejected",
+    "inconsistent_command_and_summary_rejected",
+    "changed_observer_rejected",
+    "changed_python_observer_rejected",
+    "missing_python_observer_role_rejected",
+    "changed_cache_option_rejected",
+    "different_receipt_selected_erb_rejected_despite_stale_final_file",
+    "changed_erb_rejected"
+  ]
+}

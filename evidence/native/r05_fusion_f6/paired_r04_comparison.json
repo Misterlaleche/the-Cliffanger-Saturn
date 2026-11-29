@@ -13,8 +13,9 @@
   "exact_final_cpu_board_inputs_match": true,
   "same_diagnostic_sources": true,
   "same_runtime_and_bios": true,
+  "same_native_observer_and_configuration": true,
   "physical_saturn_tested": false,
   "control": "/tmp/cliffhanger-r05/bench/r04_f6_native",
   "candidate": "/tmp/cliffhanger-r05/bench/r05_fusion_f6_native",
-  "scope": "600 newly presented states after40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
+  "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
 }

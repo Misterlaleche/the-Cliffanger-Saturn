@@ -89,6 +89,10 @@
       "bytes": 9428,
       "sha256": "182d7db47b053e84291fddd8e235133d5df483dd3547fd39c91ababab0444f19"
     },
+    "evidence/native/r04_f5/native/command.json": {
+      "bytes": 6978,
+      "sha256": "4c29cdd9712bf750936f04ece0272280a6afe6b1762d8763253692daa928c4bb"
+    },
     "evidence/native/r04_f6/benchmark_manifest.json": {
       "bytes": 5214,
       "sha256": "00929e8fcf261a489d7efd2602ec03e3e139f24c7db8b3309910d4f2515394e3"
@@ -96,6 +100,10 @@
     "evidence/native/r04_f6/benchmark_summary.json": {
       "bytes": 9428,
       "sha256": "7a97c306944afaf4de23869d9cdcdd953b5f4d7ab33db7a7611cddbdadf74445"
+    },
+    "evidence/native/r04_f6/native/command.json": {
+      "bytes": 6976,
+      "sha256": "70a5d8d1f9918f05af50bcb6287ecadb85b34a99692f31bf3470b290d7a2bac6"
     },
     "evidence/native/r04_f7/benchmark_manifest.json": {
       "bytes": 5257,
@@ -105,6 +113,10 @@
       "bytes": 9459,
       "sha256": "318bab2c81b87aebdb67e48883a1eb5482768cde7fd277381795ec4d26105244"
     },
+    "evidence/native/r04_f7/native/command.json": {
+      "bytes": 6978,
+      "sha256": "e77cf55ec099803a54011ff86f6581e3fcd3fb3aaadf6767d1f2260c9db85165"
+    },
     "evidence/native/r05_dispatch_f5/benchmark_manifest.json": {
       "bytes": 5257,
       "sha256": "cc073d3708c79a5f79210a005de829920ada148cf8b985f26aea050796b8b8be"
@@ -113,9 +125,13 @@
       "bytes": 9562,
       "sha256": "b7e47ab8169c2fcdb4e080cd8d44b455669356bfc45ade327133d4e8a570ad06"
     },
+    "evidence/native/r05_dispatch_f5/native/command.json": {
+      "bytes": 7059,
+      "sha256": "59560ba962f25d741d2a053b76e7da967984864311a1e4e8546e9dfedaf12dd2"
+    },
     "evidence/native/r05_dispatch_f5/paired_r04_comparison.json": {
-      "bytes": 859,
-      "sha256": "7f0ea099ba9beeeaff2a2c88d3788c01f5527492125c045cf96a2b15ad471111"
+      "bytes": 910,
+      "sha256": "bad260bdd5823db689fbe20510fb8cc6bf29f774c8bc9cf65a31d50ba223a4fc"
     },
     "evidence/native/r05_dispatch_f6/benchmark_manifest.json": {
       "bytes": 5214,
@@ -125,9 +141,13 @@
       "bytes": 9507,
       "sha256": "99de0035ffbe7284fba14f2a211905d064500dcf8388cac30d327f0e2c8e6d17"
     },
+    "evidence/native/r05_dispatch_f6/native/command.json": {
+      "bytes": 7057,
+      "sha256": "2cc9a01a5d7fb8b3ffe885cd7832a699bbb261f6c84852116fb34cf54a8df303"
+    },
     "evidence/native/r05_dispatch_f6/paired_r04_comparison.json": {
-      "bytes": 850,
-      "sha256": "5a12a68d4b596b6e6a252bee18f26f6e631405fe2cd6c2ceac4aaeaa3e3c3bdf"
+      "bytes": 901,
+      "sha256": "20c3db291000bbb5aca4765daad25b79988fbb4111da3f863f58379395123d71"
     },
     "evidence/native/r05_dispatch_f7/benchmark_manifest.json": {
       "bytes": 5257,
@@ -137,9 +157,13 @@
       "bytes": 9582,
       "sha256": "c51ac14c47c7933bea1fe34d26fb204fb8519850b5fa227fed6389fd5ed441a7"
     },
+    "evidence/native/r05_dispatch_f7/native/command.json": {
+      "bytes": 7059,
+      "sha256": "b090a50897f87bea30da25cc244ab272a1918e3f367cdae20bdaccc0ebc12c95"
+    },
     "evidence/native/r05_dispatch_f7/paired_r04_comparison.json": {
-      "bytes": 870,
-      "sha256": "1c880c8064eeba2c62408167a725459063253ecdc97f6c1036e5ec65468d65ab"
+      "bytes": 921,
+      "sha256": "fa14880908bde9690b0a9a2fe4fe2e006a0b1a5d60df330e6c3e13877ee61234"
     },
     "evidence/native/r05_fusion_f5/benchmark_manifest.json": {
       "bytes": 5257,
@@ -149,9 +173,13 @@
       "bytes": 9529,
       "sha256": "29ca7deb58ccaf0d5758123db55c1d6b44ff5c9d5d425caa81fec8b59b2415b4"
     },
+    "evidence/native/r05_fusion_f5/native/command.json": {
+      "bytes": 7041,
+      "sha256": "46392c8574290113fba488b9f4575fefe4c1c2f63c3e4d5f0d66191ce112e386"
+    },
     "evidence/native/r05_fusion_f5/paired_r04_comparison.json": {
-      "bytes": 858,
-      "sha256": "c818203b13b440505907493007b13c4b2a5ef5e48aca8980892850b34b6aba1d"
+      "bytes": 909,
+      "sha256": "85c816877097ee547fee4795bbfed1eed5beaec336e40616de39c4a771a2f71e"
     },
     "evidence/native/r05_fusion_f6/benchmark_manifest.json": {
       "bytes": 5214,
@@ -161,9 +189,13 @@
       "bytes": 9477,
       "sha256": "e0b9a533e6f1c2348c4ea470879784924e2fc972a07d9ee8fc04679b717529ae"
     },
+    "evidence/native/r05_fusion_f6/native/command.json": {
+      "bytes": 7039,
+      "sha256": "9c9b76a947dafc3c891c5ffa5d0a9b7a810fcd8ff45965e925c31fde73cfae39"
+    },
     "evidence/native/r05_fusion_f6/paired_r04_comparison.json": {
-      "bytes": 847,
-      "sha256": "9bfbdc2172c869bac78605f0c30d4fcd4287f7000316c1c31e296c443807921c"
+      "bytes": 898,
+      "sha256": "cf7475243224f211e8577c882f28c7708aab22f32db95ceb583036a736ceb543"
     },
     "evidence/native/r05_fusion_f7/benchmark_manifest.json": {
       "bytes": 5257,
@@ -173,9 +205,13 @@
       "bytes": 9537,
       "sha256": "a61a0588f95fa4c27061b6ee64d1defb6fd515e84fedb8964ce3875f2fdf72b5"
     },
+    "evidence/native/r05_fusion_f7/native/command.json": {
+      "bytes": 7041,
+      "sha256": "9e2032fec68061698aaf79ddfa4773308a9280e41f60ec89504a066bee1eee51"
+    },
     "evidence/native/r05_fusion_f7/paired_r04_comparison.json": {
-      "bytes": 868,
-      "sha256": "3c25940077969e9ecdfe4d8f09b0d36c29a03958b519243bc240ea434742a1cb"
+      "bytes": 919,
+      "sha256": "3d145cb7f9c2125c5e572fb47f99adf45a058b57819cc0498d02a964ec22b3de"
     },
     "evidence/profile/profile01/profile_inputs.json": {
       "bytes": 14684,
@@ -213,6 +249,10 @@
       "bytes": 11360,
       "sha256": "3f4c71fa38d09396efcabfd8145d5dd61c38aa5d5d618d20ccfdf6b8b1a71f59"
     },
+    "evidence/validation/comparison_portability_validation.json": {
+      "bytes": 431,
+      "sha256": "b4d6766c6fea8094ee33194ccd6d2489fd2c113bb4212e18facd2d08758a711d"
+    },
     "evidence/validation/final_tests/summary.json": {
       "bytes": 19266,
       "sha256": "2b2457195e56f2df1f5fd27285886197eab536c773712afa82e640fb2bfb64d1"
@@ -222,8 +262,12 @@
       "sha256": "116d777fec5019e9165c293a6f8f5563573b00ef7db1d013375a2a35d218e352"
     },
     "verification_tools/compare_native.py": {
-      "bytes": 4436,
-      "sha256": "f269940db29be74c1716bd848c7329384e56378d928263370322fbb1c41ee4c9"
+      "bytes": 7308,
+      "sha256": "7e38ee2c8e3cb2aadb2fc759082001a3f516a9bdaa2365594ccab8f8399e8af3"
+    },
+    "verification_tools/verify_native_comparison.py": {
+      "bytes": 4856,
+      "sha256": "f5429e9d32cdd24cc3111d4264e8661a2aec700819ced161a2337a960132232a"
     },
     "verification_tools/verify_routes_r05.py": {
       "bytes": 3443,
