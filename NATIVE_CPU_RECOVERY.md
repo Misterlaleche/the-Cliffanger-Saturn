@@ -1,143 +1,120 @@
-# R06: optimización estructural del núcleo nativo — punto de recuperación
+# R06 — optimización estructural: estado y recuperación
 
-Fecha: 2026-11-29. Base exacta: `9d0293255f759e2ef538429827c405714d16f093`.
+**Estado al 29 de noviembre de 2026: trabajo bloqueado por la desconexión del entorno de ejecución. La revisión completa sigue sin aceptar.**
 
-## Estado de esta rama
+Base solicitada: [R06, `9d0293255f75`](https://github.com/Misterlaleche/the-Cliffanger-Saturn/commit/9d0293255f759e2ef538429827c405714d16f093). Rama de trabajo: `perf/r06-native-architecture`.
 
-Esta rama continúa R06 y no modifica main. Este primer commit conserva el estado de investigación tras un reinicio del entorno que vació /tmp y /dev/shm. Los fuentes recuperados se encuentran ahora en `native_cpu_working/`. La integración y la mejora final de rendimiento siguen pendientes de aceptación.
+La mejor prueba completada gana **1,1874 % en estados nuevos por segundo en el checkpoint de la fase 7**, con estado final idéntico al control. El ahorro residente es **16.128 bytes (15,75 KiB)**. La mejora es pequeña respecto al salto de rendimiento solicitado.
 
-Las cifras de los experimentos nuevos que aparecen a continuación fueron observadas y comunicadas durante la sesión anterior al reinicio. Sus recibos, ejecutables y estados finales estaban en los directorios temporales perdidos. Por tanto, este documento es un registro de sesión; no sustituye los recibos primarios ni permite reproducir por sí solo esas verificaciones. Los resultados que se reconstruyan se deberán volver a verificar y documentar por separado.
+Este punto conserva fuentes recuperables y el registro de resultados observados. Los fuentes nuevos se guardan en `native_cpu_working/`; la integración principal del repositorio sigue en R06. [El inventario de esta recuperación](native_cpu_working/DISCONNECT_RECOVERY_MANIFEST.json) distingue los archivos que coinciden con una huella anterior de los registros de sesión. Las nuevas copias recuperadas se archivan en `native_cpu_working/recovered_after_disconnect/`, para conservar intactos los 39 archivos y sus manifiestos del punto anterior.
 
-## Recuperación posterior al reinicio
+## Interrupción y alcance de este registro
 
-Se han recuperado los generadores de actores, geometría y semántica, el emisor de fragmentos y los cuatro ficheros de las pruebas diferenciales. Los cinco includes de producción se han regenerado desde R06 y coinciden con sus SHA-256 anteriores al reinicio. Véanse `native_cpu_working/delivery.json` y `native_cpu_working/regeneration_verified.json`.
+Después de un primer reinicio se reconstruyó R06, se repitieron los tres controles y se completaron tres candidatos de fase 7. La nueva desconexión ocurrió mientras se compilaban los diagnósticos de las fases 5 y 6 de la variante literal.
 
-Las comparaciones históricas reconstruidas están marcadas como históricas. No se presentan como nuevas ejecuciones. La unificación de páginas y la publicación final todavía se están recuperando.
+La última lectura local falló con `exec-server transport disconnected; failed to resume exec-server session: recovery timed out after 45s`. El entorno quedó marcado como `unavailable`. GitHub siguió accesible.
 
-El primer control nativo nuevo de R06 después del reinicio ha completado 600 trabajos + 40 de calentamiento: 53.7033333333 ms de lógica y 18.3141139143 estados nuevos/s. Su ERB final vuelve a tener SHA-256 `be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e`. Esta repetición confirma el control; no demuestra todavía el rendimiento del candidato.
+Los recibos completos, estados finales, mapas y resultados de las ejecuciones recientes estaban preparados localmente, pero su publicación final quedó interrumpida. Su permanencia tras la desconexión no se ha podido comprobar. [El registro estructurado de sesión](native_cpu_working/evidence/session_observations_2026-11-29.json) transcribe valores ya obtenidos; **no es un recibo primario de benchmark ni una nueva ejecución**. Los resultados anteriores al primer reinicio permanecen identificados como históricos en [el registro previo](native_cpu_working/evidence/history/recovery_before_second_disconnect.md).
 
-## Objetivo y condiciones
+## Mediciones completadas después de la primera recuperación
 
-La petición es optimizar a grandes rasgos: reducir el trabajo del intérprete 68000 en los caminos calientes, conservando el juego y su temporización. Se mantienen el core y ROM originales, los ciclos del huésped, las siete fases, la carga de trabajo, las puertas de aceptación y los comprobadores originales. No se admite frameskip, reproducción de estados, reducción de enemigos ni FPS deducidos del tiempo del host.
+Mismo protocolo de R06: Mednafen Saturn, 600 trabajos medidos y 40 de calentamiento, checkpoints fijos y temporización FRT/VBlank del Saturn emulado. Estas cifras no son medidas en Saturn física, ni FPS deducidos del tiempo del ordenador anfitrión.
 
-No se publica en este punto una nueva distribución jugable BIN/CUE.
+### Controles R06 repetidos
 
-## Mediciones nativas observadas antes del reinicio
-
-Mednafen de Saturn, 600 trabajos medidos y 40 de calentamiento, checkpoints fijos. Los tiempos proceden del temporizador/FRT y VBlank emulados; no son una medición en Saturn física ni FPS del host.
-
-Controles R06:
-
-| Fase | Checkpoint | Lógica ms/trabajo | Estados nuevos/s |
+| Fase | Checkpoint | Lógica, ms/trabajo | Estados nuevos/s |
 |---|---|---:|---:|
-| 5 | 54382_active | 44.7633333333 | 21.9143243419 |
-| 6 | 68400_sample | 41.7766666667 | 23.4000412465 |
-| 7 | 76201_active | 53.7033333333 | 18.3141139143 |
+| 5 | 54382_active | 44,763333 | 21,914324 |
+| 6 | 68400_sample | 41,776667 | 23,400041 |
+| 7 | 76201_active | 53,703333 | 18,314114 |
 
-Experimentos comparados en fase 7:
+Los tres reprodujeron los estados finales y los tiempos de los controles históricos.
 
-| Variante | Lógica ms/trabajo | Estados nuevos/s | Cambio aproximado |
-|---|---:|---:|---:|
-| Unificación de páginas duplicadas | 53.2933333333 | 18.4553538674 | +0.771% |
-| Política O2 seleccionada | 53.4433333333 | 18.3985972691 | +0.461% |
-| AOT de actores con selector por iteración | 55.2566666667 | 17.8053885278 | -2.778% |
-| AOT de actores con puerta combinada | 54.2416666667 | 18.1382836140 | -0.960% |
-| AOT de geometría con puerta combinada | 54.3000000000 | 18.1108290979 | -1.110% |
+### Candidatos de fase 7
 
-Todas las comparaciones nativas anteriores pasaron el comparador original de comportamiento y estado final. Las variantes que empeoran el tiempo no fueron seleccionadas como mejora. La ventaja medida del primer cambio es pequeña y no alcanza el salto de rendimiento buscado.
+| Variante | Lógica, ms/trabajo | Estados nuevos/s | Cambio frente a R06 | Comparador original |
+|---|---:|---:|---:|---|
+| Páginas unificadas + AOT dividido + semántica en línea | 53,165000 | 18,493387 | +0,9789 % | PASS |
+| Expansión semántica general del lote genérico | 54,933333 | 17,912008 | −2,1956 % | PASS |
+| **AOT dividido + palabras de extensión constantes** | **53,055000** | **18,531576** | **+1,1874 %** | **PASS** |
 
-## Cambio estructural probado: una sola copia de cada página
+La expansión general se descarta por regresión de rendimiento. La variante literal es la mejor entre las tres mediciones completas de fase 7; **todavía no tiene resultados de candidato en las fases 5 y 6 ni aceptación global**.
 
-Se identificaron 28 pares de funciones: la variante con acceso rápido a RAM y su equivalente genérico. El generador comprobaba que, tras normalizar únicamente los accesos a memoria, ambas funciones eran idénticas y tenían los mismos casos en el mismo orden.
+El estado ERB final de la fase 7 fue idéntico al control, con SHA-256:
 
-Se conservaron 125 funciones principales, se eliminaron 28 duplicados y se sustituyeron 1,122 accesos por seis adaptadores pequeños. El adaptador usa la base rápida sólo cuando existe; en otro caso llama al acceso original, con la dirección original. No forma un puntero nulo antes de comprobarlo.
+`be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e`.
 
-Resultado observado del enlace de producción:
+El comparador original comprobó el estado completo, la carga de trabajo y la identidad de las opciones y fuentes pertinentes. La coincidencia de un checkpoint no demuestra por sí sola la equivalencia del recorrido completo.
 
-- R06: fin residente 0x060E3F90.
-- Unificación: fin residente 0x060D7790.
-- Ahorro: **51,200 bytes (50 KiB)**.
-- El overlay existente permaneció en 24,496 bytes de un límite de 24,576.
+## Cambios estructurales implementados y probados localmente
 
-Pruebas previas: 10 pruebas del generador; 51,156 comparaciones de CPU/Board/orden de accesos; 36 casos de base nula y desplazamiento con signo.
+### 1. Una sola copia de cada página traducida
 
-Hash conocido de la salida traducida unificada:
-`3a1ab53a62baaa0d953ad496b6d6eade15445662bf9de5a03d3cee51f2847673`.
+Se unificaron 28 pares de páginas, manteniendo las 125 funciones principales y eliminando las 28 copias genéricas redundantes. La transformación adapta 1.122 accesos a memoria mediante seis ayudantes. Con base rápida válida se usa la ruta original de RAM; sin ella se conserva el acceso original y su dirección. Los desplazamientos con signo y la comprobación de base nula forman parte de las pruebas.
 
-## Apuesta principal pendiente: bloques AOT con operandos resueltos
+El generador reconstruido prueba por inversión que las variantes originales coinciden tras normalizar exclusivamente esos accesos. La salida actual tiene SHA-256 `491f1e244229fbdc2d9a1edd74f619880a5ca866c3ccb502736bc792c8645e2c`; su formato difiere del generado antes del primer reinicio.
 
-Copiar el opcode como constante no bastó: las funciones de resolución de operandos seguían fuera de línea y mantenían buena parte del coste del intérprete.
+### 2. Actores y geometría especializados
 
-Se desarrolló un adaptador semántico que copia 15 funciones originales, cambia sólo sus identificadores y su prefijo de declaración para hacerlas always_inline, y prueba que la transformación inversa restaura cada definición original byte por byte. El core genérico original permanece intacto.
+Se generaron 78 cabeceras de actores y 150 de geometría. Un adaptador copia 15 funciones semánticas originales, cambiando los nombres y la declaración para permitir su expansión en línea. La prueba inversa restaura las definiciones originales byte por byte.
 
-Regiones seleccionadas:
+Los bloques se dividen en funciones de hasta 32 cabeceras para acotar el coste del compilador SH-2. Conservan los presupuestos de ciclos, las retiradas de instrucciones, las salidas de control y las puertas exteriores. El resultado privado 4 sólo comunica una continuación interna entre fragmentos y se consume dentro del despachador; el contrato público permanece en 0/1/3.
 
-- Actores: 78 cabeceras, 62 del gestor y 16 de movimiento.
-- Geometría: 150 cabeceras, 57 de fase 5 y 93 compartidas por fases 6/7.
-- La selección exacta excluye extensiones, huecos y direcciones impares.
-- Se conserva cada retirada de instrucción, su presupuesto de ciclos, las salidas de control y las puertas de prioridad originales.
+Una tabla de pertenencia combinada de 3.336 bytes evita repetir selectores exactos en cada instrucción genérica. Los resultados históricos del selector original se conservan mediante correcciones constantes.
 
-La puerta combinada evita comprobar los selectores exactos en cada instrucción genérica. Conserva una única tabla gruesa de 3,336 bytes y restituye el resultado histórico del selector legacy mediante correcciones constantes de sus bytes alterados.
+### 3. Extensiones de instrucción resueltas al compilar
 
-Contrato público de los bloques:
+La última variante fija 156 palabras de extensión verificadas contra la ROM: 73 de actores y 83 de geometría. Permite que el compilador elimine lecturas físicas de esas constantes. Las lecturas de operandos y los caminos dinámicos de datos siguen usando los accesos originales.
 
-- 0: no hubo retirada; no volver a intentar la misma primitiva.
-- 1: hubo avance; aplicar los límites exteriores originales.
-- 3: hubo avance y rechazo/límite; terminar el lote.
-- La sincronización de fallo permanece en el punto exterior original.
+Las direcciones dinámicas, impares, no incluidas y los alias altos conservan la llamada original con su dirección original. La comprobación distingue la equivalencia lógica de las palabras de instrucción de las lecturas físicas eliminadas deliberadamente.
 
-### Última versión, dividida para acotar el compilador
+La inspección del ELF SH-2 observó que las referencias estáticas a `er_unpack_page` dentro de las funciones nativas pasaron de 144 a 8. Las ocho restantes corresponden a caminos dinámicos de datos de ROM. Son recuentos de código enlazado, no frecuencias de ejecución.
 
-La expansión completa preservó comportamiento, pero las compilaciones grandes de SH-2 fueron terminadas por falta de recursos. La última versión divide el código en funciones privadas de un máximo de 32 cabeceras:
+## Tamaño y receta de producción
 
-| Familia | Cabeceras por función |
-|---|---|
-| Actores | 32, 30, 16 |
-| Geometría | 32, 25, 32, 32, 29 |
+Las tres variantes completaron la compilación ordinaria con las herramientas y puertas originales.
 
-Un resultado privado 4 permite continuar por una arista ordinaria comprobada a otro fragmento con presupuesto positivo. El despachador público lo consume; nunca puede exponerlo. Conserva el avance previo y convierte un rechazo posterior en 3. JSR, RTS y JMP mantienen su salida ordinaria 1.
+| Variante | Fin residente | Ahorro frente a R06 |
+|---|---|---:|
+| R06 | 0x060E3F90 | — |
+| AOT dividido | 0x060E17D0 | 10.176 B |
+| Expansión general, descartada por rendimiento | 0x060D9B90 | 41.984 B |
+| Extensiones constantes | 0x060E0090 | 16.128 B |
 
-Resultados comunicados de las pruebas C completas de esta última versión:
+El overlay permanece en 24.496 bytes de un límite de 24.576. En la variante literal, la reserva de trabajo permanece en 0x060E4000–0x060F39A8. No se modificaron los límites para admitir el candidato.
 
-| Comprobación | Actores | Geometría | Total |
-|---|---:|---:|---:|
-| Comparación exacta de estado y accesos ordenados | 86,295 | 165,027 | 251,322 |
-| Comparación arquitectónica con el core original | 83,387 | 139,019 | 222,406 |
-| Instrucciones retiradas | 251,758 | 413,528 | 665,286 |
-| Casos explícitos añadidos de frontera | 10 | 10 | 20 |
-| Fallos | 0 | 0 | 0 |
+En la comparación entre las dos variantes AOT, el código nativo de actores y geometría bajó de 40.872 a 34.896 bytes. La reducción de 5.976 bytes explica toda la disminución de `.text`; la alineación produce una reducción residente neta de 5.952 bytes entre esos dos candidatos.
 
-Tres pruebas adicionales del emisor y despachador pasaron. Una prueba negativa que exponía deliberadamente el resultado privado 4 no llegó a ejecutarse: el compilador fue terminado y después el entorno se desconectó. **No se cuenta como una prueba negativa superada.**
+## Pruebas completadas y límites pendientes
 
-No se obtuvo enlace de producción de esta versión dividida, tamaño admitido por las puertas originales ni medición nativa. La corrección C no demuestra una mejora de rendimiento.
+Después de recuperar el entorno se observaron los siguientes resultados individuales:
 
-Hashes conocidos para comprobar la recuperación:
+- Unificación: 51.156 comparaciones de páginas, 36 casos de ayudantes y 490.169 eventos; cero diferencias.
+- Actores/geometría: 251.322 comparaciones exactas, 222.406 comparaciones arquitectónicas con el core original y 665.286 instrucciones retiradas; cero diferencias.
+- Variante literal: el mismo corpus exacto, con 474.860 eventos lógicos de extensión y 357.438 eventos de operandos. Se ejercitaron las 156 palabras constantes.
+- Integración: 94.538 comparaciones del protocolo de lotes y 4.194.432 comparaciones de pertenencia; cero diferencias.
+- Controles negativos: los mutantes de base nula, fuga del resultado privado 4, semántica vacía y literal incorrecto compilaron y fueron rechazados al ejecutarse.
 
-- Cuerpo actores dividido: `06ccfcf694ffc1078ac04910456fa1448e588d5943d8787f170d7884ea113078`.
-- Cuerpo geometría dividido: `9247df97ed25d12399ef34b9d7cb84e82c03c56c085c4aa453c744992ba84b64`.
-- Adaptador semántico: `979c744fa54ad3b1915dcc80ad6b32284afb4895ae4ee55da0bc2e330295a94f`.
+Los dos runners literales recibieron después un ajuste limitado al directorio temporal, verificado por comparación de AST. La repetición C con esa última revisión estaba prevista en la suite final y **no llegó a iniciarse**.
 
-## Fuentes originales fijadas
+Quedan pendientes:
 
-| Fichero | SHA-256 |
-|---|---|
-| project/cd/PROGRAM.BIN | 899cda0a02f78a2adca384162d868a86c0523e904f99f68b64bcdab308538ffe |
-| project/logic/translated.inc | 4d3e95cb1a1c4e35a66b8f76f9a677a7942d2609d3f3c342cca3382329527f4c |
-| project/logic/board.c | f86468822b7035cb5c4dc1475b0819a7f745b49332f3b536ea78e770183ff466 |
-| project/logic/fast_cpu.inc | ab418ab892402c73ddccc90231efb0981e5da1e5bd8634c3340a0fd43e82ef1c |
-| project/logic/fast_fault.inc | ddb3f41d5f4ef3b04858b18d6501f8509ff736e5644e9d4ea12549d59f640cd8 |
-| project/logic/legacy_membership.inc | 8916733fd547c46e2dbca99905eea122598568de62f90a68acf8c3c024902a03 |
-| build_late_perf.py | 93ee4a672ca5cdc823565385882ecedd18bde4255a2d58016ce2f89c7ebdcd88 |
-| rebuild17.py | 93a2ef72809672c44ad679888c8783d1c5895019787cf77a8bcc729ec0290e72 |
+1. Instalar y congelar las últimas versiones de las pruebas, fijando sus identidades.
+2. Ejecutar la suite completa del repositorio; el driver preparado incluye ambos ensayos C literales explícitos.
+3. Ejecutar las rutas de las siete fases. Los 101.152 estados previstos son el alcance planeado, no un resultado obtenido.
+4. Terminar y comparar los diagnósticos nativos del candidato literal en las fases 5 y 6.
+5. Publicar los recibos primarios completos y verificar el paquete final antes de aceptar una revisión.
 
-## Trabajo necesario para aceptar una revisión
+La ruta BOOT preparada compara un estado de arranque capturado con una secuencia sintética común del host. Tampoco debe presentarse como una partida nativa continua de principio a fin.
 
-1. Recuperar los generadores y pruebas, distinguir recuperación exacta de reconstrucción y publicar los fuentes recuperados en esta rama.
-2. Restaurar R06 exacto desde sus fuentes y SDK, sin tomar R07 como base.
-3. Regenerar las salidas y confrontar los hashes conocidos.
-4. Volver a ejecutar las pruebas de generación, diferenciales y controles negativos pertinentes.
-5. Compilar con la receta original, admitir el tamaño residente/overlay y conservar los recibos.
-6. Comparar las rutas de las siete fases y el estado nativo final con R06.
-7. Medir los mismos checkpoints en el temporizador de Saturn emulado; seleccionar sólo una mejora demostrada.
+## Continuidad del trabajo
 
-Los archivos de evidencia históricos de R06 que ya estaban en este repositorio permanecen disponibles y no han sido sustituidos por este registro.
+El directorio de trabajo al desconectarse era:
+
+`/workspace/scratch/5ff592c17efa/native_recovery/work`.
+
+Los generadores y pruebas estaban en los subdirectorios `actor_source`, `dedup_source`, `literal_source`, `wide_source` y `validation_tools` del mismo directorio de recuperación. Las pruebas y builds nativos estaban bajo `/tmp/cliffhanger-architecture`; la colección de evidencia estaba en `/tmp/cliffhanger-final-extras`.
+
+Antes de repetir trabajo hay que comprobar la disponibilidad de esos archivos y sus huellas. La recuperación por GitHub conserva sólo los archivos enumerados en el inventario de publicación. El generador completo de unificación y el script completo de integración AOT permanecían en el directorio de trabajo y no se han podido recuperar del historial en esta segunda desconexión; sus huellas conocidas quedan registradas. Por eso el material publicado todavía no constituye un paquete integrado y reproducible del candidato completo. Los hashes de las salidas locales y de los binarios observados quedan registrados para poder reconocerlos si reaparecen.
+
+**No se ha obtenido todavía la optimización amplia solicitada. La decisión técnica disponible es conservar el candidato literal como mejor experimento medido y mantener la aceptación pendiente de las verificaciones indicadas.**

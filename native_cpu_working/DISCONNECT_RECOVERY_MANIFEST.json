@@ -1,0 +1,445 @@
+{
+  "format": "native-cpu-disconnect-recovery-manifest-v1",
+  "date": "2026-11-29",
+  "base_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "parent_commit": "2fb744d534300b180dec916ab0f803e6242211a3",
+  "status": "incomplete_recovery_checkpoint",
+  "accepted_optimization": false,
+  "original_r06_blobs_preserved": 750,
+  "original_r06_blobs_modified": 0,
+  "prior_recovery_files_preserved": 39,
+  "newly_recovered_source_files": 12,
+  "publication_scope": "Preserve exact available sources and session observations. Main and original R06 integration are unchanged.",
+  "provenance": {
+    "prior_files": "Earlier GitHub checkpoint; retained byte-for-byte with its original manifests",
+    "recovered_files": "Reassembled from complete tool-call history or published originals plus exact historical patches; SHA-256 matched pre-disconnect values and GitHub blob read-back",
+    "observations": "Manually transcribed completed tool results. Primary receipts inaccessible, not recreated or claimed uploaded",
+    "prepared_validation_drivers": "Source recovered; final whole-repository suite and seven-phase routes did not run"
+  },
+  "missing_or_not_published": [
+    {
+      "path": "tools/native_cpu/unify_pages.py",
+      "expected_sha256": "bbba99ce9d92ddbf101c444be2ff8da801434867b5e8d2a2a617abdd81573c0d",
+      "reason": "Complete bytes unavailable in current tool history; local staging inaccessible"
+    },
+    {
+      "path": "tools/native_cpu/apply_native_aot.py",
+      "expected_sha256": "550a4242f6edb03b61d562c4ce2a3b47364b877641e20e9ec3d9cfec40f139ae",
+      "reason": "Publication/CLI tail unavailable; earlier fragment remains archived"
+    },
+    {
+      "path": "phase567/cpu/er_native_literal_semantics.inc",
+      "expected_sha256": "577da63b48c6459e74a09a9caa9d73cbfb8b75f0ed5c4a0f724b7e67fc37829f",
+      "reason": "Generated output inaccessible; exact generator recovered"
+    },
+    {
+      "path": "combined candidate generated includes and manifests",
+      "reason": "Complete generated AOT Board, fast loop, membership and unified translated outputs remain local/inaccessible; known output hashes are in the session record"
+    },
+    {
+      "path": "remaining page, literal, wide and integration proof files",
+      "reason": "Only enumerated recovered files are available; no full test bundle claim"
+    },
+    {
+      "path": "primary fresh benchmark and differential receipts, final ERB states, full source baseline",
+      "reason": "Collected locally before disconnect; final upload not completed"
+    },
+    {
+      "path": "final suite, seven-phase routes, literal F5/F6 native comparison results",
+      "reason": "These results were not obtained before disconnect"
+    }
+  ],
+  "files": [
+    {
+      "path": "native_cpu_working/RECOVERY.md",
+      "sha": "d66c6d89c834728e24d2344ac56f6937c557970b",
+      "sha256": "a6f842cd9e898e03ee2b610fdd8a375026946db906c53be17b383bc4941215b2",
+      "bytes": 4253,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/actor_generator_recovery.json",
+      "sha": "35bad7da4855faa135408019ee3bda65a1592d82",
+      "sha256": "d595a75963244acd63e6b9149e710f765c4ee25e45d3110e79f4b5207a4c26b3",
+      "bytes": 941,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/delivery.json",
+      "sha": "6106ab2e647c5436e79be03c30c60bc86b5150fa",
+      "sha256": "73c4f9405a97923ffed0111c2f7fe32e2acd4ce8bc86fff92e20ab5fa73fbfb5",
+      "bytes": 12935,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/geometry_generator_recovery.json",
+      "sha": "a5b777a09c45f539b8b0fbf6a437ed137b5cffd4",
+      "sha256": "af501db615bf3a368dd85cba017928f739746bc33115a7b1eb36023701e51ec2",
+      "bytes": 830,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/phase567/cpu/er_native_actor_aot.inc",
+      "sha": "0b4ac350ce416cbf01ce99241ad225063b756e4d",
+      "sha256": "06ccfcf694ffc1078ac04910456fa1448e588d5943d8787f170d7884ea113078",
+      "bytes": 21389,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/phase567/cpu/er_native_actor_decl.inc",
+      "sha": "d2f57c29f8f4e05064d78d02a7d7c8239c9f1eb2",
+      "sha256": "0315c0e8ca60e4494dbb88404dd138038b7b0e541bc092cb2386f1e0d6852e57",
+      "bytes": 1595,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/phase567/cpu/er_native_actor_manifest.json",
+      "sha": "63ec1ef816f404f8f30647e4e4387a681922d970",
+      "sha256": "439d317a8151c2a0dc1d0d57b211ee291a70cf2114b4a14cad1ca87180091b74",
+      "bytes": 19220,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/phase567/cpu/er_native_geometry_aot.inc",
+      "sha": "e145001fbb29d2986bfeda7a719d6c015d26d09f",
+      "sha256": "9247df97ed25d12399ef34b9d7cb84e82c03c56c085c4aa453c744992ba84b64",
+      "bytes": 39882,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/phase567/cpu/er_native_geometry_decl.inc",
+      "sha": "99a5db5e4a335b706ede7ab5cedf9d95804df53c",
+      "sha256": "e5cfa8f1f81fb131c080420a9db9faf0ce050687694b5f90a1cc6384f2fc201b",
+      "bytes": 829,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/phase567/cpu/er_native_semantics.inc",
+      "sha": "b6eb5d225be9f569e013b2a4398ad7cb8ac1acd5",
+      "sha256": "979c744fa54ad3b1915dcc80ad6b32284afb4895ae4ee55da0bc2e330295a94f",
+      "bytes": 18934,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/phase567/cpu/er_native_semantics_manifest.json",
+      "sha": "586d828083dfc06d200101e7c9958cf9dbb8afdd",
+      "sha256": "b6712723e607158fb7f894dc517ab534692cebc0cd5e1057d3095da334af12d7",
+      "bytes": 8151,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/recovery_originals/gen_actor_aot.py",
+      "sha": "442d5aa4caa3828046b516972ce552b253402dd7",
+      "sha256": "b92d17cc16aedbfa959c1df0887ba97de94ddc10eefd50c16c1277c640583bc0",
+      "bytes": 13615,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/recovery_originals/gen_actor_semantic.py",
+      "sha": "44f91709f68908ebcce753163346a05ae000cc36",
+      "sha256": "17cd686a32ff6839e9c6cf79d17df0a3c9121aadedeed2f5f64af5ceb5ae81a8",
+      "bytes": 13623,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/recovery_originals/gen_geometry_aot.py",
+      "sha": "695e820184ba2ddbd4e6cbd61f35836202b17be0",
+      "sha256": "77b74a130e30218abd130f65850fed5e698586b53c910f5d69c0be57811b0c3d",
+      "bytes": 12006,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/recovery_originals/gen_geometry_semantic.py",
+      "sha": "a861685797519527704e938790312f28498c7e9d",
+      "sha256": "fcda5a361643492ba50eec0aa1d86d8d1b3fb5b4dfc532b11287f115e21de1dc",
+      "bytes": 12014,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/recovery_python_checks.json",
+      "sha": "5e31ffae878dc68cc0862106db9995f282a6f569",
+      "sha256": "830e59980dd2d0f43b0950fd6983c04df58a586ad2a97ead89c2a9b0ee019a56",
+      "bytes": 3536,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/recovery_python_checks.log",
+      "sha": "1b9bfc6756e32461fae1982e6d461c67c0006372",
+      "sha256": "25736e263e31dfde395bf7258d74060a85f7434a85336d4dd3b309db17d2613e",
+      "bytes": 2531,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/regeneration_verified.json",
+      "sha": "6a3441084cc116b3ecc3e9e28dcbdbef1d4a4edc",
+      "sha256": "19723e6eacc0d5bf49a52314512c5b7a65fbd5eff0decacdfc02d93347221a4a",
+      "bytes": 2715,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/tests/native_cpu/README_CHUNK_TESTS.md",
+      "sha": "236d7df8a26550db90a2958f37184b2c023617cf",
+      "sha256": "bcf58fa8b8a265fc8e1776f0243b97524d36ba42119e91c3f7fd709b5d0feb7c",
+      "bytes": 2936,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/tests/native_cpu/README_SEMANTIC_TESTS.md",
+      "sha": "c9bb8def31949cbada3f1a7c0c37adfa0bb74b8f",
+      "sha256": "79706cccd9ffbddf6d3041ab5254fc6bda8569972ab6be3c1e2283eaeffe231b",
+      "bytes": 2822,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/tests/native_cpu/RECOVERY.md",
+      "sha": "f902ee2bccec24094b195177297ca8bfb63a296e",
+      "sha256": "0abf2692c2e42d16e91230098d1f58db94840a8f4d336e3023a3b3eb4e000266",
+      "bytes": 2420,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/tests/native_cpu/actor_differential.c",
+      "sha": "8b11c4681f1b19506c3dd9dc3a69a2dbaa79cd4d",
+      "sha256": "4954cac64878c883ddcc4de1981d7810701c79ca4fa6d77bd562f1ef94b07204",
+      "bytes": 20509,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/tests/native_cpu/geometry_differential.c",
+      "sha": "f2c1910add236cd7f025bada25b91ff9b0be219b",
+      "sha256": "0693b30c8562fd6ff3b0048743ce96fdbc1100edbdc437483bb695ed5286a5a3",
+      "bytes": 21584,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/tests/native_cpu/historical_actor_chunked_green.json",
+      "sha": "4861c67dd24fe8395323ac9686fb172273f66948",
+      "sha256": "e6f45190e82addf6b4c4b618a6ce94a30a3fe1f1a90e153ba7502c613c239ca9",
+      "bytes": 4607,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/tests/native_cpu/historical_geometry_chunk_leak_status.json",
+      "sha": "90753bc6b655cc308d8a3c28ba27a10c60434d15",
+      "sha256": "db04d91b0833b1154830b782f4de8a147275adddb8be34b9e96cc3ad8ca76015",
+      "bytes": 1000,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/tests/native_cpu/historical_geometry_chunked_green.json",
+      "sha": "ca6b4e68d66c095ff3f7fdff28dc276bc16e6aa8",
+      "sha256": "17a52c1396725c9926a910a9f57dd6f3b188e5a372087b93fa53fce7183f6452",
+      "bytes": 4644,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/tests/native_cpu/recovery_manifest.json",
+      "sha": "0f70578b79c987bcb1fdf12f565d14c201a1e712",
+      "sha256": "48505b1943a93d44156e83a86aa552becc40f120c527a79f70bc0d06fd5e0169",
+      "bytes": 2351,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/tests/native_cpu/run_actor_differential.py",
+      "sha": "0465e58942a9d5095012c472009535db253cbf2f",
+      "sha256": "438e2c4fe0f96a82b35e9ab7d2373786c10a1786df00a7820fbb06328e416edf",
+      "bytes": 10481,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/tests/native_cpu/run_geometry_differential.py",
+      "sha": "501400a18ab62d3e7ff10c7907c16608896fc5e8",
+      "sha256": "50e11fb32a1a42a422edbe29d0743703d22addaccd01817081c9065c821f5293",
+      "bytes": 10520,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/tests/native_cpu/test_actor_generator.py",
+      "sha": "4043a3f2573b010f1ff7abdacf8044747eaf44ab",
+      "sha256": "32af7da498c259a9934288f9a52ccad26e6eecca4c0dc285090f5fe2ca0d0823",
+      "bytes": 4695,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/tests/native_cpu/test_aot_semantics.py",
+      "sha": "6a01be585d270ae5eca5d5105163548bf763aac0",
+      "sha256": "4fcc332c2109379af5b83892cee07c5886087fa5616912bba4d3d971aae4396c",
+      "bytes": 5066,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/tests/native_cpu/test_geometry_generator.py",
+      "sha": "bd9f7a2a52396be57e1e29714f72d76220bd585d",
+      "sha256": "875cc519d1866a45dd027d540873bd986d7f8332ce36d0fe48cac14715f35a46",
+      "bytes": 4446,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/tests/native_cpu/test_native_chunks.py",
+      "sha": "fa2547ded942d2db4373e4bf77f05f92f7374500",
+      "sha256": "9c5b6c25b3808cc03ccda15681f946a25ef6eedb8e74033b17c8eba2b929ca9b",
+      "bytes": 6233,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/tools/native_cpu/apply_native_aot.recovered_fragment.txt",
+      "sha": "c9d8e95cf43bfb365be83cf64fdb3d68bb6fde3d",
+      "sha256": "dea73e3a1699ae3efd5ef88008bd7fafb78519262ea7e317700f8f5370ecf53a",
+      "bytes": 9458,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/tools/native_cpu/gen_actor_aot.py",
+      "sha": "a3f9be20b8e380557f1362544a061fff79b099a9",
+      "sha256": "387dcdc9ab362f5298f2fda1fd3d0000db89434350b6c4be11f0c4ecf3d0394d",
+      "bytes": 11846,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/tools/native_cpu/gen_aot_semantics.py",
+      "sha": "5b39a4d674e7274de059c403d352daa94924f765",
+      "sha256": "4d00e622c86bad8975ddfaf6a5b4b08163e91116163ee15f64369472e33d36bb",
+      "bytes": 8933,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/tools/native_cpu/gen_geometry_aot.py",
+      "sha": "d07f7ba0a9bf02642e1ddda7e4e8a911c80e6c62",
+      "sha256": "575d386b0bf2e908cc92c6d7fe5b064a260ca457ac2828e78c240177af65120c",
+      "bytes": 11289,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/tools/native_cpu/geometry_aot_manifest.json",
+      "sha": "b5b910271ef898f157578a4c2cc0e8c563fa0828",
+      "sha256": "8ebaaf963d18758cadda3851924b1b20b22ca0608859e8e1b1ab3a37cd03109e",
+      "bytes": 8647,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/tools/native_cpu/native_chunks.py",
+      "sha": "37b0bead32a8c247d0ed5fc3ccdffa8343e3dde7",
+      "sha256": "f9c2aaae41bda6c835da602555238c4289bd1ab5a838dd3ab9d969bb194839db",
+      "bytes": 5877,
+      "verification": "Preserved from prior verified recovery commit 2fb744d534300b180dec916ab0f803e6242211a3"
+    },
+    {
+      "path": "native_cpu_working/recovered_after_disconnect/tools/native_cpu/gen_literal_semantics.py",
+      "sha": "c2221f53d82b7ecdec0200c4856e5d6e3bdc5370",
+      "sha256": "80a579d5def2787384b892ce528eaa4362dd9b6e8154f2bce30a97a4a312a4e2",
+      "bytes": 14416,
+      "verification": "SHA-256 matches observed generator used for literal experiment",
+      "root_readback_sha256_verified": true
+    },
+    {
+      "path": "native_cpu_working/recovered_after_disconnect/tests/native_cpu/actor_differential.c",
+      "sha": "f5e7accddfd42e9dc1f40fc3dbb99cab42c64e65",
+      "sha256": "58744a9b84ac87cc6c339d51022158b8a986b4397d497e746a89f96b8879d12c",
+      "bytes": 22011,
+      "verification": "SHA-256 matches final literal fixture",
+      "root_readback_sha256_verified": true
+    },
+    {
+      "path": "native_cpu_working/recovered_after_disconnect/tests/native_cpu/geometry_differential.c",
+      "sha": "ef04e25b6209faa3e8830bfc082eb70361de2424",
+      "sha256": "02094f0a6d7a4805c9201435f6a98b189a78c3262d7a13fd070d02e3bfe847db",
+      "bytes": 23086,
+      "verification": "SHA-256 matches final literal fixture",
+      "root_readback_sha256_verified": true
+    },
+    {
+      "path": "native_cpu_working/recovered_after_disconnect/tests/native_cpu/run_actor_differential.py",
+      "sha": "ee1c5f4f7cf453ca42727b8e194ee8409166604d",
+      "sha256": "efa086e347fb1d39b94663aaf70f4c05a7fb2ba923209492eb7eb9733477ae0c",
+      "bytes": 14688,
+      "verification": "SHA-256 matches final TMPDIR/semantic-noop/literal runner",
+      "root_readback_sha256_verified": true
+    },
+    {
+      "path": "native_cpu_working/recovered_after_disconnect/tests/native_cpu/run_geometry_differential.py",
+      "sha": "0fc9367e3d47b88a1d4981a3fce1397ab033a3c3",
+      "sha256": "1090edc97f0908fb63dac779a75868599a61edf1b901034b305b1966c2f01f9b",
+      "bytes": 14730,
+      "verification": "SHA-256 matches final TMPDIR/semantic-noop/literal runner",
+      "root_readback_sha256_verified": true
+    },
+    {
+      "path": "native_cpu_working/recovered_after_disconnect/tests/native_cpu/page_driver.c",
+      "sha": "da9649e095f8a3e25e0a38ded2abf422262c43b1",
+      "sha256": "0bd6c086f1473569d11abb6c1d066ac876a8945d3cb6c512d0ee86cc6604841b",
+      "bytes": 3974,
+      "verification": "SHA-256 matches prior observed file",
+      "root_readback_sha256_verified": true
+    },
+    {
+      "path": "native_cpu_working/recovered_after_disconnect/tests/native_cpu/page_probe_body.inc",
+      "sha": "ddef0e90ff615c1bed2a65cca00db5569e9bc314",
+      "sha256": "64b82176267b3673dbb9a7e3b5085c42dee4f41f81c6f2246b61737b1d0a1fc0",
+      "bytes": 4413,
+      "verification": "SHA-256 matches prior observed file",
+      "root_readback_sha256_verified": true
+    },
+    {
+      "path": "native_cpu_working/recovered_after_disconnect/tests/native_cpu/run_page_differential.py",
+      "sha": "ecbccb8ce6a48a594f57c7fec1589d31c5bb6bd3",
+      "sha256": "576a919d2d8fd118a6b21cd3a20bf88c311814e11c9332b35882680196f78b69",
+      "bytes": 9059,
+      "verification": "SHA-256 matches final TMPDIR-only revision",
+      "root_readback_sha256_verified": true
+    },
+    {
+      "path": "native_cpu_working/recovered_after_disconnect/verification_tools/validation_common.py",
+      "sha": "aac595d6853d8fb7816f7472bdb944836f7b2145",
+      "sha256": "7e3ff64ee7b14a9a8a0ce6039155f0d3eb0d9bbfcacabd8eafa2560fc2e435bd",
+      "bytes": 12195,
+      "verification": "SHA-256 matches pre-disconnect source",
+      "root_readback_sha256_verified": true
+    },
+    {
+      "path": "native_cpu_working/recovered_after_disconnect/verification_tools/validate_native_routes.py",
+      "sha": "0409befedfa3c49e8478acc4a7185cd52a32be25",
+      "sha256": "4428334a7adb373da5fdc6cd29a19d974e9baed16239dea05048ebffca533c6c",
+      "bytes": 15717,
+      "verification": "SHA-256 matches pre-disconnect source; final routes not run",
+      "root_readback_sha256_verified": true
+    },
+    {
+      "path": "native_cpu_working/recovered_after_disconnect/verification_tools/run_native_suite.py",
+      "sha": "117bfee80c1a0a20e109457aa5b3a7afb97ed222",
+      "sha256": "5c4ca73e66ba484e5d040cf1fcf6e0504f5be733addcfaf1edb6b3314bef7e73",
+      "bytes": 20488,
+      "verification": "SHA-256 matches final driver revision 3; final suite not run",
+      "root_readback_sha256_verified": true
+    },
+    {
+      "path": "native_cpu_working/recovered_after_disconnect/tools/native_cpu/apply_wide_semantics.py",
+      "sha": "3387fdc5e81b81585e8a7ce2ac031cb40c6549da",
+      "sha256": "b9208471f28d49ee7f12b8ba49c0ca3466e2e7ebc4f7781baa71afb86fa9cc6a",
+      "bytes": 11660,
+      "verification": "SHA-256 matches source for rejected wide experiment",
+      "root_readback_sha256_verified": true
+    },
+    {
+      "path": "NATIVE_CPU_RECOVERY.md",
+      "sha": "df43c3f773e9bd32bdc172b055179e13dabb69c0",
+      "sha256": "c1fd4e6391591d36f796cbed89230e744b1581d466c700959457c299a89339af",
+      "bytes": 10722,
+      "verification": "new session documentation, not primary benchmark receipt"
+    },
+    {
+      "path": "native_cpu_working/evidence/session_observations_2026-11-29.json",
+      "sha": "4d23c0fd288283d4e9b40eb56b2e3a925abc7114",
+      "sha256": "ecd98632144bdddc43bc2aa312a3317b69065c60a515680cd8107723dd1c092c",
+      "bytes": 7819,
+      "verification": "new session documentation, not primary benchmark receipt"
+    },
+    {
+      "path": "native_cpu_working/evidence/history/recovery_before_second_disconnect.md",
+      "sha": "5a89da67b01b6a57a019e7d3987dca1eef2d7cb6",
+      "sha256": "bfc4b1572fe3e9055b93fd322532828f6ae2ddc3ae637009af635ddad7552854",
+      "bytes": 9966,
+      "verification": "new session documentation, not primary benchmark receipt"
+    }
+  ],
+  "manifest_self_excluded": true
+}

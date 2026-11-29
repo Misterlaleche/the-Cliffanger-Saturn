@@ -1,0 +1,189 @@
+{
+  "format": "native-cpu-session-observations-v1",
+  "recorded_date": "2026-11-29",
+  "provenance": {
+    "kind": "transcription_of_completed_tool_results_in_session",
+    "primary_receipts_accessible_at_publication": false,
+    "primary_receipts_uploaded": false,
+    "warning": "This JSON is a session record, not a recreated benchmark receipt. The executor disconnected before final evidence publication."
+  },
+  "repository": "Misterlaleche/the-Cliffanger-Saturn",
+  "base_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "checkpoint_parent": "2fb744d534300b180dec916ab0f803e6242211a3",
+  "status": "blocked_incomplete_validation",
+  "environment": {
+    "executor": "unavailable",
+    "last_read_error": "exec-server transport disconnected; failed to resume exec-server session: recovery timed out after 45s",
+    "github_access_verified": true
+  },
+  "protocol": {
+    "runtime": "Mednafen Saturn",
+    "measured_jobs": 600,
+    "warmup_jobs": 40,
+    "timing": "emulated Saturn FRT and VBlank",
+    "physical_hardware": false
+  },
+  "r06_controls": [
+    {
+      "phase": 5,
+      "checkpoint": "54382_active",
+      "logic_ms_per_job": 44.763333333333335,
+      "new_states_per_second": 21.914324341934755,
+      "final_erb_sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+      "completed": true
+    },
+    {
+      "phase": 6,
+      "checkpoint": "68400_sample",
+      "logic_ms_per_job": 41.776666666666664,
+      "new_states_per_second": 23.400041246472703,
+      "final_erb_sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+      "completed": true
+    },
+    {
+      "phase": 7,
+      "checkpoint": "76201_active",
+      "logic_ms_per_job": 53.70333333333333,
+      "new_states_per_second": 18.314113914331188,
+      "final_erb_sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+      "completed": true
+    }
+  ],
+  "f7_candidates": [
+    {
+      "variant": "unified_pages_chunked_aot_inline_semantics",
+      "logic_ms_per_job": 53.165,
+      "new_states_per_second": 18.49338653894339,
+      "rate_change_percent": 0.978876867594014,
+      "original_native_comparator": "PASS",
+      "production_build_original_recipe": "PASS",
+      "resident_end": "0x060E17D0",
+      "resident_bytes_saved_vs_r06": 10176
+    },
+    {
+      "variant": "unified_pages_wide_generic_inline_semantics",
+      "logic_ms_per_job": 54.93333333333333,
+      "new_states_per_second": 17.91200762080296,
+      "rate_change_percent": -2.195608782435121,
+      "original_native_comparator": "PASS",
+      "performance_selection": "REJECTED",
+      "production_build_original_recipe": "PASS",
+      "resident_end": "0x060D9B90",
+      "resident_bytes_saved_vs_r06": 41984
+    },
+    {
+      "variant": "unified_pages_chunked_aot_literal_extension_words",
+      "logic_ms_per_job": 53.055,
+      "new_states_per_second": 18.53157628915288,
+      "rate_change_percent": 1.1874032008260205,
+      "original_native_comparator": "PASS",
+      "performance_selection": "BEST_COMPLETED_F7_ONLY",
+      "production_build_original_recipe": "PASS",
+      "resident_end": "0x060E0090",
+      "resident_bytes_saved_vs_r06": 16128,
+      "final_erb_sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e"
+    }
+  ],
+  "memory": {
+    "r06_resident_end": "0x060E3F90",
+    "overlay_bytes": 24496,
+    "overlay_limit_bytes": 24576,
+    "literal_work_start": "0x060E4000",
+    "literal_work_end": "0x060F39A8",
+    "literal_remaining_middle_bytes": 16240,
+    "literal_remaining_aux_bytes": 6060
+  },
+  "source_hashes_observed": {
+    "tools/native_cpu/unify_pages.py": "bbba99ce9d92ddbf101c444be2ff8da801434867b5e8d2a2a617abdd81573c0d",
+    "tools/native_cpu/apply_native_aot.py": "550a4242f6edb03b61d562c4ce2a3b47364b877641e20e9ec3d9cfec40f139ae",
+    "tools/native_cpu/gen_literal_semantics.py": "80a579d5def2787384b892ce528eaa4362dd9b6e8154f2bce30a97a4a312a4e2",
+    "phase567/cpu/er_native_literal_semantics.inc": "577da63b48c6459e74a09a9caa9d73cbfb8b75f0ed5c4a0f724b7e67fc37829f",
+    "phase567/cpu/er_aot_board.inc": "c9961c38d22e79301f0926b71c85d6609bd7395f0089346a930c36a06425673f",
+    "phase567/cpu/er_aot_fast.inc": "6c04b8806f32a8cadc362880bb34e0fdc3f84397e293ae504dcf7906d3f7bd69",
+    "phase567/cpu/er_aot_membership.inc": "126115890859a6a771eb7b11ba3dce71249fe3e364544661b304675ca789466c",
+    "phase567/cpu/er567_board.c": "a5ad6041b7bdd7a6068933907042885f213727139c78bdd554e91be73594a909",
+    "unified_translated_output": "491f1e244229fbdc2d9a1edd74f619880a5ca866c3ccb502736bc792c8645e2c"
+  },
+  "literal_production_outputs_observed": {
+    "game.elf": {
+      "bytes": 520116,
+      "sha256": "6dd11eb0bc0539d06d682267fef53bf5cdc527f5d4437cced92f6105cafe440e"
+    },
+    "game.raw": {
+      "bytes": 457862,
+      "sha256": "68103f06156ad47fcfdf92ba67a7a2f73510bda088631bf7072842e4d918e9cf"
+    },
+    "game.map": {
+      "bytes": 203836,
+      "sha256": "875e6e5e23cc3eee84942fff9ad16609c51d0300c8825af25d8e45b826cd5b3c"
+    }
+  },
+  "completed_host_comparisons_observed": {
+    "unified_pages": {
+      "cases": 51156,
+      "helper_cases": 36,
+      "ordered_events": 490169,
+      "differences": 0,
+      "negative_null_offset_mutant": "compile PASS; runtime rejected"
+    },
+    "actor_geometry": {
+      "raw_exact_cases": 251322,
+      "original_core_comparisons": 222406,
+      "retired_instructions": 665286,
+      "chunk_boundary_cases": 20,
+      "differences": 0,
+      "private_4_leak_mutant": "compile PASS; runtime rejected",
+      "semantic_noop_mutants": "compile PASS; runtime rejected"
+    },
+    "literal": {
+      "raw_exact_cases": 251322,
+      "original_core_comparisons": 222406,
+      "retired_instructions": 665286,
+      "logical_literal_extension_events": 474860,
+      "operand_events": 357438,
+      "extension_words_exercised": 156,
+      "differences": 0,
+      "wrong_literal_mutants": "both compile PASS; runtime rejected",
+      "trace_scope": "Logical instruction-word equivalence; physical extension ROM reads intentionally elided; operand accesses retain original behavior/order."
+    },
+    "integration": {
+      "batch_protocol_cases": 94538,
+      "membership_cases": 4194432,
+      "differences": 0
+    },
+    "wide": {
+      "single_cases": 190408,
+      "distinct_encodings": 57344,
+      "batch_cases": 2633,
+      "raw_original_comparisons": 193041,
+      "differences": 0,
+      "performance_result": "regression"
+    }
+  },
+  "linked_static_observations": {
+    "native_actor_geometry_bytes_before_literal": 40872,
+    "native_actor_geometry_bytes_after_literal": 34896,
+    "bytes_saved": 5976,
+    "native_er_unpack_page_target_load_sites_before": 144,
+    "native_er_unpack_page_target_load_sites_after": 8,
+    "remaining_dynamic_rom_data_sites": 8,
+    "execution_frequency_claim": false
+  },
+  "pending": {
+    "literal_f5_f6": "Diagnostic builds started; completion is unknown after disconnect. No candidate timing or final native comparison recorded.",
+    "final_whole_repository_suite": "NOT STARTED",
+    "final_seven_phase_routes": "NOT STARTED; planned 101152 state comparisons are not results",
+    "final_test_installation": "NOT COMPLETED; latest six literal tests were staged, not yet installed into active ROOT",
+    "complete_evidence_publication": "NOT COMPLETED",
+    "integration_acceptance": "NOT ACCEPTED",
+    "playable_release": "NOT PUBLISHED"
+  },
+  "resume_paths": {
+    "root": "/workspace/scratch/5ff592c17efa/native_recovery/work",
+    "staging": "/workspace/scratch/5ff592c17efa/native_recovery",
+    "native_results": "/tmp/cliffhanger-architecture",
+    "collected_extras": "/tmp/cliffhanger-final-extras",
+    "planned_suite": "/tmp/cliffhanger-final-literal-suite",
+    "planned_routes": "/tmp/cliffhanger-final-literal-routes"
+  }
+}
