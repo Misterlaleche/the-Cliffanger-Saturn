@@ -1,0 +1,94 @@
+{
+  "base_tree_sha": "74b1029cebf9603cf832118401d386f2dcd3f971",
+  "branch": "validation/r06-continuous-campaign",
+  "completed": false,
+  "excluded_payloads": [
+    "savestates",
+    "BIN",
+    "ELF",
+    "BIOS",
+    "ROM",
+    "PNG",
+    "large observation logs"
+  ],
+  "expected_parent_commit": "c19844db99b6bfd9d9ac75582d02d39b8d238da4",
+  "failed": false,
+  "files": [
+    {
+      "bytes": 23242,
+      "git_blob_sha": "0ad6880fdb091784c37af32f0770be4212dfccec",
+      "path": "validation/r06_continuous/checkpoint_f6/continuity_milestones.jsonl",
+      "sha256": "30a0403833a17435ce4ea225f51128e732d768990e37eb12f4926bdae8a3eaae"
+    },
+    {
+      "bytes": 137,
+      "git_blob_sha": "3dd8943389f57513f7e1f6e1c653bc572832fe6d",
+      "path": "validation/r06_continuous/checkpoint_f6/progress.json",
+      "sha256": "dac0002f23d9f06fc67d8315c13f109f64cf524c94eba7753e1b64f14b9d25a9"
+    },
+    {
+      "bytes": 5502,
+      "git_blob_sha": "95c06020f432a8d422262cc9cdabc8f339643c52",
+      "path": "validation/r06_continuous/checkpoint_f6/continuity_progress.json",
+      "sha256": "02c1df065052c58294e0e95ea38282eb2526f3e0be4a7d7918e344b1c5299ff3"
+    },
+    {
+      "bytes": 2823,
+      "git_blob_sha": "39ade86d6608d9f65739ad50abff33fdc55ccf13",
+      "path": "validation/r06_continuous/checkpoint_f6/README.md",
+      "sha256": "40286ce03015d222ed96b230a24cbd4ef6c1cd73e34209c16b8569f490c03686"
+    }
+  ],
+  "final_acceptance": "PENDING",
+  "last_observation": {
+    "board_ticks": 63510,
+    "displayed_tick": 63510,
+    "game_phase": 6,
+    "host_seconds": 4892.966757047005
+  },
+  "manifest_excludes_itself": true,
+  "mirror_migration_reason": "Former workspace mirror reached its 25 MiB free-space guard; native run continues.",
+  "observed_stages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "operational_mirror": "/dev/shm/cliffhanger-continuity/run01_live",
+  "repository": "Misterlaleche/the-Cliffanger-Saturn",
+  "schema": "cliffhanger-continuity-f6-checkpoint-v1",
+  "snapshot_started_utc": "2026-11-29T23:55:11.911957+00:00",
+  "source_baseline_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "source_captures": [
+    {
+      "bytes": 23242,
+      "captured_utc": "2026-11-29T23:55:11.911997+00:00",
+      "git_blob_sha": "0ad6880fdb091784c37af32f0770be4212dfccec",
+      "omitted_incomplete_tail_bytes": 0,
+      "path": "validation/r06_continuous/checkpoint_f6/continuity_milestones.jsonl",
+      "sha256": "30a0403833a17435ce4ea225f51128e732d768990e37eb12f4926bdae8a3eaae",
+      "source": "/tmp/cliffhanger-continuity/run01/continuity_milestones.jsonl"
+    },
+    {
+      "bytes": 137,
+      "captured_utc": "2026-11-29T23:55:11.912713+00:00",
+      "git_blob_sha": "3dd8943389f57513f7e1f6e1c653bc572832fe6d",
+      "omitted_incomplete_tail_bytes": 0,
+      "path": "validation/r06_continuous/checkpoint_f6/progress.json",
+      "sha256": "dac0002f23d9f06fc67d8315c13f109f64cf524c94eba7753e1b64f14b9d25a9",
+      "source": "/tmp/cliffhanger-continuity/run01/progress.json"
+    },
+    {
+      "bytes": 5502,
+      "captured_utc": "2026-11-29T23:55:11.912804+00:00",
+      "git_blob_sha": "95c06020f432a8d422262cc9cdabc8f339643c52",
+      "omitted_incomplete_tail_bytes": 0,
+      "path": "validation/r06_continuous/checkpoint_f6/continuity_progress.json",
+      "sha256": "02c1df065052c58294e0e95ea38282eb2526f3e0be4a7d7918e344b1c5299ff3",
+      "source": "/tmp/cliffhanger-continuity/run01/continuity_progress.json"
+    }
+  ],
+  "status": "RUNNING"
+}
