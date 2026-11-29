@@ -1,0 +1,8 @@
+test_actor_gateway_preserves_precedence_and_fallback (test_stage567_actor_prefix.Stage567ActorPrefix.test_actor_gateway_preserves_precedence_and_fallback) ... ok
+test_actor_matches_original_cpu_bus_flags_and_budget (test_stage567_actor_prefix.Stage567ActorPrefix.test_actor_matches_original_cpu_bus_flags_and_budget) ... ok
+test_original_rom_and_boundary_fixture (test_stage567_actor_prefix.Stage567ActorPrefix.test_original_rom_and_boundary_fixture) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 26.432s
+
+OK

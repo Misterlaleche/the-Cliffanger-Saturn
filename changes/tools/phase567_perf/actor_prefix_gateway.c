@@ -47,7 +47,7 @@ static void fallback(unsigned pc,unsigned expected_calls)
 int main(void)
 {
  for(unsigned i=0;i<sizeof test_rom;i+=2){test_rom[i]=0x4e;test_rom[i+1]=0x71;}
- const unsigned selected[]={0x518,0x98a,0xa0a,0xdbc,0x5d1e0,0x5de48,0x5de96,0x5df1c,0x62b56,0x62b5c,0x62b7c};
+ const unsigned selected[]={0x518,0x98a,0xa0a,0xdbc,0x5d1e0,0x5de48,0x5de96,0x5df1c,0x62b56,0x62b5c,0x62b7c,0x62b6e,0x62b7e,0x62bb4,0x62c00,0x62c4e,0x62c66};
  for(unsigned i=0;i<sizeof selected/sizeof *selected;i++){
   unsigned pc=selected[i];prepare(pc);accept=1;
   assert(er_fast(pc)==1 && calls==1 && !pending_calls);
@@ -56,7 +56,7 @@ int main(void)
   prepare(pc);board_overlay_uninstall();
   assert(er_fast(pc)==1 && !calls && cpu.pc==pc+2);
  }
- const unsigned outside[]={0x516,0xdc0,0x5d1de,0x5df1e,0x62b54,0x62b7e};
+ const unsigned outside[]={0x516,0xdc0,0x5d1de,0x5df1e,0x62b54,0x62c68};
  for(unsigned i=0;i<sizeof outside/sizeof *outside;i++)fallback(outside[i],0);
  /* Every screened instruction lies outside all earlier accelerator entries. */
  for(unsigned pc=0x518;pc<=0xdbc;pc+=2){
@@ -74,7 +74,7 @@ int main(void)
   assert(!er_legacy_candidate(pc));
   assert(!phase2_translated(pc));assert(!er09_raster(pc));
  }
- for(unsigned pc=0x62b56;pc<=0x62b7c;pc+=2){
+ for(unsigned pc=0x62b56;pc<=0x62c66;pc+=2){
   assert(!er_legacy_candidate(pc));
   assert(!phase2_translated(pc));assert(!er09_raster(pc));
  }
@@ -84,6 +84,6 @@ int main(void)
   unsigned pc=heads[i];test_rom[pc]=opcodes[i]>>8;test_rom[pc+1]=opcodes[i];
   prepare(pc);assert(er_fast(pc)==0);assert(calls==1 && pending_calls==1);
  }
- puts("gateway: eleven admitted/declined/uninstalled entries; six outside boundaries; actor range precedence; frozen precedence and pending routes preserved");
+ puts("gateway: seventeen admitted/declined/uninstalled entries; six outside boundaries; complete actor range precedence; frozen precedence and pending routes preserved");
  return 0;
 }

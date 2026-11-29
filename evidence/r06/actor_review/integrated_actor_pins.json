@@ -1,0 +1,100 @@
+{
+  "format": "r06-integrated-actor-pins-review-1",
+  "source_manifest": "/tmp/cliffhanger-r06/actor_full/handoff_manifest.json",
+  "root": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
+  "portable_files": {
+    "phase567/cpu/er567_actor_full.inc": {
+      "expected": "fe902f64d96eb5649979f20af7e2713a44f8bf75cba84889bcf8b3a8dcb77b8f",
+      "observed": "fe902f64d96eb5649979f20af7e2713a44f8bf75cba84889bcf8b3a8dcb77b8f",
+      "matches": true
+    },
+    "phase567/cpu/er567_actor_full_data.inc": {
+      "expected": "f470cf8b12ac13994bc135dedb67414ac7f4de9ab92eccadaf9ba3b7a5b2928f",
+      "observed": "f470cf8b12ac13994bc135dedb67414ac7f4de9ab92eccadaf9ba3b7a5b2928f",
+      "matches": true
+    },
+    "phase567/cpu/er567_board.c": {
+      "expected": "712728fd82f29de2f8ea1abdbd2f9347b787ee13f4dbcbb28b649a3048bca753",
+      "observed": "712728fd82f29de2f8ea1abdbd2f9347b787ee13f4dbcbb28b649a3048bca753",
+      "matches": true
+    },
+    "phase567/cpu/er567_overlay.c": {
+      "expected": "f3dd16c2df9a1ed526dad3a21effc44480736a6f9bc28e233f2f2487e7d42185",
+      "observed": "f3dd16c2df9a1ed526dad3a21effc44480736a6f9bc28e233f2f2487e7d42185",
+      "matches": true
+    },
+    "tests/test_stage567_actor_full.py": {
+      "expected": "2262e83c28c969d77831e57bdd5eefab16fdce98e41fb6987121f4a64e3a1391",
+      "observed": "2262e83c28c969d77831e57bdd5eefab16fdce98e41fb6987121f4a64e3a1391",
+      "matches": true
+    },
+    "tools/phase567_perf/actor_full_design.md": {
+      "expected": "090aa7b92666ee9ee5cff030804e3950aee772d8ce0dff2df4e715b4315032d1",
+      "observed": "090aa7b92666ee9ee5cff030804e3950aee772d8ce0dff2df4e715b4315032d1",
+      "matches": true
+    },
+    "tools/phase567_perf/actor_full_differential.c": {
+      "expected": "d38997cef6e627b3b363628ed45fd044191386fc68fb504b5496a679a28114d1",
+      "observed": "d38997cef6e627b3b363628ed45fd044191386fc68fb504b5496a679a28114d1",
+      "matches": true
+    },
+    "tools/phase567_perf/actor_full_original_pcs.inc": {
+      "expected": "f56e13f86444834e69281ac9f34e288031523a3db29825d22ccac3ad03558558",
+      "observed": "f56e13f86444834e69281ac9f34e288031523a3db29825d22ccac3ad03558558",
+      "matches": true
+    },
+    "tools/phase567_perf/actor_prefix_gateway.c": {
+      "expected": "96d7be7f031135c53898724c904b3115ed121527ffd831742ec0bafe81e41768",
+      "observed": "96d7be7f031135c53898724c904b3115ed121527ffd831742ec0bafe81e41768",
+      "matches": true
+    },
+    "tools/phase567_perf/fixtures/actor_full_world_v3.json": {
+      "expected": "eeea3db719c6a9a720dd31e9c5228a8204796c30e429070ae72f1acfa7d0a514",
+      "observed": "eeea3db719c6a9a720dd31e9c5228a8204796c30e429070ae72f1acfa7d0a514",
+      "matches": true
+    }
+  },
+  "immutable_old_interfaces_and_oracles_sha256": {
+    "phase567/cpu/er567_actor_prefix.inc": {
+      "expected": "7d079f1f8f3214288d4ca3217dc676e6f8a322d8c231307ab218247625902ea8",
+      "observed": "7d079f1f8f3214288d4ca3217dc676e6f8a322d8c231307ab218247625902ea8",
+      "matches": true
+    },
+    "phase567/cpu/er567_scroll.inc": {
+      "expected": "939bf4ab4e467da21aac5f8d0b06478c30ff2eab0eb8a60ef82cb62d7822760d",
+      "observed": "939bf4ab4e467da21aac5f8d0b06478c30ff2eab0eb8a60ef82cb62d7822760d",
+      "matches": true
+    },
+    "phase567/cpu/er567_map_continuation.inc": {
+      "expected": "4e6f4c2639e8c4b8494898a25723bc7cba1bd815455db59c34ae81b4d2a51fa6",
+      "observed": "4e6f4c2639e8c4b8494898a25723bc7cba1bd815455db59c34ae81b4d2a51fa6",
+      "matches": true
+    },
+    "tools/phase567_perf/actor_prefix_differential.c": {
+      "expected": "efd64f4e6bc673c3873d504831fdf20d4005e28fc7aced4754879c7d9eb3c505",
+      "observed": "efd64f4e6bc673c3873d504831fdf20d4005e28fc7aced4754879c7d9eb3c505",
+      "matches": true
+    },
+    "tools/phase567_perf/differential.c": {
+      "expected": "0c51f55f32c2f2883e6e4c3e25256f76fdcfdd1c6e5b43b05aa915a14d11838b",
+      "observed": "0c51f55f32c2f2883e6e4c3e25256f76fdcfdd1c6e5b43b05aa915a14d11838b",
+      "matches": true
+    },
+    "tools/phase567_perf/scroll_fusion_differential.c": {
+      "expected": "d35fe705450bf9867db8a87326f5d602bb19f959f9b603e6d89458cea5373337",
+      "observed": "d35fe705450bf9867db8a87326f5d602bb19f959f9b603e6d89458cea5373337",
+      "matches": true
+    },
+    "tests/test_stage567_gateway.py": {
+      "expected": "71a240be7e99a0df8b58ae0ea1803fc89a391f7f6029e516ae45e65f1e72418e",
+      "observed": "71a240be7e99a0df8b58ae0ea1803fc89a391f7f6029e516ae45e65f1e72418e",
+      "matches": true
+    },
+    "tests/test_stage567_actor_prefix.py": {
+      "expected": "47226657fc0535a5843bbbef33b3ca2edc17c657d56a28db776db9fb820c937b",
+      "observed": "47226657fc0535a5843bbbef33b3ca2edc17c657d56a28db776db9fb820c937b",
+      "matches": true
+    }
+  },
+  "passed": true
+}

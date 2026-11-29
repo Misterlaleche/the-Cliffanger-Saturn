@@ -1,0 +1,9 @@
+test_allocation_error_stage_entry_and_return_to_legacy_file (test_phase34_audio_backend.Audio.test_allocation_error_stage_entry_and_return_to_legacy_file) ... ok
+test_busy_before_io_allows_real_time_tails_and_retry_after_partial_read (test_phase34_audio_backend.Audio.test_busy_before_io_allows_real_time_tails_and_retry_after_partial_read) ... ok
+test_exact_intro_pause_resume_and_steady_loop_uses_toc (test_phase34_audio_backend.Audio.test_exact_intro_pause_resume_and_steady_loop_uses_toc) ... ok
+test_full_install_both_phases_and_every_sound (test_phase34_audio_backend.Audio.test_full_install_both_phases_and_every_sound) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.522s
+
+OK

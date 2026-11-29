@@ -1,0 +1,77 @@
+{
+  "format": "edrandy-r06-identity-audit-1",
+  "root": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
+  "manifest": "FILES_R04_SHA256.json",
+  "manifest_sha256": "0a43addbc58f7d01a99fd936db3f28377cae108af03a65ab194bbf633e420f16",
+  "manifest_format": "edrandy-r04-complete-source-union-1",
+  "manifest_matches_accepted_r05_audit": true,
+  "started_at_utc": "2026-11-29T10:28:49.043958+00:00",
+  "expected_files": 17564,
+  "manifest_files": 17564,
+  "verified_files": 17564,
+  "matching_files": 17560,
+  "verified_bytes": 1552417668,
+  "modified_files": [
+    {
+      "path": "phase567/cpu/er567_board.c",
+      "before_sha256": "6d0b611b543e4ef31f5d49941a285b5545c101deb3f5005bf4f66e7b59822648",
+      "after_sha256": "712728fd82f29de2f8ea1abdbd2f9347b787ee13f4dbcbb28b649a3048bca753",
+      "before_bytes": 934,
+      "after_bytes": 957,
+      "expected_change": true,
+      "expected_r06_hash_matches": true
+    },
+    {
+      "path": "phase567/cpu/er567_collision.inc",
+      "before_sha256": "ad590eadc7e91db0bfea8ee5c6b1321b553f06dd1a606ecf0c2dd3b96a3e0bc0",
+      "after_sha256": "9286e401e9762c84a66b64a17b553fe6654b135171f81c6bc7524e45d605cae3",
+      "before_bytes": 10760,
+      "after_bytes": 10819,
+      "expected_change": true,
+      "expected_r06_hash_matches": true
+    },
+    {
+      "path": "phase567/cpu/er567_overlay.c",
+      "before_sha256": "3735b6a4966bd63c851b70bcd2909d09a37362fe7b652df355a4ff77f22ed0e5",
+      "after_sha256": "f3dd16c2df9a1ed526dad3a21effc44480736a6f9bc28e233f2f2487e7d42185",
+      "before_bytes": 2187,
+      "after_bytes": 2796,
+      "expected_change": true,
+      "expected_r06_hash_matches": true
+    },
+    {
+      "path": "phase567/cpu/er567_scroll.inc",
+      "before_sha256": "68f8688338b47d2eaa4f1868ddc4646b7743b92ac3e3e197e126096cadbc0d19",
+      "after_sha256": "939bf4ab4e467da21aac5f8d0b06478c30ff2eab0eb8a60ef82cb62d7822760d",
+      "before_bytes": 4990,
+      "after_bytes": 5724,
+      "expected_change": true,
+      "expected_r06_hash_matches": true
+    }
+  ],
+  "expected_modified_files": [
+    "phase567/cpu/er567_board.c",
+    "phase567/cpu/er567_collision.inc",
+    "phase567/cpu/er567_overlay.c",
+    "phase567/cpu/er567_scroll.inc"
+  ],
+  "expected_r06_hashes": {
+    "phase567/cpu/er567_board.c": "712728fd82f29de2f8ea1abdbd2f9347b787ee13f4dbcbb28b649a3048bca753",
+    "phase567/cpu/er567_collision.inc": "9286e401e9762c84a66b64a17b553fe6654b135171f81c6bc7524e45d605cae3",
+    "phase567/cpu/er567_overlay.c": "f3dd16c2df9a1ed526dad3a21effc44480736a6f9bc28e233f2f2487e7d42185",
+    "phase567/cpu/er567_scroll.inc": "939bf4ab4e467da21aac5f8d0b06478c30ff2eab0eb8a60ef82cb62d7822760d"
+  },
+  "unexpected_modified_files": [],
+  "expected_modified_files_not_observed": [],
+  "expected_modified_hash_mismatches": [],
+  "missing_files": [],
+  "errors": [],
+  "changed_during_audit": [],
+  "modified_files_count": 4,
+  "manifest_unchanged_during_audit": true,
+  "complete": true,
+  "passed": true,
+  "scope": "Every file pinned by the R04 complete source/resource/evidence manifest. New files outside the original manifest are permitted and separately pinned by the R06 handoffs. No project/evidence files were written and no builds, tests, or native runs were launched by this audit.",
+  "finished_at_utc": "2026-11-29T10:28:55.596990+00:00",
+  "seconds": 6.553
+}

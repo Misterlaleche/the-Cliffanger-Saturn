@@ -1,0 +1,30 @@
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/main.c: In function 'gameplay':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/main.c:297:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   if(held(JO_KEY_UP))p&=~1;if(held(JO_KEY_DOWN))p&=~2;
+   ^~
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/main.c:297:28: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   if(held(JO_KEY_UP))p&=~1;if(held(JO_KEY_DOWN))p&=~2;
+                            ^~
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/main.c:298:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   if(held(JO_KEY_LEFT))p&=~4;if(held(JO_KEY_RIGHT))p&=~8;
+   ^~
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/main.c:298:30: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   if(held(JO_KEY_LEFT))p&=~4;if(held(JO_KEY_RIGHT))p&=~8;
+                              ^~
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/main.c:299:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   if(held(JO_KEY_A))p&=~16;if(held(JO_KEY_B))p&=~32;
+   ^~
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/main.c:299:28: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   if(held(JO_KEY_A))p&=~16;if(held(JO_KEY_B))p&=~32;
+                            ^~
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/main.c: In function 'menu_frame':
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/main.c:355:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   if(down(JO_KEY_UP))cursor=(cursor+10)%11;if(down(JO_KEY_DOWN))cursor=(cursor+1)%11;
+   ^~
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/main.c:355:44: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   if(down(JO_KEY_UP))cursor=(cursor+10)%11;if(down(JO_KEY_DOWN))cursor=(cursor+1)%11;
+                                            ^~
+At top level:
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/main.c:47:14: warning: 'cadence_memory' defined but not used [-Wunused-variable]
+ static void *cadence_memory;
+              ^~~~~~~~~~~~~~

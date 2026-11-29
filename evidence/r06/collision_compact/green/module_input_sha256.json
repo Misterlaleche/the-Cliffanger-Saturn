@@ -1,0 +1,12 @@
+{
+  "/tmp/cliffhanger-r06/collision_compact/candidate/phase567/cpu/INTEGRACION_R04.md": "04672085165b4be024ec5215e7c6bb91e8f319031313d63661a835ac5111bd75",
+  "/tmp/cliffhanger-r06/collision_compact/candidate/phase567/cpu/er567_actor_prefix.inc": "7d079f1f8f3214288d4ca3217dc676e6f8a322d8c231307ab218247625902ea8",
+  "/tmp/cliffhanger-r06/collision_compact/candidate/phase567/cpu/er567_board.c": "8ae189beaba10bc04b19a578cf0ca04bf8058d0ec4c2682cf2256330ca8aa4ed",
+  "/tmp/cliffhanger-r06/collision_compact/candidate/phase567/cpu/er567_collision.inc": "9286e401e9762c84a66b64a17b553fe6654b135171f81c6bc7524e45d605cae3",
+  "/tmp/cliffhanger-r06/collision_compact/candidate/phase567/cpu/er567_collision_compact.inc": "faeb38854cc453136b1f5447d6fea3e7785e3d857d56430184d1faa02aac1108",
+  "/tmp/cliffhanger-r06/collision_compact/candidate/phase567/cpu/er567_collision_dispatch.inc": "27f04568870b945899c78e794bea2f9cab6aa8c6f5a30624c9ebbdc0170cd688",
+  "/tmp/cliffhanger-r06/collision_compact/candidate/phase567/cpu/er567_collision_words.inc": "44189d9f81d16112c1f78d433fff7d649a558eb7e8e488c983badbb1e9b4c0a4",
+  "/tmp/cliffhanger-r06/collision_compact/candidate/phase567/cpu/er567_map_continuation.inc": "4e6f4c2639e8c4b8494898a25723bc7cba1bd815455db59c34ae81b4d2a51fa6",
+  "/tmp/cliffhanger-r06/collision_compact/candidate/phase567/cpu/er567_overlay.c": "2f41c46e95600c4a71fe14d8531a238e4132bace744e84f55cd20ae8187b3670",
+  "/tmp/cliffhanger-r06/collision_compact/candidate/phase567/cpu/er567_scroll.inc": "939bf4ab4e467da21aac5f8d0b06478c30ff2eab0eb8a60ef82cb62d7822760d"
+}

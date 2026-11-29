@@ -13,7 +13,7 @@ __attribute__((optimize("Os")))
 int er_fast(unsigned pc)
 {
 #if defined(ER_SATURN) || defined(ER13_OVERLAY_HOST_TEST)
- if((pc-0x518u<=0x8a4u || pc-0x5d1e0u<=0xd3cu || pc-0x62b56u<=0x26u) &&
+ if((pc-0x518u<=0x8a4u || pc-0x5d1e0u<=0xd3cu || pc-0x62b56u<=0x110u) &&
     er13_overlay_executor &&
     er13_overlay_executor(pc,&er13_overlay_context,0,0))return 1;
 #endif

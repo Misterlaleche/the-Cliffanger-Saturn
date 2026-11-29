@@ -1,0 +1,15 @@
+{
+  "file_bytes": 22180,
+  "image_bytes": 22016,
+  "memory_bytes": 22016,
+  "required_block_bytes": 22180,
+  "relocation_count": 25,
+  "package_sha256": "4722805ea592dd669a054238c638106b025a47b4172169d8831420c53ef1c079"
+}
+{
+  "file_bytes": 22180,
+  "memory_bytes": 22016,
+  "required_block_bytes": 22180,
+  "context_abi_version": 3,
+  "context_bytes": 48
+}

@@ -1,0 +1,10 @@
+{
+  "commit": "9c562f32795bc307633048497ab1714c04797efb",
+  "experimental_parent": "e5a8485086ee47545f51ed9bb100ace317a29281",
+  "experimental_tree": "1f274364ddf7f1fb1bf38812e6ba50252d5128a1",
+  "files": 107,
+  "preserved_working_directory": "r06_working/",
+  "repository": "Misterlaleche/the-Cliffanger-Saturn",
+  "scope": "R05 is retained as historical baseline; changes/ is the cumulative R04-to-current source union.",
+  "tree": "199a991e5bb3768433ccded2c3b1b65af13fc9d8"
+}

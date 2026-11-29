@@ -1,0 +1,744 @@
+{
+  "format": "edrandy-r06-final-performance-1",
+  "passed": true,
+  "date": "2026-11-29",
+  "timezone": "Europe/Madrid",
+  "variant": "R05 plus compact collision metadata and full resumable actor executor",
+  "cases": [
+    {
+      "phase": 5,
+      "checkpoint": "54382_active",
+      "r04": {
+        "emulated_seconds": 28.71656088888889,
+        "logic_frt_invalid": 0,
+        "logic_frt_total_ms": 28185,
+        "logic_frt_wraps": 0,
+        "logic_mean_ms": 46.975,
+        "mean_present_interval_ms": 47.86093481481482,
+        "note": "Concurrent worker and master timings are not additive; CD and VRAM are nested graphics measurements.",
+        "presented_states": 600,
+        "presented_states_per_emulated_second": 20.893866863846988,
+        "stage_ms_per_job": {
+          "cd": 0.0,
+          "logic": 46.975,
+          "maps": 0.20166666666666666,
+          "slave": 0.38,
+          "sound": 0.105,
+          "sprites": 3.25,
+          "vram": 0.0
+        },
+        "vblank_fields_to_final_presentation": 1718,
+        "vblank_fields_to_last_join": 1715
+      },
+      "r05": {
+        "emulated_seconds": 27.245631111111113,
+        "logic_frt_invalid": 0,
+        "logic_frt_total_ms": 26719,
+        "logic_frt_wraps": 0,
+        "logic_mean_ms": 44.531666666666666,
+        "mean_present_interval_ms": 45.40938518518519,
+        "note": "Concurrent worker and master timings are not additive; CD and VRAM are nested graphics measurements.",
+        "presented_states": 600,
+        "presented_states_per_emulated_second": 22.021879308030137,
+        "stage_ms_per_job": {
+          "cd": 0.0,
+          "logic": 44.531666666666666,
+          "maps": 0.17166666666666666,
+          "slave": 0.38666666666666666,
+          "sound": 0.105,
+          "sprites": 3.265,
+          "vram": 0.0
+        },
+        "vblank_fields_to_final_presentation": 1630,
+        "vblank_fields_to_last_join": 1627
+      },
+      "r06": {
+        "emulated_seconds": 27.379352,
+        "logic_frt_invalid": 0,
+        "logic_frt_total_ms": 26858,
+        "logic_frt_wraps": 0,
+        "logic_mean_ms": 44.763333333333335,
+        "mean_present_interval_ms": 45.63225333333334,
+        "note": "Concurrent worker and master timings are not additive; CD and VRAM are nested graphics measurements.",
+        "presented_states": 600,
+        "presented_states_per_emulated_second": 21.914324341934755,
+        "stage_ms_per_job": {
+          "cd": 0.0,
+          "logic": 44.763333333333335,
+          "maps": 0.17666666666666667,
+          "slave": 0.4216666666666667,
+          "sound": 0.08166666666666667,
+          "sprites": 3.26,
+          "vram": 0.0
+        },
+        "vblank_fields_to_final_presentation": 1638,
+        "vblank_fields_to_last_join": 1636
+      },
+      "vs_r04": {
+        "passed": true,
+        "phase": 5,
+        "completed_jobs": 600,
+        "warmup_jobs": 40,
+        "control_logic_ms": 46.975,
+        "candidate_logic_ms": 44.763333333333335,
+        "logic_reduction_percent": 4.708178108923189,
+        "control_presented_per_second": 20.893866863846988,
+        "candidate_presented_per_second": 21.914324341934755,
+        "presentation_increase_percent": 4.884004884004889,
+        "final_erb_sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+        "exact_final_cpu_board_inputs_match": true,
+        "same_diagnostic_sources": true,
+        "same_runtime_and_bios": true,
+        "same_native_observer_and_configuration": true,
+        "physical_saturn_tested": false,
+        "control": "/tmp/cliffhanger-r05/bench/r04_f5_native",
+        "candidate": "/tmp/cliffhanger-r06/bench/actor_f5_native",
+        "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
+      },
+      "vs_r05": {
+        "passed": true,
+        "phase": 5,
+        "completed_jobs": 600,
+        "warmup_jobs": 40,
+        "control_logic_ms": 44.531666666666666,
+        "candidate_logic_ms": 44.763333333333335,
+        "logic_reduction_percent": -0.5202290504884299,
+        "control_presented_per_second": 22.021879308030137,
+        "candidate_presented_per_second": 21.914324341934755,
+        "presentation_increase_percent": -0.48840048840047556,
+        "final_erb_sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+        "exact_final_cpu_board_inputs_match": true,
+        "same_diagnostic_sources": true,
+        "same_runtime_and_bios": true,
+        "same_native_observer_and_configuration": true,
+        "physical_saturn_tested": false,
+        "control": "/tmp/cliffhanger-r05/bench/r05_actor_f5_native",
+        "candidate": "/tmp/cliffhanger-r06/bench/actor_f5_native",
+        "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
+      },
+      "final_erb": {
+        "bytes": 53902,
+        "file": "final.erb",
+        "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5"
+      }
+    },
+    {
+      "phase": 6,
+      "checkpoint": "68400_sample",
+      "r04": {
+        "emulated_seconds": 25.89170711111111,
+        "logic_frt_invalid": 0,
+        "logic_frt_total_ms": 25323,
+        "logic_frt_wraps": 0,
+        "logic_mean_ms": 42.205,
+        "mean_present_interval_ms": 43.152845185185186,
+        "note": "Concurrent worker and master timings are not additive; CD and VRAM are nested graphics measurements.",
+        "presented_states": 600,
+        "presented_states_per_emulated_second": 23.173443042020097,
+        "stage_ms_per_job": {
+          "cd": 0.0,
+          "logic": 42.205,
+          "maps": 0.6116666666666667,
+          "slave": 3.2383333333333333,
+          "sound": 0.105,
+          "sprites": 2.6866666666666665,
+          "vram": 0.0
+        },
+        "vblank_fields_to_final_presentation": 1549,
+        "vblank_fields_to_last_join": 1547
+      },
+      "r05": {
+        "emulated_seconds": 25.473829333333335,
+        "logic_frt_invalid": 0,
+        "logic_frt_total_ms": 24897,
+        "logic_frt_wraps": 0,
+        "logic_mean_ms": 41.495,
+        "mean_present_interval_ms": 42.456382222222224,
+        "note": "Concurrent worker and master timings are not additive; CD and VRAM are nested graphics measurements.",
+        "presented_states": 600,
+        "presented_states_per_emulated_second": 23.553584824205462,
+        "stage_ms_per_job": {
+          "cd": 0.0,
+          "logic": 41.495,
+          "maps": 0.5783333333333334,
+          "slave": 3.2516666666666665,
+          "sound": 0.11,
+          "sprites": 2.705,
+          "vram": 0.0
+        },
+        "vblank_fields_to_final_presentation": 1524,
+        "vblank_fields_to_last_join": 1522
+      },
+      "r06": {
+        "emulated_seconds": 25.640980444444445,
+        "logic_frt_invalid": 0,
+        "logic_frt_total_ms": 25066,
+        "logic_frt_wraps": 0,
+        "logic_mean_ms": 41.776666666666664,
+        "mean_present_interval_ms": 42.73496740740741,
+        "note": "Concurrent worker and master timings are not additive; CD and VRAM are nested graphics measurements.",
+        "presented_states": 600,
+        "presented_states_per_emulated_second": 23.400041246472703,
+        "stage_ms_per_job": {
+          "cd": 0.0,
+          "logic": 41.776666666666664,
+          "maps": 0.5966666666666667,
+          "slave": 3.25,
+          "sound": 0.11166666666666666,
+          "sprites": 2.6633333333333336,
+          "vram": 0.0
+        },
+        "vblank_fields_to_final_presentation": 1534,
+        "vblank_fields_to_last_join": 1532
+      },
+      "vs_r04": {
+        "passed": true,
+        "phase": 6,
+        "completed_jobs": 600,
+        "warmup_jobs": 40,
+        "control_logic_ms": 42.205,
+        "candidate_logic_ms": 41.776666666666664,
+        "logic_reduction_percent": 1.0148876515420846,
+        "control_presented_per_second": 23.173443042020097,
+        "candidate_presented_per_second": 23.400041246472703,
+        "presentation_increase_percent": 0.9778357235984192,
+        "final_erb_sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+        "exact_final_cpu_board_inputs_match": true,
+        "same_diagnostic_sources": true,
+        "same_runtime_and_bios": true,
+        "same_native_observer_and_configuration": true,
+        "physical_saturn_tested": false,
+        "control": "/tmp/cliffhanger-r05/bench/r04_f6_native",
+        "candidate": "/tmp/cliffhanger-r06/bench/actor_f6_native",
+        "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
+      },
+      "vs_r05": {
+        "passed": true,
+        "phase": 6,
+        "completed_jobs": 600,
+        "warmup_jobs": 40,
+        "control_logic_ms": 41.495,
+        "candidate_logic_ms": 41.776666666666664,
+        "logic_reduction_percent": -0.6787966421657243,
+        "control_presented_per_second": 23.553584824205462,
+        "candidate_presented_per_second": 23.400041246472703,
+        "presentation_increase_percent": -0.6518904823989535,
+        "final_erb_sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+        "exact_final_cpu_board_inputs_match": true,
+        "same_diagnostic_sources": true,
+        "same_runtime_and_bios": true,
+        "same_native_observer_and_configuration": true,
+        "physical_saturn_tested": false,
+        "control": "/tmp/cliffhanger-r05/bench/r05_actor_f6_native",
+        "candidate": "/tmp/cliffhanger-r06/bench/actor_f6_native",
+        "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
+      },
+      "final_erb": {
+        "bytes": 53902,
+        "file": "final.erb",
+        "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff"
+      }
+    },
+    {
+      "phase": 7,
+      "checkpoint": "76201_active",
+      "r04": {
+        "emulated_seconds": 37.02397111111111,
+        "logic_frt_invalid": 0,
+        "logic_frt_total_ms": 36472,
+        "logic_frt_wraps": 0,
+        "logic_mean_ms": 60.78666666666667,
+        "mean_present_interval_ms": 61.70661851851852,
+        "note": "Concurrent worker and master timings are not additive; CD and VRAM are nested graphics measurements.",
+        "presented_states": 600,
+        "presented_states_per_emulated_second": 16.20571705286191,
+        "stage_ms_per_job": {
+          "cd": 0.0,
+          "logic": 60.78666666666667,
+          "maps": 0.6933333333333334,
+          "slave": 3.12,
+          "sound": 0.115,
+          "sprites": 2.48,
+          "vram": 0.0
+        },
+        "vblank_fields_to_final_presentation": 2215,
+        "vblank_fields_to_last_join": 2212
+      },
+      "r05": {
+        "emulated_seconds": 36.27179111111111,
+        "logic_frt_invalid": 0,
+        "logic_frt_total_ms": 35727,
+        "logic_frt_wraps": 0,
+        "logic_mean_ms": 59.545,
+        "mean_present_interval_ms": 60.45298518518519,
+        "note": "Concurrent worker and master timings are not additive; CD and VRAM are nested graphics measurements.",
+        "presented_states": 600,
+        "presented_states_per_emulated_second": 16.54178030971849,
+        "stage_ms_per_job": {
+          "cd": 0.0,
+          "logic": 59.545,
+          "maps": 0.6866666666666666,
+          "slave": 3.1266666666666665,
+          "sound": 0.08333333333333333,
+          "sprites": 2.5016666666666665,
+          "vram": 0.0
+        },
+        "vblank_fields_to_final_presentation": 2170,
+        "vblank_fields_to_last_join": 2167
+      },
+      "r06": {
+        "emulated_seconds": 32.76161777777778,
+        "logic_frt_invalid": 0,
+        "logic_frt_total_ms": 32222,
+        "logic_frt_wraps": 0,
+        "logic_mean_ms": 53.70333333333333,
+        "mean_present_interval_ms": 54.602696296296294,
+        "note": "Concurrent worker and master timings are not additive; CD and VRAM are nested graphics measurements.",
+        "presented_states": 600,
+        "presented_states_per_emulated_second": 18.314113914331188,
+        "stage_ms_per_job": {
+          "cd": 0.0,
+          "logic": 53.70333333333333,
+          "maps": 0.6783333333333333,
+          "slave": 3.1483333333333334,
+          "sound": 0.085,
+          "sprites": 2.4783333333333335,
+          "vram": 0.0
+        },
+        "vblank_fields_to_final_presentation": 1960,
+        "vblank_fields_to_last_join": 1958
+      },
+      "vs_r04": {
+        "passed": true,
+        "phase": 7,
+        "completed_jobs": 600,
+        "warmup_jobs": 40,
+        "control_logic_ms": 60.78666666666667,
+        "candidate_logic_ms": 53.70333333333333,
+        "logic_reduction_percent": 11.652774731300731,
+        "control_presented_per_second": 16.20571705286191,
+        "candidate_presented_per_second": 18.314113914331188,
+        "presentation_increase_percent": 13.010204081632647,
+        "final_erb_sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+        "exact_final_cpu_board_inputs_match": true,
+        "same_diagnostic_sources": true,
+        "same_runtime_and_bios": true,
+        "same_native_observer_and_configuration": true,
+        "physical_saturn_tested": false,
+        "control": "/tmp/cliffhanger-r05/bench/r04_f7_native",
+        "candidate": "/tmp/cliffhanger-r06/bench/actor_f7_native",
+        "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
+      },
+      "vs_r05": {
+        "passed": true,
+        "phase": 7,
+        "completed_jobs": 600,
+        "warmup_jobs": 40,
+        "control_logic_ms": 59.545,
+        "candidate_logic_ms": 53.70333333333333,
+        "logic_reduction_percent": 9.810507459344475,
+        "control_presented_per_second": 16.54178030971849,
+        "candidate_presented_per_second": 18.314113914331188,
+        "presentation_increase_percent": 10.71428571428572,
+        "final_erb_sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+        "exact_final_cpu_board_inputs_match": true,
+        "same_diagnostic_sources": true,
+        "same_runtime_and_bios": true,
+        "same_native_observer_and_configuration": true,
+        "physical_saturn_tested": false,
+        "control": "/tmp/cliffhanger-r05/bench/r05_actor_f7_native",
+        "candidate": "/tmp/cliffhanger-r06/bench/actor_f7_native",
+        "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
+      },
+      "final_erb": {
+        "bytes": 53902,
+        "file": "final.erb",
+        "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e"
+      }
+    }
+  ],
+  "source_receipts_sha256": {
+    "/tmp/cliffhanger-r05/bench/r04_f5_native/benchmark_summary.json": "182d7db47b053e84291fddd8e235133d5df483dd3547fd39c91ababab0444f19",
+    "/tmp/cliffhanger-r05/bench/r05_actor_f5_native/benchmark_summary.json": "e0ffbda7d1fdee1d0168ca948bdde7fa2445e6d9324916e75ebb45c6b28f7195",
+    "/tmp/cliffhanger-r06/bench/actor_f5_native/benchmark_summary.json": "b1d0b55d8d766dc76e273b970f58163f222c5e79adf0c1e790ac18f604d41ef5",
+    "/tmp/cliffhanger-r06/bench/actor_f5_native/paired_r04_comparison.json": "2ae4bea8b61b32e9797d01e4c23c66c9a359a1e70dcd708dabe31ebfab68568c",
+    "/tmp/cliffhanger-r06/bench/actor_f5_native/paired_r05_comparison.json": "b4fc0e9bdac30a7c4df774204cba30f39cee518666a5558ef83ad23390d10c3d",
+    "/tmp/cliffhanger-r05/bench/r04_f6_native/benchmark_summary.json": "7a97c306944afaf4de23869d9cdcdd953b5f4d7ab33db7a7611cddbdadf74445",
+    "/tmp/cliffhanger-r05/bench/r05_actor_f6_native/benchmark_summary.json": "8f26dbe07fc96527be2ede1289cc55e6d67415b39ab3a03d19355fb8565850e7",
+    "/tmp/cliffhanger-r06/bench/actor_f6_native/benchmark_summary.json": "02a2698fdddc85dc38e2fde585e91fb46b0a2209aea99eb7673b3a5eacf007b5",
+    "/tmp/cliffhanger-r06/bench/actor_f6_native/paired_r04_comparison.json": "aaaeef8770146f79cde6aa0e0e1eb7a66e1ac3c9f67c5ccb03510ab4d3040261",
+    "/tmp/cliffhanger-r06/bench/actor_f6_native/paired_r05_comparison.json": "7c9b3b67cd85a727a9dd45e26054d349f3ee13b4bdec9dcabca2af8b8f930ac8",
+    "/tmp/cliffhanger-r05/bench/r04_f7_native/benchmark_summary.json": "318bab2c81b87aebdb67e48883a1eb5482768cde7fd277381795ec4d26105244",
+    "/tmp/cliffhanger-r05/bench/r05_actor_f7_native/benchmark_summary.json": "89bd0d0283b01a90151537a131b79ac29d8d487ae240c16eca8103ddaaff2a08",
+    "/tmp/cliffhanger-r06/bench/actor_f7_native/benchmark_summary.json": "463561a54703c02f5c3aa2bee11f0f451dd5c1ab3284fdb7e2c9c8f882ebb30c",
+    "/tmp/cliffhanger-r06/bench/actor_f7_native/paired_r04_comparison.json": "7341323d3607922c8a74046f6ba0e50deda64d443fedcf40d58d49afa4153b88",
+    "/tmp/cliffhanger-r06/bench/actor_f7_native/paired_r05_comparison.json": "45a71d8a48e71c7dd84c1f0290096c93713e44e4598beeea01c2d76b03e406ac"
+  },
+  "production_memory": {
+    "program_end": "0x60e3f90",
+    "engine_work_start": "0x60e4000",
+    "engine_work_end": "0x60f39a8",
+    "middle_bytes": 112,
+    "auxiliary_bytes": 33360,
+    "trace_allocation_bytes": 0,
+    "snapshot_allocation_bytes": 27300,
+    "diagnostic_phase1_trace_disabled": false,
+    "legacy_phase1_trace_omitted": true,
+    "passed": true,
+    "remaining_middle_auxiliary": [
+      0,
+      6060
+    ],
+    "scope": "Linked WRAM admission; actual allocation is checked separately in native F5 observations."
+  },
+  "overlay": {
+    "image_bytes": 24268,
+    "memory_bytes": 24268,
+    "file_bytes": 24496,
+    "required_block_bytes": 24496,
+    "max_block_bytes": 24576,
+    "context_abi_version": 3,
+    "context_bytes": 48,
+    "relocation_count": 41,
+    "package_sha256": "c941847c99624e6b12bcf348cdf26deb12ae6e424e2bd90d22b29cee02e204f2"
+  },
+  "suite": {
+    "passed": true,
+    "complete": true,
+    "tests": 193,
+    "modules": 42,
+    "skipped": 0,
+    "failures": 0,
+    "errors": 0,
+    "all_protected_sources_unchanged": true
+  },
+  "routes": {
+    "passed": true,
+    "source_unchanged_during_validation": true,
+    "frames": 46770,
+    "control": "Original R04",
+    "candidate": "R06 compact collision and full actor executor",
+    "cases": [
+      {
+        "format": "edrandy-r04-route-comparison-1",
+        "checkpoint": "54382_active",
+        "start": 54382,
+        "end": 93776,
+        "frames": 39394,
+        "frame_bytes": 56744,
+        "schema": {
+          "cpu": 146,
+          "cpu_extra": 68,
+          "board": 53336,
+          "ports": 512,
+          "device": 24,
+          "map_dirty": 32,
+          "row_dirty": 16,
+          "pal_dirty": 8,
+          "pal_generation": 4,
+          "raster": 550,
+          "visible_rows": 2048,
+          "board_ram_offset": 32800
+        },
+        "different_frames": 0,
+        "differing_components": {},
+        "first_differences": [],
+        "sha256": {
+          "control": "c550677fc6527c6036f688bc374d0eeb89a022bfe29851c2f94424861ae5b0d8",
+          "candidate": "c550677fc6527c6036f688bc374d0eeb89a022bfe29851c2f94424861ae5b0d8"
+        },
+        "exit_codes": {
+          "control": 0,
+          "candidate": 0
+        },
+        "passed": true,
+        "commands": {
+          "control": [
+            "/tmp/cliffhanger-r05/current_profile/replay",
+            "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/54382_active.erb",
+            "54382",
+            "93776",
+            "/tmp/cliffhanger-r06/routes/54382_active/control_entries.tsv"
+          ],
+          "candidate": [
+            "/tmp/cliffhanger-r06/routes/candidate",
+            "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/54382_active.erb",
+            "54382",
+            "93776",
+            "/tmp/cliffhanger-r06/routes/54382_active/candidate_entries.tsv"
+          ]
+        },
+        "scope": "Full joined host state: original R04 versus R05. Not SH2 timing.",
+        "initial_erb_sha256": "0fc280d24e35de47e7a5c59203ff6a54c771269e8cd194a413c8c8ce4d8d3bec",
+        "control_identity": "Original R04 pinned by the supplied control receipt and binary SHA256."
+      },
+      {
+        "format": "edrandy-r04-route-comparison-1",
+        "checkpoint": "68400_sample",
+        "start": 68400,
+        "end": 69300,
+        "frames": 900,
+        "frame_bytes": 56744,
+        "schema": {
+          "cpu": 146,
+          "cpu_extra": 68,
+          "board": 53336,
+          "ports": 512,
+          "device": 24,
+          "map_dirty": 32,
+          "row_dirty": 16,
+          "pal_dirty": 8,
+          "pal_generation": 4,
+          "raster": 550,
+          "visible_rows": 2048,
+          "board_ram_offset": 32800
+        },
+        "different_frames": 0,
+        "differing_components": {},
+        "first_differences": [],
+        "sha256": {
+          "control": "88e0d216f9075f0fdad8dcce3352ec913e62bb76ffdf838ed8a96a90175892ce",
+          "candidate": "88e0d216f9075f0fdad8dcce3352ec913e62bb76ffdf838ed8a96a90175892ce"
+        },
+        "exit_codes": {
+          "control": 0,
+          "candidate": 0
+        },
+        "passed": true,
+        "commands": {
+          "control": [
+            "/tmp/cliffhanger-r05/current_profile/replay",
+            "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/68400_sample.erb",
+            "68400",
+            "69300",
+            "/tmp/cliffhanger-r06/routes/68400_sample/control_entries.tsv"
+          ],
+          "candidate": [
+            "/tmp/cliffhanger-r06/routes/candidate",
+            "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/68400_sample.erb",
+            "68400",
+            "69300",
+            "/tmp/cliffhanger-r06/routes/68400_sample/candidate_entries.tsv"
+          ]
+        },
+        "scope": "Full joined host state: original R04 versus R05. Not SH2 timing.",
+        "initial_erb_sha256": "23fc0ff35469ad005a8f1ef577049928b3aa3774a834fec8a7d3deef1f60e09b",
+        "control_identity": "Original R04 pinned by the supplied control receipt and binary SHA256."
+      },
+      {
+        "format": "edrandy-r04-route-comparison-1",
+        "checkpoint": "76201_active",
+        "start": 76201,
+        "end": 77101,
+        "frames": 900,
+        "frame_bytes": 56744,
+        "schema": {
+          "cpu": 146,
+          "cpu_extra": 68,
+          "board": 53336,
+          "ports": 512,
+          "device": 24,
+          "map_dirty": 32,
+          "row_dirty": 16,
+          "pal_dirty": 8,
+          "pal_generation": 4,
+          "raster": 550,
+          "visible_rows": 2048,
+          "board_ram_offset": 32800
+        },
+        "different_frames": 0,
+        "differing_components": {},
+        "first_differences": [],
+        "sha256": {
+          "control": "3a12de4e40f723a9eb5ca45db2c1d22005be742bc430a0538cb3871bd2d7dd05",
+          "candidate": "3a12de4e40f723a9eb5ca45db2c1d22005be742bc430a0538cb3871bd2d7dd05"
+        },
+        "exit_codes": {
+          "control": 0,
+          "candidate": 0
+        },
+        "passed": true,
+        "commands": {
+          "control": [
+            "/tmp/cliffhanger-r05/current_profile/replay",
+            "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/76201_active.erb",
+            "76201",
+            "77101",
+            "/tmp/cliffhanger-r06/routes/76201_active/control_entries.tsv"
+          ],
+          "candidate": [
+            "/tmp/cliffhanger-r06/routes/candidate",
+            "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/76201_active.erb",
+            "76201",
+            "77101",
+            "/tmp/cliffhanger-r06/routes/76201_active/candidate_entries.tsv"
+          ]
+        },
+        "scope": "Full joined host state: original R04 versus R05. Not SH2 timing.",
+        "initial_erb_sha256": "431000eafe0cbf683c3d12e61394f65b2d01c4ec0ee0d4200cc506667f59bdd6",
+        "control_identity": "Original R04 pinned by the supplied control receipt and binary SHA256."
+      },
+      {
+        "format": "edrandy-r04-route-comparison-1",
+        "checkpoint": "79200_sample",
+        "start": 79200,
+        "end": 80100,
+        "frames": 900,
+        "frame_bytes": 56744,
+        "schema": {
+          "cpu": 146,
+          "cpu_extra": 68,
+          "board": 53336,
+          "ports": 512,
+          "device": 24,
+          "map_dirty": 32,
+          "row_dirty": 16,
+          "pal_dirty": 8,
+          "pal_generation": 4,
+          "raster": 550,
+          "visible_rows": 2048,
+          "board_ram_offset": 32800
+        },
+        "different_frames": 0,
+        "differing_components": {},
+        "first_differences": [],
+        "sha256": {
+          "control": "a58da3ba2999f3ce4a24ee8ac85667dc8ea76c25b5d3d6183d4f952c04508fc6",
+          "candidate": "a58da3ba2999f3ce4a24ee8ac85667dc8ea76c25b5d3d6183d4f952c04508fc6"
+        },
+        "exit_codes": {
+          "control": 0,
+          "candidate": 0
+        },
+        "passed": true,
+        "commands": {
+          "control": [
+            "/tmp/cliffhanger-r05/current_profile/replay",
+            "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/79200_sample.erb",
+            "79200",
+            "80100",
+            "/tmp/cliffhanger-r06/routes/79200_sample/control_entries.tsv"
+          ],
+          "candidate": [
+            "/tmp/cliffhanger-r06/routes/candidate",
+            "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/79200_sample.erb",
+            "79200",
+            "80100",
+            "/tmp/cliffhanger-r06/routes/79200_sample/candidate_entries.tsv"
+          ]
+        },
+        "scope": "Full joined host state: original R04 versus R05. Not SH2 timing.",
+        "initial_erb_sha256": "69476dd0da87c3172b12602f04722e1a8c4092711a62435b7b7b0dd0ff17ee1b",
+        "control_identity": "Original R04 pinned by the supplied control receipt and binary SHA256."
+      },
+      {
+        "format": "edrandy-r04-route-comparison-1",
+        "checkpoint": "cold_70500_sample",
+        "start": 70500,
+        "end": 71400,
+        "frames": 900,
+        "frame_bytes": 56744,
+        "schema": {
+          "cpu": 146,
+          "cpu_extra": 68,
+          "board": 53336,
+          "ports": 512,
+          "device": 24,
+          "map_dirty": 32,
+          "row_dirty": 16,
+          "pal_dirty": 8,
+          "pal_generation": 4,
+          "raster": 550,
+          "visible_rows": 2048,
+          "board_ram_offset": 32800
+        },
+        "different_frames": 0,
+        "differing_components": {},
+        "first_differences": [],
+        "sha256": {
+          "control": "0673fbcebf9cdde1ab3ca05f20502e696e0aba411d2ba16e967398f8d2032a26",
+          "candidate": "0673fbcebf9cdde1ab3ca05f20502e696e0aba411d2ba16e967398f8d2032a26"
+        },
+        "exit_codes": {
+          "control": 0,
+          "candidate": 0
+        },
+        "passed": true,
+        "commands": {
+          "control": [
+            "/tmp/cliffhanger-r05/current_profile/replay",
+            "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/cold/70500_sample.erb",
+            "70500",
+            "71400",
+            "/tmp/cliffhanger-r06/routes/cold_70500_sample/control_entries.tsv"
+          ],
+          "candidate": [
+            "/tmp/cliffhanger-r06/routes/candidate",
+            "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/cold/70500_sample.erb",
+            "70500",
+            "71400",
+            "/tmp/cliffhanger-r06/routes/cold_70500_sample/candidate_entries.tsv"
+          ]
+        },
+        "scope": "Full joined host state: original R04 versus R05. Not SH2 timing.",
+        "initial_erb_sha256": "f0fcc579792d8202c4fd144e253eed27e4c983597f38a40c0cf4eec2cabdd8a3",
+        "control_identity": "Original R04 pinned by the supplied control receipt and binary SHA256."
+      },
+      {
+        "format": "edrandy-r04-route-comparison-1",
+        "checkpoint": "90000_sample",
+        "start": 90000,
+        "end": 93776,
+        "frames": 3776,
+        "frame_bytes": 56744,
+        "schema": {
+          "cpu": 146,
+          "cpu_extra": 68,
+          "board": 53336,
+          "ports": 512,
+          "device": 24,
+          "map_dirty": 32,
+          "row_dirty": 16,
+          "pal_dirty": 8,
+          "pal_generation": 4,
+          "raster": 550,
+          "visible_rows": 2048,
+          "board_ram_offset": 32800
+        },
+        "different_frames": 0,
+        "differing_components": {},
+        "first_differences": [],
+        "sha256": {
+          "control": "60f2db2d4c62c98cd1c578c275dfd610401753bd19b73fe652eb4113469bccf3",
+          "candidate": "60f2db2d4c62c98cd1c578c275dfd610401753bd19b73fe652eb4113469bccf3"
+        },
+        "exit_codes": {
+          "control": 0,
+          "candidate": 0
+        },
+        "passed": true,
+        "commands": {
+          "control": [
+            "/tmp/cliffhanger-r05/current_profile/replay",
+            "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/90000_sample.erb",
+            "90000",
+            "93776",
+            "/tmp/cliffhanger-r06/routes/90000_sample/control_entries.tsv"
+          ],
+          "candidate": [
+            "/tmp/cliffhanger-r06/routes/candidate",
+            "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/90000_sample.erb",
+            "90000",
+            "93776",
+            "/tmp/cliffhanger-r06/routes/90000_sample/candidate_entries.tsv"
+          ]
+        },
+        "scope": "Full joined host state: original R04 versus R05. Not SH2 timing.",
+        "initial_erb_sha256": "6fddaefa77229e8674340fe54d455f10b0ba8c3b188b5857ae8ca67d4c778c0c",
+        "control_identity": "Original R04 pinned by the supplied control receipt and binary SHA256."
+      }
+    ]
+  },
+  "scope": "600 newly presented states per bounded window after 40 warmup; emulated Saturn FRT/VBlank; no cross-phase average; no physical Saturn measurement.",
+  "target_53_55_achieved": false
+}

@@ -1,0 +1,72 @@
+{
+  "format": "r06-abi-final-independent-actor-probe-1",
+  "commands": [
+    {
+      "command": [
+        "cc",
+        "-O2",
+        "-std=gnu99",
+        "-DER_TRANSLATE",
+        "-DER13_OVERLAY_HOST_TEST",
+        "-DER567_TEST_TRACE",
+        "-I/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic",
+        "-I/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/include",
+        "-I/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/tools/phase567_perf",
+        "/tmp/cliffhanger-r06/actor_review/abi_final_probe/review_probe.c",
+        "/tmp/cliffhanger-r06/actor_review/abi_final_snapshot/phase567/cpu/er567_overlay.c",
+        "/tmp/cliffhanger-r06/actor_review/frozen.o",
+        "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/m68k.c",
+        "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_arith.c",
+        "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_bit.c",
+        "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_control.c",
+        "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_logic.c",
+        "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_move.c",
+        "-o",
+        "/tmp/cliffhanger-r06/actor_review/abi_final_probe/review_probe"
+      ],
+      "returncode": 0,
+      "seconds": 13.62120096199942,
+      "stdout_log": "/tmp/cliffhanger-r06/actor_review/abi_final_probe/0.stdout.log",
+      "stderr_log": "/tmp/cliffhanger-r06/actor_review/abi_final_probe/0.stderr.log"
+    },
+    {
+      "command": [
+        "/tmp/cliffhanger-r06/actor_review/abi_final_probe/review_probe"
+      ],
+      "returncode": 0,
+      "seconds": 0.07875148900347995,
+      "stdout_log": "/tmp/cliffhanger-r06/actor_review/abi_final_probe/1.stdout.log",
+      "stderr_log": "/tmp/cliffhanger-r06/actor_review/abi_final_probe/1.stderr.log"
+    }
+  ],
+  "passed": true,
+  "candidate_unchanged_during_check": {
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/INTEGRACION_R04.md": true,
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_actor_full.inc": true,
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_actor_full_data.inc": true,
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_actor_prefix.inc": true,
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_board.c": true,
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_collision.inc": true,
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_collision_dispatch.inc": true,
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_collision_words.inc": true,
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_map_continuation.inc": true,
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_overlay.c": true,
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_scroll.inc": true,
+    "/tmp/cliffhanger-r06/actor_full/portable/tests/test_stage567_actor_full.py": true,
+    "/tmp/cliffhanger-r06/actor_full/portable/tools/phase567_perf/actor_prefix_gateway.c": true,
+    "/tmp/cliffhanger-r06/actor_full/portable/tools/phase567_perf/actor_full_differential.c": true,
+    "/tmp/cliffhanger-r06/actor_full/portable/tools/phase567_perf/actor_full_original_pcs.inc": true,
+    "/tmp/cliffhanger-r06/actor_full/portable/tools/phase567_perf/fixtures/actor_full_world_v3.json": true
+  },
+  "summary": {
+    "malformed_abi_cases": 693,
+    "independent_cases": 1626,
+    "matched": 1388,
+    "safe_declines": 238,
+    "original_steps": 1389,
+    "phase_orders": 4,
+    "upper_sr_patterns": 4,
+    "explicit_partial_declines": 2
+  },
+  "scope": "Focused host-only independent differential and malformed-ABI probe using copied final source. No native or SH2 build, no production/implementer source writes, no full suite."
+}

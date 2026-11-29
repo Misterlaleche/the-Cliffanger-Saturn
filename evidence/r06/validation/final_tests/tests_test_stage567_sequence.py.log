@@ -1,0 +1,7 @@
+test_all_original_frames_keep_order_and_finish_only_after_last_credit_scene (test_stage567_sequence.SevenStageSequence.test_all_original_frames_keep_order_and_finish_only_after_last_credit_scene) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.246s
+
+OK
+{"frames":39741,"sounds":4664,"loads":8,"finished_tick":93776}

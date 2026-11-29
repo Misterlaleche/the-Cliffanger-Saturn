@@ -1,0 +1,6 @@
+{
+  "returncode": -11,
+  "stdout": "",
+  "stderr": "",
+  "expected_failure": "ABI guard must reject before dereferencing null CPU/Board"
+}

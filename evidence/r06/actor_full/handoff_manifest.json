@@ -1,0 +1,65 @@
+{
+  "format": "r06-actor-task-handoff-1",
+  "portable_files": {
+    "phase567/cpu/er567_actor_full.inc": "fe902f64d96eb5649979f20af7e2713a44f8bf75cba84889bcf8b3a8dcb77b8f",
+    "phase567/cpu/er567_actor_full_data.inc": "f470cf8b12ac13994bc135dedb67414ac7f4de9ab92eccadaf9ba3b7a5b2928f",
+    "phase567/cpu/er567_board.c": "712728fd82f29de2f8ea1abdbd2f9347b787ee13f4dbcbb28b649a3048bca753",
+    "phase567/cpu/er567_overlay.c": "f3dd16c2df9a1ed526dad3a21effc44480736a6f9bc28e233f2f2487e7d42185",
+    "tests/test_stage567_actor_full.py": "2262e83c28c969d77831e57bdd5eefab16fdce98e41fb6987121f4a64e3a1391",
+    "tools/phase567_perf/actor_full_design.md": "090aa7b92666ee9ee5cff030804e3950aee772d8ce0dff2df4e715b4315032d1",
+    "tools/phase567_perf/actor_full_differential.c": "d38997cef6e627b3b363628ed45fd044191386fc68fb504b5496a679a28114d1",
+    "tools/phase567_perf/actor_full_original_pcs.inc": "f56e13f86444834e69281ac9f34e288031523a3db29825d22ccac3ad03558558",
+    "tools/phase567_perf/actor_prefix_gateway.c": "96d7be7f031135c53898724c904b3115ed121527ffd831742ec0bafe81e41768",
+    "tools/phase567_perf/fixtures/actor_full_world_v3.json": "eeea3db719c6a9a720dd31e9c5228a8204796c30e429070ae72f1acfa7d0a514"
+  },
+  "immutable_old_interfaces_and_oracles_sha256": {
+    "phase567/cpu/er567_actor_prefix.inc": "7d079f1f8f3214288d4ca3217dc676e6f8a322d8c231307ab218247625902ea8",
+    "phase567/cpu/er567_scroll.inc": "939bf4ab4e467da21aac5f8d0b06478c30ff2eab0eb8a60ef82cb62d7822760d",
+    "phase567/cpu/er567_map_continuation.inc": "4e6f4c2639e8c4b8494898a25723bc7cba1bd815455db59c34ae81b4d2a51fa6",
+    "tools/phase567_perf/actor_prefix_differential.c": "efd64f4e6bc673c3873d504831fdf20d4005e28fc7aced4754879c7d9eb3c505",
+    "tools/phase567_perf/differential.c": "0c51f55f32c2f2883e6e4c3e25256f76fdcfdd1c6e5b43b05aa915a14d11838b",
+    "tools/phase567_perf/scroll_fusion_differential.c": "d35fe705450bf9867db8a87326f5d602bb19f959f9b603e6d89458cea5373337",
+    "tests/test_stage567_gateway.py": "71a240be7e99a0df8b58ae0ea1803fc89a391f7f6029e516ae45e65f1e72418e",
+    "tests/test_stage567_actor_prefix.py": "47226657fc0535a5843bbbef33b3ca2edc17c657d56a28db776db9fb820c937b"
+  },
+  "red": {
+    "returncode": 10,
+    "stdout": "",
+    "stderr": "public actor admission pc=62b6e variant=0 budget=1 got=0 expected=1\n"
+  },
+  "abi_red": {
+    "returncode": -11,
+    "stdout": "",
+    "stderr": "",
+    "expected_failure": "ABI guard must reject before dereferencing null CPU/Board"
+  },
+  "final_green": {
+    "cases": 66824,
+    "matched": 66295,
+    "safe_declines": 529,
+    "guards": 25,
+    "heads": 77,
+    "original_steps": 1373299,
+    "complete_returns": 2871
+  },
+  "additional_public_abi_assertions": 2,
+  "overlay": {
+    "file_bytes": 24496,
+    "memory_bytes": 24268,
+    "required_block_bytes": 24496,
+    "relocation_count": 41,
+    "context_abi_version": 3,
+    "context_bytes": 48,
+    "package_sha256": "c941847c99624e6b12bcf348cdf26deb12ae6e424e2bd90d22b29cee02e204f2"
+  },
+  "overlay_margin": 80,
+  "scope": "Only files in portable are integration changes. Candidate contains old uncompressed collision source; do not merge whole candidate tree. Root owns full module suite, normal memory gates, route comparisons and native A/B.",
+  "regressions": {
+    "prefix": "regression/prefix/3.stdout.log",
+    "expanded_gateway": "regression/gateway/1.stdout.log",
+    "original_r04_gateway": "regression/gateway_r04.json",
+    "original_scroll_fusion": "regression/fusion/3.stdout.log"
+  },
+  "no_native_run": true,
+  "root_files_written_by_this_task": []
+}

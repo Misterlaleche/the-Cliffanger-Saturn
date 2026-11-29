@@ -1,0 +1,5 @@
+{
+  "returncode": 10,
+  "stdout": "",
+  "stderr": "public actor admission pc=62b6e variant=0 budget=1 got=0 expected=1\n"
+}

@@ -1,0 +1,25 @@
+{
+  "baseline": {
+    "file_bytes": 23972,
+    "memory_bytes": 23808,
+    "executable_bytes": 20380,
+    "relocation_count": 25,
+    "required_block_bytes": 23972
+  },
+  "candidate": {
+    "file_bytes": 22180,
+    "memory_bytes": 22016,
+    "executable_bytes": 20372,
+    "relocation_count": 25,
+    "required_block_bytes": 22180
+  },
+  "delta": {
+    "file_bytes": -1792,
+    "memory_bytes": -1792,
+    "executable_bytes": -8,
+    "relocation_count": 0,
+    "required_block_bytes": -1792
+  },
+  "headroom_bytes": 2396,
+  "scope": "Original build_overlay.py API and original flags, with only candidate overlay_source override; no resident build or native measurement."
+}

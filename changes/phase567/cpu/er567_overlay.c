@@ -25,6 +25,8 @@ static int er567_ready(u32 pc,const Er13OverlayContext *ctx)
  return 1;
 }
 
+#include "er567_actor_full.inc"
+
 int er567_selected(u32 pc,const Er13OverlayContext *ctx)
 {
  /* Most screened PCs still belong to the frozen generic path. Reject their
@@ -44,6 +46,14 @@ __attribute__((used,section(".text.erov_entry")))
 int erov_entry(u32 pc,const Er13OverlayContext *ctx,u32 opcode,unsigned *pending)
 {
 #ifndef ER567_DISABLE_CPU
+ /* The complete actor owns its public range, including safe declines. Keep
+  * the accepted short-prefix direct interface independent of this route. */
+ if(!pending && pc-0x62b56u<=0x110u){
+  /* The frozen fallback assumes a valid context before its PC switch. */
+  if(ctx->abi_version!=ER13_OVERLAY_ABI_VERSION||ctx->context_bytes!=ER13_OVERLAY_CONTEXT_BYTES)return 0;
+  if(er567_actor_full(pc,ctx))return 1;
+  return er567_frozen_overlay(pc,ctx,opcode,pending);
+ }
  if(!pending && er567_selected(pc,ctx))return 1;
 #endif
  return er567_frozen_overlay(pc,ctx,opcode,pending);

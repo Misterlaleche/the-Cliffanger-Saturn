@@ -1,0 +1,7 @@
+test_phase_resources_and_transaction_boundaries (test_module.ModuleTests.test_phase_resources_and_transaction_boundaries) ... ok
+test_real_route_never_loads_maps_before_original_setup_finishes (test_module.ModuleTests.test_real_route_never_loads_maps_before_original_setup_finishes) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.461s
+
+OK

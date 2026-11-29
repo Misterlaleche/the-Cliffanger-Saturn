@@ -1,0 +1,67 @@
+{
+  "variant": "compact collision plus full actor size07",
+  "status": "integrated for final verification, adoption pending",
+  "files": [
+    {
+      "path": "phase567/cpu/er567_actor_full.inc",
+      "bytes": 6292,
+      "sha256": "fe902f64d96eb5649979f20af7e2713a44f8bf75cba84889bcf8b3a8dcb77b8f",
+      "previous_sha256": null
+    },
+    {
+      "path": "phase567/cpu/er567_actor_full_data.inc",
+      "bytes": 930,
+      "sha256": "f470cf8b12ac13994bc135dedb67414ac7f4de9ab92eccadaf9ba3b7a5b2928f",
+      "previous_sha256": null
+    },
+    {
+      "path": "phase567/cpu/er567_board.c",
+      "bytes": 957,
+      "sha256": "712728fd82f29de2f8ea1abdbd2f9347b787ee13f4dbcbb28b649a3048bca753",
+      "previous_sha256": "8ae189beaba10bc04b19a578cf0ca04bf8058d0ec4c2682cf2256330ca8aa4ed"
+    },
+    {
+      "path": "phase567/cpu/er567_overlay.c",
+      "bytes": 2796,
+      "sha256": "f3dd16c2df9a1ed526dad3a21effc44480736a6f9bc28e233f2f2487e7d42185",
+      "previous_sha256": "2f41c46e95600c4a71fe14d8531a238e4132bace744e84f55cd20ae8187b3670"
+    },
+    {
+      "path": "tests/test_stage567_actor_full.py",
+      "bytes": 3277,
+      "sha256": "2262e83c28c969d77831e57bdd5eefab16fdce98e41fb6987121f4a64e3a1391",
+      "previous_sha256": null
+    },
+    {
+      "path": "tools/phase567_perf/actor_full_design.md",
+      "bytes": 6287,
+      "sha256": "090aa7b92666ee9ee5cff030804e3950aee772d8ce0dff2df4e715b4315032d1",
+      "previous_sha256": null
+    },
+    {
+      "path": "tools/phase567_perf/actor_full_differential.c",
+      "bytes": 13081,
+      "sha256": "d38997cef6e627b3b363628ed45fd044191386fc68fb504b5496a679a28114d1",
+      "previous_sha256": null
+    },
+    {
+      "path": "tools/phase567_perf/actor_full_original_pcs.inc",
+      "bytes": 931,
+      "sha256": "f56e13f86444834e69281ac9f34e288031523a3db29825d22ccac3ad03558558",
+      "previous_sha256": null
+    },
+    {
+      "path": "tools/phase567_perf/actor_prefix_gateway.c",
+      "bytes": 3332,
+      "sha256": "96d7be7f031135c53898724c904b3115ed121527ffd831742ec0bafe81e41768",
+      "previous_sha256": "f33f31cfd3bb7bdf7990bea80c88c7deda25716e56c6898ae53282a1ec71ccdf"
+    },
+    {
+      "path": "tools/phase567_perf/fixtures/actor_full_world_v3.json",
+      "bytes": 1828,
+      "sha256": "eeea3db719c6a9a720dd31e9c5228a8204796c30e429070ae72f1acfa7d0a514",
+      "previous_sha256": null
+    }
+  ],
+  "expected_overlay_sha256": "c941847c99624e6b12bcf348cdf26deb12ae6e424e2bd90d22b29cee02e204f2"
+}

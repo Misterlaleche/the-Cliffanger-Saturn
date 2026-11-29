@@ -1,0 +1,97 @@
+Archive member included to satisfy reference by file (symbol)
+
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_ashiftlt.o)
+                              /tmp/cliffhanger-r06/bench/compact_f7/resources/er567_overlay.o (__ashlsi3_r0)
+/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_lshiftrt.o)
+                              /tmp/cliffhanger-r06/bench/compact_f7/resources/er567_overlay.o (__lshrsi3_r0)
+
+Discarded input sections
+
+ .text          0x0000000000000000        0x0 /tmp/cliffhanger-r06/bench/compact_f7/resources/er567_overlay.o
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r06/bench/compact_f7/resources/er567_overlay.o
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r06/bench/compact_f7/resources/er567_overlay.o
+ .text          0x0000000000000000        0x0 /tmp/cliffhanger-r06/bench/compact_f7/resources/frozen_overlay.o
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r06/bench/compact_f7/resources/frozen_overlay.o
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r06/bench/compact_f7/resources/frozen_overlay.o
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_ashiftlt.o)
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_ashiftlt.o)
+ .data          0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_lshiftrt.o)
+ .bss           0x0000000000000000        0x0 /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_lshiftrt.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD /tmp/cliffhanger-r06/bench/compact_f7/resources/er567_overlay.o
+LOAD /tmp/cliffhanger-r06/bench/compact_f7/resources/frozen_overlay.o
+LOAD /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a
+                0x0000000001000000                . = OVERLAY_LINK_BASE
+                0x0000000001000000                __erov_start = .
+
+.text           0x0000000001000000     0x4f94
+ *(.text.erov_entry)
+ .text.erov_entry
+                0x0000000001000000       0x44 /tmp/cliffhanger-r06/bench/compact_f7/resources/er567_overlay.o
+                0x0000000001000000                erov_entry
+ .text.erov_entry
+                0x0000000001000044      0x4a4 /tmp/cliffhanger-r06/bench/compact_f7/resources/frozen_overlay.o
+                0x0000000001000044                er34_frozen_entry
+                0x000000000100007c                er567_frozen_overlay
+ *(.text*)
+ .text.er567_col_raw2
+                0x00000000010004e8       0x58 /tmp/cliffhanger-r06/bench/compact_f7/resources/er567_overlay.o
+ .text.er567_r4
+                0x0000000001000540       0x60 /tmp/cliffhanger-r06/bench/compact_f7/resources/er567_overlay.o
+ .text.er567_selected
+                0x00000000010005a0     0x1d28 /tmp/cliffhanger-r06/bench/compact_f7/resources/er567_overlay.o
+                0x00000000010005a0                er567_selected
+ .text.erov_region_68710
+                0x00000000010022c8     0x1858 /tmp/cliffhanger-r06/bench/compact_f7/resources/frozen_overlay.o
+ .text.erov_region_6b820
+                0x0000000001003b20     0x12fc /tmp/cliffhanger-r06/bench/compact_f7/resources/frozen_overlay.o
+ .text          0x0000000001004e1c       0xbc /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_ashiftlt.o)
+                0x0000000001004e1c                __ashlsi3
+                0x0000000001004e20                __ashlsi3_r0
+ .text          0x0000000001004ed8       0xbc /tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/sdk/Compiler/LINUX/bin/../lib/gcc/sh-none-elf/8.2.0/libgcc.a(_lshiftrt.o)
+                0x0000000001004ed8                __lshrsi3
+                0x0000000001004edc                __lshrsi3_r0
+
+.rodata         0x0000000001004f94      0x66b
+ *(.rodata.erov_abi)
+ .rodata.erov_abi
+                0x0000000001004f94       0x68 /tmp/cliffhanger-r06/bench/compact_f7/resources/frozen_overlay.o
+                0x0000000001004f94                erov_abi_words
+ *(.rodata*)
+ .rodata.er567_col_values
+                0x0000000001004ffc      0x120 /tmp/cliffhanger-r06/bench/compact_f7/resources/er567_overlay.o
+ .rodata.er567_col_handlers
+                0x000000000100511c       0x90 /tmp/cliffhanger-r06/bench/compact_f7/resources/er567_overlay.o
+ .rodata.er567_col_tokens
+                0x00000000010051ac      0x453 /tmp/cliffhanger-r06/bench/compact_f7/resources/er567_overlay.o
+
+.data
+ *(.data*)
+ *(.sdata*)
+                0x0000000001005600                . = ALIGN (0x4)
+                0x0000000001005600                __erov_init_end = .
+
+.bss            0x0000000001005600        0x0
+                0x0000000001005600                __erov_bss_start = .
+ *(.bss*)
+ *(.sbss*)
+ *(COMMON)
+                0x0000000001005600                __erov_bss_end = .
+                0x0000000001005600                . = ALIGN (0x4)
+                0x0000000001005600                __erov_end = .
+
+/DISCARD/
+ *(.comment)
+ *(.note*)
+ *(.eh_frame*)
+                0x0000000000000001                ASSERT (((__erov_end - __erov_start) <= 0x6000), overlay exceeds tentative phase2 budget)
+                0x0000000000000001                ASSERT (DEFINED (_erov_entry), overlay entry missing)
+                0x0000000001000000                OVERLAY_LINK_BASE = 0x1000000
+OUTPUT(/tmp/cliffhanger-r06/bench/compact_f7/resources/phase567_overlay.elf elf32-sh)

@@ -1,0 +1,90 @@
+{
+  "format": "edrandy-r06-adoption-1",
+  "decision": "adopted_as_incremental_source_checkpoint",
+  "selected": [
+    "r05_dense_collision_dispatch_with_compact_metadata",
+    "r05_long_scroll_fusion",
+    "r06_full_resumable_actor_executor"
+  ],
+  "r05_retained": true,
+  "reason": "The slowest measured window (F7 initial) improves by 10.7142857143% in newly presented states/s versus R05, with exact state equality. Accept the explicitly measured 0.4884004884% F5 and 0.6518904824% F6 regressions versus R05; all three remain above R04. No overall average or all-phase speedup is claimed.",
+  "regressions_vs_r05": [
+    {
+      "passed": true,
+      "phase": 5,
+      "completed_jobs": 600,
+      "warmup_jobs": 40,
+      "control_logic_ms": 44.531666666666666,
+      "candidate_logic_ms": 44.763333333333335,
+      "logic_reduction_percent": -0.5202290504884299,
+      "control_presented_per_second": 22.021879308030137,
+      "candidate_presented_per_second": 21.914324341934755,
+      "presentation_increase_percent": -0.48840048840047556,
+      "final_erb_sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+      "exact_final_cpu_board_inputs_match": true,
+      "same_diagnostic_sources": true,
+      "same_runtime_and_bios": true,
+      "same_native_observer_and_configuration": true,
+      "physical_saturn_tested": false,
+      "control": "/tmp/cliffhanger-r05/bench/r05_actor_f5_native",
+      "candidate": "/tmp/cliffhanger-r06/bench/actor_f5_native",
+      "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
+    },
+    {
+      "passed": true,
+      "phase": 6,
+      "completed_jobs": 600,
+      "warmup_jobs": 40,
+      "control_logic_ms": 41.495,
+      "candidate_logic_ms": 41.776666666666664,
+      "logic_reduction_percent": -0.6787966421657243,
+      "control_presented_per_second": 23.553584824205462,
+      "candidate_presented_per_second": 23.400041246472703,
+      "presentation_increase_percent": -0.6518904823989535,
+      "final_erb_sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+      "exact_final_cpu_board_inputs_match": true,
+      "same_diagnostic_sources": true,
+      "same_runtime_and_bios": true,
+      "same_native_observer_and_configuration": true,
+      "physical_saturn_tested": false,
+      "control": "/tmp/cliffhanger-r05/bench/r05_actor_f6_native",
+      "candidate": "/tmp/cliffhanger-r06/bench/actor_f6_native",
+      "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
+    }
+  ],
+  "improvement_vs_r05": [
+    {
+      "passed": true,
+      "phase": 7,
+      "completed_jobs": 600,
+      "warmup_jobs": 40,
+      "control_logic_ms": 59.545,
+      "candidate_logic_ms": 53.70333333333333,
+      "logic_reduction_percent": 9.810507459344475,
+      "control_presented_per_second": 16.54178030971849,
+      "candidate_presented_per_second": 18.314113914331188,
+      "presentation_increase_percent": 10.71428571428572,
+      "final_erb_sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+      "exact_final_cpu_board_inputs_match": true,
+      "same_diagnostic_sources": true,
+      "same_runtime_and_bios": true,
+      "same_native_observer_and_configuration": true,
+      "physical_saturn_tested": false,
+      "control": "/tmp/cliffhanger-r05/bench/r05_actor_f7_native",
+      "candidate": "/tmp/cliffhanger-r06/bench/actor_f7_native",
+      "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
+    }
+  ],
+  "checks": {
+    "full_suite": true,
+    "host_route_equality": true,
+    "all_six_native_comparisons": true,
+    "production_memory_gate": true,
+    "independent_actor_review": true
+  },
+  "overlay_margin_bytes": 80,
+  "target_53_55_achieved": false,
+  "physical_saturn_tested": false,
+  "new_playable_release_disc": false,
+  "source_summary_sha256": "e3b03be206c15a5d61657123ab527efa75acc7c579f919905c0e7068c51f6422"
+}

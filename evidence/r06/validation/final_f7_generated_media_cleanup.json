@@ -1,0 +1,17 @@
+{
+  "scope": "Only reproducible diagnostic BIN/ISO; terminal capture and source/build/native evidence retained",
+  "review_sha256": "8eb7f80bf195575afa74317dbaaf6b7d5bb431fa2c291459ba46c9b1581fc5ac",
+  "deleted": [
+    {
+      "path": "/tmp/cliffhanger-r06/bench/actor_f7/game.bin",
+      "bytes": 280835856,
+      "sha256": "ddcb761d4e29f4c624800c67c2d0a0fa8170b51694ad2c7f02c7a1aefa95e4d3"
+    },
+    {
+      "path": "/tmp/cliffhanger-r06/bench/actor_f7/game.iso",
+      "bytes": 35565568,
+      "sha256": "ab691e099166538433e06d3a4b73fb6b89a1ededaade37ee64f789e68f635799"
+    }
+  ],
+  "reclaimed_bytes": 316401424
+}

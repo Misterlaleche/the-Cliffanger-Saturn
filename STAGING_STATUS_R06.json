@@ -1,0 +1,74 @@
+{
+  "accepted_r05_commit": "9c562f32795bc307633048497ab1714c04797efb",
+  "accepted_r05_tree": "199a991e5bb3768433ccded2c3b1b65af13fc9d8",
+  "branch": "checkpoint/r06-rendimiento-20261129",
+  "expected_parent_sha": "e5a8485086ee47545f51ed9bb100ace317a29281",
+  "expected_parent_tree": "1f274364ddf7f1fb1bf38812e6ba50252d5128a1",
+  "final_inputs_complete": true,
+  "gate_evidence": {
+    "actor_f5": {
+      "complete": true,
+      "completed_jobs": 600,
+      "passed": true
+    },
+    "actor_f6": {
+      "complete": true,
+      "completed_jobs": 600,
+      "passed": true
+    },
+    "actor_f7": {
+      "complete": true,
+      "completed_jobs": 600,
+      "passed": true
+    },
+    "compact_f5": {
+      "complete": true,
+      "completed_jobs": 600,
+      "passed": true
+    },
+    "compact_f7": {
+      "complete": true,
+      "completed_jobs": 600,
+      "passed": true
+    },
+    "final_test_suite": {
+      "modules": 42,
+      "passed": true,
+      "protected_source_files": 149,
+      "tests": 193
+    },
+    "identity_audit": {
+      "expected_modifications": 4,
+      "passed": true,
+      "verified_files": 17564
+    },
+    "independent_actor_review": {
+      "passed": true,
+      "result": "PASS"
+    },
+    "independent_final_build_review": {
+      "format": "r06-final-build-review-1",
+      "passed": true
+    },
+    "production_build": {
+      "margin_bytes": 80,
+      "max_block_bytes": 24576,
+      "package_sha256": "c941847c99624e6b12bcf348cdf26deb12ae6e424e2bd90d22b29cee02e204f2",
+      "passed": true,
+      "required_block_bytes": 24496
+    },
+    "routes": {
+      "frames": 46770,
+      "passed": true
+    }
+  },
+  "historical_working_files_unchanged": 42,
+  "integrated_code_and_test_files": 14,
+  "pending_inputs": [],
+  "publication_performed": false,
+  "r05_original_contents_preserved": 107,
+  "repository": "Misterlaleche/the-Cliffanger-Saturn",
+  "schema": "edrandy-r06-staging-status-1",
+  "scope": "Text-only staging. A later explicitly authorized publication must re-read the remote branch and use expected parent with force=false.",
+  "status": "PREPARED_LOCALLY_NOT_PUBLISHED"
+}

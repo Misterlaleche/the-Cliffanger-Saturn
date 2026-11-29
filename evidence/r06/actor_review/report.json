@@ -1,0 +1,225 @@
+{
+  "format": "r06-independent-complete-actor-review-1",
+  "reviewed_at_utc": "2026-11-29T10:32:00.586182+00:00",
+  "reviewer": "/root/r06_baseline_audit",
+  "result": "PASS",
+  "recommendation": "Continue the authorized final integration acceptance gates; no unresolved actor semantic review blocker in the pinned final sources.",
+  "unresolved_blocking_findings": [],
+  "findings": [
+    {
+      "id": "ACTOR-ABI-01",
+      "severity": "high",
+      "status": "resolved",
+      "origin": "Author found kernel pre-read; independent reviewer identified unsafe frozen fallback after kernel-only rejection.",
+      "problem": "A5 was dereferenced before ABI readiness, and a decline could then reach er34_selected CPU dereference through the public fallback.",
+      "resolution": "Readiness precedes kernel A5 load; exact ABI version/size rejection precedes both executors inside the expanded actor public range. Valid-context fallback and unrelated/pending routes remain unchanged.",
+      "red": [
+        "/tmp/cliffhanger-r06/actor_full/abi_red/result.json",
+        "/tmp/cliffhanger-r06/actor_full/green03/result.json"
+      ],
+      "verified_by": [
+        "/tmp/cliffhanger-r06/actor_full/green04/result.json",
+        "/tmp/cliffhanger-r06/actor_review/abi_final_independent_probe_receipt.json"
+      ],
+      "independent_malformed_public_calls": 693
+    },
+    {
+      "id": "ACTOR-AUX-02",
+      "severity": "important",
+      "status": "resolved",
+      "problem": "A generic MOVE latch reset would incorrectly clear fault_bus_word_valid for register-destination MOVEs.",
+      "resolution": "Only the five successful memory-destination MOVE heads clear it; 17 auxiliary fields and seeded raw latches are compared. Current operand_program_space declines at the whole-actor route without old-prefix fallthrough."
+    },
+    {
+      "id": "ACTOR-ALIAS-03",
+      "severity": "important",
+      "status": "resolved",
+      "problem": "Preloaded RAM values or wrong long read/write order could change A5/A6 aliases, indexed overlap, animation/boost gates, or A7 return behavior.",
+      "resolution": "Sequential original reads/writes preserved; directed X-index/world/gate/boost, source/destination +0/-2/+2, and A7 field aliases are present and pass."
+    },
+    {
+      "id": "ACTOR-COVERAGE-04",
+      "severity": "important",
+      "status": "resolved",
+      "problem": "Default test variants did not reach equal-velocity/decay branches with nonzero D7 and did not distinguish all upper bits for MOVE.B.",
+      "resolution": "Coherent equal values 1/0x8000/0xffff and D7=0xa5a58001 added; D0=0x1234abcd byte test and distinct SSP/USP sentinels added."
+    },
+    {
+      "id": "ACTOR-ROM-05",
+      "severity": "review_focus",
+      "status": "verified",
+      "problem": "Size reduction removed literal ROM words and introduced fresh code fetches, requiring cache lifetime and shared flag-tail review.",
+      "resolution": "Every opcode/extension is fetched as a fresh scalar from er567_col_raw2; no page pointer survives indexed data accesses. Shared flag expressions and exact 77-head tags match the contract and final oracle."
+    }
+  ],
+  "source_root": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes",
+  "reviewed_snapshot": "/tmp/cliffhanger-r06/actor_review/abi_final_snapshot",
+  "reviewed_source_sha256": {
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/INTEGRACION_R04.md": "04672085165b4be024ec5215e7c6bb91e8f319031313d63661a835ac5111bd75",
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_actor_full.inc": "fe902f64d96eb5649979f20af7e2713a44f8bf75cba84889bcf8b3a8dcb77b8f",
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_actor_full_data.inc": "f470cf8b12ac13994bc135dedb67414ac7f4de9ab92eccadaf9ba3b7a5b2928f",
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_actor_prefix.inc": "7d079f1f8f3214288d4ca3217dc676e6f8a322d8c231307ab218247625902ea8",
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_board.c": "712728fd82f29de2f8ea1abdbd2f9347b787ee13f4dbcbb28b649a3048bca753",
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_collision.inc": "54099059bfdb3a3ee0f6a4755cc11cb90dfdba9dbfed37b1ab97e11fcf47b90e",
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_collision_dispatch.inc": "27f04568870b945899c78e794bea2f9cab6aa8c6f5a30624c9ebbdc0170cd688",
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_collision_words.inc": "44189d9f81d16112c1f78d433fff7d649a558eb7e8e488c983badbb1e9b4c0a4",
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_map_continuation.inc": "4e6f4c2639e8c4b8494898a25723bc7cba1bd815455db59c34ae81b4d2a51fa6",
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_overlay.c": "f3dd16c2df9a1ed526dad3a21effc44480736a6f9bc28e233f2f2487e7d42185",
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_scroll.inc": "939bf4ab4e467da21aac5f8d0b06478c30ff2eab0eb8a60ef82cb62d7822760d",
+    "/tmp/cliffhanger-r06/actor_full/portable/tests/test_stage567_actor_full.py": "2262e83c28c969d77831e57bdd5eefab16fdce98e41fb6987121f4a64e3a1391",
+    "/tmp/cliffhanger-r06/actor_full/portable/tools/phase567_perf/actor_prefix_gateway.c": "96d7be7f031135c53898724c904b3115ed121527ffd831742ec0bafe81e41768",
+    "/tmp/cliffhanger-r06/actor_full/portable/tools/phase567_perf/actor_full_differential.c": "d38997cef6e627b3b363628ed45fd044191386fc68fb504b5496a679a28114d1",
+    "/tmp/cliffhanger-r06/actor_full/portable/tools/phase567_perf/actor_full_original_pcs.inc": "f56e13f86444834e69281ac9f34e288031523a3db29825d22ccac3ad03558558",
+    "/tmp/cliffhanger-r06/actor_full/portable/tools/phase567_perf/fixtures/actor_full_world_v3.json": "eeea3db719c6a9a720dd31e9c5228a8204796c30e429070ae72f1acfa7d0a514"
+  },
+  "snapshot_sources_unchanged_at_report": {
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/INTEGRACION_R04.md": true,
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_actor_full.inc": true,
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_actor_full_data.inc": true,
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_actor_prefix.inc": true,
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_board.c": true,
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_collision.inc": true,
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_collision_dispatch.inc": true,
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_collision_words.inc": true,
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_map_continuation.inc": true,
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_overlay.c": true,
+    "/tmp/cliffhanger-r06/actor_full/candidate/phase567/cpu/er567_scroll.inc": true,
+    "/tmp/cliffhanger-r06/actor_full/portable/tests/test_stage567_actor_full.py": true,
+    "/tmp/cliffhanger-r06/actor_full/portable/tools/phase567_perf/actor_prefix_gateway.c": true,
+    "/tmp/cliffhanger-r06/actor_full/portable/tools/phase567_perf/actor_full_differential.c": true,
+    "/tmp/cliffhanger-r06/actor_full/portable/tools/phase567_perf/actor_full_original_pcs.inc": true,
+    "/tmp/cliffhanger-r06/actor_full/portable/tools/phase567_perf/fixtures/actor_full_world_v3.json": true
+  },
+  "integrated_actor_handoff_files": {
+    "phase567/cpu/er567_actor_full.inc": true,
+    "phase567/cpu/er567_actor_full_data.inc": true,
+    "phase567/cpu/er567_board.c": true,
+    "phase567/cpu/er567_overlay.c": true,
+    "tests/test_stage567_actor_full.py": true,
+    "tools/phase567_perf/actor_full_design.md": true,
+    "tools/phase567_perf/actor_full_differential.c": true,
+    "tools/phase567_perf/actor_full_original_pcs.inc": true,
+    "tools/phase567_perf/actor_prefix_gateway.c": true,
+    "tools/phase567_perf/fixtures/actor_full_world_v3.json": true
+  },
+  "preserved_interfaces_and_oracles_count": 8,
+  "contract": {
+    "range_start": "0x62b56",
+    "range_end_exclusive": "0x62c68",
+    "bytes": 274,
+    "heads": 77,
+    "tag_bytes": 137,
+    "static_path_cycles": [
+      614,
+      910
+    ],
+    "static_path_instructions": [
+      49,
+      75
+    ],
+    "additional_auxiliary_fields_compared": 17,
+    "rts_target": "0xc4ee"
+  },
+  "final_author_oracle": {
+    "result_receipt": "/tmp/cliffhanger-r06/actor_full/green04/result.json",
+    "returncode": 0,
+    "summary": {
+      "cases": 66824,
+      "matched": 66295,
+      "safe_declines": 529,
+      "guards": 25,
+      "heads": 77,
+      "original_steps": 1373299,
+      "complete_returns": 2871
+    },
+    "additional_public_abi_assertions": 2,
+    "execution_attribution": "Author executed; independent reviewer inspected harness/logs and pinned final source."
+  },
+  "independent_final_probe": {
+    "receipt": "/tmp/cliffhanger-r06/actor_review/abi_final_independent_probe_receipt.json",
+    "passed": true,
+    "summary": {
+      "malformed_abi_cases": 693,
+      "independent_cases": 1626,
+      "matched": 1388,
+      "safe_declines": 238,
+      "original_steps": 1389,
+      "phase_orders": 4,
+      "upper_sr_patterns": 4,
+      "explicit_partial_declines": 2
+    },
+    "execution_attribution": "Reviewer executed focused host probe against a copied final source snapshot and unchanged original core."
+  },
+  "final_overlay": {
+    "receipt": "/tmp/cliffhanger-r06/actor_full/size07/overlay_inspection.json",
+    "independent_reinspection": "/tmp/cliffhanger-r06/actor_review/abi_final_static_receipt.json",
+    "passed": true,
+    "image_bytes": 24268,
+    "memory_bytes": 24268,
+    "file_bytes": 24496,
+    "required_block_bytes": 24496,
+    "max_block_bytes": 24576,
+    "relocation_count": 41,
+    "package_sha256": "c941847c99624e6b12bcf348cdf26deb12ae6e424e2bd90d22b29cee02e204f2",
+    "margin_bytes": 80,
+    "package_written_by_review": false,
+    "build_performed_by_review": false
+  },
+  "preserved_r05_contracts": {
+    "er567_ready_body_unchanged": true,
+    "er567_selected_body_unchanged": true,
+    "actor_prefix_unchanged": true,
+    "board_only_actor_range_expansion": true
+  },
+  "r04_identity_audit": {
+    "receipt": "/tmp/cliffhanger-r06/r06_identity_audit.json",
+    "passed": true,
+    "verified_files": 17564,
+    "matching_files": 17560,
+    "modified_files_count": 4,
+    "modified_paths": [
+      "phase567/cpu/er567_board.c",
+      "phase567/cpu/er567_collision.inc",
+      "phase567/cpu/er567_overlay.c",
+      "phase567/cpu/er567_scroll.inc"
+    ],
+    "verified_bytes": 1552417668,
+    "missing_files": [],
+    "errors": [],
+    "unexpected_modified_files": [],
+    "changed_during_audit": []
+  },
+  "evidence_sha256": {
+    "/tmp/cliffhanger-r06/actor_review/contract_review.json": "4ddb379548ce91469a9aa1e2f035f7b9038fd5c9dc32a2dad403ade20c0b3292",
+    "/tmp/cliffhanger-r06/actor_review/abi_final_snapshot_sha256.json": "93c94c11cea0f85ca5e5cf2af5cddf1a299f72feacebdf5c317ef23f4bede5af",
+    "/tmp/cliffhanger-r06/actor_review/abi_final_delta.json": "a4d2ab54742a633b48ae013fa5dd7159a690bc553296ef07abce70a666412a46",
+    "/tmp/cliffhanger-r06/actor_review/abi_final_independent_probe_receipt.json": "fc526366747d92dd0b9d00679609c4ebfdfe4ffb4124d3dfb3e0f409859ba645",
+    "/tmp/cliffhanger-r06/actor_review/abi_final_static_receipt.json": "8028dc1dc52bb1c061c1390cfa0930aa8fa67caae8910de23976a0764947a247",
+    "/tmp/cliffhanger-r06/actor_review/integrated_actor_pins.json": "db45b5e9808bc414eef5d3a1e040530bf88712a3c57afd23d0bf194c97f6978c",
+    "/tmp/cliffhanger-r06/actor_full/abi_red/result.json": "59331c64d8acaa8b9324d891750bf6aa0f5803c309af80c9ff25ee451899ad3c",
+    "/tmp/cliffhanger-r06/actor_full/green03/result.json": "dedf18382acc28de104e97d0c82180ae1ff762041f24adb2646367d07ae72ce3",
+    "/tmp/cliffhanger-r06/actor_full/green04/result.json": "8503116755d001935f8d0dc25b75913412079afa6297a5a13155df93f3280825",
+    "/tmp/cliffhanger-r06/actor_full/size07/build.json": "d3b846000cb8084fd5974bd1062edc9df9af808fb7d1cc3110eb6648b0bd44c2",
+    "/tmp/cliffhanger-r06/actor_full/size07/overlay_inspection.json": "88325dc593d96ed1f6ffa9d1dddde4f8199e3a5b61ee886aed21888e10b198d7",
+    "/tmp/cliffhanger-r06/actor_full/handoff_manifest.json": "dca3967fdde36f1344c045d6a4e39360a09d7c0b846119fa3f04614ec1ed06a0",
+    "/tmp/cliffhanger-r06/r06_identity_audit.json": "576ada2a749b7fe6e58019d7828cf33b7f701db4dcb93fe8be5d07999435442c"
+  },
+  "report_md_sha256": "bd7b67c6c99eb4bf4d1f74d3fa2e610a213ff049545d1b433389646b74e268cc",
+  "remaining_parent_acceptance_gates": [
+    "Final production package and normal memory budget",
+    "Complete final regression module gate",
+    "Native deterministic route equality versus validated R05 controls and R04 reference",
+    "Native performance measurement and release decision"
+  ],
+  "scope": {
+    "production_or_implementer_files_modified_by_reviewer": false,
+    "original_core_modified": false,
+    "full_suite_run_by_reviewer": false,
+    "native_run_by_reviewer": false,
+    "sh2_build_run_by_reviewer": false,
+    "performance_claim": false,
+    "new_execution": "Focused host probes only; existing SH2 ELF strictly re-inspected in memory."
+  },
+  "supersedes": "Provisional statuses in actor_review/contract_review.json; earlier green02/probe snapshots do not cover the final ABI fix.",
+  "passed": true
+}

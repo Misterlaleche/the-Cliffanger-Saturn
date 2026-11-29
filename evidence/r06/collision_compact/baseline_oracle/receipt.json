@@ -1,0 +1,10 @@
+{
+  "command": [
+    "python",
+    "tests/test_stage567_collision_cpu.py",
+    "-v"
+  ],
+  "cwd": "/tmp/cliffhanger-r06/collision_compact/candidate",
+  "returncode": 0,
+  "scope": "Unchanged R05 collision oracle before compact implementation"
+}

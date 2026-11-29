@@ -1,0 +1,56 @@
+{
+  "attachments_now_available": true,
+  "files": [
+    {
+      "name": "02-joengine-2026.3.zip",
+      "path": "/workspace/scratch/dc8b8c2799bc/project_sources/02-joengine-2026.3.zip",
+      "bytes": 141364905,
+      "sha256": "341209b0216f2e2247f26946a192cfe295d69a38df99c6639c86ee524eed5383",
+      "zip_members": 2975,
+      "first_members": [
+        "joengine-2026.3/",
+        "joengine-2026.3/.gitignore",
+        "joengine-2026.3/Compiler/",
+        "joengine-2026.3/Compiler/COMMON/",
+        "joengine-2026.3/Compiler/COMMON/IP.BIN",
+        "joengine-2026.3/Compiler/COMMON/JoEngineCueMaker.c",
+        "joengine-2026.3/Compiler/COMMON/JoEngineIsoToBin.c",
+        "joengine-2026.3/Compiler/COMMON/ip.S"
+      ]
+    },
+    {
+      "name": "03-Mednafen_Emulator-1.32.1-anylinux-x86_64.AppImage",
+      "path": "/workspace/scratch/dc8b8c2799bc/project_sources/03-Mednafen_Emulator-1.32.1-anylinux-x86_64.AppImage",
+      "bytes": 24208213,
+      "sha256": "954e3b0038b5cc7bd1ca1dd0717075d07e0f0f2f97e82c693f728925589069c1",
+      "executable_magic": "7f454c46"
+    }
+  ],
+  "active_runtime_and_sdk": "Previously extracted R05-pinned copies remain the benchmark dependencies; restored attachment containers are confirmed readable.",
+  "active_toolchain_archive_checks": [
+    {
+      "file": "Compiler/LINUX/bin/sh-none-elf-gcc-8.2.0",
+      "archive_sha256": "02e24e5ebc1bed33b47138f51491812156c4fc66fd10b85ccd37485de48d75f1",
+      "active_sha256": "02e24e5ebc1bed33b47138f51491812156c4fc66fd10b85ccd37485de48d75f1",
+      "match": true
+    },
+    {
+      "file": "Compiler/LINUX/bin/sh-none-elf-objcopy",
+      "archive_sha256": "63856f30ea7fc230f3eda28a71549c460166feecfa87701ce0df9beef1ffe6a9",
+      "active_sha256": "63856f30ea7fc230f3eda28a71549c460166feecfa87701ce0df9beef1ffe6a9",
+      "match": true
+    },
+    {
+      "file": "Compiler/LINUX/Other Utilities/JoEngineCueMaker",
+      "archive_sha256": "b45095f165db3262421c055d2807965ca991f0070c40de1fc2f39dbd0c100d9f",
+      "active_sha256": "b45095f165db3262421c055d2807965ca991f0070c40de1fc2f39dbd0c100d9f",
+      "match": true
+    },
+    {
+      "file": "Compiler/LINUX/Other Utilities/JoEngineIsoToBin",
+      "archive_sha256": "1a6633248c4a7fb38b1e3b835b7a8f27ec0faf99a55e4aff8a00e4f7dcda562c",
+      "active_sha256": "1a6633248c4a7fb38b1e3b835b7a8f27ec0faf99a55e4aff8a00e4f7dcda562c",
+      "match": true
+    }
+  ]
+}
