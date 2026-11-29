@@ -1,0 +1,7 @@
+test_collision_matches_original_instructions_and_short_budgets (__main__.Stage567CollisionCPU.test_collision_matches_original_instructions_and_short_budgets) ... ok
+test_collision_program_words_are_original_world_v3 (__main__.Stage567CollisionCPU.test_collision_program_words_are_original_world_v3) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 35.262s
+
+OK

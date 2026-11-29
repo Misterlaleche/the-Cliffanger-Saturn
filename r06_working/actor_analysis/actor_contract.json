@@ -1,0 +1,3576 @@
+{
+  "format": "r06-actor-routine-contract-1",
+  "status": "Read-only design; independent core pins, not a candidate correctness or performance acceptance",
+  "program": {
+    "path": "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/cd/PROGRAM.BIN",
+    "byte_count": 1048576,
+    "sha256": "899cda0a02f78a2adca384162d868a86c0523e904f99f68b64bcdab308538ffe"
+  },
+  "routine": {
+    "start": 404310,
+    "end_exclusive": 404584,
+    "byte_count": 274,
+    "static_instruction_heads": 77,
+    "observed_instruction_heads": 74,
+    "full_path_cost_bounds": [
+      614,
+      910,
+      49,
+      75
+    ],
+    "path_bounds_scope": "Conservative syntactic CFG bounds ignoring correlated branch conditions, not a claim that all extrema are reachable from one consistent data state.",
+    "unobserved_heads": [
+      "062c00",
+      "062c04",
+      "062c0a"
+    ]
+  },
+  "rom_pins": [
+    {
+      "meaning": "Complete actor routine",
+      "start": 404310,
+      "end_exclusive": 404584,
+      "byte_count": 274,
+      "sha256": "fd235707c70357bb9a68314d83df906cabcfb5959268385a5950130021eb1272",
+      "bytes": "1b7c00010011302d002048c0e188d1ad0004026d01ff0004322d002c936d002066043b47002c302d002248c0e188d1ad0008026d01ff0008322d002e936d002266043b47002e302d00204840302d00224a8066022a8741fafd40302e01ac3230000248c1ef8930300000b06d00046718640244810c6d0180000465024481d3ad0004026d01ff0004303c0080223c000080004aae1e2e67286b1c303c0020223c000100004a2e1e556716303c0000223c00040000600a303c00e0223c00008000b06d00086718640244810c6d0180000865024481d3ad0008026d01ff0008700041fa00304e71102d00240240001c322d002602410060d0412b700000000c066d008000244a2e1e706706066d008000244e75"
+    },
+    {
+      "meaning": "Reachable sprite-pointer table after the original mask/add sequence",
+      "start": 404584,
+      "end_exclusive": 404712,
+      "byte_count": 128,
+      "sha256": "4eaf772e7d0e5299d342194ddf9e11e6565672d22a21b3661c7b335e334a3b2d",
+      "bytes": "000897a0000898040008986800089890000898b8000898b8000898cc000898cc000898e00008991c000899580008996c00089980000899800008998a0008998a00089994000899d000089a0c00089a2000089a3400089a3400089a3e00089a3e00089a4800089a8400089ac000089ad400089ae800089ae800089af200089af2"
+    },
+    {
+      "meaning": "All bytes reachable by both X-table word reads for any even signed 16-bit index after canonical LEA",
+      "start": 370926,
+      "end_exclusive": 436464,
+      "byte_count": 65538,
+      "sha256": "4cc570d920873806bcb16c1235edd0fb2930155ce3cb3850650f05fea118c225",
+      "bytes": null
+    }
+  ],
+  "trace": {
+    "file": "/tmp/cliffhanger-r05/native_profile/profile02/host_groups/coverage.tsv",
+    "sha256": "8738ececf179fc1da9249a25f1ff73e5c40c5d385d541052218b3c7a39b49165",
+    "measured_jobs": 600,
+    "actor_calls": 4470,
+    "public_entries": 9251,
+    "public_entry_heads": 70,
+    "retired": 283866,
+    "guest_cycles": 3596474,
+    "mean_guest_cycles_per_actor": 804.5803131991051,
+    "scope": "Pre-fusion dense-collision F7 host coverage. Address/phase admission of a new kernel was not measured; guest cycles and retirements are not SH2 timing."
+  },
+  "groups": [
+    {
+      "name": "Flag and X integration",
+      "start": 404310,
+      "end_exclusive": 404334,
+      "bytes": 24,
+      "static_heads": 6,
+      "observed_heads": 6,
+      "retirements": 26820,
+      "guest_cycles": 447000,
+      "public_entries": 4927,
+      "path_bounds": [
+        100,
+        100,
+        6,
+        6
+      ]
+    },
+    {
+      "name": "X velocity decrement",
+      "start": 404334,
+      "end_exclusive": 404348,
+      "bytes": 14,
+      "static_heads": 4,
+      "observed_heads": 4,
+      "retirements": 13481,
+      "guest_cycles": 170570,
+      "public_entries": 362,
+      "path_bounds": [
+        38,
+        48,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "Y integration",
+      "start": 404348,
+      "end_exclusive": 404366,
+      "bytes": 18,
+      "static_heads": 5,
+      "observed_heads": 5,
+      "retirements": 22350,
+      "guest_cycles": 375480,
+      "public_entries": 353,
+      "path_bounds": [
+        84,
+        84,
+        5,
+        5
+      ]
+    },
+    {
+      "name": "Y velocity decrement",
+      "start": 404366,
+      "end_exclusive": 404380,
+      "bytes": 14,
+      "static_heads": 4,
+      "observed_heads": 4,
+      "retirements": 13481,
+      "guest_cycles": 170570,
+      "public_entries": 503,
+      "path_bounds": [
+        38,
+        48,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "Velocity test and actor pointer store",
+      "start": 404380,
+      "end_exclusive": 404396,
+      "bytes": 16,
+      "static_heads": 6,
+      "observed_heads": 6,
+      "retirements": 22421,
+      "guest_cycles": 188450,
+      "public_entries": 195,
+      "path_bounds": [
+        42,
+        52,
+        5,
+        6
+      ]
+    },
+    {
+      "name": "ROM lookup and X correction",
+      "start": 404396,
+      "end_exclusive": 404446,
+      "bytes": 50,
+      "static_heads": 15,
+      "observed_heads": 15,
+      "retirements": 59685,
+      "guest_cycles": 770914,
+      "public_entries": 1119,
+      "path_bounds": [
+        96,
+        182,
+        8,
+        15
+      ]
+    },
+    {
+      "name": "Y target selection and correction",
+      "start": 404446,
+      "end_exclusive": 404532,
+      "bytes": 86,
+      "static_heads": 23,
+      "observed_heads": 20,
+      "retirements": 67192,
+      "guest_cycles": 806062,
+      "public_entries": 885,
+      "path_bounds": [
+        68,
+        230,
+        6,
+        21
+      ]
+    },
+    {
+      "name": "Sprite lookup and animation",
+      "start": 404532,
+      "end_exclusive": 404582,
+      "bytes": 50,
+      "static_heads": 13,
+      "observed_heads": 13,
+      "retirements": 53966,
+      "guest_cycles": 595908,
+      "public_entries": 830,
+      "path_bounds": [
+        132,
+        150,
+        12,
+        13
+      ]
+    },
+    {
+      "name": "Return",
+      "start": 404582,
+      "end_exclusive": 404584,
+      "bytes": 2,
+      "static_heads": 1,
+      "observed_heads": 1,
+      "retirements": 4470,
+      "guest_cycles": 71520,
+      "public_entries": 77,
+      "path_bounds": [
+        16,
+        16,
+        1,
+        1
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "name": "Full resumable exact-head actor executor",
+      "heads": [
+        404310,
+        404316,
+        404320,
+        404322,
+        404324,
+        404328,
+        404334,
+        404338,
+        404342,
+        404344,
+        404348,
+        404352,
+        404354,
+        404356,
+        404360,
+        404366,
+        404370,
+        404374,
+        404376,
+        404380,
+        404384,
+        404386,
+        404390,
+        404392,
+        404394,
+        404396,
+        404400,
+        404404,
+        404408,
+        404410,
+        404412,
+        404416,
+        404420,
+        404422,
+        404424,
+        404426,
+        404432,
+        404434,
+        404436,
+        404440,
+        404446,
+        404450,
+        404456,
+        404460,
+        404462,
+        404464,
+        404468,
+        404474,
+        404478,
+        404480,
+        404484,
+        404490,
+        404492,
+        404496,
+        404502,
+        404506,
+        404508,
+        404510,
+        404512,
+        404518,
+        404520,
+        404522,
+        404526,
+        404532,
+        404534,
+        404538,
+        404540,
+        404544,
+        404548,
+        404552,
+        404556,
+        404558,
+        404564,
+        404570,
+        404574,
+        404576,
+        404582
+      ],
+      "potential_retirements": 283866,
+      "potential_percent": 100,
+      "cycle_rule": "Execute an instruction iff budget>0 before it; subtract its exact cost, permit only that instruction to overshoot; stop at actual PC on exhaustion or safe per-instruction admission failure. Return after RTS even if budget remains.",
+      "maximum_original_instructions_per_call": 75,
+      "size_status": "No SH2 code size measured. Requires recovered overlay space beyond current 604-byte margin; may replace or supersede R05 prefix."
+    },
+    {
+      "name": "Shared X/Y update block through 62BAC",
+      "heads": [
+        404310,
+        404316,
+        404320,
+        404322,
+        404324,
+        404328,
+        404334,
+        404338,
+        404342,
+        404344,
+        404348,
+        404352,
+        404354,
+        404356,
+        404360,
+        404366,
+        404370,
+        404374,
+        404376,
+        404380,
+        404384,
+        404386,
+        404390,
+        404392,
+        404394
+      ],
+      "potential_retirements": 98553,
+      "potential_percent": 34.71814165838811,
+      "cycle_rule": "Same instruction-boundary resumption; stop before 62BAC.",
+      "path_bounds": [
+        302,
+        332,
+        22,
+        25
+      ],
+      "size_status": "Not measured. Shared axis handlers plus existing math helpers reduce duplication, but do not claim fit without object/link size."
+    },
+    {
+      "name": "Resumable actor excluding RTS",
+      "heads": [
+        404310,
+        404316,
+        404320,
+        404322,
+        404324,
+        404328,
+        404334,
+        404338,
+        404342,
+        404344,
+        404348,
+        404352,
+        404354,
+        404356,
+        404360,
+        404366,
+        404370,
+        404374,
+        404376,
+        404380,
+        404384,
+        404386,
+        404390,
+        404392,
+        404394,
+        404396,
+        404400,
+        404404,
+        404408,
+        404410,
+        404412,
+        404416,
+        404420,
+        404422,
+        404424,
+        404426,
+        404432,
+        404434,
+        404436,
+        404440,
+        404446,
+        404450,
+        404456,
+        404460,
+        404462,
+        404464,
+        404468,
+        404474,
+        404478,
+        404480,
+        404484,
+        404490,
+        404492,
+        404496,
+        404502,
+        404506,
+        404508,
+        404510,
+        404512,
+        404518,
+        404520,
+        404522,
+        404526,
+        404532,
+        404534,
+        404538,
+        404540,
+        404544,
+        404548,
+        404552,
+        404556,
+        404558,
+        404564,
+        404570,
+        404574,
+        404576
+      ],
+      "potential_retirements": 279396,
+      "potential_percent": 98.42531335207457,
+      "cycle_rule": "Same instruction-boundary resumption; leave stack/target handling at 62C66 to frozen core.",
+      "size_status": "Avoids stack and target checks; adds one early dispatcher return per completed actor."
+    },
+    {
+      "name": "Existing three-head R05 prefix",
+      "potential_retirements": 25158,
+      "potential_percent": 8.862632368793728,
+      "cycle_rule": "Budgets>=81 at62B56 or>=65 at62B5C/62B7C; charges100/84 and early return."
+    }
+  ],
+  "admission": {
+    "shared": "Preserve original er567_ready ABI, phase/order, model, PC, positive budget, interrupt, trace, stopped, exception, fault, callback and bus gates.",
+    "heads": "Exactly the 77 ROM-verified starts; reject every other byte/word address. New internal heads must not be assumed to trigger inside the frozen generic batch.",
+    "actor": "Conservative canonical even A5 span[0x194000,0x197fd0], covering0x30bytes; no 24-bit canonicalization unless explicitly proved and tested. Can narrow per-instruction spans for broader admission.",
+    "world": "A6==0x194000 is a simple conservative guard and gives valid RAM for all A6 reads. Alternative: validate each actual access. A5/A6 overlap remains permitted and must retain ordered effects.",
+    "indexed_reads": "Use current A0 and signed current D0.W at each instruction. Validate entire actual read before any read/store for that original instruction. Canonical LEAs imply ROM ranges, but arbitrary internal entry does not.",
+    "rts": "Safest bounded alternative leaves RTS to generic. To admit RTS, validate even canonical A7 span4 and an even mapped return target; a conservative target==0xC4EE guard is justified by observed trace but must decline other targets before guest bus/state mutation. Guard peek must not emit duplicate data reads.",
+    "decline": "Before any completed instruction return0 with CPU/raw fault/bus/board unchanged. After progress, commit the last completed original boundary and return1; do not execute or partially mutate the rejected instruction."
+  },
+  "instructions": [
+    {
+      "pc": 404310,
+      "pc_hex": "062b56",
+      "bytes": "1b7c00010011",
+      "length": 6,
+      "opcode": 7036,
+      "assembly": "move.b #0x1,(0x11,A5)",
+      "next": [
+        {
+          "pc": 404316,
+          "pc_hex": "062b5c",
+          "guest_cycles": 16
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404316,
+        "raw_pc_hex": "062b5c"
+      },
+      "bus_order": [
+        "W8(A5+0x11,1)"
+      ],
+      "probe_sample_bus": "w1:195211:00000001",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 71520,
+      "public_entries": 4470,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4048,
+        "at_least_81": 4013
+      },
+      "entry_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4048,
+        "at_least_81": 4013
+      }
+    },
+    {
+      "pc": 404316,
+      "pc_hex": "062b5c",
+      "bytes": "302d0020",
+      "length": 4,
+      "opcode": 12333,
+      "assembly": "move.w (0x20,A5),D0w",
+      "next": [
+        {
+          "pc": 404320,
+          "pc_hex": "062b60",
+          "guest_cycles": 12
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404318,
+        "raw_pc_hex": "062b5e"
+      },
+      "bus_order": [
+        "R16(A5+0x20)"
+      ],
+      "probe_sample_bus": "r2:195220:00000001",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 53640,
+      "public_entries": 148,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4161,
+        "at_least_81": 4111
+      },
+      "entry_budget": {
+        "min_budget": 738,
+        "max_budget": 752,
+        "at_least_65": 148,
+        "at_least_81": 148
+      }
+    },
+    {
+      "pc": 404320,
+      "pc_hex": "062b60",
+      "bytes": "48c0",
+      "length": 2,
+      "opcode": 18624,
+      "assembly": "ext.l D0",
+      "next": [
+        {
+          "pc": 404322,
+          "pc_hex": "062b62",
+          "guest_cycles": 4
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 17880,
+      "public_entries": 85,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4213,
+        "at_least_81": 4104
+      },
+      "entry_budget": {
+        "min_budget": 742,
+        "max_budget": 752,
+        "at_least_65": 85,
+        "at_least_81": 85
+      }
+    },
+    {
+      "pc": 404322,
+      "pc_hex": "062b62",
+      "bytes": "e188",
+      "length": 2,
+      "opcode": 57736,
+      "assembly": "lsl.l #0x8,D0",
+      "next": [
+        {
+          "pc": 404324,
+          "pc_hex": "062b64",
+          "guest_cycles": 24
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 107280,
+      "public_entries": 38,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4234,
+        "at_least_81": 4072
+      },
+      "entry_budget": {
+        "min_budget": 750,
+        "max_budget": 752,
+        "at_least_65": 38,
+        "at_least_81": 38
+      }
+    },
+    {
+      "pc": 404324,
+      "pc_hex": "062b64",
+      "bytes": "d1ad0004",
+      "length": 4,
+      "opcode": 53677,
+      "assembly": "add.l D0,(0x4,A5)",
+      "next": [
+        {
+          "pc": 404328,
+          "pc_hex": "062b68",
+          "guest_cycles": 24
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404326,
+        "raw_pc_hex": "062b66"
+      },
+      "bus_order": [
+        "R16(A5+0x4)",
+        "R16(A5+0x6)",
+        "W16(A5+0x4,(old32+D0)>>16)",
+        "W16(A5+0x6,old32+D0)"
+      ],
+      "probe_sample_bus": "r2:195204:00000000,r2:195206:00000001,w2:195204:00001234,w2:195206:00000005",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 107280,
+      "public_entries": 111,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4120,
+        "at_least_81": 3974
+      },
+      "entry_budget": {
+        "min_budget": 730,
+        "max_budget": 752,
+        "at_least_65": 111,
+        "at_least_81": 111
+      }
+    },
+    {
+      "pc": 404328,
+      "pc_hex": "062b68",
+      "bytes": "026d01ff0004",
+      "length": 6,
+      "opcode": 621,
+      "assembly": "andi.w #0x1ff,(0x4,A5)",
+      "next": [
+        {
+          "pc": 404334,
+          "pc_hex": "062b6e",
+          "guest_cycles": 20
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404332,
+        "raw_pc_hex": "062b6c"
+      },
+      "bus_order": [
+        "R16(A5+0x4)",
+        "W16(A5+0x4,read16&0x01ff)"
+      ],
+      "probe_sample_bus": "r2:195204:00000000,w2:195204:00000000",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 89400,
+      "public_entries": 75,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4024,
+        "at_least_81": 3927
+      },
+      "entry_budget": {
+        "min_budget": 730,
+        "max_budget": 752,
+        "at_least_65": 75,
+        "at_least_81": 75
+      }
+    },
+    {
+      "pc": 404334,
+      "pc_hex": "062b6e",
+      "bytes": "322d002c",
+      "length": 4,
+      "opcode": 12845,
+      "assembly": "move.w (0x2c,A5),D1w",
+      "next": [
+        {
+          "pc": 404338,
+          "pc_hex": "062b72",
+          "guest_cycles": 12
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404336,
+        "raw_pc_hex": "062b70"
+      },
+      "bus_order": [
+        "R16(A5+0x2c)"
+      ],
+      "probe_sample_bus": "r2:19522c:00000001",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 53640,
+      "public_entries": 102,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4018,
+        "at_least_81": 3960
+      },
+      "entry_budget": {
+        "min_budget": 734,
+        "max_budget": 752,
+        "at_least_65": 102,
+        "at_least_81": 102
+      }
+    },
+    {
+      "pc": 404338,
+      "pc_hex": "062b72",
+      "bytes": "936d0020",
+      "length": 4,
+      "opcode": 37741,
+      "assembly": "sub.w D1w,(0x20,A5)",
+      "next": [
+        {
+          "pc": 404342,
+          "pc_hex": "062b76",
+          "guest_cycles": 16
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404340,
+        "raw_pc_hex": "062b74"
+      },
+      "bus_order": [
+        "R16(A5+0x20)",
+        "W16(A5+0x20,read16-D1.W)"
+      ],
+      "probe_sample_bus": "r2:195220:00000001,w2:195220:00008001",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 71520,
+      "public_entries": 110,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4089,
+        "at_least_81": 4013
+      },
+      "entry_budget": {
+        "min_budget": 742,
+        "max_budget": 752,
+        "at_least_65": 110,
+        "at_least_81": 110
+      }
+    },
+    {
+      "pc": 404342,
+      "pc_hex": "062b76",
+      "bytes": "6604",
+      "length": 2,
+      "opcode": 26116,
+      "assembly": "bne.b 0x00062b7c",
+      "next": [
+        {
+          "pc": 404344,
+          "pc_hex": "062b78",
+          "guest_cycles": 8
+        },
+        {
+          "pc": 404348,
+          "pc_hex": "062b7c",
+          "guest_cycles": 10
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 44558,
+      "public_entries": 149,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 750,
+        "at_least_65": 4162,
+        "at_least_81": 4072
+      },
+      "entry_budget": {
+        "min_budget": 738,
+        "max_budget": 750,
+        "at_least_65": 149,
+        "at_least_81": 149
+      },
+      "observed_branch": {
+        "taken": 4399,
+        "not_taken": 71
+      }
+    },
+    {
+      "pc": 404344,
+      "pc_hex": "062b78",
+      "bytes": "3b47002c",
+      "length": 4,
+      "opcode": 15175,
+      "assembly": "move.w D7w,(0x2c,A5)",
+      "next": [
+        {
+          "pc": 404348,
+          "pc_hex": "062b7c",
+          "guest_cycles": 12
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404348,
+        "raw_pc_hex": "062b7c"
+      },
+      "bus_order": [
+        "W16(A5+0x2c,D7.W)"
+      ],
+      "probe_sample_bus": "w2:19522c:00003344",
+      "observed_retired": 71,
+      "observed_guest_cycles": 852,
+      "public_entries": 1,
+      "instruction_budget": {
+        "min_budget": 8,
+        "max_budget": 752,
+        "at_least_65": 64,
+        "at_least_81": 64
+      },
+      "entry_budget": {
+        "min_budget": 752,
+        "max_budget": 752,
+        "at_least_65": 1,
+        "at_least_81": 1
+      }
+    },
+    {
+      "pc": 404348,
+      "pc_hex": "062b7c",
+      "bytes": "302d0022",
+      "length": 4,
+      "opcode": 12333,
+      "assembly": "move.w (0x22,A5),D0w",
+      "next": [
+        {
+          "pc": 404352,
+          "pc_hex": "062b80",
+          "guest_cycles": 12
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404350,
+        "raw_pc_hex": "062b7e"
+      },
+      "bus_order": [
+        "R16(A5+0x22)"
+      ],
+      "probe_sample_bus": "r2:195222:00000000",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 53640,
+      "public_entries": 68,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4185,
+        "at_least_81": 4034
+      },
+      "entry_budget": {
+        "min_budget": 744,
+        "max_budget": 752,
+        "at_least_65": 68,
+        "at_least_81": 68
+      }
+    },
+    {
+      "pc": 404352,
+      "pc_hex": "062b80",
+      "bytes": "48c0",
+      "length": 2,
+      "opcode": 18624,
+      "assembly": "ext.l D0",
+      "next": [
+        {
+          "pc": 404354,
+          "pc_hex": "062b82",
+          "guest_cycles": 4
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 17880,
+      "public_entries": 61,
+      "instruction_budget": {
+        "min_budget": 4,
+        "max_budget": 752,
+        "at_least_65": 4134,
+        "at_least_81": 3926
+      },
+      "entry_budget": {
+        "min_budget": 742,
+        "max_budget": 752,
+        "at_least_65": 61,
+        "at_least_81": 61
+      }
+    },
+    {
+      "pc": 404354,
+      "pc_hex": "062b82",
+      "bytes": "e188",
+      "length": 2,
+      "opcode": 57736,
+      "assembly": "lsl.l #0x8,D0",
+      "next": [
+        {
+          "pc": 404356,
+          "pc_hex": "062b84",
+          "guest_cycles": 24
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 107280,
+      "public_entries": 26,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4121,
+        "at_least_81": 3940
+      },
+      "entry_budget": {
+        "min_budget": 752,
+        "max_budget": 752,
+        "at_least_65": 26,
+        "at_least_81": 26
+      }
+    },
+    {
+      "pc": 404356,
+      "pc_hex": "062b84",
+      "bytes": "d1ad0008",
+      "length": 4,
+      "opcode": 53677,
+      "assembly": "add.l D0,(0x8,A5)",
+      "next": [
+        {
+          "pc": 404360,
+          "pc_hex": "062b88",
+          "guest_cycles": 24
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404358,
+        "raw_pc_hex": "062b86"
+      },
+      "bus_order": [
+        "R16(A5+0x8)",
+        "R16(A5+0xa)",
+        "W16(A5+0x8,(old32+D0)>>16)",
+        "W16(A5+0xa,old32+D0)"
+      ],
+      "probe_sample_bus": "r2:195208:00000080,r2:19520a:00000001,w2:195208:000012b4,w2:19520a:00000005",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 107280,
+      "public_entries": 81,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 3939,
+        "at_least_81": 3810
+      },
+      "entry_budget": {
+        "min_budget": 730,
+        "max_budget": 752,
+        "at_least_65": 81,
+        "at_least_81": 81
+      }
+    },
+    {
+      "pc": 404360,
+      "pc_hex": "062b88",
+      "bytes": "026d01ff0008",
+      "length": 6,
+      "opcode": 621,
+      "assembly": "andi.w #0x1ff,(0x8,A5)",
+      "next": [
+        {
+          "pc": 404366,
+          "pc_hex": "062b8e",
+          "guest_cycles": 20
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404364,
+        "raw_pc_hex": "062b8c"
+      },
+      "bus_order": [
+        "R16(A5+0x8)",
+        "W16(A5+0x8,read16&0x01ff)"
+      ],
+      "probe_sample_bus": "r2:195208:00000080,w2:195208:00000080",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 89400,
+      "public_entries": 117,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 3859,
+        "at_least_81": 3804
+      },
+      "entry_budget": {
+        "min_budget": 474,
+        "max_budget": 752,
+        "at_least_65": 117,
+        "at_least_81": 117
+      }
+    },
+    {
+      "pc": 404366,
+      "pc_hex": "062b8e",
+      "bytes": "322d002e",
+      "length": 4,
+      "opcode": 12845,
+      "assembly": "move.w (0x2e,A5),D1w",
+      "next": [
+        {
+          "pc": 404370,
+          "pc_hex": "062b92",
+          "guest_cycles": 12
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404368,
+        "raw_pc_hex": "062b90"
+      },
+      "bus_order": [
+        "R16(A5+0x2e)"
+      ],
+      "probe_sample_bus": "r2:19522e:00000001",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 53640,
+      "public_entries": 166,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 3953,
+        "at_least_81": 3902
+      },
+      "entry_budget": {
+        "min_budget": 734,
+        "max_budget": 752,
+        "at_least_65": 166,
+        "at_least_81": 166
+      }
+    },
+    {
+      "pc": 404370,
+      "pc_hex": "062b92",
+      "bytes": "936d0022",
+      "length": 4,
+      "opcode": 37741,
+      "assembly": "sub.w D1w,(0x22,A5)",
+      "next": [
+        {
+          "pc": 404374,
+          "pc_hex": "062b96",
+          "guest_cycles": 16
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404372,
+        "raw_pc_hex": "062b94"
+      },
+      "bus_order": [
+        "R16(A5+0x22)",
+        "W16(A5+0x22,read16-D1.W)"
+      ],
+      "probe_sample_bus": "r2:195222:00000000,w2:195222:00008000",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 71520,
+      "public_entries": 166,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4085,
+        "at_least_81": 4029
+      },
+      "entry_budget": {
+        "min_budget": 742,
+        "max_budget": 752,
+        "at_least_65": 166,
+        "at_least_81": 166
+      }
+    },
+    {
+      "pc": 404374,
+      "pc_hex": "062b96",
+      "bytes": "6604",
+      "length": 2,
+      "opcode": 26116,
+      "assembly": "bne.b 0x00062b9c",
+      "next": [
+        {
+          "pc": 404376,
+          "pc_hex": "062b98",
+          "guest_cycles": 8
+        },
+        {
+          "pc": 404380,
+          "pc_hex": "062b9c",
+          "guest_cycles": 10
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 44558,
+      "public_entries": 171,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4200,
+        "at_least_81": 3962
+      },
+      "entry_budget": {
+        "min_budget": 738,
+        "max_budget": 752,
+        "at_least_65": 171,
+        "at_least_81": 171
+      },
+      "observed_branch": {
+        "taken": 4399,
+        "not_taken": 71
+      }
+    },
+    {
+      "pc": 404376,
+      "pc_hex": "062b98",
+      "bytes": "3b47002e",
+      "length": 4,
+      "opcode": 15175,
+      "assembly": "move.w D7w,(0x2e,A5)",
+      "next": [
+        {
+          "pc": 404380,
+          "pc_hex": "062b9c",
+          "guest_cycles": 12
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404380,
+        "raw_pc_hex": "062b9c"
+      },
+      "bus_order": [
+        "W16(A5+0x2e,D7.W)"
+      ],
+      "probe_sample_bus": "w2:19522e:00003344",
+      "observed_retired": 71,
+      "observed_guest_cycles": 852,
+      "public_entries": 0,
+      "instruction_budget": {
+        "min_budget": 32,
+        "max_budget": 742,
+        "at_least_65": 69,
+        "at_least_81": 67
+      }
+    },
+    {
+      "pc": 404380,
+      "pc_hex": "062b9c",
+      "bytes": "302d0020",
+      "length": 4,
+      "opcode": 12333,
+      "assembly": "move.w (0x20,A5),D0w",
+      "next": [
+        {
+          "pc": 404384,
+          "pc_hex": "062ba0",
+          "guest_cycles": 12
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404382,
+        "raw_pc_hex": "062b9e"
+      },
+      "bus_order": [
+        "R16(A5+0x20)"
+      ],
+      "probe_sample_bus": "r2:195220:00000001",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 53640,
+      "public_entries": 94,
+      "instruction_budget": {
+        "min_budget": 4,
+        "max_budget": 752,
+        "at_least_65": 4139,
+        "at_least_81": 3975
+      },
+      "entry_budget": {
+        "min_budget": 482,
+        "max_budget": 752,
+        "at_least_65": 94,
+        "at_least_81": 94
+      }
+    },
+    {
+      "pc": 404384,
+      "pc_hex": "062ba0",
+      "bytes": "4840",
+      "length": 2,
+      "opcode": 18496,
+      "assembly": "swap D0",
+      "next": [
+        {
+          "pc": 404386,
+          "pc_hex": "062ba2",
+          "guest_cycles": 4
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 17880,
+      "public_entries": 24,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4029,
+        "at_least_81": 3892
+      },
+      "entry_budget": {
+        "min_budget": 744,
+        "max_budget": 752,
+        "at_least_65": 24,
+        "at_least_81": 24
+      }
+    },
+    {
+      "pc": 404386,
+      "pc_hex": "062ba2",
+      "bytes": "302d0022",
+      "length": 4,
+      "opcode": 12333,
+      "assembly": "move.w (0x22,A5),D0w",
+      "next": [
+        {
+          "pc": 404390,
+          "pc_hex": "062ba6",
+          "guest_cycles": 12
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404388,
+        "raw_pc_hex": "062ba4"
+      },
+      "bus_order": [
+        "R16(A5+0x22)"
+      ],
+      "probe_sample_bus": "r2:195222:00000000",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 53640,
+      "public_entries": 18,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4017,
+        "at_least_81": 3825
+      },
+      "entry_budget": {
+        "min_budget": 750,
+        "max_budget": 752,
+        "at_least_65": 18,
+        "at_least_81": 18
+      }
+    },
+    {
+      "pc": 404390,
+      "pc_hex": "062ba6",
+      "bytes": "4a80",
+      "length": 2,
+      "opcode": 19072,
+      "assembly": "tst.l D0",
+      "next": [
+        {
+          "pc": 404392,
+          "pc_hex": "062ba8",
+          "guest_cycles": 4
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 17880,
+      "public_entries": 49,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 3959,
+        "at_least_81": 3798
+      },
+      "entry_budget": {
+        "min_budget": 742,
+        "max_budget": 752,
+        "at_least_65": 49,
+        "at_least_81": 49
+      }
+    },
+    {
+      "pc": 404392,
+      "pc_hex": "062ba8",
+      "bytes": "6602",
+      "length": 2,
+      "opcode": 26114,
+      "assembly": "bne.b 0x00062bac",
+      "next": [
+        {
+          "pc": 404394,
+          "pc_hex": "062baa",
+          "guest_cycles": 8
+        },
+        {
+          "pc": 404396,
+          "pc_hex": "062bac",
+          "guest_cycles": 10
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 44558,
+      "public_entries": 10,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 3884,
+        "at_least_81": 3786
+      },
+      "entry_budget": {
+        "min_budget": 750,
+        "max_budget": 752,
+        "at_least_65": 10,
+        "at_least_81": 10
+      },
+      "observed_branch": {
+        "taken": 4399,
+        "not_taken": 71
+      }
+    },
+    {
+      "pc": 404394,
+      "pc_hex": "062baa",
+      "bytes": "2a87",
+      "length": 2,
+      "opcode": 10887,
+      "assembly": "move.l D7,(A5)",
+      "next": [
+        {
+          "pc": 404396,
+          "pc_hex": "062bac",
+          "guest_cycles": 12
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404398,
+        "raw_pc_hex": "062bae"
+      },
+      "bus_order": [
+        "W16(A5,D7>>16)",
+        "W16(A5+2,D7)"
+      ],
+      "probe_sample_bus": "w2:195200:00001122,w2:195202:00003344",
+      "observed_retired": 71,
+      "observed_guest_cycles": 852,
+      "public_entries": 0,
+      "instruction_budget": {
+        "min_budget": 12,
+        "max_budget": 732,
+        "at_least_65": 63,
+        "at_least_81": 63
+      }
+    },
+    {
+      "pc": 404396,
+      "pc_hex": "062bac",
+      "bytes": "41fafd40",
+      "length": 4,
+      "opcode": 16890,
+      "assembly": "lea (-0x2c0,PC),A0",
+      "next": [
+        {
+          "pc": 404400,
+          "pc_hex": "062bb0",
+          "guest_cycles": 8
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404398,
+        "raw_pc_hex": "062bae"
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 35760,
+      "public_entries": 37,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 3869,
+        "at_least_81": 3760
+      },
+      "entry_budget": {
+        "min_budget": 744,
+        "max_budget": 752,
+        "at_least_65": 37,
+        "at_least_81": 37
+      }
+    },
+    {
+      "pc": 404400,
+      "pc_hex": "062bb0",
+      "bytes": "302e01ac",
+      "length": 4,
+      "opcode": 12334,
+      "assembly": "move.w (0x1ac,A6),D0w",
+      "next": [
+        {
+          "pc": 404404,
+          "pc_hex": "062bb4",
+          "guest_cycles": 12
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404402,
+        "raw_pc_hex": "062bb2"
+      },
+      "bus_order": [
+        "R16(A6+0x1ac)"
+      ],
+      "probe_sample_bus": "r2:1941ac:00000000",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 53640,
+      "public_entries": 29,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 3841,
+        "at_least_81": 3769
+      },
+      "entry_budget": {
+        "min_budget": 746,
+        "max_budget": 752,
+        "at_least_65": 29,
+        "at_least_81": 29
+      }
+    },
+    {
+      "pc": 404404,
+      "pc_hex": "062bb4",
+      "bytes": "32300002",
+      "length": 4,
+      "opcode": 12848,
+      "assembly": "move.w (0x2,A0,D0w*0x1),D1w",
+      "next": [
+        {
+          "pc": 404408,
+          "pc_hex": "062bb8",
+          "guest_cycles": 14
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404406,
+        "raw_pc_hex": "062bb6"
+      },
+      "bus_order": [
+        "R16(A0+sign_extend16(D0.W)+2)"
+      ],
+      "probe_sample_bus": "r2:0628f4:00000200",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 62580,
+      "public_entries": 152,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 3929,
+        "at_least_81": 3891
+      },
+      "entry_budget": {
+        "min_budget": 488,
+        "max_budget": 752,
+        "at_least_65": 152,
+        "at_least_81": 152
+      }
+    },
+    {
+      "pc": 404408,
+      "pc_hex": "062bb8",
+      "bytes": "48c1",
+      "length": 2,
+      "opcode": 18625,
+      "assembly": "ext.l D1",
+      "next": [
+        {
+          "pc": 404410,
+          "pc_hex": "062bba",
+          "guest_cycles": 4
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 17880,
+      "public_entries": 150,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4048,
+        "at_least_81": 3993
+      },
+      "entry_budget": {
+        "min_budget": 740,
+        "max_budget": 752,
+        "at_least_65": 150,
+        "at_least_81": 150
+      }
+    },
+    {
+      "pc": 404410,
+      "pc_hex": "062bba",
+      "bytes": "ef89",
+      "length": 2,
+      "opcode": 61321,
+      "assembly": "lsl.l #0x7,D1",
+      "next": [
+        {
+          "pc": 404412,
+          "pc_hex": "062bbc",
+          "guest_cycles": 22
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 98340,
+      "public_entries": 30,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4068,
+        "at_least_81": 3986
+      },
+      "entry_budget": {
+        "min_budget": 750,
+        "max_budget": 752,
+        "at_least_65": 30,
+        "at_least_81": 30
+      }
+    },
+    {
+      "pc": 404412,
+      "pc_hex": "062bbc",
+      "bytes": "30300000",
+      "length": 4,
+      "opcode": 12336,
+      "assembly": "move.w (0x0,A0,D0w*0x1),D0w",
+      "next": [
+        {
+          "pc": 404416,
+          "pc_hex": "062bc0",
+          "guest_cycles": 14
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404414,
+        "raw_pc_hex": "062bbe"
+      },
+      "bus_order": [
+        "R16(A0+sign_extend16(D0.W))"
+      ],
+      "probe_sample_bus": "r2:0628f2:000000b0",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 62580,
+      "public_entries": 226,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4191,
+        "at_least_81": 4095
+      },
+      "entry_budget": {
+        "min_budget": 732,
+        "max_budget": 752,
+        "at_least_65": 226,
+        "at_least_81": 226
+      }
+    },
+    {
+      "pc": 404416,
+      "pc_hex": "062bc0",
+      "bytes": "b06d0004",
+      "length": 4,
+      "opcode": 45165,
+      "assembly": "cmp.w (0x4,A5),D0w",
+      "next": [
+        {
+          "pc": 404420,
+          "pc_hex": "062bc4",
+          "guest_cycles": 12
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404418,
+        "raw_pc_hex": "062bc2"
+      },
+      "bus_order": [
+        "R16(A5+0x4)"
+      ],
+      "probe_sample_bus": "r2:195204:00000000",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 53640,
+      "public_entries": 88,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4201,
+        "at_least_81": 4026
+      },
+      "entry_budget": {
+        "min_budget": 482,
+        "max_budget": 752,
+        "at_least_65": 88,
+        "at_least_81": 88
+      }
+    },
+    {
+      "pc": 404420,
+      "pc_hex": "062bc4",
+      "bytes": "6718",
+      "length": 2,
+      "opcode": 26392,
+      "assembly": "beq.b 0x00062bde",
+      "next": [
+        {
+          "pc": 404422,
+          "pc_hex": "062bc6",
+          "guest_cycles": 8
+        },
+        {
+          "pc": 404446,
+          "pc_hex": "062bde",
+          "guest_cycles": 10
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 36214,
+      "public_entries": 50,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4132,
+        "at_least_81": 3998
+      },
+      "entry_budget": {
+        "min_budget": 742,
+        "max_budget": 752,
+        "at_least_65": 50,
+        "at_least_81": 50
+      },
+      "observed_branch": {
+        "taken": 227,
+        "not_taken": 4243
+      }
+    },
+    {
+      "pc": 404422,
+      "pc_hex": "062bc6",
+      "bytes": "6402",
+      "length": 2,
+      "opcode": 25602,
+      "assembly": "bcc.b 0x00062bca",
+      "next": [
+        {
+          "pc": 404424,
+          "pc_hex": "062bc8",
+          "guest_cycles": 8
+        },
+        {
+          "pc": 404426,
+          "pc_hex": "062bca",
+          "guest_cycles": 10
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 4243,
+      "observed_guest_cycles": 37454,
+      "public_entries": 14,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 3886,
+        "at_least_81": 3787
+      },
+      "entry_budget": {
+        "min_budget": 746,
+        "max_budget": 752,
+        "at_least_65": 14,
+        "at_least_81": 14
+      },
+      "observed_branch": {
+        "taken": 1755,
+        "not_taken": 2488
+      }
+    },
+    {
+      "pc": 404424,
+      "pc_hex": "062bc8",
+      "bytes": "4481",
+      "length": 2,
+      "opcode": 17537,
+      "assembly": "neg.l D1",
+      "next": [
+        {
+          "pc": 404426,
+          "pc_hex": "062bca",
+          "guest_cycles": 6
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 2488,
+      "observed_guest_cycles": 14928,
+      "public_entries": 12,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 2272,
+        "at_least_81": 2228
+      },
+      "entry_budget": {
+        "min_budget": 746,
+        "max_budget": 752,
+        "at_least_65": 12,
+        "at_least_81": 12
+      }
+    },
+    {
+      "pc": 404426,
+      "pc_hex": "062bca",
+      "bytes": "0c6d01800004",
+      "length": 6,
+      "opcode": 3181,
+      "assembly": "cmpi.w #0x180,(0x4,A5)",
+      "next": [
+        {
+          "pc": 404432,
+          "pc_hex": "062bd0",
+          "guest_cycles": 16
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404430,
+        "raw_pc_hex": "062bce"
+      },
+      "bus_order": [
+        "R16(A5+0x4)"
+      ],
+      "probe_sample_bus": "r2:195204:00000000",
+      "observed_retired": 4243,
+      "observed_guest_cycles": 67888,
+      "public_entries": 17,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 3829,
+        "at_least_81": 3760
+      },
+      "entry_budget": {
+        "min_budget": 746,
+        "max_budget": 752,
+        "at_least_65": 17,
+        "at_least_81": 17
+      }
+    },
+    {
+      "pc": 404432,
+      "pc_hex": "062bd0",
+      "bytes": "6502",
+      "length": 2,
+      "opcode": 25858,
+      "assembly": "bcs.b 0x00062bd4",
+      "next": [
+        {
+          "pc": 404434,
+          "pc_hex": "062bd2",
+          "guest_cycles": 8
+        },
+        {
+          "pc": 404436,
+          "pc_hex": "062bd4",
+          "guest_cycles": 10
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 4243,
+      "observed_guest_cycles": 41986,
+      "public_entries": 79,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 3839,
+        "at_least_81": 3779
+      },
+      "entry_budget": {
+        "min_budget": 482,
+        "max_budget": 752,
+        "at_least_65": 79,
+        "at_least_81": 79
+      },
+      "observed_branch": {
+        "taken": 4021,
+        "not_taken": 222
+      }
+    },
+    {
+      "pc": 404434,
+      "pc_hex": "062bd2",
+      "bytes": "4481",
+      "length": 2,
+      "opcode": 17537,
+      "assembly": "neg.l D1",
+      "next": [
+        {
+          "pc": 404436,
+          "pc_hex": "062bd4",
+          "guest_cycles": 6
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 222,
+      "observed_guest_cycles": 1332,
+      "public_entries": 0,
+      "instruction_budget": {
+        "min_budget": 14,
+        "max_budget": 714,
+        "at_least_65": 212,
+        "at_least_81": 210
+      }
+    },
+    {
+      "pc": 404436,
+      "pc_hex": "062bd4",
+      "bytes": "d3ad0004",
+      "length": 4,
+      "opcode": 54189,
+      "assembly": "add.l D1,(0x4,A5)",
+      "next": [
+        {
+          "pc": 404440,
+          "pc_hex": "062bd8",
+          "guest_cycles": 24
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404438,
+        "raw_pc_hex": "062bd6"
+      },
+      "bus_order": [
+        "R16(A5+0x4)",
+        "R16(A5+0x6)",
+        "W16(A5+0x4,(old32+D1)>>16)",
+        "W16(A5+0x6,old32+D1)"
+      ],
+      "probe_sample_bus": "r2:195204:00000000,r2:195206:00000001,w2:195204:00005678,w2:195206:00008001",
+      "observed_retired": 4243,
+      "observed_guest_cycles": 101832,
+      "public_entries": 55,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 3854,
+        "at_least_81": 3811
+      },
+      "entry_budget": {
+        "min_budget": 744,
+        "max_budget": 752,
+        "at_least_65": 55,
+        "at_least_81": 55
+      }
+    },
+    {
+      "pc": 404440,
+      "pc_hex": "062bd8",
+      "bytes": "026d01ff0004",
+      "length": 6,
+      "opcode": 621,
+      "assembly": "andi.w #0x1ff,(0x4,A5)",
+      "next": [
+        {
+          "pc": 404446,
+          "pc_hex": "062bde",
+          "guest_cycles": 20
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404444,
+        "raw_pc_hex": "062bdc"
+      },
+      "bus_order": [
+        "R16(A5+0x4)",
+        "W16(A5+0x4,read16&0x01ff)"
+      ],
+      "probe_sample_bus": "r2:195204:00000000,w2:195204:00000000",
+      "observed_retired": 4243,
+      "observed_guest_cycles": 84860,
+      "public_entries": 180,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 3979,
+        "at_least_81": 3928
+      },
+      "entry_budget": {
+        "min_budget": 730,
+        "max_budget": 752,
+        "at_least_65": 180,
+        "at_least_81": 180
+      }
+    },
+    {
+      "pc": 404446,
+      "pc_hex": "062bde",
+      "bytes": "303c0080",
+      "length": 4,
+      "opcode": 12348,
+      "assembly": "move.w #0x80,D0w",
+      "next": [
+        {
+          "pc": 404450,
+          "pc_hex": "062be2",
+          "guest_cycles": 8
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 35760,
+      "public_entries": 127,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4217,
+        "at_least_81": 4065
+      },
+      "entry_budget": {
+        "min_budget": 734,
+        "max_budget": 752,
+        "at_least_65": 127,
+        "at_least_81": 127
+      }
+    },
+    {
+      "pc": 404450,
+      "pc_hex": "062be2",
+      "bytes": "223c00008000",
+      "length": 6,
+      "opcode": 8764,
+      "assembly": "move.l #0x8000,D1",
+      "next": [
+        {
+          "pc": 404456,
+          "pc_hex": "062be8",
+          "guest_cycles": 12
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 53640,
+      "public_entries": 41,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4174,
+        "at_least_81": 4015
+      },
+      "entry_budget": {
+        "min_budget": 746,
+        "max_budget": 752,
+        "at_least_65": 41,
+        "at_least_81": 41
+      }
+    },
+    {
+      "pc": 404456,
+      "pc_hex": "062be8",
+      "bytes": "4aae1e2e",
+      "length": 4,
+      "opcode": 19118,
+      "assembly": "tst.l (0x1e2e,A6)",
+      "next": [
+        {
+          "pc": 404460,
+          "pc_hex": "062bec",
+          "guest_cycles": 16
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404458,
+        "raw_pc_hex": "062bea"
+      },
+      "bus_order": [
+        "R16(A6+0x1e2e)",
+        "R16(A6+0x1e2e+2)"
+      ],
+      "probe_sample_bus": "r2:195e2e:00000000,r2:195e30:00000000",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 71520,
+      "public_entries": 50,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4100,
+        "at_least_81": 3978
+      },
+      "entry_budget": {
+        "min_budget": 742,
+        "max_budget": 752,
+        "at_least_65": 50,
+        "at_least_81": 50
+      }
+    },
+    {
+      "pc": 404460,
+      "pc_hex": "062bec",
+      "bytes": "6728",
+      "length": 2,
+      "opcode": 26408,
+      "assembly": "beq.b 0x00062c16",
+      "next": [
+        {
+          "pc": 404462,
+          "pc_hex": "062bee",
+          "guest_cycles": 8
+        },
+        {
+          "pc": 404502,
+          "pc_hex": "062c16",
+          "guest_cycles": 10
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 35760,
+      "public_entries": 55,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4033,
+        "at_least_81": 3954
+      },
+      "entry_budget": {
+        "min_budget": 738,
+        "max_budget": 752,
+        "at_least_65": 55,
+        "at_least_81": 55
+      },
+      "observed_branch": {
+        "taken": 0,
+        "not_taken": 4470
+      }
+    },
+    {
+      "pc": 404462,
+      "pc_hex": "062bee",
+      "bytes": "6b1c",
+      "length": 2,
+      "opcode": 27420,
+      "assembly": "bmi.b 0x00062c0c",
+      "next": [
+        {
+          "pc": 404464,
+          "pc_hex": "062bf0",
+          "guest_cycles": 8
+        },
+        {
+          "pc": 404492,
+          "pc_hex": "062c0c",
+          "guest_cycles": 10
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 41292,
+      "public_entries": 32,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4037,
+        "at_least_81": 3965
+      },
+      "entry_budget": {
+        "min_budget": 746,
+        "max_budget": 752,
+        "at_least_65": 32,
+        "at_least_81": 32
+      },
+      "observed_branch": {
+        "taken": 2766,
+        "not_taken": 1704
+      }
+    },
+    {
+      "pc": 404464,
+      "pc_hex": "062bf0",
+      "bytes": "303c0020",
+      "length": 4,
+      "opcode": 12348,
+      "assembly": "move.w #0x20,D0w",
+      "next": [
+        {
+          "pc": 404468,
+          "pc_hex": "062bf4",
+          "guest_cycles": 8
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 1704,
+      "observed_guest_cycles": 13632,
+      "public_entries": 12,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 750,
+        "at_least_65": 1567,
+        "at_least_81": 1548
+      },
+      "entry_budget": {
+        "min_budget": 490,
+        "max_budget": 750,
+        "at_least_65": 12,
+        "at_least_81": 12
+      }
+    },
+    {
+      "pc": 404468,
+      "pc_hex": "062bf4",
+      "bytes": "223c00010000",
+      "length": 6,
+      "opcode": 8764,
+      "assembly": "move.l #0x10000,D1",
+      "next": [
+        {
+          "pc": 404474,
+          "pc_hex": "062bfa",
+          "guest_cycles": 12
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 1704,
+      "observed_guest_cycles": 20448,
+      "public_entries": 6,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 1560,
+        "at_least_81": 1543
+      },
+      "entry_budget": {
+        "min_budget": 746,
+        "max_budget": 752,
+        "at_least_65": 6,
+        "at_least_81": 6
+      }
+    },
+    {
+      "pc": 404474,
+      "pc_hex": "062bfa",
+      "bytes": "4a2e1e55",
+      "length": 4,
+      "opcode": 18990,
+      "assembly": "tst.b (0x1e55,A6)",
+      "next": [
+        {
+          "pc": 404478,
+          "pc_hex": "062bfe",
+          "guest_cycles": 12
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404476,
+        "raw_pc_hex": "062bfc"
+      },
+      "bus_order": [
+        "R8(A6+0x1e55)"
+      ],
+      "probe_sample_bus": "r1:195e55:00000000",
+      "observed_retired": 1704,
+      "observed_guest_cycles": 20448,
+      "public_entries": 35,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 1580,
+        "at_least_81": 1548
+      },
+      "entry_budget": {
+        "min_budget": 742,
+        "max_budget": 752,
+        "at_least_65": 35,
+        "at_least_81": 35
+      }
+    },
+    {
+      "pc": 404478,
+      "pc_hex": "062bfe",
+      "bytes": "6716",
+      "length": 2,
+      "opcode": 26390,
+      "assembly": "beq.b 0x00062c16",
+      "next": [
+        {
+          "pc": 404480,
+          "pc_hex": "062c00",
+          "guest_cycles": 8
+        },
+        {
+          "pc": 404502,
+          "pc_hex": "062c16",
+          "guest_cycles": 10
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 1704,
+      "observed_guest_cycles": 17040,
+      "public_entries": 27,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 1580,
+        "at_least_81": 1561
+      },
+      "entry_budget": {
+        "min_budget": 486,
+        "max_budget": 752,
+        "at_least_65": 27,
+        "at_least_81": 27
+      },
+      "observed_branch": {
+        "taken": 1704,
+        "not_taken": 0
+      }
+    },
+    {
+      "pc": 404480,
+      "pc_hex": "062c00",
+      "bytes": "303c0000",
+      "length": 4,
+      "opcode": 12348,
+      "assembly": "move.w #0x0,D0w",
+      "next": [
+        {
+          "pc": 404484,
+          "pc_hex": "062c04",
+          "guest_cycles": 8
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 0,
+      "observed_guest_cycles": 0,
+      "public_entries": 0
+    },
+    {
+      "pc": 404484,
+      "pc_hex": "062c04",
+      "bytes": "223c00040000",
+      "length": 6,
+      "opcode": 8764,
+      "assembly": "move.l #0x40000,D1",
+      "next": [
+        {
+          "pc": 404490,
+          "pc_hex": "062c0a",
+          "guest_cycles": 12
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 0,
+      "observed_guest_cycles": 0,
+      "public_entries": 0
+    },
+    {
+      "pc": 404490,
+      "pc_hex": "062c0a",
+      "bytes": "600a",
+      "length": 2,
+      "opcode": 24586,
+      "assembly": "bra.b 0x00062c16",
+      "next": [
+        {
+          "pc": 404502,
+          "pc_hex": "062c16",
+          "guest_cycles": 10
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 0,
+      "observed_guest_cycles": 0,
+      "public_entries": 0
+    },
+    {
+      "pc": 404492,
+      "pc_hex": "062c0c",
+      "bytes": "303c00e0",
+      "length": 4,
+      "opcode": 12348,
+      "assembly": "move.w #0xe0,D0w",
+      "next": [
+        {
+          "pc": 404496,
+          "pc_hex": "062c10",
+          "guest_cycles": 8
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 2766,
+      "observed_guest_cycles": 22128,
+      "public_entries": 12,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 2442,
+        "at_least_81": 2431
+      },
+      "entry_budget": {
+        "min_budget": 744,
+        "max_budget": 752,
+        "at_least_65": 12,
+        "at_least_81": 12
+      }
+    },
+    {
+      "pc": 404496,
+      "pc_hex": "062c10",
+      "bytes": "223c00008000",
+      "length": 6,
+      "opcode": 8764,
+      "assembly": "move.l #0x8000,D1",
+      "next": [
+        {
+          "pc": 404502,
+          "pc_hex": "062c16",
+          "guest_cycles": 12
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 2766,
+      "observed_guest_cycles": 33192,
+      "public_entries": 39,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 2473,
+        "at_least_81": 2466
+      },
+      "entry_budget": {
+        "min_budget": 746,
+        "max_budget": 752,
+        "at_least_65": 39,
+        "at_least_81": 39
+      }
+    },
+    {
+      "pc": 404502,
+      "pc_hex": "062c16",
+      "bytes": "b06d0008",
+      "length": 4,
+      "opcode": 45165,
+      "assembly": "cmp.w (0x8,A5),D0w",
+      "next": [
+        {
+          "pc": 404506,
+          "pc_hex": "062c1a",
+          "guest_cycles": 12
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404504,
+        "raw_pc_hex": "062c18"
+      },
+      "bus_order": [
+        "R16(A5+0x8)"
+      ],
+      "probe_sample_bus": "r2:195208:00000080",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 53640,
+      "public_entries": 83,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4119,
+        "at_least_81": 4098
+      },
+      "entry_budget": {
+        "min_budget": 742,
+        "max_budget": 752,
+        "at_least_65": 83,
+        "at_least_81": 83
+      }
+    },
+    {
+      "pc": 404506,
+      "pc_hex": "062c1a",
+      "bytes": "6718",
+      "length": 2,
+      "opcode": 26392,
+      "assembly": "beq.b 0x00062c34",
+      "next": [
+        {
+          "pc": 404508,
+          "pc_hex": "062c1c",
+          "guest_cycles": 8
+        },
+        {
+          "pc": 404532,
+          "pc_hex": "062c34",
+          "guest_cycles": 10
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 36126,
+      "public_entries": 117,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4219,
+        "at_least_81": 4178
+      },
+      "entry_budget": {
+        "min_budget": 742,
+        "max_budget": 752,
+        "at_least_65": 117,
+        "at_least_81": 117
+      },
+      "observed_branch": {
+        "taken": 183,
+        "not_taken": 4287
+      }
+    },
+    {
+      "pc": 404508,
+      "pc_hex": "062c1c",
+      "bytes": "6402",
+      "length": 2,
+      "opcode": 25602,
+      "assembly": "bcc.b 0x00062c20",
+      "next": [
+        {
+          "pc": 404510,
+          "pc_hex": "062c1e",
+          "guest_cycles": 8
+        },
+        {
+          "pc": 404512,
+          "pc_hex": "062c20",
+          "guest_cycles": 10
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 4287,
+      "observed_guest_cycles": 39050,
+      "public_entries": 51,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4078,
+        "at_least_81": 4016
+      },
+      "entry_budget": {
+        "min_budget": 746,
+        "max_budget": 752,
+        "at_least_65": 51,
+        "at_least_81": 51
+      },
+      "observed_branch": {
+        "taken": 2377,
+        "not_taken": 1910
+      }
+    },
+    {
+      "pc": 404510,
+      "pc_hex": "062c1e",
+      "bytes": "4481",
+      "length": 2,
+      "opcode": 17537,
+      "assembly": "neg.l D1",
+      "next": [
+        {
+          "pc": 404512,
+          "pc_hex": "062c20",
+          "guest_cycles": 6
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 1910,
+      "observed_guest_cycles": 11460,
+      "public_entries": 18,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 1840,
+        "at_least_81": 1807
+      },
+      "entry_budget": {
+        "min_budget": 746,
+        "max_budget": 752,
+        "at_least_65": 18,
+        "at_least_81": 18
+      }
+    },
+    {
+      "pc": 404512,
+      "pc_hex": "062c20",
+      "bytes": "0c6d01800008",
+      "length": 6,
+      "opcode": 3181,
+      "assembly": "cmpi.w #0x180,(0x8,A5)",
+      "next": [
+        {
+          "pc": 404518,
+          "pc_hex": "062c26",
+          "guest_cycles": 16
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404516,
+        "raw_pc_hex": "062c24"
+      },
+      "bus_order": [
+        "R16(A5+0x8)"
+      ],
+      "probe_sample_bus": "r2:195208:00000080",
+      "observed_retired": 4287,
+      "observed_guest_cycles": 68592,
+      "public_entries": 64,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4128,
+        "at_least_81": 3983
+      },
+      "entry_budget": {
+        "min_budget": 744,
+        "max_budget": 752,
+        "at_least_65": 64,
+        "at_least_81": 64
+      }
+    },
+    {
+      "pc": 404518,
+      "pc_hex": "062c26",
+      "bytes": "6502",
+      "length": 2,
+      "opcode": 25858,
+      "assembly": "bcs.b 0x00062c2a",
+      "next": [
+        {
+          "pc": 404520,
+          "pc_hex": "062c28",
+          "guest_cycles": 8
+        },
+        {
+          "pc": 404522,
+          "pc_hex": "062c2a",
+          "guest_cycles": 10
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 4287,
+      "observed_guest_cycles": 42452,
+      "public_entries": 65,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4048,
+        "at_least_81": 3925
+      },
+      "entry_budget": {
+        "min_budget": 738,
+        "max_budget": 752,
+        "at_least_65": 65,
+        "at_least_81": 65
+      },
+      "observed_branch": {
+        "taken": 4078,
+        "not_taken": 209
+      }
+    },
+    {
+      "pc": 404520,
+      "pc_hex": "062c28",
+      "bytes": "4481",
+      "length": 2,
+      "opcode": 17537,
+      "assembly": "neg.l D1",
+      "next": [
+        {
+          "pc": 404522,
+          "pc_hex": "062c2a",
+          "guest_cycles": 6
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 209,
+      "observed_guest_cycles": 1254,
+      "public_entries": 0,
+      "instruction_budget": {
+        "min_budget": 6,
+        "max_budget": 734,
+        "at_least_65": 206,
+        "at_least_81": 206
+      }
+    },
+    {
+      "pc": 404522,
+      "pc_hex": "062c2a",
+      "bytes": "d3ad0008",
+      "length": 4,
+      "opcode": 54189,
+      "assembly": "add.l D1,(0x8,A5)",
+      "next": [
+        {
+          "pc": 404526,
+          "pc_hex": "062c2e",
+          "guest_cycles": 24
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404524,
+        "raw_pc_hex": "062c2c"
+      },
+      "bus_order": [
+        "R16(A5+0x8)",
+        "R16(A5+0xa)",
+        "W16(A5+0x8,(old32+D1)>>16)",
+        "W16(A5+0xa,old32+D1)"
+      ],
+      "probe_sample_bus": "r2:195208:00000080,r2:19520a:00000001,w2:195208:000056f8,w2:19520a:00008001",
+      "observed_retired": 4287,
+      "observed_guest_cycles": 102888,
+      "public_entries": 28,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 3980,
+        "at_least_81": 3870
+      },
+      "entry_budget": {
+        "min_budget": 744,
+        "max_budget": 752,
+        "at_least_65": 28,
+        "at_least_81": 28
+      }
+    },
+    {
+      "pc": 404526,
+      "pc_hex": "062c2e",
+      "bytes": "026d01ff0008",
+      "length": 6,
+      "opcode": 621,
+      "assembly": "andi.w #0x1ff,(0x8,A5)",
+      "next": [
+        {
+          "pc": 404532,
+          "pc_hex": "062c34",
+          "guest_cycles": 20
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404530,
+        "raw_pc_hex": "062c32"
+      },
+      "bus_order": [
+        "R16(A5+0x8)",
+        "W16(A5+0x8,read16&0x01ff)"
+      ],
+      "probe_sample_bus": "r2:195208:00000080,w2:195208:00000080",
+      "observed_retired": 4287,
+      "observed_guest_cycles": 85740,
+      "public_entries": 23,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 3833,
+        "at_least_81": 3795
+      },
+      "entry_budget": {
+        "min_budget": 474,
+        "max_budget": 752,
+        "at_least_65": 23,
+        "at_least_81": 23
+      }
+    },
+    {
+      "pc": 404532,
+      "pc_hex": "062c34",
+      "bytes": "7000",
+      "length": 2,
+      "opcode": 28672,
+      "assembly": "moveq 0x0,D0",
+      "next": [
+        {
+          "pc": 404534,
+          "pc_hex": "062c36",
+          "guest_cycles": 4
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 17880,
+      "public_entries": 87,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4050,
+        "at_least_81": 4006
+      },
+      "entry_budget": {
+        "min_budget": 734,
+        "max_budget": 752,
+        "at_least_65": 87,
+        "at_least_81": 87
+      }
+    },
+    {
+      "pc": 404534,
+      "pc_hex": "062c36",
+      "bytes": "41fa0030",
+      "length": 4,
+      "opcode": 16890,
+      "assembly": "lea (0x30,PC),A0",
+      "next": [
+        {
+          "pc": 404538,
+          "pc_hex": "062c3a",
+          "guest_cycles": 8
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404536,
+        "raw_pc_hex": "062c38"
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 35760,
+      "public_entries": 56,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4102,
+        "at_least_81": 4052
+      },
+      "entry_budget": {
+        "min_budget": 750,
+        "max_budget": 752,
+        "at_least_65": 56,
+        "at_least_81": 56
+      }
+    },
+    {
+      "pc": 404538,
+      "pc_hex": "062c3a",
+      "bytes": "4e71",
+      "length": 2,
+      "opcode": 20081,
+      "assembly": "nop",
+      "next": [
+        {
+          "pc": 404540,
+          "pc_hex": "062c3c",
+          "guest_cycles": 4
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 17880,
+      "public_entries": 80,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4153,
+        "at_least_81": 4105
+      },
+      "entry_budget": {
+        "min_budget": 746,
+        "max_budget": 752,
+        "at_least_65": 80,
+        "at_least_81": 80
+      }
+    },
+    {
+      "pc": 404540,
+      "pc_hex": "062c3c",
+      "bytes": "102d0024",
+      "length": 4,
+      "opcode": 4141,
+      "assembly": "move.b (0x24,A5),D0b",
+      "next": [
+        {
+          "pc": 404544,
+          "pc_hex": "062c40",
+          "guest_cycles": 12
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404542,
+        "raw_pc_hex": "062c3e"
+      },
+      "bus_order": [
+        "R8(A5+0x24)"
+      ],
+      "probe_sample_bus": "r1:195224:0000001c",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 53640,
+      "public_entries": 47,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4189,
+        "at_least_81": 4131
+      },
+      "entry_budget": {
+        "min_budget": 750,
+        "max_budget": 752,
+        "at_least_65": 47,
+        "at_least_81": 47
+      }
+    },
+    {
+      "pc": 404544,
+      "pc_hex": "062c40",
+      "bytes": "0240001c",
+      "length": 4,
+      "opcode": 576,
+      "assembly": "andi.w #0x1c,D0w",
+      "next": [
+        {
+          "pc": 404548,
+          "pc_hex": "062c44",
+          "guest_cycles": 8
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 35760,
+      "public_entries": 80,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4232,
+        "at_least_81": 4122
+      },
+      "entry_budget": {
+        "min_budget": 484,
+        "max_budget": 752,
+        "at_least_65": 80,
+        "at_least_81": 80
+      }
+    },
+    {
+      "pc": 404548,
+      "pc_hex": "062c44",
+      "bytes": "322d0026",
+      "length": 4,
+      "opcode": 12845,
+      "assembly": "move.w (0x26,A5),D1w",
+      "next": [
+        {
+          "pc": 404552,
+          "pc_hex": "062c48",
+          "guest_cycles": 12
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404550,
+        "raw_pc_hex": "062c46"
+      },
+      "bus_order": [
+        "R16(A5+0x26)"
+      ],
+      "probe_sample_bus": "r2:195226:00000000",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 53640,
+      "public_entries": 48,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4249,
+        "at_least_81": 4093
+      },
+      "entry_budget": {
+        "min_budget": 746,
+        "max_budget": 752,
+        "at_least_65": 48,
+        "at_least_81": 48
+      }
+    },
+    {
+      "pc": 404552,
+      "pc_hex": "062c48",
+      "bytes": "02410060",
+      "length": 4,
+      "opcode": 577,
+      "assembly": "andi.w #0x60,D1w",
+      "next": [
+        {
+          "pc": 404556,
+          "pc_hex": "062c4c",
+          "guest_cycles": 8
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 35760,
+      "public_entries": 79,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4232,
+        "at_least_81": 4097
+      },
+      "entry_budget": {
+        "min_budget": 742,
+        "max_budget": 752,
+        "at_least_65": 79,
+        "at_least_81": 79
+      }
+    },
+    {
+      "pc": 404556,
+      "pc_hex": "062c4c",
+      "bytes": "d041",
+      "length": 2,
+      "opcode": 53313,
+      "assembly": "add.w D1w,D0w",
+      "next": [
+        {
+          "pc": 404558,
+          "pc_hex": "062c4e",
+          "guest_cycles": 4
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 17880,
+      "public_entries": 15,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4156,
+        "at_least_81": 4042
+      },
+      "entry_budget": {
+        "min_budget": 746,
+        "max_budget": 752,
+        "at_least_65": 15,
+        "at_least_81": 15
+      }
+    },
+    {
+      "pc": 404558,
+      "pc_hex": "062c4e",
+      "bytes": "2b700000000c",
+      "length": 6,
+      "opcode": 11120,
+      "assembly": "move.l (0x0,A0,D0w*0x1),(0xc,A5)",
+      "next": [
+        {
+          "pc": 404564,
+          "pc_hex": "062c54",
+          "guest_cycles": 30
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404564,
+        "raw_pc_hex": "062c54"
+      },
+      "bus_order": [
+        "R16(A0+sign_extend16(D0.W))",
+        "R16(A0+sign_extend16(D0.W)+2)",
+        "W16(A5+0x0c,read32>>16)",
+        "W16(A5+0x0e,read32)"
+      ],
+      "probe_sample_bus": "r2:0628f2:000000b0,r2:0628f4:00000200,w2:19520c:000000b0,w2:19520e:00000200",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 134100,
+      "public_entries": 8,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4139,
+        "at_least_81": 4022
+      },
+      "entry_budget": {
+        "min_budget": 750,
+        "max_budget": 752,
+        "at_least_65": 8,
+        "at_least_81": 8
+      }
+    },
+    {
+      "pc": 404564,
+      "pc_hex": "062c54",
+      "bytes": "066d00800024",
+      "length": 6,
+      "opcode": 1645,
+      "assembly": "addi.w #0x80,(0x24,A5)",
+      "next": [
+        {
+          "pc": 404570,
+          "pc_hex": "062c5a",
+          "guest_cycles": 20
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404568,
+        "raw_pc_hex": "062c58"
+      },
+      "bus_order": [
+        "R16(A5+0x24)",
+        "W16(A5+0x24,read16+0x80)"
+      ],
+      "probe_sample_bus": "r2:195224:00001c80,w2:195224:00001d00",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 89400,
+      "public_entries": 81,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4037,
+        "at_least_81": 3980
+      },
+      "entry_budget": {
+        "min_budget": 490,
+        "max_budget": 752,
+        "at_least_65": 81,
+        "at_least_81": 81
+      }
+    },
+    {
+      "pc": 404570,
+      "pc_hex": "062c5a",
+      "bytes": "4a2e1e70",
+      "length": 4,
+      "opcode": 18990,
+      "assembly": "tst.b (0x1e70,A6)",
+      "next": [
+        {
+          "pc": 404574,
+          "pc_hex": "062c5e",
+          "guest_cycles": 12
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404572,
+        "raw_pc_hex": "062c5c"
+      },
+      "bus_order": [
+        "R8(A6+0x1e70)"
+      ],
+      "probe_sample_bus": "r1:195e70:00000000",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 53640,
+      "public_entries": 122,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4067,
+        "at_least_81": 4024
+      },
+      "entry_budget": {
+        "min_budget": 734,
+        "max_budget": 752,
+        "at_least_65": 122,
+        "at_least_81": 122
+      }
+    },
+    {
+      "pc": 404574,
+      "pc_hex": "062c5e",
+      "bytes": "6706",
+      "length": 2,
+      "opcode": 26374,
+      "assembly": "beq.b 0x00062c66",
+      "next": [
+        {
+          "pc": 404576,
+          "pc_hex": "062c60",
+          "guest_cycles": 8
+        },
+        {
+          "pc": 404582,
+          "pc_hex": "062c66",
+          "guest_cycles": 10
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [],
+      "probe_sample_bus": "",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 44048,
+      "public_entries": 125,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4159,
+        "at_least_81": 4094
+      },
+      "entry_budget": {
+        "min_budget": 742,
+        "max_budget": 752,
+        "at_least_65": 125,
+        "at_least_81": 125
+      },
+      "observed_branch": {
+        "taken": 4144,
+        "not_taken": 326
+      }
+    },
+    {
+      "pc": 404576,
+      "pc_hex": "062c60",
+      "bytes": "066d00800024",
+      "length": 6,
+      "opcode": 1645,
+      "assembly": "addi.w #0x80,(0x24,A5)",
+      "next": [
+        {
+          "pc": 404582,
+          "pc_hex": "062c66",
+          "guest_cycles": 20
+        }
+      ],
+      "fault": {
+        "valid": true,
+        "raw_action": "set",
+        "raw_pc": 404580,
+        "raw_pc_hex": "062c64"
+      },
+      "bus_order": [
+        "R16(A5+0x24)",
+        "W16(A5+0x24,read16+0x80)"
+      ],
+      "probe_sample_bus": "r2:195224:00001c80,w2:195224:00001d00",
+      "observed_retired": 326,
+      "observed_guest_cycles": 6520,
+      "public_entries": 2,
+      "instruction_budget": {
+        "min_budget": 4,
+        "max_budget": 750,
+        "at_least_65": 295,
+        "at_least_81": 285
+      },
+      "entry_budget": {
+        "min_budget": 750,
+        "max_budget": 750,
+        "at_least_65": 2,
+        "at_least_81": 2
+      }
+    },
+    {
+      "pc": 404582,
+      "pc_hex": "062c66",
+      "bytes": "4e75",
+      "length": 2,
+      "opcode": 20085,
+      "assembly": "rts",
+      "next": [
+        {
+          "pc": 50414,
+          "pc_hex": "00c4ee",
+          "guest_cycles": 16
+        }
+      ],
+      "fault": {
+        "valid": false,
+        "raw_action": "preserve",
+        "raw_pc": null,
+        "raw_pc_hex": null
+      },
+      "bus_order": [
+        "R16(A7)",
+        "R16(A7+2)",
+        "A7 += 4; PC = read32"
+      ],
+      "probe_sample_bus": "r2:197ff0:00000000,r2:197ff2:0000c4ee",
+      "observed_retired": 4470,
+      "observed_guest_cycles": 71520,
+      "public_entries": 77,
+      "instruction_budget": {
+        "min_budget": 2,
+        "max_budget": 752,
+        "at_least_65": 4196,
+        "at_least_81": 4064
+      },
+      "entry_budget": {
+        "min_budget": 484,
+        "max_budget": 752,
+        "at_least_65": 77,
+        "at_least_81": 77
+      }
+    }
+  ],
+  "independent_probe": {
+    "scope": "Standalone offline one-instruction probe linked only to original M68K core; no overlay/board/project build and no native run.",
+    "commands": [
+      [
+        "cc",
+        "-O2",
+        "-std=gnu99",
+        "-I/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/include",
+        "/tmp/cliffhanger-r06/actor_analysis/core_probe.c",
+        "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/m68k.c",
+        "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_arith.c",
+        "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_bit.c",
+        "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_control.c",
+        "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_logic.c",
+        "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_move.c",
+        "-o",
+        "/tmp/cliffhanger-r06/actor_analysis/core_probe"
+      ],
+      [
+        "/tmp/cliffhanger-r06/actor_analysis/core_probe",
+        "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/cd/PROGRAM.BIN"
+      ]
+    ],
+    "returncodes": [
+      0,
+      0
+    ],
+    "cases": 4928,
+    "sha256": {
+      "core_probe.c": "68929921530748b28c0d3b699681be7448ebf56de9665b502b625c65c4f8923f",
+      "core_probe": "72d8c10660cdb689a6fecb8b3de9f1e9e321ef3f4f529cc8d64bb150d42c29b7",
+      "core_probe.tsv": "6dbd077fb1535acf97962934b6430f713f56d58a07d423ecb177923d9aaa9f2c"
+    }
+  },
+  "validation_needed": [
+    "Drive candidate via production erov_entry/public gateway, not only a bypass helper; retain R05 prefix oracle unchanged.",
+    "Differential versus unchanged m68k_step for every static head including the three unobserved heads; compare every original budget boundary and forced branch path.",
+    "Compare serialized CPU plus raw fault_pc/fault_pc_valid and all auxiliary fault/exception fields; compare complete board/device/dirty state and ordered byte/word data accesses.",
+    "Cover all CCRs, signed endpoints, unsigned carry, word overflow, D0/D1 high-half preservation, nonzero D7, intermediate unmasked long writes, same-RAM A5/A6/A7 aliasing, odd/indexed/edge addresses and safe mid-run fallback.",
+    "Run the isolated production gateway membership proof for every screened PC and unchanged legacy exclusions.",
+    "Size gate, joined full-state route and uninstrumented native A/B remain separate acceptance requirements."
+  ]
+}

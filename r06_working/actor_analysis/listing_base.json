@@ -1,0 +1,618 @@
+[
+  {
+    "pc": 404310,
+    "pc_hex": "062b56",
+    "bytes": "1b7c00010011",
+    "length": 6,
+    "opcode": 7036,
+    "assembly": "move.b #0x1,(0x11,A5)"
+  },
+  {
+    "pc": 404316,
+    "pc_hex": "062b5c",
+    "bytes": "302d0020",
+    "length": 4,
+    "opcode": 12333,
+    "assembly": "move.w (0x20,A5),D0w"
+  },
+  {
+    "pc": 404320,
+    "pc_hex": "062b60",
+    "bytes": "48c0",
+    "length": 2,
+    "opcode": 18624,
+    "assembly": "ext.l D0"
+  },
+  {
+    "pc": 404322,
+    "pc_hex": "062b62",
+    "bytes": "e188",
+    "length": 2,
+    "opcode": 57736,
+    "assembly": "lsl.l #0x8,D0"
+  },
+  {
+    "pc": 404324,
+    "pc_hex": "062b64",
+    "bytes": "d1ad0004",
+    "length": 4,
+    "opcode": 53677,
+    "assembly": "add.l D0,(0x4,A5)"
+  },
+  {
+    "pc": 404328,
+    "pc_hex": "062b68",
+    "bytes": "026d01ff0004",
+    "length": 6,
+    "opcode": 621,
+    "assembly": "andi.w #0x1ff,(0x4,A5)"
+  },
+  {
+    "pc": 404334,
+    "pc_hex": "062b6e",
+    "bytes": "322d002c",
+    "length": 4,
+    "opcode": 12845,
+    "assembly": "move.w (0x2c,A5),D1w"
+  },
+  {
+    "pc": 404338,
+    "pc_hex": "062b72",
+    "bytes": "936d0020",
+    "length": 4,
+    "opcode": 37741,
+    "assembly": "sub.w D1w,(0x20,A5)"
+  },
+  {
+    "pc": 404342,
+    "pc_hex": "062b76",
+    "bytes": "6604",
+    "length": 2,
+    "opcode": 26116,
+    "assembly": "bne.b 0x00062b7c"
+  },
+  {
+    "pc": 404344,
+    "pc_hex": "062b78",
+    "bytes": "3b47002c",
+    "length": 4,
+    "opcode": 15175,
+    "assembly": "move.w D7w,(0x2c,A5)"
+  },
+  {
+    "pc": 404348,
+    "pc_hex": "062b7c",
+    "bytes": "302d0022",
+    "length": 4,
+    "opcode": 12333,
+    "assembly": "move.w (0x22,A5),D0w"
+  },
+  {
+    "pc": 404352,
+    "pc_hex": "062b80",
+    "bytes": "48c0",
+    "length": 2,
+    "opcode": 18624,
+    "assembly": "ext.l D0"
+  },
+  {
+    "pc": 404354,
+    "pc_hex": "062b82",
+    "bytes": "e188",
+    "length": 2,
+    "opcode": 57736,
+    "assembly": "lsl.l #0x8,D0"
+  },
+  {
+    "pc": 404356,
+    "pc_hex": "062b84",
+    "bytes": "d1ad0008",
+    "length": 4,
+    "opcode": 53677,
+    "assembly": "add.l D0,(0x8,A5)"
+  },
+  {
+    "pc": 404360,
+    "pc_hex": "062b88",
+    "bytes": "026d01ff0008",
+    "length": 6,
+    "opcode": 621,
+    "assembly": "andi.w #0x1ff,(0x8,A5)"
+  },
+  {
+    "pc": 404366,
+    "pc_hex": "062b8e",
+    "bytes": "322d002e",
+    "length": 4,
+    "opcode": 12845,
+    "assembly": "move.w (0x2e,A5),D1w"
+  },
+  {
+    "pc": 404370,
+    "pc_hex": "062b92",
+    "bytes": "936d0022",
+    "length": 4,
+    "opcode": 37741,
+    "assembly": "sub.w D1w,(0x22,A5)"
+  },
+  {
+    "pc": 404374,
+    "pc_hex": "062b96",
+    "bytes": "6604",
+    "length": 2,
+    "opcode": 26116,
+    "assembly": "bne.b 0x00062b9c"
+  },
+  {
+    "pc": 404376,
+    "pc_hex": "062b98",
+    "bytes": "3b47002e",
+    "length": 4,
+    "opcode": 15175,
+    "assembly": "move.w D7w,(0x2e,A5)"
+  },
+  {
+    "pc": 404380,
+    "pc_hex": "062b9c",
+    "bytes": "302d0020",
+    "length": 4,
+    "opcode": 12333,
+    "assembly": "move.w (0x20,A5),D0w"
+  },
+  {
+    "pc": 404384,
+    "pc_hex": "062ba0",
+    "bytes": "4840",
+    "length": 2,
+    "opcode": 18496,
+    "assembly": "swap D0"
+  },
+  {
+    "pc": 404386,
+    "pc_hex": "062ba2",
+    "bytes": "302d0022",
+    "length": 4,
+    "opcode": 12333,
+    "assembly": "move.w (0x22,A5),D0w"
+  },
+  {
+    "pc": 404390,
+    "pc_hex": "062ba6",
+    "bytes": "4a80",
+    "length": 2,
+    "opcode": 19072,
+    "assembly": "tst.l D0"
+  },
+  {
+    "pc": 404392,
+    "pc_hex": "062ba8",
+    "bytes": "6602",
+    "length": 2,
+    "opcode": 26114,
+    "assembly": "bne.b 0x00062bac"
+  },
+  {
+    "pc": 404394,
+    "pc_hex": "062baa",
+    "bytes": "2a87",
+    "length": 2,
+    "opcode": 10887,
+    "assembly": "move.l D7,(A5)"
+  },
+  {
+    "pc": 404396,
+    "pc_hex": "062bac",
+    "bytes": "41fafd40",
+    "length": 4,
+    "opcode": 16890,
+    "assembly": "lea (-0x2c0,PC),A0"
+  },
+  {
+    "pc": 404400,
+    "pc_hex": "062bb0",
+    "bytes": "302e01ac",
+    "length": 4,
+    "opcode": 12334,
+    "assembly": "move.w (0x1ac,A6),D0w"
+  },
+  {
+    "pc": 404404,
+    "pc_hex": "062bb4",
+    "bytes": "32300002",
+    "length": 4,
+    "opcode": 12848,
+    "assembly": "move.w (0x2,A0,D0w*0x1),D1w"
+  },
+  {
+    "pc": 404408,
+    "pc_hex": "062bb8",
+    "bytes": "48c1",
+    "length": 2,
+    "opcode": 18625,
+    "assembly": "ext.l D1"
+  },
+  {
+    "pc": 404410,
+    "pc_hex": "062bba",
+    "bytes": "ef89",
+    "length": 2,
+    "opcode": 61321,
+    "assembly": "lsl.l #0x7,D1"
+  },
+  {
+    "pc": 404412,
+    "pc_hex": "062bbc",
+    "bytes": "30300000",
+    "length": 4,
+    "opcode": 12336,
+    "assembly": "move.w (0x0,A0,D0w*0x1),D0w"
+  },
+  {
+    "pc": 404416,
+    "pc_hex": "062bc0",
+    "bytes": "b06d0004",
+    "length": 4,
+    "opcode": 45165,
+    "assembly": "cmp.w (0x4,A5),D0w"
+  },
+  {
+    "pc": 404420,
+    "pc_hex": "062bc4",
+    "bytes": "6718",
+    "length": 2,
+    "opcode": 26392,
+    "assembly": "beq.b 0x00062bde"
+  },
+  {
+    "pc": 404422,
+    "pc_hex": "062bc6",
+    "bytes": "6402",
+    "length": 2,
+    "opcode": 25602,
+    "assembly": "bcc.b 0x00062bca"
+  },
+  {
+    "pc": 404424,
+    "pc_hex": "062bc8",
+    "bytes": "4481",
+    "length": 2,
+    "opcode": 17537,
+    "assembly": "neg.l D1"
+  },
+  {
+    "pc": 404426,
+    "pc_hex": "062bca",
+    "bytes": "0c6d01800004",
+    "length": 6,
+    "opcode": 3181,
+    "assembly": "cmpi.w #0x180,(0x4,A5)"
+  },
+  {
+    "pc": 404432,
+    "pc_hex": "062bd0",
+    "bytes": "6502",
+    "length": 2,
+    "opcode": 25858,
+    "assembly": "bcs.b 0x00062bd4"
+  },
+  {
+    "pc": 404434,
+    "pc_hex": "062bd2",
+    "bytes": "4481",
+    "length": 2,
+    "opcode": 17537,
+    "assembly": "neg.l D1"
+  },
+  {
+    "pc": 404436,
+    "pc_hex": "062bd4",
+    "bytes": "d3ad0004",
+    "length": 4,
+    "opcode": 54189,
+    "assembly": "add.l D1,(0x4,A5)"
+  },
+  {
+    "pc": 404440,
+    "pc_hex": "062bd8",
+    "bytes": "026d01ff0004",
+    "length": 6,
+    "opcode": 621,
+    "assembly": "andi.w #0x1ff,(0x4,A5)"
+  },
+  {
+    "pc": 404446,
+    "pc_hex": "062bde",
+    "bytes": "303c0080",
+    "length": 4,
+    "opcode": 12348,
+    "assembly": "move.w #0x80,D0w"
+  },
+  {
+    "pc": 404450,
+    "pc_hex": "062be2",
+    "bytes": "223c00008000",
+    "length": 6,
+    "opcode": 8764,
+    "assembly": "move.l #0x8000,D1"
+  },
+  {
+    "pc": 404456,
+    "pc_hex": "062be8",
+    "bytes": "4aae1e2e",
+    "length": 4,
+    "opcode": 19118,
+    "assembly": "tst.l (0x1e2e,A6)"
+  },
+  {
+    "pc": 404460,
+    "pc_hex": "062bec",
+    "bytes": "6728",
+    "length": 2,
+    "opcode": 26408,
+    "assembly": "beq.b 0x00062c16"
+  },
+  {
+    "pc": 404462,
+    "pc_hex": "062bee",
+    "bytes": "6b1c",
+    "length": 2,
+    "opcode": 27420,
+    "assembly": "bmi.b 0x00062c0c"
+  },
+  {
+    "pc": 404464,
+    "pc_hex": "062bf0",
+    "bytes": "303c0020",
+    "length": 4,
+    "opcode": 12348,
+    "assembly": "move.w #0x20,D0w"
+  },
+  {
+    "pc": 404468,
+    "pc_hex": "062bf4",
+    "bytes": "223c00010000",
+    "length": 6,
+    "opcode": 8764,
+    "assembly": "move.l #0x10000,D1"
+  },
+  {
+    "pc": 404474,
+    "pc_hex": "062bfa",
+    "bytes": "4a2e1e55",
+    "length": 4,
+    "opcode": 18990,
+    "assembly": "tst.b (0x1e55,A6)"
+  },
+  {
+    "pc": 404478,
+    "pc_hex": "062bfe",
+    "bytes": "6716",
+    "length": 2,
+    "opcode": 26390,
+    "assembly": "beq.b 0x00062c16"
+  },
+  {
+    "pc": 404480,
+    "pc_hex": "062c00",
+    "bytes": "303c0000",
+    "length": 4,
+    "opcode": 12348,
+    "assembly": "move.w #0x0,D0w"
+  },
+  {
+    "pc": 404484,
+    "pc_hex": "062c04",
+    "bytes": "223c00040000",
+    "length": 6,
+    "opcode": 8764,
+    "assembly": "move.l #0x40000,D1"
+  },
+  {
+    "pc": 404490,
+    "pc_hex": "062c0a",
+    "bytes": "600a",
+    "length": 2,
+    "opcode": 24586,
+    "assembly": "bra.b 0x00062c16"
+  },
+  {
+    "pc": 404492,
+    "pc_hex": "062c0c",
+    "bytes": "303c00e0",
+    "length": 4,
+    "opcode": 12348,
+    "assembly": "move.w #0xe0,D0w"
+  },
+  {
+    "pc": 404496,
+    "pc_hex": "062c10",
+    "bytes": "223c00008000",
+    "length": 6,
+    "opcode": 8764,
+    "assembly": "move.l #0x8000,D1"
+  },
+  {
+    "pc": 404502,
+    "pc_hex": "062c16",
+    "bytes": "b06d0008",
+    "length": 4,
+    "opcode": 45165,
+    "assembly": "cmp.w (0x8,A5),D0w"
+  },
+  {
+    "pc": 404506,
+    "pc_hex": "062c1a",
+    "bytes": "6718",
+    "length": 2,
+    "opcode": 26392,
+    "assembly": "beq.b 0x00062c34"
+  },
+  {
+    "pc": 404508,
+    "pc_hex": "062c1c",
+    "bytes": "6402",
+    "length": 2,
+    "opcode": 25602,
+    "assembly": "bcc.b 0x00062c20"
+  },
+  {
+    "pc": 404510,
+    "pc_hex": "062c1e",
+    "bytes": "4481",
+    "length": 2,
+    "opcode": 17537,
+    "assembly": "neg.l D1"
+  },
+  {
+    "pc": 404512,
+    "pc_hex": "062c20",
+    "bytes": "0c6d01800008",
+    "length": 6,
+    "opcode": 3181,
+    "assembly": "cmpi.w #0x180,(0x8,A5)"
+  },
+  {
+    "pc": 404518,
+    "pc_hex": "062c26",
+    "bytes": "6502",
+    "length": 2,
+    "opcode": 25858,
+    "assembly": "bcs.b 0x00062c2a"
+  },
+  {
+    "pc": 404520,
+    "pc_hex": "062c28",
+    "bytes": "4481",
+    "length": 2,
+    "opcode": 17537,
+    "assembly": "neg.l D1"
+  },
+  {
+    "pc": 404522,
+    "pc_hex": "062c2a",
+    "bytes": "d3ad0008",
+    "length": 4,
+    "opcode": 54189,
+    "assembly": "add.l D1,(0x8,A5)"
+  },
+  {
+    "pc": 404526,
+    "pc_hex": "062c2e",
+    "bytes": "026d01ff0008",
+    "length": 6,
+    "opcode": 621,
+    "assembly": "andi.w #0x1ff,(0x8,A5)"
+  },
+  {
+    "pc": 404532,
+    "pc_hex": "062c34",
+    "bytes": "7000",
+    "length": 2,
+    "opcode": 28672,
+    "assembly": "moveq 0x0,D0"
+  },
+  {
+    "pc": 404534,
+    "pc_hex": "062c36",
+    "bytes": "41fa0030",
+    "length": 4,
+    "opcode": 16890,
+    "assembly": "lea (0x30,PC),A0"
+  },
+  {
+    "pc": 404538,
+    "pc_hex": "062c3a",
+    "bytes": "4e71",
+    "length": 2,
+    "opcode": 20081,
+    "assembly": "nop"
+  },
+  {
+    "pc": 404540,
+    "pc_hex": "062c3c",
+    "bytes": "102d0024",
+    "length": 4,
+    "opcode": 4141,
+    "assembly": "move.b (0x24,A5),D0b"
+  },
+  {
+    "pc": 404544,
+    "pc_hex": "062c40",
+    "bytes": "0240001c",
+    "length": 4,
+    "opcode": 576,
+    "assembly": "andi.w #0x1c,D0w"
+  },
+  {
+    "pc": 404548,
+    "pc_hex": "062c44",
+    "bytes": "322d0026",
+    "length": 4,
+    "opcode": 12845,
+    "assembly": "move.w (0x26,A5),D1w"
+  },
+  {
+    "pc": 404552,
+    "pc_hex": "062c48",
+    "bytes": "02410060",
+    "length": 4,
+    "opcode": 577,
+    "assembly": "andi.w #0x60,D1w"
+  },
+  {
+    "pc": 404556,
+    "pc_hex": "062c4c",
+    "bytes": "d041",
+    "length": 2,
+    "opcode": 53313,
+    "assembly": "add.w D1w,D0w"
+  },
+  {
+    "pc": 404558,
+    "pc_hex": "062c4e",
+    "bytes": "2b700000000c",
+    "length": 6,
+    "opcode": 11120,
+    "assembly": "move.l (0x0,A0,D0w*0x1),(0xc,A5)"
+  },
+  {
+    "pc": 404564,
+    "pc_hex": "062c54",
+    "bytes": "066d00800024",
+    "length": 6,
+    "opcode": 1645,
+    "assembly": "addi.w #0x80,(0x24,A5)"
+  },
+  {
+    "pc": 404570,
+    "pc_hex": "062c5a",
+    "bytes": "4a2e1e70",
+    "length": 4,
+    "opcode": 18990,
+    "assembly": "tst.b (0x1e70,A6)"
+  },
+  {
+    "pc": 404574,
+    "pc_hex": "062c5e",
+    "bytes": "6706",
+    "length": 2,
+    "opcode": 26374,
+    "assembly": "beq.b 0x00062c66"
+  },
+  {
+    "pc": 404576,
+    "pc_hex": "062c60",
+    "bytes": "066d00800024",
+    "length": 6,
+    "opcode": 1645,
+    "assembly": "addi.w #0x80,(0x24,A5)"
+  },
+  {
+    "pc": 404582,
+    "pc_hex": "062c66",
+    "bytes": "4e75",
+    "length": 2,
+    "opcode": 20085,
+    "assembly": "rts"
+  }
+]

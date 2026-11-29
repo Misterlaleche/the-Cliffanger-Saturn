@@ -1,0 +1,19 @@
+{
+  "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/cd/PROGRAM.BIN": "899cda0a02f78a2adca384162d868a86c0523e904f99f68b64bcdab308538ffe",
+  "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/er567_actor_prefix.inc": "7d079f1f8f3214288d4ca3217dc676e6f8a322d8c231307ab218247625902ea8",
+  "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/er567_overlay.c": "2f41c46e95600c4a71fe14d8531a238e4132bace744e84f55cd20ae8187b3670",
+  "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/er567_board.c": "8ae189beaba10bc04b19a578cf0ca04bf8058d0ec4c2682cf2256330ca8aa4ed",
+  "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/fast_cpu.inc": "ab418ab892402c73ddccc90231efb0981e5da1e5bd8634c3340a0fd43e82ef1c",
+  "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/fast_fault.inc": "ddb3f41d5f4ef3b04858b18d6501f8509ff736e5644e9d4ea12549d59f640cd8",
+  "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/overlay_src/flags12.inc": "d6711d30b7e303e786f7cb8b0281c6c52a9f09751a728436970e5fbf8e2f0d92",
+  "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/m68k.c": "f6e0f82a46557a3e76198fef51d9a9313cf830ba418780c184e46e992c70378b",
+  "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/m68k_internal.h": "90be1b52d99224cbbfd16d33645696758198d3fe0c45e3bc6dba1b1365f5ffd8",
+  "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_arith.c": "0a331a6e6fc3778be6ad689f822c0d54420663c693989d37afa3d5cb3404e99e",
+  "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_bit.c": "7a0cf826822a9f51727ec4c4660b4f68189c5fbe57c0a7a635896eb3103b33ee",
+  "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_control.c": "dfc5efb985ef22d0ef07a645660ee9e4518f84e18eb71df7cf89d384379cbff2",
+  "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_logic.c": "1912091e26208ae7fd2151dc24934093f8f2af79fc534a09fd3905aafdecc0bd",
+  "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_move.c": "e36c29f4051de06154103dc36c4b1b8b07cad060b3a53d8de4c13b38a7be73f0",
+  "/tmp/cliffhanger-r05/native_profile/profile02/host_groups/coverage.tsv": "8738ececf179fc1da9249a25f1ff73e5c40c5d385d541052218b3c7a39b49165",
+  "/tmp/cliffhanger-r05/native_profile/profile02/host_groups/receipt.json": "ccab35a1092db208f1cacd76ffdac50585aa224c6120b91ea4369279bbede8b1",
+  "/tmp/cliffhanger-r05/native_profile/profile02/actor_groups_review.md": "ef64702f6c33a1952219dac9dea4f26dc354b810b6875594b6f358939ef09e77"
+}

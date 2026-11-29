@@ -1,0 +1,17 @@
+[
+  {
+    "command": [
+      "python",
+      "tools/phase567_perf/gen_collision_compact.py"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "python",
+      "tests/test_stage567_collision_compact.py",
+      "-v"
+    ],
+    "returncode": 0
+  }
+]

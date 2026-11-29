@@ -1,0 +1,30 @@
+[
+  {
+    "path": "phase567/cpu/er567_collision.inc",
+    "portable_path": "/tmp/cliffhanger-r06/collision_compact/portable/phase567/cpu/er567_collision.inc",
+    "bytes": 10819,
+    "sha256": "9286e401e9762c84a66b64a17b553fe6654b135171f81c6bc7524e45d605cae3",
+    "previous_sha256": "54099059bfdb3a3ee0f6a4755cc11cb90dfdba9dbfed37b1ab97e11fcf47b90e"
+  },
+  {
+    "path": "phase567/cpu/er567_collision_compact.inc",
+    "portable_path": "/tmp/cliffhanger-r06/collision_compact/portable/phase567/cpu/er567_collision_compact.inc",
+    "bytes": 6724,
+    "sha256": "faeb38854cc453136b1f5447d6fea3e7785e3d857d56430184d1faa02aac1108",
+    "previous_sha256": null
+  },
+  {
+    "path": "tools/phase567_perf/gen_collision_compact.py",
+    "portable_path": "/tmp/cliffhanger-r06/collision_compact/portable/tools/phase567_perf/gen_collision_compact.py",
+    "bytes": 4144,
+    "sha256": "c0230b1bc1ea460a8943d79d5c0003d5f2288c16a1f884582f047e7d53b58375",
+    "previous_sha256": null
+  },
+  {
+    "path": "tests/test_stage567_collision_compact.py",
+    "portable_path": "/tmp/cliffhanger-r06/collision_compact/portable/tests/test_stage567_collision_compact.py",
+    "bytes": 9308,
+    "sha256": "75ba91f298eb8902e3de39e54320992086bb5ecaf8275de1fe66f965ed4ad946",
+    "previous_sha256": null
+  }
+]

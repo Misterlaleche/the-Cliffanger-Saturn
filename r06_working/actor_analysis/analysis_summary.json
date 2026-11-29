@@ -1,0 +1,193 @@
+{
+  "static_heads": 77,
+  "observed_heads": 74,
+  "unobserved_heads": [
+    "062c00",
+    "062c04",
+    "062c0a"
+  ],
+  "path_bounds_cycles_min_max_instructions_min_max": [
+    614,
+    910,
+    49,
+    75
+  ],
+  "groups": [
+    {
+      "name": "Flag and X integration",
+      "start": 404310,
+      "end_exclusive": 404334,
+      "bytes": 24,
+      "static_heads": 6,
+      "observed_heads": 6,
+      "retirements": 26820,
+      "guest_cycles": 447000,
+      "public_entries": 4927,
+      "path_bounds": [
+        100,
+        100,
+        6,
+        6
+      ]
+    },
+    {
+      "name": "X velocity decrement",
+      "start": 404334,
+      "end_exclusive": 404348,
+      "bytes": 14,
+      "static_heads": 4,
+      "observed_heads": 4,
+      "retirements": 13481,
+      "guest_cycles": 170570,
+      "public_entries": 362,
+      "path_bounds": [
+        38,
+        48,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "Y integration",
+      "start": 404348,
+      "end_exclusive": 404366,
+      "bytes": 18,
+      "static_heads": 5,
+      "observed_heads": 5,
+      "retirements": 22350,
+      "guest_cycles": 375480,
+      "public_entries": 353,
+      "path_bounds": [
+        84,
+        84,
+        5,
+        5
+      ]
+    },
+    {
+      "name": "Y velocity decrement",
+      "start": 404366,
+      "end_exclusive": 404380,
+      "bytes": 14,
+      "static_heads": 4,
+      "observed_heads": 4,
+      "retirements": 13481,
+      "guest_cycles": 170570,
+      "public_entries": 503,
+      "path_bounds": [
+        38,
+        48,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "Velocity test and actor pointer store",
+      "start": 404380,
+      "end_exclusive": 404396,
+      "bytes": 16,
+      "static_heads": 6,
+      "observed_heads": 6,
+      "retirements": 22421,
+      "guest_cycles": 188450,
+      "public_entries": 195,
+      "path_bounds": [
+        42,
+        52,
+        5,
+        6
+      ]
+    },
+    {
+      "name": "ROM lookup and X correction",
+      "start": 404396,
+      "end_exclusive": 404446,
+      "bytes": 50,
+      "static_heads": 15,
+      "observed_heads": 15,
+      "retirements": 59685,
+      "guest_cycles": 770914,
+      "public_entries": 1119,
+      "path_bounds": [
+        96,
+        182,
+        8,
+        15
+      ]
+    },
+    {
+      "name": "Y target selection and correction",
+      "start": 404446,
+      "end_exclusive": 404532,
+      "bytes": 86,
+      "static_heads": 23,
+      "observed_heads": 20,
+      "retirements": 67192,
+      "guest_cycles": 806062,
+      "public_entries": 885,
+      "path_bounds": [
+        68,
+        230,
+        6,
+        21
+      ]
+    },
+    {
+      "name": "Sprite lookup and animation",
+      "start": 404532,
+      "end_exclusive": 404582,
+      "bytes": 50,
+      "static_heads": 13,
+      "observed_heads": 13,
+      "retirements": 53966,
+      "guest_cycles": 595908,
+      "public_entries": 830,
+      "path_bounds": [
+        132,
+        150,
+        12,
+        13
+      ]
+    },
+    {
+      "name": "Return",
+      "start": 404582,
+      "end_exclusive": 404584,
+      "bytes": 2,
+      "static_heads": 1,
+      "observed_heads": 1,
+      "retirements": 4470,
+      "guest_cycles": 71520,
+      "public_entries": 77,
+      "path_bounds": [
+        16,
+        16,
+        1,
+        1
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "name": "Full resumable exact-head actor executor",
+      "potential_retirements": 283866,
+      "potential_percent": 100
+    },
+    {
+      "name": "Shared X/Y update block through 62BAC",
+      "potential_retirements": 98553,
+      "potential_percent": 34.71814165838811
+    },
+    {
+      "name": "Resumable actor excluding RTS",
+      "potential_retirements": 279396,
+      "potential_percent": 98.42531335207457
+    },
+    {
+      "name": "Existing three-head R05 prefix",
+      "potential_retirements": 25158,
+      "potential_percent": 8.862632368793728
+    }
+  ],
+  "read_only": true
+}

@@ -1,0 +1,22 @@
+{
+  "source_unchanged": true,
+  "sources": {
+    "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/cd/PROGRAM.BIN": true,
+    "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/er567_actor_prefix.inc": true,
+    "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/er567_overlay.c": true,
+    "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/er567_board.c": true,
+    "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/fast_cpu.inc": true,
+    "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/fast_fault.inc": true,
+    "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/overlay_src/flags12.inc": true,
+    "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/m68k.c": true,
+    "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/m68k_internal.h": true,
+    "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_arith.c": true,
+    "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_bit.c": true,
+    "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_control.c": true,
+    "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_logic.c": true,
+    "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_move.c": true,
+    "/tmp/cliffhanger-r05/native_profile/profile02/host_groups/coverage.tsv": true,
+    "/tmp/cliffhanger-r05/native_profile/profile02/host_groups/receipt.json": true,
+    "/tmp/cliffhanger-r05/native_profile/profile02/actor_groups_review.md": true
+  }
+}

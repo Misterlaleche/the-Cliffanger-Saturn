@@ -1,0 +1,34 @@
+{
+  "scope": "Standalone offline one-instruction probe linked only to original M68K core; no overlay/board/project build and no native run.",
+  "commands": [
+    [
+      "cc",
+      "-O2",
+      "-std=gnu99",
+      "-I/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/include",
+      "/tmp/cliffhanger-r06/actor_analysis/core_probe.c",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/m68k.c",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_arith.c",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_bit.c",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_control.c",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_logic.c",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/logic/core/src/m68k/ops_move.c",
+      "-o",
+      "/tmp/cliffhanger-r06/actor_analysis/core_probe"
+    ],
+    [
+      "/tmp/cliffhanger-r06/actor_analysis/core_probe",
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/project/cd/PROGRAM.BIN"
+    ]
+  ],
+  "returncodes": [
+    0,
+    0
+  ],
+  "cases": 4928,
+  "sha256": {
+    "core_probe.c": "68929921530748b28c0d3b699681be7448ebf56de9665b502b625c65c4f8923f",
+    "core_probe": "72d8c10660cdb689a6fecb8b3de9f1e9e321ef3f4f529cc8d64bb150d42c29b7",
+    "core_probe.tsv": "6dbd077fb1535acf97962934b6430f713f56d58a07d423ecb177923d9aaa9f2c"
+  }
+}

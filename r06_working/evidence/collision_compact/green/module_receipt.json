@@ -1,0 +1,15 @@
+{
+  "command": [
+    "python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "cwd": "/tmp/cliffhanger-r06/collision_compact/candidate",
+  "returncode": 0,
+  "scope": "Six copied unchanged R05 modules plus the new compact metadata module",
+  "cpu_sources_changed_during_tests": []
+}

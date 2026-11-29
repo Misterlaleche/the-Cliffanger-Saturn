@@ -1,0 +1,135 @@
+{
+  "schema": "cliffhanger-r06-collision-compact-integration-1",
+  "plan": "/tmp/cliffhanger-r06/plan.md",
+  "base": "Accepted R05 three-optimization source",
+  "candidate_root": "/tmp/cliffhanger-r06/collision_compact/candidate",
+  "portable_root": "/tmp/cliffhanger-r06/collision_compact/portable",
+  "code_files": [
+    {
+      "path": "phase567/cpu/er567_collision.inc",
+      "portable_path": "/tmp/cliffhanger-r06/collision_compact/portable/phase567/cpu/er567_collision.inc",
+      "bytes": 10819,
+      "sha256": "9286e401e9762c84a66b64a17b553fe6654b135171f81c6bc7524e45d605cae3",
+      "previous_sha256": "54099059bfdb3a3ee0f6a4755cc11cb90dfdba9dbfed37b1ab97e11fcf47b90e"
+    },
+    {
+      "path": "phase567/cpu/er567_collision_compact.inc",
+      "portable_path": "/tmp/cliffhanger-r06/collision_compact/portable/phase567/cpu/er567_collision_compact.inc",
+      "bytes": 6724,
+      "sha256": "faeb38854cc453136b1f5447d6fea3e7785e3d857d56430184d1faa02aac1108",
+      "previous_sha256": null
+    },
+    {
+      "path": "tools/phase567_perf/gen_collision_compact.py",
+      "portable_path": "/tmp/cliffhanger-r06/collision_compact/portable/tools/phase567_perf/gen_collision_compact.py",
+      "bytes": 4144,
+      "sha256": "c0230b1bc1ea460a8943d79d5c0003d5f2288c16a1f884582f047e7d53b58375",
+      "previous_sha256": null
+    },
+    {
+      "path": "tests/test_stage567_collision_compact.py",
+      "portable_path": "/tmp/cliffhanger-r06/collision_compact/portable/tests/test_stage567_collision_compact.py",
+      "bytes": 9308,
+      "sha256": "75ba91f298eb8902e3de39e54320992086bb5ecaf8275de1fe66f965ed4ad946",
+      "previous_sha256": null
+    }
+  ],
+  "documentation_files": [
+    {
+      "path": "docs/r06_collision_compact.md",
+      "portable_path": "/tmp/cliffhanger-r06/collision_compact/portable/docs/r06_collision_compact.md",
+      "bytes": 3785,
+      "sha256": "d5048234cc6a031926d57e501e46d8691b106f4bb6808746a8426f79f5378968",
+      "previous_sha256": null
+    }
+  ],
+  "unchanged_dependency_sha256": {
+    "phase567/cpu/er567_collision_words.inc": "44189d9f81d16112c1f78d433fff7d649a558eb7e8e488c983badbb1e9b4c0a4",
+    "phase567/cpu/er567_collision_dispatch.inc": "27f04568870b945899c78e794bea2f9cab6aa8c6f5a30624c9ebbdc0170cd688",
+    "tools/phase567_perf/gen_collision_dispatch.py": "c71743a2c67a26ec7cc35315625641d52adf841cc7b89a5947ae6dbe6b196da5",
+    "tools/phase567_perf/collision_original_pcs.inc": "52928701c3cf73fdcb7a66388d1645aeff6b960efbb697c0249e78ad7ae9825d",
+    "tools/phase567_perf/collision_differential.c": "f310ce10bf49486fa87afe7cc9cd96ded768fbcd78cd28dc24ac767cc273170c"
+  },
+  "data_contract": {
+    "slots": 1107,
+    "admitted_heads": 693,
+    "declined_slots": 414,
+    "distinct_pairs": 144,
+    "original_raw_bytes": 3321,
+    "compact_raw_bytes": 1539,
+    "storage_limit_bytes": 1600
+  },
+  "validation": {
+    "red": "/tmp/cliffhanger-r06/collision_compact/red/receipt.json",
+    "red_reason": "Real R05 compiled arrays match every decoded pair but exceed the actor metadata budget:3321>1600",
+    "baseline_collision_oracle": {
+      "command": [
+        "python",
+        "tests/test_stage567_collision_cpu.py",
+        "-v"
+      ],
+      "cwd": "/tmp/cliffhanger-r06/collision_compact/candidate",
+      "returncode": 0,
+      "scope": "Unchanged R05 collision oracle before compact implementation"
+    },
+    "candidate_modules": {
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "cwd": "/tmp/cliffhanger-r06/collision_compact/candidate",
+      "returncode": 0,
+      "scope": "Six copied unchanged R05 modules plus the new compact metadata module",
+      "cpu_sources_changed_during_tests": []
+    },
+    "candidate_module_count": 7,
+    "candidate_test_count": 22,
+    "full_project_suite_executed_by_this_agent": false,
+    "whole_project_validation_owner": "root after integration",
+    "overlay": {
+      "baseline": {
+        "file_bytes": 23972,
+        "memory_bytes": 23808,
+        "executable_bytes": 20380,
+        "relocation_count": 25,
+        "required_block_bytes": 23972
+      },
+      "candidate": {
+        "file_bytes": 22180,
+        "memory_bytes": 22016,
+        "executable_bytes": 20372,
+        "relocation_count": 25,
+        "required_block_bytes": 22180
+      },
+      "delta": {
+        "file_bytes": -1792,
+        "memory_bytes": -1792,
+        "executable_bytes": -8,
+        "relocation_count": 0,
+        "required_block_bytes": -1792
+      },
+      "headroom_bytes": 2396,
+      "scope": "Original build_overlay.py API and original flags, with only candidate overlay_source override; no resident build or native measurement."
+    },
+    "frozen_objects_identical_to_r05": true,
+    "candidate_cpu_sources_changed_during_tests": false,
+    "native_measurements_performed_by_this_agent": false
+  },
+  "build_receipt": "/tmp/cliffhanger-r06/collision_compact/green/overlay/build.json",
+  "overlay_manifest": "/tmp/cliffhanger-r06/collision_compact/green/overlay/S2CPU.manifest.json",
+  "package_sha256": "4722805ea592dd669a054238c638106b025a47b4172169d8831420c53ef1c079",
+  "parent_integration": {
+    "receipt": "/tmp/cliffhanger-r06/compact_integration.json",
+    "already_applied_code_files": true,
+    "root_source_changes_after_parent_announced_integration": [
+      "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/phase567/cpu/er567_collision.inc"
+    ],
+    "observed_changes_match_portable_candidate": true
+  },
+  "scope": "Representation-only candidate. Native impact remains unmeasured in this handoff; no performance improvement or adoption claimed."
+}

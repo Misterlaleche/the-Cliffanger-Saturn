@@ -1,0 +1,14 @@
+{
+  "command": [
+    "python",
+    "tests/test_stage567_collision_compact.py",
+    "Stage567CollisionCompact.test_compiled_metadata_preserves_every_word_and_fits_actor_budget",
+    "-v"
+  ],
+  "cwd": "/tmp/cliffhanger-r06/collision_compact/candidate",
+  "environment": {
+    "ER567_COMPACT_BASELINE": "1"
+  },
+  "returncode": 1,
+  "expected_failure": "Real R05 metadata decodes all 1107 slots exactly, then exceeds 1600 bytes at 3321."
+}

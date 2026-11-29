@@ -1,0 +1,16 @@
+test_compiled_metadata_preserves_every_word_and_fits_actor_budget (__main__.Stage567CollisionCompact.test_compiled_metadata_preserves_every_word_and_fits_actor_budget)
+Wrong handler/extension data or excess storage blocks the larger actor image. ... FAIL
+
+======================================================================
+FAIL: test_compiled_metadata_preserves_every_word_and_fits_actor_budget (__main__.Stage567CollisionCompact.test_compiled_metadata_preserves_every_word_and_fits_actor_budget)
+Wrong handler/extension data or excess storage blocks the larger actor image.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/cliffhanger-r06/collision_compact/candidate/tests/test_stage567_collision_compact.py", line 117, in test_compiled_metadata_preserves_every_word_and_fits_actor_budget
+    self.assertLessEqual(storage, 1600,
+AssertionError: 3321 not less than or equal to 1600 : Collision metadata leaves insufficient room for the actor extension
+
+----------------------------------------------------------------------
+Ran 1 test in 0.113s
+
+FAILED (failures=1)
