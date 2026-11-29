@@ -1,0 +1,327 @@
+{
+  "passed": true,
+  "source_unchanged_during_validation": true,
+  "frames": 46770,
+  "control": "Original R04",
+  "candidate": "R05 dense collision dispatch and long-scroll fusion",
+  "cases": [
+    {
+      "format": "edrandy-r04-route-comparison-1",
+      "checkpoint": "54382_active",
+      "start": 54382,
+      "end": 93776,
+      "frames": 39394,
+      "frame_bytes": 56744,
+      "schema": {
+        "cpu": 146,
+        "cpu_extra": 68,
+        "board": 53336,
+        "ports": 512,
+        "device": 24,
+        "map_dirty": 32,
+        "row_dirty": 16,
+        "pal_dirty": 8,
+        "pal_generation": 4,
+        "raster": 550,
+        "visible_rows": 2048,
+        "board_ram_offset": 32800
+      },
+      "different_frames": 0,
+      "differing_components": {},
+      "first_differences": [],
+      "sha256": {
+        "control": "c550677fc6527c6036f688bc374d0eeb89a022bfe29851c2f94424861ae5b0d8",
+        "candidate": "c550677fc6527c6036f688bc374d0eeb89a022bfe29851c2f94424861ae5b0d8"
+      },
+      "exit_codes": {
+        "control": 0,
+        "candidate": 0
+      },
+      "passed": true,
+      "commands": {
+        "control": [
+          "/tmp/cliffhanger-r05/current_profile/replay",
+          "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/54382_active.erb",
+          "54382",
+          "93776",
+          "/tmp/cliffhanger-r05/routes_fusion/54382_active/control_entries.tsv"
+        ],
+        "candidate": [
+          "/tmp/cliffhanger-r05/routes_fusion/candidate",
+          "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/54382_active.erb",
+          "54382",
+          "93776",
+          "/tmp/cliffhanger-r05/routes_fusion/54382_active/candidate_entries.tsv"
+        ]
+      },
+      "scope": "Full joined host state: original R04 versus R05. Not SH2 timing.",
+      "initial_erb_sha256": "0fc280d24e35de47e7a5c59203ff6a54c771269e8cd194a413c8c8ce4d8d3bec",
+      "control_identity": "Original R04 pinned by the supplied control receipt and binary SHA256."
+    },
+    {
+      "format": "edrandy-r04-route-comparison-1",
+      "checkpoint": "68400_sample",
+      "start": 68400,
+      "end": 69300,
+      "frames": 900,
+      "frame_bytes": 56744,
+      "schema": {
+        "cpu": 146,
+        "cpu_extra": 68,
+        "board": 53336,
+        "ports": 512,
+        "device": 24,
+        "map_dirty": 32,
+        "row_dirty": 16,
+        "pal_dirty": 8,
+        "pal_generation": 4,
+        "raster": 550,
+        "visible_rows": 2048,
+        "board_ram_offset": 32800
+      },
+      "different_frames": 0,
+      "differing_components": {},
+      "first_differences": [],
+      "sha256": {
+        "control": "88e0d216f9075f0fdad8dcce3352ec913e62bb76ffdf838ed8a96a90175892ce",
+        "candidate": "88e0d216f9075f0fdad8dcce3352ec913e62bb76ffdf838ed8a96a90175892ce"
+      },
+      "exit_codes": {
+        "control": 0,
+        "candidate": 0
+      },
+      "passed": true,
+      "commands": {
+        "control": [
+          "/tmp/cliffhanger-r05/current_profile/replay",
+          "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/68400_sample.erb",
+          "68400",
+          "69300",
+          "/tmp/cliffhanger-r05/routes_fusion/68400_sample/control_entries.tsv"
+        ],
+        "candidate": [
+          "/tmp/cliffhanger-r05/routes_fusion/candidate",
+          "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/68400_sample.erb",
+          "68400",
+          "69300",
+          "/tmp/cliffhanger-r05/routes_fusion/68400_sample/candidate_entries.tsv"
+        ]
+      },
+      "scope": "Full joined host state: original R04 versus R05. Not SH2 timing.",
+      "initial_erb_sha256": "23fc0ff35469ad005a8f1ef577049928b3aa3774a834fec8a7d3deef1f60e09b",
+      "control_identity": "Original R04 pinned by the supplied control receipt and binary SHA256."
+    },
+    {
+      "format": "edrandy-r04-route-comparison-1",
+      "checkpoint": "76201_active",
+      "start": 76201,
+      "end": 77101,
+      "frames": 900,
+      "frame_bytes": 56744,
+      "schema": {
+        "cpu": 146,
+        "cpu_extra": 68,
+        "board": 53336,
+        "ports": 512,
+        "device": 24,
+        "map_dirty": 32,
+        "row_dirty": 16,
+        "pal_dirty": 8,
+        "pal_generation": 4,
+        "raster": 550,
+        "visible_rows": 2048,
+        "board_ram_offset": 32800
+      },
+      "different_frames": 0,
+      "differing_components": {},
+      "first_differences": [],
+      "sha256": {
+        "control": "3a12de4e40f723a9eb5ca45db2c1d22005be742bc430a0538cb3871bd2d7dd05",
+        "candidate": "3a12de4e40f723a9eb5ca45db2c1d22005be742bc430a0538cb3871bd2d7dd05"
+      },
+      "exit_codes": {
+        "control": 0,
+        "candidate": 0
+      },
+      "passed": true,
+      "commands": {
+        "control": [
+          "/tmp/cliffhanger-r05/current_profile/replay",
+          "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/76201_active.erb",
+          "76201",
+          "77101",
+          "/tmp/cliffhanger-r05/routes_fusion/76201_active/control_entries.tsv"
+        ],
+        "candidate": [
+          "/tmp/cliffhanger-r05/routes_fusion/candidate",
+          "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/76201_active.erb",
+          "76201",
+          "77101",
+          "/tmp/cliffhanger-r05/routes_fusion/76201_active/candidate_entries.tsv"
+        ]
+      },
+      "scope": "Full joined host state: original R04 versus R05. Not SH2 timing.",
+      "initial_erb_sha256": "431000eafe0cbf683c3d12e61394f65b2d01c4ec0ee0d4200cc506667f59bdd6",
+      "control_identity": "Original R04 pinned by the supplied control receipt and binary SHA256."
+    },
+    {
+      "format": "edrandy-r04-route-comparison-1",
+      "checkpoint": "79200_sample",
+      "start": 79200,
+      "end": 80100,
+      "frames": 900,
+      "frame_bytes": 56744,
+      "schema": {
+        "cpu": 146,
+        "cpu_extra": 68,
+        "board": 53336,
+        "ports": 512,
+        "device": 24,
+        "map_dirty": 32,
+        "row_dirty": 16,
+        "pal_dirty": 8,
+        "pal_generation": 4,
+        "raster": 550,
+        "visible_rows": 2048,
+        "board_ram_offset": 32800
+      },
+      "different_frames": 0,
+      "differing_components": {},
+      "first_differences": [],
+      "sha256": {
+        "control": "a58da3ba2999f3ce4a24ee8ac85667dc8ea76c25b5d3d6183d4f952c04508fc6",
+        "candidate": "a58da3ba2999f3ce4a24ee8ac85667dc8ea76c25b5d3d6183d4f952c04508fc6"
+      },
+      "exit_codes": {
+        "control": 0,
+        "candidate": 0
+      },
+      "passed": true,
+      "commands": {
+        "control": [
+          "/tmp/cliffhanger-r05/current_profile/replay",
+          "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/79200_sample.erb",
+          "79200",
+          "80100",
+          "/tmp/cliffhanger-r05/routes_fusion/79200_sample/control_entries.tsv"
+        ],
+        "candidate": [
+          "/tmp/cliffhanger-r05/routes_fusion/candidate",
+          "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/79200_sample.erb",
+          "79200",
+          "80100",
+          "/tmp/cliffhanger-r05/routes_fusion/79200_sample/candidate_entries.tsv"
+        ]
+      },
+      "scope": "Full joined host state: original R04 versus R05. Not SH2 timing.",
+      "initial_erb_sha256": "69476dd0da87c3172b12602f04722e1a8c4092711a62435b7b7b0dd0ff17ee1b",
+      "control_identity": "Original R04 pinned by the supplied control receipt and binary SHA256."
+    },
+    {
+      "format": "edrandy-r04-route-comparison-1",
+      "checkpoint": "cold_70500_sample",
+      "start": 70500,
+      "end": 71400,
+      "frames": 900,
+      "frame_bytes": 56744,
+      "schema": {
+        "cpu": 146,
+        "cpu_extra": 68,
+        "board": 53336,
+        "ports": 512,
+        "device": 24,
+        "map_dirty": 32,
+        "row_dirty": 16,
+        "pal_dirty": 8,
+        "pal_generation": 4,
+        "raster": 550,
+        "visible_rows": 2048,
+        "board_ram_offset": 32800
+      },
+      "different_frames": 0,
+      "differing_components": {},
+      "first_differences": [],
+      "sha256": {
+        "control": "0673fbcebf9cdde1ab3ca05f20502e696e0aba411d2ba16e967398f8d2032a26",
+        "candidate": "0673fbcebf9cdde1ab3ca05f20502e696e0aba411d2ba16e967398f8d2032a26"
+      },
+      "exit_codes": {
+        "control": 0,
+        "candidate": 0
+      },
+      "passed": true,
+      "commands": {
+        "control": [
+          "/tmp/cliffhanger-r05/current_profile/replay",
+          "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/cold/70500_sample.erb",
+          "70500",
+          "71400",
+          "/tmp/cliffhanger-r05/routes_fusion/cold_70500_sample/control_entries.tsv"
+        ],
+        "candidate": [
+          "/tmp/cliffhanger-r05/routes_fusion/candidate",
+          "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/cold/70500_sample.erb",
+          "70500",
+          "71400",
+          "/tmp/cliffhanger-r05/routes_fusion/cold_70500_sample/candidate_entries.tsv"
+        ]
+      },
+      "scope": "Full joined host state: original R04 versus R05. Not SH2 timing.",
+      "initial_erb_sha256": "f0fcc579792d8202c4fd144e253eed27e4c983597f38a40c0cf4eec2cabdd8a3",
+      "control_identity": "Original R04 pinned by the supplied control receipt and binary SHA256."
+    },
+    {
+      "format": "edrandy-r04-route-comparison-1",
+      "checkpoint": "90000_sample",
+      "start": 90000,
+      "end": 93776,
+      "frames": 3776,
+      "frame_bytes": 56744,
+      "schema": {
+        "cpu": 146,
+        "cpu_extra": 68,
+        "board": 53336,
+        "ports": 512,
+        "device": 24,
+        "map_dirty": 32,
+        "row_dirty": 16,
+        "pal_dirty": 8,
+        "pal_generation": 4,
+        "raster": 550,
+        "visible_rows": 2048,
+        "board_ram_offset": 32800
+      },
+      "different_frames": 0,
+      "differing_components": {},
+      "first_differences": [],
+      "sha256": {
+        "control": "60f2db2d4c62c98cd1c578c275dfd610401753bd19b73fe652eb4113469bccf3",
+        "candidate": "60f2db2d4c62c98cd1c578c275dfd610401753bd19b73fe652eb4113469bccf3"
+      },
+      "exit_codes": {
+        "control": 0,
+        "candidate": 0
+      },
+      "passed": true,
+      "commands": {
+        "control": [
+          "/tmp/cliffhanger-r05/current_profile/replay",
+          "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/90000_sample.erb",
+          "90000",
+          "93776",
+          "/tmp/cliffhanger-r05/routes_fusion/90000_sample/control_entries.tsv"
+        ],
+        "candidate": [
+          "/tmp/cliffhanger-r05/routes_fusion/candidate",
+          "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/90000_sample.erb",
+          "90000",
+          "93776",
+          "/tmp/cliffhanger-r05/routes_fusion/90000_sample/candidate_entries.tsv"
+        ]
+      },
+      "scope": "Full joined host state: original R04 versus R05. Not SH2 timing.",
+      "initial_erb_sha256": "6fddaefa77229e8674340fe54d455f10b0ba8c3b188b5857ae8ca67d4c778c0c",
+      "control_identity": "Original R04 pinned by the supplied control receipt and binary SHA256."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "checked": 17564,
+  "missing": [],
+  "changed": [
+    {
+      "path": "phase567/cpu/er567_collision.inc",
+      "r04": "ad590eadc7e91db0bfea8ee5c6b1321b553f06dd1a606ecf0c2dd3b96a3e0bc0",
+      "current": "54099059bfdb3a3ee0f6a4755cc11cb90dfdba9dbfed37b1ab97e11fcf47b90e"
+    },
+    {
+      "path": "phase567/cpu/er567_scroll.inc",
+      "r04": "68f8688338b47d2eaa4f1868ddc4646b7743b92ac3e3e197e126096cadbc0d19",
+      "current": "939bf4ab4e467da21aac5f8d0b06478c30ff2eab0eb8a60ef82cb62d7822760d"
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,106 @@
+{
+  "format": "r05-current-r04-residual-dispatch-profile-1",
+  "scope": "Host GUEST_PROFILE residual entries reaching frozen dispatcher after new R04 handlers decline; does not count successful R04 overlay admissions. Not native timing.",
+  "input_sha256": {
+    "phase567/cpu/INTEGRACION_R04.md": "04672085165b4be024ec5215e7c6bb91e8f319031313d63661a835ac5111bd75",
+    "phase567/cpu/er567_board.c": "6d0b611b543e4ef31f5d49941a285b5545c101deb3f5005bf4f66e7b59822648",
+    "phase567/cpu/er567_collision.inc": "ad590eadc7e91db0bfea8ee5c6b1321b553f06dd1a606ecf0c2dd3b96a3e0bc0",
+    "phase567/cpu/er567_collision_words.inc": "44189d9f81d16112c1f78d433fff7d649a558eb7e8e488c983badbb1e9b4c0a4",
+    "phase567/cpu/er567_map_continuation.inc": "4e6f4c2639e8c4b8494898a25723bc7cba1bd815455db59c34ae81b4d2a51fa6",
+    "phase567/cpu/er567_overlay.c": "3735b6a4966bd63c851b70bcd2909d09a37362fe7b652df355a4ff77f22ed0e5",
+    "phase567/cpu/er567_scroll.inc": "68f8688338b47d2eaa4f1868ddc4646b7743b92ac3e3e197e126096cadbc0d19",
+    "tools/phase567_perf/replay.c": "343cc4636c9f807dbff2eab837d3fdae2d9d8c94483cf3b02635fb3c8f7f1c37",
+    "tools/phase567_perf/host_build.py": "8a82a42f698b618c914f48c1c87e03dfd36dbb2c4434beb6e0c0f8e098a3e894",
+    "project/logic/deco_table.inc": "021deafba994bfb722983b49344aea82dafb2d6fa90478c143e65ae9907d6c03",
+    "project/logic/fast_cpu.inc": "ab418ab892402c73ddccc90231efb0981e5da1e5bd8634c3340a0fd43e82ef1c",
+    "project/logic/fast_fault.inc": "ddb3f41d5f4ef3b04858b18d6501f8509ff736e5644e9d4ea12549d59f640cd8",
+    "project/logic/legacy_membership.inc": "8916733fd547c46e2dbca99905eea122598568de62f90a68acf8c3c024902a03",
+    "project/logic/overlay_assets.inc": "e7ed869f977a61a3458f6cbb618739730fd269801aa43c62b64cd7e3431a07c2",
+    "project/logic/overlay_cpu.inc": "59a4ee6a0dd228fe8eadde18ca0fe0a63ce31655ce0d6bfdd086a7549b01af48",
+    "project/logic/overlay_loader.inc": "245438207413f477f3f35731af96f510bdabfe33192db10a8743d8aaa82784d0",
+    "project/logic/palette.inc": "7849d4ae4d1a30e840c6e3da6964b378da76fce9b4ce2e7bac19a05583ad71b5",
+    "project/logic/phase2_cpu.inc": "b0cdf9361ad85d48c567f4e134690588aa61fec01f55476ea716394f2a6b7d99",
+    "project/logic/phase34_cpu.inc": "61197c3fa981956ab9d250363b9bd2fe10656835274240db3730e06b54a73efc",
+    "project/logic/phase34_gateway.inc": "36bdb811d6b4ad9d527f7c9ddf5810ca25823bd8bb1a3fe2f7b5867204b8073e",
+    "project/logic/raster_cpu.inc": "efab60dd443f761c03b360831db5eb0026e62e053e2023e5c384d69218294410",
+    "project/logic/sprite_chain.inc": "4faf3a07daae208ff93f55cb483e9dc2aa549b220c2ee86370981bbe082e62b3",
+    "project/logic/transfer.inc": "cf3ef18b17e7d7ea9982f9e1e13def7ef9e972fa956efebcf0871c4265a4acdb",
+    "project/logic/translated.inc": "4d3e95cb1a1c4e35a66b8f76f9a677a7942d2609d3f3c342cca3382329527f4c",
+    "project/logic/translated_base.inc": "aba42528a7408bffe7746543b58d6f67fd9e73f381181d1e5abd1d902cc57bf1",
+    "project/logic/board.c": "f86468822b7035cb5c4dc1475b0819a7f745b49332f3b536ea78e770183ff466",
+    "project/logic/phase34_overlay.c": "db9dfa037d2d7635e5a3f6c497633096b85906d99945b9943bba6a2266e87468"
+  },
+  "source_unchanged_during_compile": true,
+  "binary_sha256": "9f82f6b2a644593e2e4f14b9b775a148b1fb89e23db188c375316b3f3ab6cbab",
+  "compile_extra_flags": [
+    "-UER567_TEST_TRACE",
+    "-DER_EXPORT",
+    "-DGUEST_PROFILE"
+  ],
+  "windows": [
+    {
+      "name": "54382_active",
+      "start": 54382,
+      "end": 55282,
+      "frames": 900,
+      "checkpoint": "evidence/r03/route/54382_active.erb",
+      "checkpoint_sha256": "0fc280d24e35de47e7a5c59203ff6a54c771269e8cd194a413c8c8ce4d8d3bec",
+      "command": [
+        "/tmp/cliffhanger-r05/current_profile/replay",
+        "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/54382_active.erb",
+        "54382",
+        "55282",
+        "/tmp/cliffhanger-r05/current_profile/54382_active.tsv"
+      ],
+      "state_stream_bytes": 51069786,
+      "state_stream_sha256": "7d0683cf1d9a1da4bcfd255666fd1fe7bd00646dd5bcf388c35cf21811b3fb78",
+      "returncode": 0,
+      "residual_entries": 412122,
+      "residual_fallbacks": 37897,
+      "entry_pcs": 1589
+    },
+    {
+      "name": "68400_sample",
+      "start": 68400,
+      "end": 69300,
+      "frames": 900,
+      "checkpoint": "evidence/r03/route/68400_sample.erb",
+      "checkpoint_sha256": "23fc0ff35469ad005a8f1ef577049928b3aa3774a834fec8a7d3deef1f60e09b",
+      "command": [
+        "/tmp/cliffhanger-r05/current_profile/replay",
+        "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/68400_sample.erb",
+        "68400",
+        "69300",
+        "/tmp/cliffhanger-r05/current_profile/68400_sample.tsv"
+      ],
+      "state_stream_bytes": 51069786,
+      "state_stream_sha256": "3d0663711a57daa320de32bf3bab51930671f168b5b10205a0e7d257403ccebc",
+      "returncode": 0,
+      "residual_entries": 308340,
+      "residual_fallbacks": 24392,
+      "entry_pcs": 1630
+    },
+    {
+      "name": "76201_active",
+      "start": 76201,
+      "end": 77101,
+      "frames": 900,
+      "checkpoint": "evidence/r03/route/76201_active.erb",
+      "checkpoint_sha256": "431000eafe0cbf683c3d12e61394f65b2d01c4ec0ee0d4200cc506667f59bdd6",
+      "command": [
+        "/tmp/cliffhanger-r05/current_profile/replay",
+        "/tmp/cliffhanger-r05/work/Edward_Randy_R04_7_Fases_Fuentes/evidence/r03/route/76201_active.erb",
+        "76201",
+        "77101",
+        "/tmp/cliffhanger-r05/current_profile/76201_active.tsv"
+      ],
+      "state_stream_bytes": 51069786,
+      "state_stream_sha256": "4821f04e9c35dbfedbcbfdc4f6299325fb8f876a62c580a7db198ddae28f28d3",
+      "returncode": 0,
+      "residual_entries": 442060,
+      "residual_fallbacks": 52155,
+      "entry_pcs": 1656
+    }
+  ],
+  "source_unchanged_after_runs": true
+}

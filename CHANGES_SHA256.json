@@ -1,0 +1,58 @@
+{
+  "format": "edrandy-r05-incremental-1",
+  "base": "R04 complete source and reference packages",
+  "files": {
+    "phase567/cpu/er567_collision.inc": {
+      "bytes": 10843,
+      "sha256": "54099059bfdb3a3ee0f6a4755cc11cb90dfdba9dbfed37b1ab97e11fcf47b90e"
+    },
+    "phase567/cpu/er567_scroll.inc": {
+      "bytes": 5724,
+      "sha256": "939bf4ab4e467da21aac5f8d0b06478c30ff2eab0eb8a60ef82cb62d7822760d"
+    },
+    "phase567/cpu/er567_collision_dispatch.inc": {
+      "bytes": 4300,
+      "sha256": "27f04568870b945899c78e794bea2f9cab6aa8c6f5a30624c9ebbdc0170cd688"
+    },
+    "tools/phase567_perf/gen_collision_dispatch.py": {
+      "bytes": 6147,
+      "sha256": "c71743a2c67a26ec7cc35315625641d52adf841cc7b89a5947ae6dbe6b196da5"
+    },
+    "tests/test_stage567_collision_dispatch.py": {
+      "bytes": 5384,
+      "sha256": "52cd97f91dc21fd7b7d65b65ed63472a431904a9429ea4c36c0663763ddcefea"
+    },
+    "docs/r05_collision_dispatch.md": {
+      "bytes": 3955,
+      "sha256": "868e268a97dfabc97a298c6eb14f51d34fcd5685f87f03a7d98c023a23499d3e"
+    },
+    "tests/test_stage567_scroll_fusion.py": {
+      "bytes": 3144,
+      "sha256": "32b47fc9513274bf1025de94746d0193d1d328e3c3519bddd76ff32bfc3127ee"
+    },
+    "tools/phase567_perf/scroll_fusion_differential.c": {
+      "bytes": 8612,
+      "sha256": "d35fe705450bf9867db8a87326f5d602bb19f959f9b603e6d89458cea5373337"
+    },
+    "tools/phase567_perf/scroll_fusion_r04.c": {
+      "bytes": 321,
+      "sha256": "66e23b4c5b2817a02459167f4c2e2adb8c6922fbab4515c09edffa847b71e1ad"
+    },
+    "tools/phase567_perf/fixtures/er567_scroll_r04.inc": {
+      "bytes": 4990,
+      "sha256": "68f8688338b47d2eaa4f1868ddc4646b7743b92ac3e3e197e126096cadbc0d19"
+    },
+    "tools/phase567_perf/fixtures/er567_scroll_r04.json": {
+      "bytes": 339,
+      "sha256": "3e889d92e865addb9103b568f48f4e83d4430ca34e6a38557a4289a515fbb8b6"
+    },
+    "docs/r05_scroll_fusion.md": {
+      "bytes": 4004,
+      "sha256": "5f65fb0ee76791ea42cb8c2f4a4d9c7576981b382f1216981d1cda835b453a71"
+    },
+    "README_R05.md": {
+      "bytes": 10169,
+      "sha256": "c91d56adbb9b8afd7cebd5715718e1713f5372963620d4999d1785d73097c895"
+    }
+  }
+}

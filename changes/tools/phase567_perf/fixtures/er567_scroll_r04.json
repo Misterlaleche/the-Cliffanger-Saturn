@@ -1,0 +1,6 @@
+{
+  "source": "evidence/r04/builds/production01/sources/phase567/cpu/er567_scroll.inc",
+  "sha256": "68f8688338b47d2eaa4f1868ddc4646b7743b92ac3e3e197e126096cadbc0d19",
+  "bytes": 4990,
+  "purpose": "Immutable R04 long-scroll kernel for source callback visibility comparison; original interpreter remains the final-state and bus oracle."
+}
