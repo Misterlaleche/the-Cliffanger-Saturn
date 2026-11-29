@@ -1,0 +1,104 @@
+{
+  "baseline_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "binary_payloads_included": false,
+  "branch": "validation/r06-continuous-campaign",
+  "campaign_acceptance": "PENDING",
+  "captured_utc": "2026-11-29T23:26:30.712749+00:00",
+  "files": {
+    "midrun/README.md": {
+      "bytes": 2685,
+      "captured_utc": "2026-11-29T23:26:30.712749+00:00",
+      "git_blob_sha": "2f16929fd1d89bea1e8d15aa1a77c7ff86c3e102",
+      "sha256": "65a61cc5c20923a37139bc67d5571eae924397bf249d17421794be834a956b04",
+      "source_path": "generated intermediate checkpoint status"
+    },
+    "ops/checkpoint_run_evidence.py": {
+      "bytes": 13417,
+      "captured_utc": "2026-11-29T23:26:30.711029+00:00",
+      "git_blob_sha": "b019899807e8b498d526cfa7c8792060f7a1909a",
+      "incomplete_jsonl_tail_omitted": 0,
+      "sha256": "85e772f43c6bea92c475ad7bc73f244d520f3f6db57ed957d6b9d96525ff5f33",
+      "source_bytes_read": 13417,
+      "source_path": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/ops/checkpoint_run_evidence.py"
+    },
+    "ops/offload_milestones.py": {
+      "bytes": 15718,
+      "captured_utc": "2026-11-29T23:26:30.711200+00:00",
+      "git_blob_sha": "5e379adc4b471a26f209952663a0e5af88edbd4c",
+      "incomplete_jsonl_tail_omitted": 0,
+      "sha256": "8c57474af0337d4d69c3455d7ba5978313fa8f8258cdc8c10b3b3bf5e4d4b3b1",
+      "source_bytes_read": 15718,
+      "source_path": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/ops/offload_milestones.py"
+    },
+    "ops/run01_milestones_offload.json": {
+      "bytes": 23546,
+      "captured_utc": "2026-11-29T23:26:30.711567+00:00",
+      "git_blob_sha": "8f3821ba3c99942eda6367fda665449922281671",
+      "incomplete_jsonl_tail_omitted": 0,
+      "sha256": "f12e64914804ec0a7f74fd998ecdee8948b168e6efc911943bddc8e397f0239d",
+      "source_bytes_read": 23546,
+      "source_path": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/ops/run01_milestones_offload.json"
+    },
+    "ops/test_checkpoint_run_evidence.py": {
+      "bytes": 5433,
+      "captured_utc": "2026-11-29T23:26:30.711695+00:00",
+      "git_blob_sha": "645cb9dcf0c3625e86fcc614758bc979ed52b387",
+      "incomplete_jsonl_tail_omitted": 0,
+      "sha256": "e8491660fb722fed347e7d6d134669a98efd6a9bdf5b2afba2bcd7b2c1ee86e2",
+      "source_bytes_read": 5433,
+      "source_path": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/ops/test_checkpoint_run_evidence.py"
+    },
+    "ops/test_offload_milestones.py": {
+      "bytes": 6640,
+      "captured_utc": "2026-11-29T23:26:30.711790+00:00",
+      "git_blob_sha": "bf93697a4c5cf217749f49695fc78242966c0dcf",
+      "incomplete_jsonl_tail_omitted": 0,
+      "sha256": "ced2d9c8a7c62cbe9688942a700676c0a95f9d4b96d1c4e004ff3d6901f52ee7",
+      "source_bytes_read": 6640,
+      "source_path": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/ops/test_offload_milestones.py"
+    },
+    "run01/continuity_milestones.jsonl": {
+      "bytes": 17233,
+      "captured_utc": "2026-11-29T23:26:30.712147+00:00",
+      "git_blob_sha": "7c979ea6402d3d9412edb9ed4eccfa3ad14c05b4",
+      "incomplete_jsonl_tail_omitted": 0,
+      "sha256": "5c45be9e48027d9f03e8089d69747f9a6f3f3df5b316d8e0ed575892f723e14b",
+      "source_bytes_read": 17233,
+      "source_path": "/tmp/cliffhanger-continuity/run01/continuity_milestones.jsonl"
+    },
+    "run01/continuity_progress.json": {
+      "bytes": 5069,
+      "captured_utc": "2026-11-29T23:26:30.712285+00:00",
+      "git_blob_sha": "e7a024c38804507673fad3e055f3af6bbc72cd73",
+      "incomplete_jsonl_tail_omitted": 0,
+      "sha256": "dd80cd0d94d6d9286e4a23e7a639cf54ebee5849361970e2d89d82e5428e43e3",
+      "source_bytes_read": 5069,
+      "source_path": "/tmp/cliffhanger-continuity/run01/continuity_progress.json"
+    },
+    "run01/progress.json": {
+      "bytes": 137,
+      "captured_utc": "2026-11-29T23:26:30.712397+00:00",
+      "git_blob_sha": "9f8d995bf24dbb760658fa5ef0a549b55cdff905",
+      "incomplete_jsonl_tail_omitted": 0,
+      "sha256": "cf555a25933e3f5d206d904888e604430fd77f2d32f019c095d166d1322284dd",
+      "source_bytes_read": 137,
+      "source_path": "/tmp/cliffhanger-continuity/run01/progress.json"
+    }
+  },
+  "format": "edrandy-r06-continuity-midrun-checkpoint-1",
+  "frozen_sources_or_live_outputs_modified": false,
+  "last_board_tick": 41080,
+  "last_displayed_tick": 41080,
+  "last_game_phase": 4,
+  "manifest_excludes_itself": true,
+  "observed_stages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "parent_commit": "cc387ce14d7bfc93cface2d92aef9922b9f7cc3d",
+  "payload_bytes": 89878,
+  "payload_files": 9,
+  "status": "RUNNING"
+}
