@@ -1,0 +1,26 @@
+{
+  "format": "r06-continuity-environment-v1",
+  "utc": "2026-11-29T22:26:37.135141+00:00",
+  "source_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "runtime": "/workspace/scratch/d265bae3c191/runtime_mednafen/AppDir",
+  "bios": "/workspace/scratch/5ff592c17efa/project_sources/04-mpr-17933.bin",
+  "runtime_and_bios_match_original_R06": true,
+  "files": {
+    "/workspace/scratch/d265bae3c191/runtime_mednafen/AppDir/bin/mednafen": {
+      "sha256": "b943527d09894d9e41da18d5d8b37ed4bdc1379ea1cb7f745853106aa61a3d25",
+      "expected": "b943527d09894d9e41da18d5d8b37ed4bdc1379ea1cb7f745853106aa61a3d25"
+    },
+    "/workspace/scratch/d265bae3c191/runtime_mednafen/AppDir/shared/bin/mednafen": {
+      "sha256": "2a2df36c3a4231b0f9d61c8ebf2ea9fe339fe326ab20a67477170fa4ed8b3242",
+      "expected": "2a2df36c3a4231b0f9d61c8ebf2ea9fe339fe326ab20a67477170fa4ed8b3242"
+    },
+    "/workspace/scratch/5ff592c17efa/project_sources/04-mpr-17933.bin": {
+      "sha256": "96e106f740ab448cf89f0dd49dfbac7fe5391cb6bd6e14ad5e3061c13330266f",
+      "expected": "96e106f740ab448cf89f0dd49dfbac7fe5391cb6bd6e14ad5e3061c13330266f"
+    }
+  },
+  "wrapper_sha256": "712728fd82f29de2f8ea1abdbd2f9347b787ee13f4dbcbb28b649a3048bca753",
+  "build_recipe_sha256": "93ee4a672ca5cdc823565385882ecedd18bde4255a2d58016ce2f89c7ebdcd88",
+  "source_reconstruction_receipt": "source_receipt/r06_reconstruction_receipt.json",
+  "scope": "Ordinary release build; full route pending execution"
+}

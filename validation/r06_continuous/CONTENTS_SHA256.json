@@ -1,0 +1,191 @@
+{
+  "baseline_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "binary_payloads_included": false,
+  "branch": "validation/r06-continuous-campaign",
+  "campaign_acceptance": "PENDING",
+  "captured_utc": "2026-11-29T22:37:06.171044+00:00",
+  "files": {
+    "README.md": {
+      "bytes": 2313,
+      "git_blob_sha": "4628d80939e274372107baa0ec16c47ac47ac4ff",
+      "running_plan_identity_checked": false,
+      "sha256": "52db9bf2716785652a1f6b486c9770ed2be2e2aaaa9d8ab16a787de5476db5b9",
+      "source_path": "generated publication documentation"
+    },
+    "REVIEW.md": {
+      "bytes": 2498,
+      "git_blob_sha": "2e118e49c9777ec70dbdd399f1d1d32a97e094c3",
+      "running_plan_identity_checked": false,
+      "sha256": "a7a9594f2312a0011ed3cdb8e14c4ba4a260baf1835bd162991576e73e72783b",
+      "source_path": "generated publication documentation"
+    },
+    "build_evidence/iso_capacity_receipt.json": {
+      "bytes": 10603,
+      "git_blob_sha": "b8346023bba760acf79d5468e3bd3f114874ce6d",
+      "running_plan_identity_checked": false,
+      "sha256": "a5cfdedb82e3eb3746c317c8cb76c23cc9e92379e29bf33dbdc9e948fd573b7e",
+      "source_path": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/build_evidence/iso_capacity_receipt.json"
+    },
+    "build_evidence/memory_admission.json": {
+      "bytes": 484,
+      "git_blob_sha": "18ea90dddf76f957af927a8920e0c34671e61a85",
+      "running_plan_identity_checked": false,
+      "sha256": "92ae95c136cfd57e650850b5c607ad76560894d79ff6ad47ba5db0f41b8b68af",
+      "source_path": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/build_evidence/memory_admission.json"
+    },
+    "build_evidence/rebuild_receipt.json": {
+      "bytes": 160039,
+      "git_blob_sha": "593b1cbcfa6c0fa5d1529a43a151c0c5b3dc6174",
+      "running_plan_identity_checked": false,
+      "sha256": "84f6987827ef448448d61f8c2b44bbccc54797ef4223bac860f0e04675f95589",
+      "source_path": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/build_evidence/rebuild_receipt.json"
+    },
+    "build_evidence/stage567_pack.json": {
+      "bytes": 12247,
+      "git_blob_sha": "bdda6a1a7672367cb8f45428172f67e076a29bf6",
+      "running_plan_identity_checked": false,
+      "sha256": "217371724f539fb63701f9fbdaa3a6965986206a45bb82740345de126b56c768",
+      "source_path": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/build_evidence/stage567_pack.json"
+    },
+    "continuity_tools/README.md": {
+      "bytes": 5434,
+      "git_blob_sha": "0f3b6d6de5915ad298a1fe2b777f5c5fa31dc12e",
+      "running_plan_identity_checked": false,
+      "sha256": "1f27ce6d785d8b12ad844c40df702cfb8fe1d3fd33384088e0e3c5365aefefe8",
+      "source_path": "/workspace/scratch/5ff592c17efa/native_recovery/continuity_tools/README.md"
+    },
+    "continuity_tools/continuity.py": {
+      "bytes": 11013,
+      "git_blob_sha": "188461fac530dcb546cf2dab97ad23552c5e9f30",
+      "running_plan_identity_checked": true,
+      "sha256": "2257884f742a8912e2508ad2ea14ec847130938338b9c220395057c3f204d13b",
+      "source_path": "/workspace/scratch/5ff592c17efa/native_recovery/continuity_tools/continuity.py"
+    },
+    "continuity_tools/delivery.json": {
+      "bytes": 2169,
+      "git_blob_sha": "4188da4465c2067e38cd1e73a31a6437cae6da4b",
+      "running_plan_identity_checked": false,
+      "sha256": "79b6e91575e92771cad438d4d6537f5f93cac75a5abf57beac3f5d1b09c5282c",
+      "source_path": "/workspace/scratch/5ff592c17efa/native_recovery/continuity_tools/delivery.json"
+    },
+    "continuity_tools/infrastructure.py": {
+      "bytes": 3866,
+      "git_blob_sha": "d0b50e66f4e84fc29d388078d34a3638175ba5b2",
+      "running_plan_identity_checked": true,
+      "sha256": "64e0923d44d4557b1531a1a1752caf91fb79f3f5680e9b9887c72fe51b2fd73b",
+      "source_path": "/workspace/scratch/5ff592c17efa/native_recovery/continuity_tools/infrastructure.py"
+    },
+    "continuity_tools/run_continuity.py": {
+      "bytes": 15417,
+      "git_blob_sha": "75bd6b94912967d64c5f493fdc70077942f96dc2",
+      "running_plan_identity_checked": true,
+      "sha256": "39a1fc88da91d68acce7335a024e229df39de95d8fd23d68bf3837f6521bded8",
+      "source_path": "/workspace/scratch/5ff592c17efa/native_recovery/continuity_tools/run_continuity.py"
+    },
+    "continuity_tools/runtime/controller.py": {
+      "bytes": 11631,
+      "git_blob_sha": "fa187b840fba434d375369511da102412cdc0b5a",
+      "running_plan_identity_checked": true,
+      "sha256": "eb12ecb8b601d12e219741539960886eb389cf7d444d472299aa868299822d92",
+      "source_path": "/workspace/scratch/5ff592c17efa/native_recovery/continuity_tools/runtime/controller.py"
+    },
+    "continuity_tools/runtime/derivation.json": {
+      "bytes": 2980,
+      "git_blob_sha": "dd181eb951fb7722e498f78f2ac42a05396c0465",
+      "running_plan_identity_checked": true,
+      "sha256": "aea4d8f21d7b862587161a14403c41a817fa1137c48a16278a2992c84e1aed91",
+      "source_path": "/workspace/scratch/5ff592c17efa/native_recovery/continuity_tools/runtime/derivation.json"
+    },
+    "continuity_tools/runtime/native_reader.py": {
+      "bytes": 4567,
+      "git_blob_sha": "562798d256c9613529b0923a6f32b7b47b6490ea",
+      "running_plan_identity_checked": true,
+      "sha256": "0bfe17953ea06dfdbbbcdc45d2c9b57a5a76cd09759bdec0c1a6096c740f6569",
+      "source_path": "/workspace/scratch/5ff592c17efa/native_recovery/continuity_tools/runtime/native_reader.py"
+    },
+    "continuity_tools/runtime/originals/host_keys.c": {
+      "bytes": 3103,
+      "git_blob_sha": "3e192362401eee0e03b74ba5f7777941bb632bc5",
+      "running_plan_identity_checked": true,
+      "sha256": "10239aa85627b789ab9a366c10d5e155d4eb0780f9ab8e6454069acf588a7a37",
+      "source_path": "/workspace/scratch/5ff592c17efa/native_recovery/continuity_tools/runtime/originals/host_keys.c"
+    },
+    "continuity_tools/runtime/originals/inspect_edrandy_state.py": {
+      "bytes": 5489,
+      "git_blob_sha": "0a226bc4c5b6f27f064c6f5dbec3b0534adfd0a7",
+      "running_plan_identity_checked": true,
+      "sha256": "88668c2dbc7732d3a6b2921f453a417fafcb366fbfce71eb3caff6f81b7013ee",
+      "source_path": "/workspace/scratch/5ff592c17efa/native_recovery/continuity_tools/runtime/originals/inspect_edrandy_state.py"
+    },
+    "continuity_tools/runtime/run_route.py": {
+      "bytes": 22636,
+      "git_blob_sha": "19524afcc9dd27b8f54926a539d40e780a82ba4e",
+      "running_plan_identity_checked": true,
+      "sha256": "a3f70ad66d02aca17f0c44c1a78f8c96f16a65e02b12044b7dc776b324737c47",
+      "source_path": "/workspace/scratch/5ff592c17efa/native_recovery/continuity_tools/runtime/run_route.py"
+    },
+    "continuity_tools/runtime/transport.py": {
+      "bytes": 3714,
+      "git_blob_sha": "d8913188dc76fbf3d484192ffd3e232aaa7f8da7",
+      "running_plan_identity_checked": true,
+      "sha256": "0e3e1e31c749819175e794948a1efaf26099db3ada4cd3b031ab90497f9012f9",
+      "source_path": "/workspace/scratch/5ff592c17efa/native_recovery/continuity_tools/runtime/transport.py"
+    },
+    "continuity_tools/test_continuity.py": {
+      "bytes": 13481,
+      "git_blob_sha": "456f77fe277f872977a0ff976d344d46508df61c",
+      "running_plan_identity_checked": true,
+      "sha256": "ebad3c23c80c57b488a3d1179deec72834dc20a27fff4e8b105f043d783b4983",
+      "source_path": "/workspace/scratch/5ff592c17efa/native_recovery/continuity_tools/test_continuity.py"
+    },
+    "continuity_tools/test_driver.py": {
+      "bytes": 6865,
+      "git_blob_sha": "14e7dd96f212364fc365150031462714347a7aba",
+      "running_plan_identity_checked": true,
+      "sha256": "954b6c46db81d8ea77ea0147ee7cfc2553fafd403c0ef1620bb80807d333ee51",
+      "source_path": "/workspace/scratch/5ff592c17efa/native_recovery/continuity_tools/test_driver.py"
+    },
+    "environment.json": {
+      "bytes": 1468,
+      "git_blob_sha": "3d87801c80b7b4be74016d84bbfa2a0bb131c639",
+      "running_plan_identity_checked": false,
+      "sha256": "e195593de5b25f18c59d5025756929ce412cef23c52e3f76907ac705754a584a",
+      "source_path": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/environment.json"
+    },
+    "run01/native/command.json": {
+      "bytes": 10258,
+      "git_blob_sha": "0367ad2fb90d7882aaffcd16fc402b703590181d",
+      "running_plan_identity_checked": false,
+      "sha256": "99ddc818764d3adb9a62056cd23131f37b10cf9e96df4efe7e9b27ad4b5f9752",
+      "source_path": "/tmp/cliffhanger-continuity/run01/native/command.json"
+    },
+    "run01/plan.json": {
+      "bytes": 8567,
+      "git_blob_sha": "e25d203830e8d34ca97623393ec816824b416178",
+      "running_plan_identity_checked": false,
+      "sha256": "a6ff32cd95d16e3c80cc293693e209a72d8678c8e7bda542385b2a06fd182db3",
+      "source_path": "/tmp/cliffhanger-continuity/run01/plan.json"
+    },
+    "run01/source_binding_before.json": {
+      "bytes": 3924,
+      "git_blob_sha": "5129685e943c70c6aab74131bb65dfb926415c8d",
+      "running_plan_identity_checked": false,
+      "sha256": "82a96df252b8aaf324dcd99f128db38b81c0bf4f0ab4d408b357ff1a51cfa672",
+      "source_path": "/tmp/cliffhanger-continuity/run01/source_binding_before.json"
+    },
+    "source_receipt/r06_reconstruction_receipt.json": {
+      "bytes": 2875,
+      "git_blob_sha": "feab1bcf4236c57121c310fb7954ee6a7776dfb2",
+      "running_plan_identity_checked": true,
+      "sha256": "775b12fed48a592df40ebc6e2f89156729be2864ffee76760dd3f001d1ec1ba2",
+      "source_path": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/source_receipt/r06_reconstruction_receipt.json"
+    }
+  },
+  "format": "edrandy-r06-continuity-preflight-checkpoint-1",
+  "manifest_excludes_itself": true,
+  "original_product_source_changes": false,
+  "payload_bytes": 327641,
+  "payload_files": 25,
+  "repository": "Misterlaleche/the-Cliffanger-Saturn",
+  "status": "RUNNING"
+}
