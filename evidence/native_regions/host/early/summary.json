@@ -1,0 +1,183 @@
+{
+  "format": "r06-early-regression-summary-v1",
+  "label": "objects_final",
+  "base_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "passed": true,
+  "binary_sha256": {
+    "baseline": "f876cb04aef977b277231f659571b38f08b5976a632bc2d25b142ca3d15853e5",
+    "candidate": "dfc5d17579137fd2a045157506c4886e3a15c1a185deb83d9f7ac32cedaaafaa"
+  },
+  "windows": 14,
+  "joined_frames_compared": 9160,
+  "different_frames": 0,
+  "reports": [
+    {
+      "name": "f1_early",
+      "start": 900,
+      "end": 1540,
+      "passed": true,
+      "different_frames": 0,
+      "observed_active_phase_jobs": {
+        "1": 640
+      },
+      "candidate_final_erb_sha256": "b9ab59eaec57e082da60ecca976a5d888001c83fd6ec7555e20abaf55a392db3"
+    },
+    {
+      "name": "f1_late",
+      "start": 8400,
+      "end": 9040,
+      "passed": true,
+      "different_frames": 0,
+      "observed_active_phase_jobs": {
+        "1": 640
+      },
+      "candidate_final_erb_sha256": "c4f2e6ad433b5818993c7ec23d574d20e0537a249991d3376175842633a87e71"
+    },
+    {
+      "name": "f1_f2",
+      "start": 11400,
+      "end": 12040,
+      "passed": true,
+      "different_frames": 0,
+      "observed_active_phase_jobs": {
+        "1": 123,
+        "0": 258,
+        "2": 259
+      },
+      "candidate_final_erb_sha256": "134eac55be64ea112d6cbbacc7726816799a39e08d6c5c59211f8b415510147f"
+    },
+    {
+      "name": "f2_early",
+      "start": 12300,
+      "end": 12940,
+      "passed": true,
+      "different_frames": 0,
+      "observed_active_phase_jobs": {
+        "2": 640
+      },
+      "candidate_final_erb_sha256": "bca6925a7aa6e101565a1f3239650ac47f18f2fc6151f62c83439227996b102d"
+    },
+    {
+      "name": "f2_late",
+      "start": 21900,
+      "end": 22540,
+      "passed": true,
+      "different_frames": 0,
+      "observed_active_phase_jobs": {
+        "2": 640
+      },
+      "candidate_final_erb_sha256": "e76e89287e4de0ddabc62c10c8b75984e5e2f4c75042798b613100e5698f098b"
+    },
+    {
+      "name": "f2_f3",
+      "start": 25500,
+      "end": 26140,
+      "passed": true,
+      "different_frames": 0,
+      "observed_active_phase_jobs": {
+        "2": 238,
+        "0": 244,
+        "3": 158
+      },
+      "candidate_final_erb_sha256": "d547a5a467a47399d732c7e7303c2abb91ead875faa61e155f58f3f88ea1726e"
+    },
+    {
+      "name": "f3_early",
+      "start": 26400,
+      "end": 27040,
+      "passed": true,
+      "different_frames": 0,
+      "observed_active_phase_jobs": {
+        "3": 640
+      },
+      "candidate_final_erb_sha256": "a5b6d9e382f4a52e0b84c4d96fea949ac48b604aa009d5013c8453ac435d3cfd"
+    },
+    {
+      "name": "f3_late",
+      "start": 33000,
+      "end": 33640,
+      "passed": true,
+      "different_frames": 0,
+      "observed_active_phase_jobs": {
+        "3": 640
+      },
+      "candidate_final_erb_sha256": "b80cd9030fbe3099cf8a40cddb82e8129a9b2b32c499681f0065f501ff1642ea"
+    },
+    {
+      "name": "f3_f4",
+      "start": 35700,
+      "end": 36340,
+      "passed": true,
+      "different_frames": 0,
+      "observed_active_phase_jobs": {
+        "3": 382,
+        "0": 242,
+        "4": 16
+      },
+      "candidate_final_erb_sha256": "0e0152ca240dffd8776f3fab5b86ff370dfa47e8da62c959ee160f0fa9f41b59"
+    },
+    {
+      "name": "f4_early",
+      "start": 36900,
+      "end": 37540,
+      "passed": true,
+      "different_frames": 0,
+      "observed_active_phase_jobs": {
+        "4": 640
+      },
+      "candidate_final_erb_sha256": "a629ad3017642f745bb2adfebfe6995a281e5714abdf8be31a8194371292db2f"
+    },
+    {
+      "name": "f4_late",
+      "start": 47100,
+      "end": 47740,
+      "passed": true,
+      "different_frames": 0,
+      "observed_active_phase_jobs": {
+        "4": 640
+      },
+      "candidate_final_erb_sha256": "74103ae35caf4796c9f54ff5103176506d8c12fa75c67941863e106d1a8a95c5"
+    },
+    {
+      "name": "f4_f5",
+      "start": 49200,
+      "end": 49840,
+      "passed": true,
+      "different_frames": 0,
+      "observed_active_phase_jobs": {
+        "4": 177,
+        "0": 242,
+        "5": 221
+      },
+      "candidate_final_erb_sha256": "7172769e42ac187506399c5b33e29a31fa4a2377406fc710f373e210c8899494"
+    },
+    {
+      "name": "credits_middle",
+      "start": 87712,
+      "end": 88352,
+      "passed": true,
+      "different_frames": 0,
+      "observed_active_phase_jobs": {
+        "0": 640
+      },
+      "candidate_final_erb_sha256": "2af3f4cfcec8e0767faab59bd6dadd15bb84b0d685721437c505fd11fba3ae6a"
+    },
+    {
+      "name": "credits_terminal",
+      "start": 93000,
+      "end": 93840,
+      "passed": true,
+      "different_frames": 0,
+      "observed_active_phase_jobs": {
+        "0": 840
+      },
+      "candidate_final_erb_sha256": "701b7cdc59001ec6f161b04f98617bf89c106114d3ad153ebf2117ebc5e40968"
+    }
+  ],
+  "originals_unchanged": true,
+  "originals_hashed": 53,
+  "pins_unchanged": true,
+  "main_menu_cycle_covered": false,
+  "continuous_campaign_covered": false,
+  "native_performance_claim": false
+}

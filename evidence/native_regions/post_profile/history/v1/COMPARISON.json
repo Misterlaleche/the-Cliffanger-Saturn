@@ -1,0 +1,1402 @@
+{
+  "format": "cliffanger-explicit-post-profile-comparison-v1",
+  "scope": "Measured host work counts only, not host timing or Saturn timing. Exact object V1 source, not current source or V2/V3.",
+  "passed": true,
+  "baseline_commit": "808d2ea8141cf960d965a2dd16e493b5a01f7258",
+  "baseline_pins_sha256": "ef2f4be0d8ef6d15adfc6db5b81e828e0ac2c57ae887f3b76f34409da9ed8c2d",
+  "protected_portable_files": {
+    "/workspace/scratch/8193d2d3004a/profile_tools/portable/README.md": true,
+    "/workspace/scratch/8193d2d3004a/profile_tools/portable/analyze_profile.py": true,
+    "/workspace/scratch/8193d2d3004a/profile_tools/portable/build_profile.py": true,
+    "/workspace/scratch/8193d2d3004a/profile_tools/portable/pins.json": true,
+    "/workspace/scratch/8193d2d3004a/profile_tools/portable/replay.template.c": true,
+    "/workspace/scratch/8193d2d3004a/profile_tools/portable/residual_profile.c": true,
+    "/workspace/scratch/8193d2d3004a/profile_tools/portable/residual_profile.h": true,
+    "/workspace/scratch/8193d2d3004a/profile_tools/portable/run_profile.py": true
+  },
+  "input_checks": {
+    "control": {
+      "files": 67,
+      "all_unchanged": true
+    },
+    "v1": {
+      "files": 69,
+      "all_unchanged": true
+    }
+  },
+  "variants": {
+    "control": {
+      "build_receipt": "/tmp/cliffanger_region_8193/post_profile/control_build/build_receipt.json",
+      "build_receipt_sha256": "e4786c3b9215c9ba4cffbc04350bb285532c21d94151ed6397df3c408ecd9ded",
+      "binary_sha256": "e7ae0c7838b5fb7dd493103ad345b1e50b725f1994b93c18101a14cb1bedf90c",
+      "manifest": {
+        "format": "cliffanger-explicit-postoptimization-profile-variant-v1",
+        "baseline_checkpoint_commit": "808d2ea8141cf960d965a2dd16e493b5a01f7258",
+        "baseline_pins_sha256": "ef2f4be0d8ef6d15adfc6db5b81e828e0ac2c57ae887f3b76f34409da9ed8c2d",
+        "scope": "Work counts from measured600 states after40 warmup. No Saturn timing attribution. Full-state expectations remain the unchanged portable baseline pins.",
+        "label": "compact-checkpoint-control",
+        "expected_native_groups": "zero",
+        "source_changes": {},
+        "expected_control_counts": {
+          "5": {
+            "outer_dispatch_calls": 272365,
+            "generic_run_calls": 65645,
+            "generic_instruction_calls": 515531,
+            "generic_opcode_fetch_words": 515531,
+            "generic_extension_fetch_words": 417204,
+            "ea_resolution_calls": 260935,
+            "ea_resolution_success": 240963,
+            "ea_resolution_decline": 19972
+          },
+          "6": {
+            "outer_dispatch_calls": 205153,
+            "generic_run_calls": 50935,
+            "generic_instruction_calls": 652980,
+            "generic_opcode_fetch_words": 652980,
+            "generic_extension_fetch_words": 504460,
+            "ea_resolution_calls": 329967,
+            "ea_resolution_success": 315469,
+            "ea_resolution_decline": 14498
+          },
+          "7": {
+            "outer_dispatch_calls": 280446,
+            "generic_run_calls": 80074,
+            "generic_instruction_calls": 591122,
+            "generic_opcode_fetch_words": 595922,
+            "generic_extension_fetch_words": 438603,
+            "ea_resolution_calls": 314458,
+            "ea_resolution_success": 271091,
+            "ea_resolution_decline": 43367
+          }
+        }
+      },
+      "manifest_sha256": "c3441a8a70552d0f4f53335be29008530cd1776b5a582ab2eaed2034f72bc82c"
+    },
+    "v1": {
+      "build_receipt": "/tmp/cliffanger_region_8193/post_profile/v1_build/build_receipt.json",
+      "build_receipt_sha256": "00a23068ed733e1df93080292abf8bc37c138df58fb2723c65133454e2ffac2b",
+      "binary_sha256": "a2646d51e6a80181e14d942b7dc9dbe058627d601164eca60f1a180d8e9c8abe",
+      "manifest": {
+        "format": "cliffanger-explicit-postoptimization-profile-variant-v1",
+        "baseline_checkpoint_commit": "808d2ea8141cf960d965a2dd16e493b5a01f7258",
+        "baseline_pins_sha256": "ef2f4be0d8ef6d15adfc6db5b81e828e0ac2c57ae887f3b76f34409da9ed8c2d",
+        "scope": "Work counts from measured600 states after40 warmup. No Saturn timing attribution. Full-state expectations remain the unchanged portable baseline pins.",
+        "label": "objects-v1-switch-explicit",
+        "expected_native_groups": "positive",
+        "source_changes": {
+          "phase567/cpu/er_local_fast.inc": {
+            "path": "/tmp/cliffanger_region_8193/host/objects_v1/source/phase567/cpu/er_local_fast.inc",
+            "sha256": "28eb8d8972d288370e2e34a9a394a1696c2919dfeb618a58442f33cb68139ba4"
+          },
+          "phase567/cpu/er_native_objects.inc": {
+            "path": "/tmp/cliffanger_region_8193/host/objects_v1/source/phase567/cpu/er_native_objects.inc",
+            "sha256": "463848f703e69cb1689aab3b7071c6d9c4746929851b5844dfba7ee7a5ee6ded"
+          }
+        },
+        "authoritative_variant_receipt": "/tmp/cliffanger_region_8193/host/objects_v1/build_receipt.json"
+      },
+      "manifest_sha256": "0a90c7c012d6157dc2e420fa0a9c7b4f5da5cbf9b53ee0e609db72854b4f0338"
+    }
+  },
+  "phases": {
+    "f7": {
+      "passed": true,
+      "control_validation": "/tmp/cliffanger_region_8193/post_profile/control_results/f7/validation.json",
+      "control_validation_sha256": "1b12c9b7588cbd82fe1c335c39bbf4c3b8810eb19c8479d7c305bdc49d343974",
+      "v1_validation": "/tmp/cliffanger_region_8193/post_profile/v1_results/f7/validation.json",
+      "v1_validation_sha256": "44efa5ea080a1b76b9a3f8ca45a4de7d206a4eb2083aa4a679365108bf0aceb8",
+      "joined_states": 640,
+      "warmup_jobs": 40,
+      "measured_jobs": 600,
+      "state_bytes": 56744,
+      "different_frames": 0,
+      "first_pre_step_tick": 76241,
+      "end_pre_step_tick_exclusive": 76841,
+      "stream_sha256": {
+        "oracle": "eafeb7316fef7196f2b53179c1f245e475ebbfa02680498aeeb523afeddc292e",
+        "profile": "eafeb7316fef7196f2b53179c1f245e475ebbfa02680498aeeb523afeddc292e"
+      },
+      "measured_stream_sha256": {
+        "oracle": "2585b1afad2c817f5e1f445f8708e9b81f99a08772ce137ebacace855e0f2eb8",
+        "profile": "2585b1afad2c817f5e1f445f8708e9b81f99a08772ce137ebacace855e0f2eb8"
+      },
+      "final_state_sha256": {
+        "oracle": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d",
+        "profile": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d"
+      },
+      "final_erb_sha256": {
+        "oracle": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+        "profile": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e"
+      },
+      "work_change": {
+        "outer_dispatch_calls": {
+          "control": 280446,
+          "v1": 280446,
+          "v1_minus_control": 0,
+          "removed_fraction_of_control": 0.0
+        },
+        "generic_run_calls": {
+          "control": 80074,
+          "v1": 80074,
+          "v1_minus_control": 0,
+          "removed_fraction_of_control": 0.0
+        },
+        "generic_instruction_calls": {
+          "control": 591122,
+          "v1": 499477,
+          "v1_minus_control": -91645,
+          "removed_fraction_of_control": 0.15503567791420383
+        },
+        "generic_opcode_fetch_words": {
+          "control": 595922,
+          "v1": 504277,
+          "v1_minus_control": -91645,
+          "removed_fraction_of_control": 0.15378690499763392
+        },
+        "generic_extension_fetch_words": {
+          "control": 438603,
+          "v1": 357518,
+          "v1_minus_control": -81085,
+          "removed_fraction_of_control": 0.18487105651352134
+        },
+        "ea_resolution_calls": {
+          "control": 314458,
+          "v1": 275644,
+          "v1_minus_control": -38814,
+          "removed_fraction_of_control": 0.12343142804444472
+        },
+        "ea_resolution_success": {
+          "control": 271091,
+          "v1": 232277,
+          "v1_minus_control": -38814,
+          "removed_fraction_of_control": 0.1431770143604915
+        },
+        "ea_resolution_decline": {
+          "control": 43367,
+          "v1": 43367,
+          "v1_minus_control": 0,
+          "removed_fraction_of_control": 0.0
+        },
+        "generic_instruction_object_region_calls": {
+          "control": 116653,
+          "v1": 25008,
+          "v1_minus_control": -91645,
+          "removed_fraction_of_control": 0.7856206012704345
+        },
+        "object_region_opcode_fetch_words": {
+          "control": 116653,
+          "v1": 25008,
+          "v1_minus_control": -91645,
+          "removed_fraction_of_control": 0.7856206012704345
+        },
+        "object_region_extension_fetch_words": {
+          "control": 99592,
+          "v1": 18507,
+          "v1_minus_control": -81085,
+          "removed_fraction_of_control": 0.8141718210298016
+        }
+      },
+      "v1_native": {
+        "native_kernel_calls": 29155,
+        "native_kernel_declines": 25008,
+        "native_kernel_accepts": 4147,
+        "native_object_groups": 23182,
+        "native_data_read_requests": 56952,
+        "native_data_write_requests": 33937,
+        "native_data_read_bytes": 110130,
+        "native_data_write_bytes": 65787,
+        "native_pc_outside_region": 0
+      },
+      "unsupported_entry_attempts": 23607,
+      "unsupported_entry_declines": 23607,
+      "implemented_entry_declines": 1401,
+      "decline_fraction_of_attempts": 0.8577602469559252,
+      "unsupported_fraction_of_attempts": 0.8097067398387927,
+      "groups_per_accepted_call": 5.590065107306486,
+      "unsupported_pc_count": 165,
+      "top_unsupported_entries": [
+        {
+          "pc": "060640",
+          "calls": 600,
+          "declines": 600,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "060644",
+          "calls": 600,
+          "declines": 600,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "060646",
+          "calls": 600,
+          "declines": 600,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "060648",
+          "calls": 600,
+          "declines": 600,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "06064c",
+          "calls": 600,
+          "declines": 600,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "060652",
+          "calls": 600,
+          "declines": 600,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "060656",
+          "calls": 600,
+          "declines": 600,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "06065a",
+          "calls": 600,
+          "declines": 600,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "060678",
+          "calls": 600,
+          "declines": 600,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "06067c",
+          "calls": 600,
+          "declines": 600,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "060680",
+          "calls": 600,
+          "declines": 600,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "060688",
+          "calls": 600,
+          "declines": 600,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        }
+      ],
+      "top_unsupported_tied": {
+        "count_each": 600,
+        "pcs": [
+          "060640",
+          "060644",
+          "060646",
+          "060648",
+          "06064c",
+          "060652",
+          "060656",
+          "06065a",
+          "060678",
+          "06067c",
+          "060680",
+          "060688",
+          "06068c",
+          "060690",
+          "06069c",
+          "0606a0",
+          "0606a2",
+          "0606a6",
+          "0606c6",
+          "0606ca",
+          "0606cc",
+          "0606fa",
+          "0606fe"
+        ]
+      },
+      "top_implemented_entry_declines": [
+        {
+          "pc": "060cbe",
+          "calls": 201,
+          "declines": 199,
+          "accepts": 2,
+          "groups": 401,
+          "implemented_entry": true
+        },
+        {
+          "pc": "06090a",
+          "calls": 189,
+          "declines": 160,
+          "accepts": 29,
+          "groups": 1040,
+          "implemented_entry": true
+        },
+        {
+          "pc": "060532",
+          "calls": 195,
+          "declines": 144,
+          "accepts": 51,
+          "groups": 1056,
+          "implemented_entry": true
+        },
+        {
+          "pc": "06055a",
+          "calls": 185,
+          "declines": 117,
+          "accepts": 68,
+          "groups": 603,
+          "implemented_entry": true
+        },
+        {
+          "pc": "060576",
+          "calls": 381,
+          "declines": 116,
+          "accepts": 265,
+          "groups": 1084,
+          "implemented_entry": true
+        },
+        {
+          "pc": "060544",
+          "calls": 175,
+          "declines": 105,
+          "accepts": 70,
+          "groups": 375,
+          "implemented_entry": true
+        },
+        {
+          "pc": "060d2e",
+          "calls": 85,
+          "declines": 76,
+          "accepts": 9,
+          "groups": 517,
+          "implemented_entry": true
+        },
+        {
+          "pc": "06092c",
+          "calls": 283,
+          "declines": 67,
+          "accepts": 216,
+          "groups": 1133,
+          "implemented_entry": true
+        },
+        {
+          "pc": "060510",
+          "calls": 1200,
+          "declines": 58,
+          "accepts": 1142,
+          "groups": 1142,
+          "implemented_entry": true
+        },
+        {
+          "pc": "060d62",
+          "calls": 127,
+          "declines": 45,
+          "accepts": 82,
+          "groups": 548,
+          "implemented_entry": true
+        },
+        {
+          "pc": "060968",
+          "calls": 44,
+          "declines": 44,
+          "accepts": 0,
+          "groups": 436,
+          "implemented_entry": true
+        },
+        {
+          "pc": "060b30",
+          "calls": 40,
+          "declines": 40,
+          "accepts": 0,
+          "groups": 80,
+          "implemented_entry": true
+        }
+      ],
+      "focus_60640_60722": {
+        "pcs": 35,
+        "attempts": 15167,
+        "declines": 15167,
+        "rows": [
+          {
+            "pc": "060640",
+            "calls": 600,
+            "declines": 600,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "060644",
+            "calls": 600,
+            "declines": 600,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "060646",
+            "calls": 600,
+            "declines": 600,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "060648",
+            "calls": 600,
+            "declines": 600,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "06064c",
+            "calls": 600,
+            "declines": 600,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "060652",
+            "calls": 600,
+            "declines": 600,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "060656",
+            "calls": 600,
+            "declines": 600,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "06065a",
+            "calls": 600,
+            "declines": 600,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "060678",
+            "calls": 600,
+            "declines": 600,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "06067c",
+            "calls": 600,
+            "declines": 600,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "060680",
+            "calls": 600,
+            "declines": 600,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "060682",
+            "calls": 88,
+            "declines": 88,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "060688",
+            "calls": 600,
+            "declines": 600,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "06068c",
+            "calls": 600,
+            "declines": 600,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "060690",
+            "calls": 600,
+            "declines": 600,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "060692",
+            "calls": 21,
+            "declines": 21,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "060696",
+            "calls": 21,
+            "declines": 21,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "06069c",
+            "calls": 600,
+            "declines": 600,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "0606a0",
+            "calls": 600,
+            "declines": 600,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "0606a2",
+            "calls": 600,
+            "declines": 600,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "0606a6",
+            "calls": 600,
+            "declines": 600,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "0606c6",
+            "calls": 600,
+            "declines": 600,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "0606ca",
+            "calls": 600,
+            "declines": 600,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "0606cc",
+            "calls": 600,
+            "declines": 600,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "0606fa",
+            "calls": 600,
+            "declines": 600,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "0606fe",
+            "calls": 600,
+            "declines": 600,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "060700",
+            "calls": 520,
+            "declines": 520,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "060702",
+            "calls": 80,
+            "declines": 80,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "060706",
+            "calls": 80,
+            "declines": 80,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "06070a",
+            "calls": 80,
+            "declines": 80,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "06070e",
+            "calls": 80,
+            "declines": 80,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "060712",
+            "calls": 157,
+            "declines": 157,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "060716",
+            "calls": 80,
+            "declines": 80,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "06071e",
+            "calls": 80,
+            "declines": 80,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          },
+          {
+            "pc": "060722",
+            "calls": 80,
+            "declines": 80,
+            "accepts": 0,
+            "groups": 0,
+            "implemented_entry": false
+          }
+        ]
+      },
+      "full_pc_table": "/tmp/cliffanger_region_8193/post_profile/v1_results/f7/profile.native_pcs.tsv",
+      "full_pc_table_sha256": "696320f1f22a71262c68e850c53085a560a75b64597f02f4637ee55651c8db23"
+    },
+    "f5": {
+      "passed": true,
+      "control_validation": "/tmp/cliffanger_region_8193/post_profile/control_results/f5/validation.json",
+      "control_validation_sha256": "d603f9aa373da7d905999b287455eaba76a3eed26acfc1df8ccf94e0d5ee8319",
+      "v1_validation": "/tmp/cliffanger_region_8193/post_profile/v1_results/f5/validation.json",
+      "v1_validation_sha256": "946ff61d3aeca4e3791decb191e4cc12cce6385b30905944e49da37fa044e5ff",
+      "joined_states": 640,
+      "warmup_jobs": 40,
+      "measured_jobs": 600,
+      "state_bytes": 56744,
+      "different_frames": 0,
+      "first_pre_step_tick": 54422,
+      "end_pre_step_tick_exclusive": 55022,
+      "stream_sha256": {
+        "oracle": "cfe336391936c79ed2eaf51416c7763e790e165b0541204a6bf06b1ff2037736",
+        "profile": "cfe336391936c79ed2eaf51416c7763e790e165b0541204a6bf06b1ff2037736"
+      },
+      "measured_stream_sha256": {
+        "oracle": "c7f367518910c6e5fb782fa1c8ad8d30ae0f3ee7919bc6d47338f45e8f633b5f",
+        "profile": "c7f367518910c6e5fb782fa1c8ad8d30ae0f3ee7919bc6d47338f45e8f633b5f"
+      },
+      "final_state_sha256": {
+        "oracle": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae",
+        "profile": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae"
+      },
+      "final_erb_sha256": {
+        "oracle": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+        "profile": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5"
+      },
+      "work_change": {
+        "outer_dispatch_calls": {
+          "control": 272365,
+          "v1": 272365,
+          "v1_minus_control": 0,
+          "removed_fraction_of_control": 0.0
+        },
+        "generic_run_calls": {
+          "control": 65645,
+          "v1": 65645,
+          "v1_minus_control": 0,
+          "removed_fraction_of_control": 0.0
+        },
+        "generic_instruction_calls": {
+          "control": 515531,
+          "v1": 411431,
+          "v1_minus_control": -104100,
+          "removed_fraction_of_control": 0.2019277211263726
+        },
+        "generic_opcode_fetch_words": {
+          "control": 515531,
+          "v1": 411431,
+          "v1_minus_control": -104100,
+          "removed_fraction_of_control": 0.2019277211263726
+        },
+        "generic_extension_fetch_words": {
+          "control": 417204,
+          "v1": 332037,
+          "v1_minus_control": -85167,
+          "removed_fraction_of_control": 0.20413754422297006
+        },
+        "ea_resolution_calls": {
+          "control": 260935,
+          "v1": 218372,
+          "v1_minus_control": -42563,
+          "removed_fraction_of_control": 0.16311725142276812
+        },
+        "ea_resolution_success": {
+          "control": 240963,
+          "v1": 198400,
+          "v1_minus_control": -42563,
+          "removed_fraction_of_control": 0.17663707706162357
+        },
+        "ea_resolution_decline": {
+          "control": 19972,
+          "v1": 19972,
+          "v1_minus_control": 0,
+          "removed_fraction_of_control": 0.0
+        },
+        "generic_instruction_object_region_calls": {
+          "control": 112191,
+          "v1": 8091,
+          "v1_minus_control": -104100,
+          "removed_fraction_of_control": 0.9278819156616841
+        },
+        "object_region_opcode_fetch_words": {
+          "control": 112191,
+          "v1": 8091,
+          "v1_minus_control": -104100,
+          "removed_fraction_of_control": 0.9278819156616841
+        },
+        "object_region_extension_fetch_words": {
+          "control": 92089,
+          "v1": 6922,
+          "v1_minus_control": -85167,
+          "removed_fraction_of_control": 0.9248335849015626
+        }
+      },
+      "v1_native": {
+        "native_kernel_calls": 12168,
+        "native_kernel_declines": 8091,
+        "native_kernel_accepts": 4077,
+        "native_object_groups": 27602,
+        "native_data_read_requests": 63825,
+        "native_data_write_requests": 35662,
+        "native_data_read_bytes": 122022,
+        "native_data_write_bytes": 68842,
+        "native_pc_outside_region": 0
+      },
+      "unsupported_entry_attempts": 6678,
+      "unsupported_entry_declines": 6678,
+      "implemented_entry_declines": 1413,
+      "decline_fraction_of_attempts": 0.6649408284023669,
+      "unsupported_fraction_of_attempts": 0.5488165680473372,
+      "groups_per_accepted_call": 6.770174147657591,
+      "unsupported_pc_count": 94,
+      "top_unsupported_entries": [
+        {
+          "pc": "06090e",
+          "calls": 166,
+          "declines": 166,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "060912",
+          "calls": 166,
+          "declines": 166,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "060914",
+          "calls": 166,
+          "declines": 166,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "060916",
+          "calls": 166,
+          "declines": 166,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "06091a",
+          "calls": 166,
+          "declines": 166,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "06091c",
+          "calls": 166,
+          "declines": 166,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "06091e",
+          "calls": 166,
+          "declines": 166,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "060922",
+          "calls": 166,
+          "declines": 166,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "060926",
+          "calls": 166,
+          "declines": 166,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "060c08",
+          "calls": 115,
+          "declines": 115,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "060c0e",
+          "calls": 115,
+          "declines": 115,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "060c12",
+          "calls": 115,
+          "declines": 115,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        }
+      ],
+      "top_unsupported_tied": {
+        "count_each": 166,
+        "pcs": [
+          "06090e",
+          "060912",
+          "060914",
+          "060916",
+          "06091a",
+          "06091c",
+          "06091e",
+          "060922",
+          "060926"
+        ]
+      },
+      "top_implemented_entry_declines": [
+        {
+          "pc": "06090a",
+          "calls": 219,
+          "declines": 166,
+          "accepts": 53,
+          "groups": 1034,
+          "implemented_entry": true
+        },
+        {
+          "pc": "060c04",
+          "calls": 159,
+          "declines": 115,
+          "accepts": 44,
+          "groups": 837,
+          "implemented_entry": true
+        },
+        {
+          "pc": "060ba8",
+          "calls": 114,
+          "declines": 111,
+          "accepts": 3,
+          "groups": 841,
+          "implemented_entry": true
+        },
+        {
+          "pc": "060bec",
+          "calls": 215,
+          "declines": 109,
+          "accepts": 106,
+          "groups": 843,
+          "implemented_entry": true
+        },
+        {
+          "pc": "060576",
+          "calls": 276,
+          "declines": 89,
+          "accepts": 187,
+          "groups": 1111,
+          "implemented_entry": true
+        },
+        {
+          "pc": "060544",
+          "calls": 114,
+          "declines": 84,
+          "accepts": 30,
+          "groups": 164,
+          "implemented_entry": true
+        },
+        {
+          "pc": "060bd4",
+          "calls": 169,
+          "declines": 82,
+          "accepts": 87,
+          "groups": 870,
+          "implemented_entry": true
+        },
+        {
+          "pc": "06055a",
+          "calls": 138,
+          "declines": 79,
+          "accepts": 59,
+          "groups": 873,
+          "implemented_entry": true
+        },
+        {
+          "pc": "060510",
+          "calls": 1200,
+          "declines": 73,
+          "accepts": 1127,
+          "groups": 1127,
+          "implemented_entry": true
+        },
+        {
+          "pc": "060596",
+          "calls": 117,
+          "declines": 67,
+          "accepts": 50,
+          "groups": 1133,
+          "implemented_entry": true
+        },
+        {
+          "pc": "060bc6",
+          "calls": 182,
+          "declines": 65,
+          "accepts": 117,
+          "groups": 887,
+          "implemented_entry": true
+        },
+        {
+          "pc": "060532",
+          "calls": 90,
+          "declines": 60,
+          "accepts": 30,
+          "groups": 1140,
+          "implemented_entry": true
+        }
+      ],
+      "focus_60640_60722": {
+        "pcs": 0,
+        "attempts": 0,
+        "declines": 0,
+        "rows": []
+      },
+      "full_pc_table": "/tmp/cliffanger_region_8193/post_profile/v1_results/f5/profile.native_pcs.tsv",
+      "full_pc_table_sha256": "14352fe91d76b702580c64e15be12630333b541e7f862a87a469cc88836e0a72"
+    },
+    "f6": {
+      "passed": true,
+      "control_validation": "/tmp/cliffanger_region_8193/post_profile/control_results/f6/validation.json",
+      "control_validation_sha256": "694c710de58e92d8c00b0c6cfc74ff15ef19739da0283e41eafcf0b7996b1d25",
+      "v1_validation": "/tmp/cliffanger_region_8193/post_profile/v1_results/f6/validation.json",
+      "v1_validation_sha256": "73546b8d80c72c7965fd531161ae8f54198c796c17628faf1e525017af37683b",
+      "joined_states": 640,
+      "warmup_jobs": 40,
+      "measured_jobs": 600,
+      "state_bytes": 56744,
+      "different_frames": 0,
+      "first_pre_step_tick": 68440,
+      "end_pre_step_tick_exclusive": 69040,
+      "stream_sha256": {
+        "oracle": "cb01b2d404c61ab9f7721b1211b695e173ac04854132ed809dce0cdb294f941a",
+        "profile": "cb01b2d404c61ab9f7721b1211b695e173ac04854132ed809dce0cdb294f941a"
+      },
+      "measured_stream_sha256": {
+        "oracle": "94a3e3f16bd0b2fde0f711556266b014caf529c73c872ae0604af1affadf99f4",
+        "profile": "94a3e3f16bd0b2fde0f711556266b014caf529c73c872ae0604af1affadf99f4"
+      },
+      "final_state_sha256": {
+        "oracle": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499",
+        "profile": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499"
+      },
+      "final_erb_sha256": {
+        "oracle": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+        "profile": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff"
+      },
+      "work_change": {
+        "outer_dispatch_calls": {
+          "control": 205153,
+          "v1": 205153,
+          "v1_minus_control": 0,
+          "removed_fraction_of_control": 0.0
+        },
+        "generic_run_calls": {
+          "control": 50935,
+          "v1": 50935,
+          "v1_minus_control": 0,
+          "removed_fraction_of_control": 0.0
+        },
+        "generic_instruction_calls": {
+          "control": 652980,
+          "v1": 560802,
+          "v1_minus_control": -92178,
+          "removed_fraction_of_control": 0.14116511991178904
+        },
+        "generic_opcode_fetch_words": {
+          "control": 652980,
+          "v1": 560802,
+          "v1_minus_control": -92178,
+          "removed_fraction_of_control": 0.14116511991178904
+        },
+        "generic_extension_fetch_words": {
+          "control": 504460,
+          "v1": 421642,
+          "v1_minus_control": -82818,
+          "removed_fraction_of_control": 0.1641715894223526
+        },
+        "ea_resolution_calls": {
+          "control": 329967,
+          "v1": 288305,
+          "v1_minus_control": -41662,
+          "removed_fraction_of_control": 0.1262611109595808
+        },
+        "ea_resolution_success": {
+          "control": 315469,
+          "v1": 273807,
+          "v1_minus_control": -41662,
+          "removed_fraction_of_control": 0.13206368930069198
+        },
+        "ea_resolution_decline": {
+          "control": 14498,
+          "v1": 14498,
+          "v1_minus_control": 0,
+          "removed_fraction_of_control": 0.0
+        },
+        "generic_instruction_object_region_calls": {
+          "control": 100607,
+          "v1": 8429,
+          "v1_minus_control": -92178,
+          "removed_fraction_of_control": 0.9162185533809775
+        },
+        "object_region_opcode_fetch_words": {
+          "control": 100607,
+          "v1": 8429,
+          "v1_minus_control": -92178,
+          "removed_fraction_of_control": 0.9162185533809775
+        },
+        "object_region_extension_fetch_words": {
+          "control": 91268,
+          "v1": 8450,
+          "v1_minus_control": -82818,
+          "removed_fraction_of_control": 0.90741552351317
+        }
+      },
+      "v1_native": {
+        "native_kernel_calls": 12512,
+        "native_kernel_declines": 8429,
+        "native_kernel_accepts": 4083,
+        "native_object_groups": 24982,
+        "native_data_read_requests": 59620,
+        "native_data_write_requests": 34065,
+        "native_data_read_bytes": 113209,
+        "native_data_write_bytes": 65261,
+        "native_pc_outside_region": 0
+      },
+      "unsupported_entry_attempts": 6983,
+      "unsupported_entry_declines": 6983,
+      "implemented_entry_declines": 1446,
+      "decline_fraction_of_attempts": 0.673673273657289,
+      "unsupported_fraction_of_attempts": 0.5581042199488491,
+      "groups_per_accepted_call": 6.118540289003184,
+      "unsupported_pc_count": 92,
+      "top_unsupported_entries": [
+        {
+          "pc": "0605e8",
+          "calls": 164,
+          "declines": 164,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "0605ec",
+          "calls": 164,
+          "declines": 164,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "060a3e",
+          "calls": 164,
+          "declines": 164,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "060a40",
+          "calls": 164,
+          "declines": 164,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "060a44",
+          "calls": 164,
+          "declines": 164,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "060a48",
+          "calls": 164,
+          "declines": 164,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "060a4c",
+          "calls": 164,
+          "declines": 164,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "060a50",
+          "calls": 164,
+          "declines": 164,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "060a54",
+          "calls": 164,
+          "declines": 164,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "060a58",
+          "calls": 164,
+          "declines": 164,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "060a5e",
+          "calls": 164,
+          "declines": 164,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        },
+        {
+          "pc": "060a68",
+          "calls": 144,
+          "declines": 144,
+          "accepts": 0,
+          "groups": 0,
+          "implemented_entry": false
+        }
+      ],
+      "top_unsupported_tied": {
+        "count_each": 164,
+        "pcs": [
+          "0605e8",
+          "0605ec",
+          "060a3e",
+          "060a40",
+          "060a44",
+          "060a48",
+          "060a4c",
+          "060a50",
+          "060a54",
+          "060a58",
+          "060a5e"
+        ]
+      },
+      "top_implemented_entry_declines": [
+        {
+          "pc": "0605e6",
+          "calls": 166,
+          "declines": 164,
+          "accepts": 2,
+          "groups": 1036,
+          "implemented_entry": true
+        },
+        {
+          "pc": "060a3a",
+          "calls": 164,
+          "declines": 164,
+          "accepts": 0,
+          "groups": 436,
+          "implemented_entry": true
+        },
+        {
+          "pc": "060a64",
+          "calls": 308,
+          "declines": 144,
+          "accepts": 164,
+          "groups": 456,
+          "implemented_entry": true
+        },
+        {
+          "pc": "060596",
+          "calls": 143,
+          "declines": 138,
+          "accepts": 5,
+          "groups": 1062,
+          "implemented_entry": true
+        },
+        {
+          "pc": "060544",
+          "calls": 140,
+          "declines": 121,
+          "accepts": 19,
+          "groups": 479,
+          "implemented_entry": true
+        },
+        {
+          "pc": "06099c",
+          "calls": 138,
+          "declines": 112,
+          "accepts": 26,
+          "groups": 488,
+          "implemented_entry": true
+        },
+        {
+          "pc": "060576",
+          "calls": 239,
+          "declines": 99,
+          "accepts": 140,
+          "groups": 1101,
+          "implemented_entry": true
+        },
+        {
+          "pc": "06090a",
+          "calls": 99,
+          "declines": 99,
+          "accepts": 0,
+          "groups": 1101,
+          "implemented_entry": true
+        },
+        {
+          "pc": "060510",
+          "calls": 1200,
+          "declines": 88,
+          "accepts": 1112,
+          "groups": 1112,
+          "implemented_entry": true
+        },
+        {
+          "pc": "0605c6",
+          "calls": 237,
+          "declines": 87,
+          "accepts": 150,
+          "groups": 1113,
+          "implemented_entry": true
+        },
+        {
+          "pc": "060a8c",
+          "calls": 228,
+          "declines": 83,
+          "accepts": 145,
+          "groups": 517,
+          "implemented_entry": true
+        },
+        {
+          "pc": "060968",
+          "calls": 48,
+          "declines": 48,
+          "accepts": 0,
+          "groups": 552,
+          "implemented_entry": true
+        }
+      ],
+      "focus_60640_60722": {
+        "pcs": 0,
+        "attempts": 0,
+        "declines": 0,
+        "rows": []
+      },
+      "full_pc_table": "/tmp/cliffanger_region_8193/post_profile/v1_results/f6/profile.native_pcs.tsv",
+      "full_pc_table_sha256": "e0e64646175eb4fd15a878e6dd3fa6a92b43a347e1b31d6354ce4687e89a9506"
+    }
+  }
+}

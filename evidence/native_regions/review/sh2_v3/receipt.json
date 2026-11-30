@@ -1,0 +1,84 @@
+{
+  "scope": "Read-only static inspection of the linked SH-2 ELF; no emulation, no performance timing claim.",
+  "version": "v3",
+  "elf": "/tmp/cliffanger_region_8193/builds/objects_actor_words_v3_f7/game.elf",
+  "elf_sha256": "d972341f4ef4d3424b1bd94248e4c5aa0fdd98d27fb181a54e905ecbeedd86e9",
+  "kernel": {
+    "address": 100751096,
+    "size": 12532,
+    "section": 2,
+    "type": 2
+  },
+  "kernel_code_sha256": "a6990b7fe2dd70892b9e7a74906224f71c17c23b1e270fd00f29c137dac10fd0",
+  "core_symbols": {
+    "_cpu": {
+      "address": 101184064,
+      "size": 320,
+      "section": 6,
+      "type": 1
+    },
+    "_er09_run.lto_priv.309": {
+      "address": 100770256,
+      "size": 6758,
+      "section": 2,
+      "type": 2
+    },
+    "_er_scale_trusted_executor.lto_priv.338": {
+      "address": 101294264,
+      "size": 4,
+      "section": 6,
+      "type": 1
+    },
+    "_er13_overlay_executor": {
+      "address": 101186996,
+      "size": 4,
+      "section": 6,
+      "type": 1
+    }
+  },
+  "stack_local_reservation_bytes": 20,
+  "saved_registers": [
+    "r8",
+    "r9",
+    "r10",
+    "r11",
+    "r12",
+    "r13",
+    "r14",
+    "PR"
+  ],
+  "total_stack_frame_bytes": 52,
+  "post_guard_pre_dispatch_instructions": 11,
+  "post_guard_pre_dispatch_assembly_labels": [
+    ".L1530",
+    ".L166"
+  ],
+  "post_guard_pre_dispatch_instructions_text": [
+    "\tmov.w\t@(8,r1),r0",
+    "\tmov.l\t.L787,r7",
+    "\tshlr\tr2",
+    "\tadd\tr2,r2",
+    "\textu.w\tr0,r12",
+    "\tmov.w\t@(10,r1),r0",
+    "\tmov\tr2,r13",
+    "\tadd\tr7,r13",
+    "\tmov.l\t@(4,r1),r6",
+    "\tmov\t#0,r7",
+    "\textu.w\tr0,r1"
+  ],
+  "assembly_path": "independent_review/sh2_v3/cceScp5M.ltrans2.ltrans.s",
+  "assembly_sha256": "afb8d3ed2e8abd6c5a4f2674c23af607b50b0d6c7c9857c005a7d9621c8ff9d5",
+  "assembly_external_literal_references": {
+    "_cpu": 24,
+    "_board+32800": 2,
+    "_board": 19,
+    "___ashlsi3_r0": 2,
+    "_fr2.lto_priv.159": 14,
+    "_fr1.lto_priv.158": 2,
+    "_board+40574": 1,
+    "_board+40510": 2,
+    "_board+40542": 3,
+    "_cpu+64": 1
+  },
+  "assembly_jsr_sites": 32
+}

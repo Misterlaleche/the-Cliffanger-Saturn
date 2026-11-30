@@ -1,0 +1,17 @@
+{
+  "format": "cliffanger-native-region-delivery-subtree-files-v1",
+  "files": {
+    "README.md": {
+      "bytes": 1471,
+      "sha256": "af8829506a402395d256ef0276cdd3657a3f4075f67a22333c7d5e11455cfc26"
+    },
+    "object_contract_probe.c": {
+      "bytes": 7999,
+      "sha256": "017dabcd71d42872e84b28b55f91524bc76828d08fa764aa6823b5b7226cbaf9"
+    },
+    "run_object_contract.py": {
+      "bytes": 6594,
+      "sha256": "dad144800953b20614dcb1bd5e3eefa32a8b6ff9cea27970821f7e0fe5b16557"
+    }
+  }
+}

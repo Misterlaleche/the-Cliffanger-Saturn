@@ -1,0 +1,292 @@
+{
+  "all_boot_graphics_requests": 0,
+  "board_state": {
+    "board_pad": 65487,
+    "board_system": 65527,
+    "guest_tick": 55022,
+    "scene": {
+      "mode": 8,
+      "ordinal4": 16,
+      "script": 0,
+      "selector": 0
+    },
+    "sound_commands": [],
+    "sound_count": 0,
+    "tail": {
+      "bank": 0,
+      "bmask": 0,
+      "bx": 65535,
+      "irqmode": 200,
+      "irqr": 0,
+      "irqv": 1,
+      "latchaddr": 88,
+      "latchdata": 0,
+      "latched": 0,
+      "raster": 0,
+      "region": 6,
+      "vblank": 1
+    }
+  },
+  "cache_drops": 0,
+  "checkpoint": {
+    "audio_after_pending": {
+      "active_cd_command": 4,
+      "active_cd_command_hex": "04",
+      "active_cd_track": 11,
+      "last_music_command": 4,
+      "oki_control": 207,
+      "pcm_section": 0,
+      "qualification": "Chronological command intent; actual CD sector, already-ended one-shot playback, and in-flight PCM voice positions are not serialized by ERB.",
+      "resident_phase": 5
+    },
+    "audio_before_pending": {
+      "active_cd_command": 10,
+      "active_cd_command_hex": "0a",
+      "active_cd_track": 4,
+      "last_music_command": 10,
+      "oki_control": 207,
+      "pcm_section": 0,
+      "qualification": "Chronological command intent; actual CD sector, already-ended one-shot playback, and in-flight PCM voice positions are not serialized by ERB.",
+      "resident_phase": 5
+    },
+    "ending_scene": 0,
+    "erb": "evidence/r03/route/54382_active.erb",
+    "erb_bytes": 53902,
+    "erb_sha256": "0fc280d24e35de47e7a5c59203ff6a54c771269e8cd194a413c8c8ce4d8d3bec",
+    "key": 45742,
+    "key_hex": "b2ae",
+    "key_source": "195e56",
+    "mode": 8,
+    "mode_hex": "0008",
+    "name": "54382_active",
+    "ordinal4": 16,
+    "pc": 45508,
+    "pending_sound_batch": [
+      4
+    ],
+    "pending_sound_hex": [
+      "04"
+    ],
+    "phase": 5,
+    "selector": 0,
+    "sequence_cursor": 373422,
+    "tick": 54382
+  },
+  "completed_jobs": 600,
+  "controller_gameplay_presses": false,
+  "cpu_board_export_receipt": "final.json",
+  "cpu_cache_mode_active": "Full",
+  "cpu_state": {
+    "a_regs": [
+      38690,
+      112,
+      144,
+      617974,
+      1820672,
+      1662208,
+      1654784,
+      1671162
+    ],
+    "d_regs": [
+      65535,
+      256,
+      1024,
+      1024,
+      65442,
+      112,
+      65535,
+      0
+    ],
+    "pc": 45508,
+    "ppc": 45516,
+    "sr": 9472,
+    "ssp": 0,
+    "usp": 0
+  },
+  "emulated_memory_writes": false,
+  "export_scope": "ERB1 architectural CPU, original board/device memory; input/tick/sounds retained in receipt. SH2 state, live SCSP and prior raster history are not ERB fields.",
+  "final_capture": "/tmp/cliffanger_region_8193/native/objects_final_f5/native/checkpoints/070_0059.564.mc0",
+  "final_capture_sha256": "94fb83a0fc5815c6f6c33d17937abc9e8dc7bb87dbe8a33319a6847f5777574f",
+  "final_erb": {
+    "bytes": 53902,
+    "file": "final.erb",
+    "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5"
+  },
+  "graphics_requests": 0,
+  "input_hash": 3260012549,
+  "input_sha256": {
+    "/tmp/cliffanger_region_8193/builds/objects_final_f5/diagnostic/BENCH.BIN": "0fc280d24e35de47e7a5c59203ff6a54c771269e8cd194a413c8c8ce4d8d3bec",
+    "/tmp/cliffanger_region_8193/builds/objects_final_f5/diagnostic/inputs.tsv": "dfb2f888b1864bd7a5b9694a947105018cd3ef33654c81772130e6bce9476e27",
+    "/tmp/cliffanger_region_8193/builds/objects_final_f5/diagnostic/main_diagnostic.c": "93be2047284405c468fbc1397b594a1a9fcbd820a4ddfdcb8f1e23a7e366be6d",
+    "/tmp/cliffanger_region_8193/builds/objects_final_f5/diagnostic/manifest.json": "2d7c4a29a7fc4ab3a79091acb9fe671f6e0b3aec0db6660746bfacecc12fd80b",
+    "/tmp/cliffanger_region_8193/builds/objects_final_f5/diagnostic/render_diagnostic.c": "254b2095cdf3ce833089e895a8d448c32c0e5798f4c73058517f98f5ff2b5a6f",
+    "/tmp/cliffanger_region_8193/builds/objects_final_f5/game.bin": "1ae432740354d331ca3c05c881a7287a20f2c86668b904558b6d5e1fdab57754",
+    "/tmp/cliffanger_region_8193/builds/objects_final_f5/game.cue": "04ae26fcc994c55f10ea9575d4deda579e9d8c115b46e598ad235d2f973238c6",
+    "/tmp/cliffanger_region_8193/builds/objects_final_f5/game.elf": "67a9a407527441707a7ef205df780aade436aef69cf53004076374d8144cc8f3",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/runtime/AppDir/bin/mednafen": "b943527d09894d9e41da18d5d8b37ed4bdc1379ea1cb7f745853106aa61a3d25",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/runtime/AppDir/shared/bin/mednafen": "2a2df36c3a4231b0f9d61c8ebf2ea9fe339fe326ab20a67477170fa4ed8b3242",
+    "/workspace/scratch/8193d2d3004a/project_sources/04-mpr-17933.bin": "96e106f740ab448cf89f0dd49dfbac7fe5391cb6bd6e14ad5e3061c13330266f",
+    "/workspace/scratch/8193d2d3004a/source/tools/phase567_perf/benchmark.py": "49e3825d1b9bda19e2202bc07b717913e4dd2f7f3cee0ab5a07ba2335a9effcb",
+    "/workspace/scratch/8193d2d3004a/source/tools/phase567_perf/run_benchmark.py": "3c78d9650ccb183f2d092077741a0cf3f5d4951ee6625ce7500cf521c9b91426"
+  },
+  "measurement": {
+    "additional_bss_bytes": 44,
+    "admission": {
+      "board_ticks": 55022,
+      "displayed_tick": 55022,
+      "first_tick": 54422,
+      "flags": 0,
+      "input_hash": 3260012549,
+      "last_tick": 55022,
+      "logic_count": 600,
+      "logic_timer_invalid": 0,
+      "status": 3,
+      "working_logic": 0
+    },
+    "checkpoint_startup_unchanged": true,
+    "checkpoint_tick": 54382,
+    "diagnostic_menu_omitted": true,
+    "end_tick": 55022,
+    "expected_measured_input_fnv1a32": 3260012549,
+    "external_emulated_memory_writes": false,
+    "flags": {
+      "1": "job order",
+      "2": "phase/mode/ordinal changed",
+      "4": "invalid FRT"
+    },
+    "gameplay_surgery_verified": true,
+    "input_mode": "generic_lockstep",
+    "input_tick": "absolute board.ticks+1 at queue submission",
+    "input_trace_file": "inputs.tsv",
+    "input_trace_qualification": "Expected active-phase oracle trace. A phase/mode/ordinal change invalidates the run and stops early.",
+    "input_trace_sha256": "dfb2f888b1864bd7a5b9694a947105018cd3ef33654c81772130e6bce9476e27",
+    "jobs": 600,
+    "measured_input_sha256": "9c47e92f579f025ad29a3968400e073166ca52463aa3e8681ad7e6f0453e8d10",
+    "measurement": "perf reset immediately before first measured queue submission; freeze after final state display",
+    "native_run_performed": false,
+    "no_cross_phase_average": true,
+    "observation_symbol": "er567_benchmark",
+    "observation_words": [
+      "status",
+      "first_tick",
+      "last_tick",
+      "first_vblank",
+      "logic_vblank",
+      "present_vblank",
+      "first_presented",
+      "last_presented",
+      "input_hash",
+      "flags"
+    ],
+    "original_generator_sha256": "fd54b8669cd5556744e69140561d8de1f07a7edf3539d8981c1b18757531164d",
+    "production_source_modified": false,
+    "rules_source": "phase567/reference/generic_lockstep.c",
+    "rules_source_sha256": "5c2ccb056dcfbb0a15fb5665cad2f9ecfc91909977fbcc610ccb8f6d359f8913",
+    "start_tick": 54422,
+    "stop": "exact joined tick, then final displayed source tick",
+    "terminal_hold": "exact renderer committed tick; interrupt-enabled spin without returning to SDK frame loop",
+    "warmup_jobs": 40
+  },
+  "native_observation": {
+    "first_presented": 41,
+    "first_tick": 54422,
+    "first_vblank": 975,
+    "flags": 0,
+    "input_hash": 3260012549,
+    "last_presented": 641,
+    "last_tick": 55022,
+    "logic_vblank": 2494,
+    "present_vblank": 2496,
+    "status": 3
+  },
+  "omitted_states": 0,
+  "passed": true,
+  "perf": {
+    "base_logic": 55021,
+    "base_presented": 639,
+    "base_vblank": 2491,
+    "cache_drops": 0,
+    "cd": {
+      "count": 0,
+      "last_ms": 0,
+      "max_ms": 0,
+      "total_ms": 0
+    },
+    "cd_last_id": 0,
+    "cd_last_kind": 0,
+    "cd_last_tick": 0,
+    "cd_peak_id": 0,
+    "cd_peak_kind": 0,
+    "cd_peak_tick": 0,
+    "last_ms": 42489,
+    "logic": {
+      "count": 600,
+      "last_ms": 51,
+      "max_ms": 54,
+      "total_ms": 24912
+    },
+    "logic_tenths": 206,
+    "maps": {
+      "count": 602,
+      "last_ms": 1,
+      "max_ms": 1,
+      "total_ms": 109
+    },
+    "max_gap_ms": 56,
+    "presented_tenths": 206,
+    "slave": {
+      "count": 602,
+      "last_ms": 0,
+      "max_ms": 1,
+      "total_ms": 251
+    },
+    "sound": {
+      "count": 1202,
+      "last_ms": 0,
+      "max_ms": 1,
+      "total_ms": 69
+    },
+    "sprites": {
+      "count": 602,
+      "last_ms": 3,
+      "max_ms": 7,
+      "total_ms": 1917
+    },
+    "vram": {
+      "count": 0,
+      "last_ms": 0,
+      "max_ms": 0,
+      "total_ms": 0
+    }
+  },
+  "phase": 5,
+  "physical_saturn_tested": false,
+  "quit_acknowledged": true,
+  "schema": "r04-fixed-input-native-benchmark-result-1",
+  "scope": "Separate deterministic native diagnostic; not release continuity or physical Saturn",
+  "state_loads": false,
+  "terminal_displayed_tick": 55022,
+  "terminal_tick": 55022,
+  "timing": {
+    "emulated_seconds": 25.423684,
+    "logic_frt_invalid": 0,
+    "logic_frt_total_ms": 24912,
+    "logic_frt_wraps": 0,
+    "logic_mean_ms": 41.52,
+    "mean_present_interval_ms": 42.37280666666667,
+    "note": "Concurrent worker and master timings are not additive; CD and VRAM are nested graphics measurements.",
+    "presented_states": 600,
+    "presented_states_per_emulated_second": 23.60004159900666,
+    "stage_ms_per_job": {
+      "cd": 0.0,
+      "logic": 41.52,
+      "maps": 0.18166666666666667,
+      "slave": 0.41833333333333333,
+      "sound": 0.115,
+      "sprites": 3.195,
+      "vram": 0.0
+    },
+    "vblank_fields_to_final_presentation": 1521,
+    "vblank_fields_to_last_join": 1519
+  }
+}

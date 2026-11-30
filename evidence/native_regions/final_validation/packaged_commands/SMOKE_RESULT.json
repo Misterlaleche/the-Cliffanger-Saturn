@@ -1,0 +1,17 @@
+{
+  "format": "cliffanger-packaged-native-region-commands-v1",
+  "passed": true,
+  "packaged_tools_used": true,
+  "profile_variant_source_root": "/workspace/scratch/8193d2d3004a/source",
+  "profile_states": 1920,
+  "profile_different_states": 0,
+  "all_profile_counts_and_pc_rows_identical_to_selected_final": true,
+  "profile_binary_sha256": "0de1f8d183091e1d23c77aac7d0d749cc74a57ae4e01254c1cc63d7b0993798e",
+  "profile_binary_identical_to_final": true,
+  "contract_configurations": 3,
+  "contract_source_unchanged": true,
+  "contract_original_probe_explicit": "/workspace/scratch/8193d2d3004a/repository/verification_tools/engine_scale/kernel_contract/contract_probe.c",
+  "contract_probe_sha256": "017dabcd71d42872e84b28b55f91524bc76828d08fa764aa6823b5b7226cbaf9",
+  "global_final_receipt_unmodified": true,
+  "scope": "Smoke execution from the packaged tool paths with explicit --variant-source-root and --original-probe; no emulator."
+}

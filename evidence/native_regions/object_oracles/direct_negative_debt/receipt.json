@@ -1,0 +1,45 @@
+{
+  "command": [
+    "cc",
+    "-O2",
+    "-std=gnu99",
+    "-DER_TRANSLATE",
+    "-DER34_DISABLE_CPU",
+    "-I/workspace/scratch/8193d2d3004a/object_native/direct_negative_debt",
+    "-I/workspace/scratch/8193d2d3004a/object_native",
+    "-I/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic",
+    "-I/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/include",
+    "/workspace/scratch/8193d2d3004a/object_native/direct_negative_debt/oracle.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/m68k.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/ops_arith.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/ops_bit.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/ops_control.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/ops_logic.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/ops_move.c",
+    "-o",
+    "/workspace/scratch/8193d2d3004a/object_native/direct_negative_debt/oracle"
+  ],
+  "run": [
+    "/workspace/scratch/8193d2d3004a/object_native/direct_negative_debt/oracle",
+    "smoke"
+  ],
+  "cwd": "/workspace/scratch/5ff592c17efa/performance_recovery/work",
+  "control_source": "/workspace/scratch/5ff592c17efa/performance_recovery/work",
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "budget overshoot pc=06090a\n",
+  "source_unchanged": true,
+  "input_unchanged": true,
+  "inputs_manifest_sha256": "edeaa86648b0c59582d1b40d69b5e6e8aacda10bd698526ed939b3ecb4f0f03f",
+  "inputs": {
+    "er_native_objects.inc": "d33f8e6674bb7fbce98b62994c25fc1ffa1586ec27efe5998f8c52e9341d017e",
+    "oracle.c": "2c02bd591281ff27bf3d1115a5133ee7cdead1810ce386792f3544691a7e7759",
+    "oracle_fast.inc": "5896196a9b07c7def7e3ecbf6d5722b77c0d24e14ed11b8e998cb4f9fdbaa34c",
+    "oracle_board.inc": "0e9d54fc4e92bfed1a1056a42b80fd3069cae523f5d88a3f8c765a2dd125f0ec"
+  },
+  "decoder_sha256": "72c2c28092728e049f242e4afbcdf1065b048fa723cbb7eeaf9d1f42cf3b4ca1",
+  "rom_sha256": "899cda0a02f78a2adca384162d868a86c0523e904f99f68b64bcdab308538ffe",
+  "mutant": "debt",
+  "header_sha256": "d33f8e6674bb7fbce98b62994c25fc1ffa1586ec27efe5998f8c52e9341d017e",
+  "oracle_sha256": "2c02bd591281ff27bf3d1115a5133ee7cdead1810ce386792f3544691a7e7759"
+}

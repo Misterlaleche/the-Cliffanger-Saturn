@@ -1,0 +1,7 @@
+{
+  "status": "rejected",
+  "reason": "Native F7 logic regressed 1.298218330572376 percent; presentation regressed 1.2609649122807043 percent",
+  "kernel_sha256": "94332763fac434521796622cbb336a21bf18588de401aef7f88f733593fe18cb",
+  "semantics": "Full matrix, alias/interior matrix and 1920 full late host states pass; native terminal ERB exact",
+  "next_hypothesis": "SH2 inspection finds 421 instructions of hoisted address setup in V1; retain guest access order but compute a canonical actor RAM pointer once and use literal offsets."
+}

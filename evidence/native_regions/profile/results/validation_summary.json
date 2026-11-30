@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "originals_unchanged": true,
+  "build_receipt_sha256": "ac3a306a37697a63e01b0bb55d0abbc169c38ecf81fe5c14d3095d3569663f4a",
+  "profile_sha256": "1994e126ba7d37f112da9ab36a2c6d4e2f5857f48f188d0b5aa1db655cc703a4",
+  "phases": [
+    {
+      "phase": 7,
+      "passed": true,
+      "measured_jobs": 600
+    },
+    {
+      "phase": 5,
+      "passed": true,
+      "measured_jobs": 600
+    },
+    {
+      "phase": 6,
+      "passed": true,
+      "measured_jobs": 600
+    }
+  ]
+}

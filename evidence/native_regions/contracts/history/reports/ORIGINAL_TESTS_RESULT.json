@@ -1,0 +1,312 @@
+{
+  "passed": true,
+  "original_test_count": 193,
+  "executed_test_count": 193,
+  "module_count": 42,
+  "source_root": "/workspace/scratch/8193d2d3004a/source",
+  "source_unchanged": true,
+  "source_files_compared": 308,
+  "changed_sources": [],
+  "all_log_hashes_verified": true,
+  "summary_path": "/tmp/cliffanger_region_8193/original_tests_object_01/summary.json",
+  "summary_sha256": "15c14315e9253516e33c358d66f67a3791e19a8bb7029a9019db307194510fdf",
+  "source_before_sha256": "bba894d5fad1c161c5c2df6e06ea6680e5590618963c817da3be52e36177127f",
+  "header_sha256": "463848f703e69cb1689aab3b7071c6d9c4746929851b5844dfba7ee7a5ee6ded",
+  "gate_sha256": "28eb8d8972d288370e2e34a9a394a1696c2919dfeb618a58442f33cb68139ba4",
+  "modules": [
+    {
+      "module": "tests/test_audio_bank.py",
+      "tests": 2,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "d076594c5f5a754be967c98fd2bd626009e228c392628e740419e06056dc6d4f"
+    },
+    {
+      "module": "tests/test_logic_clock.py",
+      "tests": 5,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "9a327c1ff38aae7ad1f62fd4e8436ac7afc13569532726b39cdef8e4f91eb547"
+    },
+    {
+      "module": "tests/test_phase2_assets.py",
+      "tests": 13,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "5035cf7130a54eecda648d2af20f365869c1a2518e9aebe0abead56665dc4c0c"
+    },
+    {
+      "module": "tests/test_phase34_audio_backend.py",
+      "tests": 4,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "55875a1bec31ce7513b2b3b3d647cc7dc5b30bb4b4d5a2711fc3fcf8d6473fce"
+    },
+    {
+      "module": "tests/test_phase34_build_gates.py",
+      "tests": 2,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "68af653b9cf551f3e2a6fc316d231d7acfd6e81c4a45ea5a7b11cb037ba34302"
+    },
+    {
+      "module": "tests/test_phase34_cpu.py",
+      "tests": 3,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "cb06c4c6066f442049d9e80ffa058cf79607502214a51ac14c9e1f80e7ce84ea"
+    },
+    {
+      "module": "tests/test_phase34_cpu_color.py",
+      "tests": 1,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "0fd7f85e8c7ea9b1d74ec3bd3da31d11b3efe1aef34ce116eeebcc023afe85b0"
+    },
+    {
+      "module": "tests/test_phase34_graphics.py",
+      "tests": 4,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "3bc64dfa2cb35a52c4722c9ac1d79293a9278090daa1404b7c794de460c0edc5"
+    },
+    {
+      "module": "tests/test_phase34_main_adapter.py",
+      "tests": 1,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "c179c2dcf3e23c2194d3d5b130d9e3ce826c499f6dbdf67b489c8acda495d1dd"
+    },
+    {
+      "module": "tests/test_phase34_native_controller.py",
+      "tests": 8,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "851735801a019295aeafae126c6a26d844ffcddb5212c9305bb9037113dc5878"
+    },
+    {
+      "module": "tests/test_phase34_runner.py",
+      "tests": 1,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "3340697292136486177d36c8aabf8f733f361b9d7df6996dde69c4594e875c39"
+    },
+    {
+      "module": "tests/test_raster_lines.py",
+      "tests": 3,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "39f1d665b26a26d54dd5638da77cb7efee553e0a2c6d46d13d9f9dc3967d3a01"
+    },
+    {
+      "module": "tests/test_render_memory.py",
+      "tests": 8,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "2bf2d2bd6d9f7aea605355b5c7e3704b5be0795100f7b5be5f221dd33ae91bf7"
+    },
+    {
+      "module": "tests/test_rom_cache.py",
+      "tests": 5,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "87b3ae4f802e336f8d1f9af62d13cdfcde305a8b9542108ba1c971105af4972b"
+    },
+    {
+      "module": "tests/test_scene.py",
+      "tests": 4,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "8e676cd90e080678137058035efc08fcfe41bdc364f65541131e7f11f612368b"
+    },
+    {
+      "module": "tests/test_sprite_cache.py",
+      "tests": 5,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "0f60ae0c52b94f21b9ca49da0d3225c3c533393d756d5d16138abad3bf975a3f"
+    },
+    {
+      "module": "tests/test_stage567_actor_full.py",
+      "tests": 2,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "a4dac5ab6e1a38dc2364fdec8cc1d91dfa63e08a16406cc3494af7f122c6189e"
+    },
+    {
+      "module": "tests/test_stage567_actor_prefix.py",
+      "tests": 3,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "27433ac22ca1b169bbc0f029e6d5d05d307f2f5266df30f030affcbded5f2691"
+    },
+    {
+      "module": "tests/test_stage567_collision_compact.py",
+      "tests": 5,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "0444a9793b37a496b5f04bfb66a290547fe7201879a88135759bf013512e5a8b"
+    },
+    {
+      "module": "tests/test_stage567_collision_cpu.py",
+      "tests": 2,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "f34a4ac2f41b23da7ffee7d07ceef95058307120f5268cee2f6698e076789bab"
+    },
+    {
+      "module": "tests/test_stage567_collision_dispatch.py",
+      "tests": 6,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "a56355854741dc090a8c0cbc6f82fcc32dd685b9006241836c7e0eef07666d51"
+    },
+    {
+      "module": "tests/test_stage567_cpu.py",
+      "tests": 2,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "ff0d212b508e4c3360fda7f672de0d9b9d6c0b72add45136cb3a0dd2d7328c47"
+    },
+    {
+      "module": "tests/test_stage567_diagnostic.py",
+      "tests": 2,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "e0493327b60aa0505427c179e377854f5bdb40618f12c3295346274a0c3b737a"
+    },
+    {
+      "module": "tests/test_stage567_disc.py",
+      "tests": 1,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "5e7f8c54ee0b2a41ed02bf031ad7b4f8ebcff7ee5a5ade6204a494aa6d0338f8"
+    },
+    {
+      "module": "tests/test_stage567_gateway.py",
+      "tests": 1,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "9574af6144293fa7a309ecbc8457d23d77ee155f1a1e060bc953af19a247f4c7"
+    },
+    {
+      "module": "tests/test_stage567_graphics.py",
+      "tests": 12,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "cc920bb9a8af265c9f6fa4d7f25b3c1d9f2108d96114b7cce1087c4ba6a04cb6"
+    },
+    {
+      "module": "tests/test_stage567_map_cpu.py",
+      "tests": 2,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "1c15cde93357a7a940fcd4f7f163d37c653511d9034c66d4ea0493ad422f0620"
+    },
+    {
+      "module": "tests/test_stage567_native_controller.py",
+      "tests": 3,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "61c15ab48a4a933030f4333f20afb24c310836236d3510d0972094b207a7a5a3"
+    },
+    {
+      "module": "tests/test_stage567_overlay_build.py",
+      "tests": 1,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "72542a8a3a68532fa85c7f1c47125b44e4f5b6e5c93f51ed3c57221b98f52953"
+    },
+    {
+      "module": "tests/test_stage567_pack.py",
+      "tests": 6,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "85d54e9ae3c7d895e72b56d24b9f97fa0af7d8be35a2d053b9681fb477e991b2"
+    },
+    {
+      "module": "tests/test_stage567_perf_benchmark.py",
+      "tests": 17,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "765e38e86165ee1a2b8a3ad15968c1242c01cefa859ebef74708ad0ffbb6f5ec"
+    },
+    {
+      "module": "tests/test_stage567_resources.py",
+      "tests": 1,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "be46a61dd9e9d7b71ba33ef8e09c8f09a122a273556b247bec04045cb7900158"
+    },
+    {
+      "module": "tests/test_stage567_scroll_fusion.py",
+      "tests": 2,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "cec61b95960acb0526bfa10f803095cce9dd617ef8e385558bfc55c155df3621"
+    },
+    {
+      "module": "tests/test_stage567_sequence.py",
+      "tests": 1,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "c5d17455190dc9ed854cda0c6c33b134247283f6227f6461add3cf7d8e4967f7"
+    },
+    {
+      "module": "tests/test_viewport.py",
+      "tests": 4,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "872ca7eab61362ea48ed01297e56977e3c0b81db2401eea8d3d6c73354ca032f"
+    },
+    {
+      "module": "phase34/tests/test_module.py",
+      "tests": 2,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "5718e0ca90b3b9e1c61e32a1708baebf5ab1278d2594dc2ee369ae8303e826a3"
+    },
+    {
+      "module": "phase34/tests/test_route.py",
+      "tests": 3,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "5be900f89f21560976fe23a92728103e5521ccf51cf32f1e01023784a867187c"
+    },
+    {
+      "module": "phase34/tests/test_stage_assets.py",
+      "tests": 7,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "c96a746010730a98014de2db01e12226fcc0b2f0c53d8fb6e96ccdd37db0d5b0"
+    },
+    {
+      "module": "phase34/tests/test_stage_audio.py",
+      "tests": 11,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "dd129c9b93d4969c5aa0fdaab87e1e85a0c154e0ac5a3a0829bb35f192ecc939"
+    },
+    {
+      "module": "phase567/tests/test_audio_backend.py",
+      "tests": 13,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "3dd5f978f9cd942a876acb3a73abacf9cf82f3968045f5a44a4a1bbe063fb619"
+    },
+    {
+      "module": "phase567/tests/test_stage_audio.py",
+      "tests": 11,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "f634cf86c1e2e4961828ee3c4b69a3e33bc542aef64f61b2721485449c536e26"
+    },
+    {
+      "module": "phase567/reference/test_reference.py",
+      "tests": 4,
+      "exit_code": 0,
+      "passed": true,
+      "log_sha256": "444175ca853fc35d70e9bac2a226c279d077bc178968e6fa528017506ed6e5d1"
+    }
+  ]
+}

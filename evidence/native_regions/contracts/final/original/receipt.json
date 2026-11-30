@@ -1,0 +1,252 @@
+{
+  "passed": true,
+  "source": "/workspace/scratch/8193d2d3004a/source",
+  "original": "/workspace/scratch/8193d2d3004a/source",
+  "source_inputs_sha256": {
+    "/workspace/scratch/8193d2d3004a/repository/verification_tools/engine_scale/kernel_contract/contract_probe.c": "c26b9f6c55ca591a6a9027c5cc456cc2bc0be48db76d376bb8fe70293774050f",
+    "/workspace/scratch/8193d2d3004a/source/tests/test_stage567_gateway.py": "71a240be7e99a0df8b58ae0ea1803fc89a391f7f6029e516ae45e65f1e72418e",
+    "/workspace/scratch/8193d2d3004a/source/tools/phase567_perf/actor_prefix_gateway.c": "96d7be7f031135c53898724c904b3115ed121527ffd831742ec0bafe81e41768",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/m68k.c": "f6e0f82a46557a3e76198fef51d9a9313cf830ba418780c184e46e992c70378b",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_arith.c": "0a331a6e6fc3778be6ad689f822c0d54420663c693989d37afa3d5cb3404e99e",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_bit.c": "7a0cf826822a9f51727ec4c4660b4f68189c5fbe57c0a7a635896eb3103b33ee",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_control.c": "dfc5efb985ef22d0ef07a645660ee9e4518f84e18eb71df7cf89d384379cbff2",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_logic.c": "1912091e26208ae7fd2151dc24934093f8f2af79fc534a09fd3905aafdecc0bd",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_move.c": "e36c29f4051de06154103dc36c4b1b8b07cad060b3a53d8de4c13b38a7be73f0",
+    "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/source/phase567/cpu/INTEGRACION_R04.md": "04672085165b4be024ec5215e7c6bb91e8f319031313d63661a835ac5111bd75",
+    "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/source/phase567/cpu/er567_actor_full.inc": "fe902f64d96eb5649979f20af7e2713a44f8bf75cba84889bcf8b3a8dcb77b8f",
+    "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/source/phase567/cpu/er567_actor_full_data.inc": "f470cf8b12ac13994bc135dedb67414ac7f4de9ab92eccadaf9ba3b7a5b2928f",
+    "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/source/phase567/cpu/er567_actor_prefix.inc": "7d079f1f8f3214288d4ca3217dc676e6f8a322d8c231307ab218247625902ea8",
+    "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/source/phase567/cpu/er567_board.c": "8cf1a97f3afddf08a5d12421017b6062247c862d0b4147ce0725f3182b6c021c",
+    "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/source/phase567/cpu/er567_collision.inc": "9286e401e9762c84a66b64a17b553fe6654b135171f81c6bc7524e45d605cae3",
+    "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/source/phase567/cpu/er567_collision_compact.inc": "faeb38854cc453136b1f5447d6fea3e7785e3d857d56430184d1faa02aac1108",
+    "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/source/phase567/cpu/er567_collision_dispatch.inc": "27f04568870b945899c78e794bea2f9cab6aa8c6f5a30624c9ebbdc0170cd688",
+    "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/source/phase567/cpu/er567_collision_words.inc": "44189d9f81d16112c1f78d433fff7d649a558eb7e8e488c983badbb1e9b4c0a4",
+    "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/source/phase567/cpu/er567_map_continuation.inc": "4e6f4c2639e8c4b8494898a25723bc7cba1bd815455db59c34ae81b4d2a51fa6",
+    "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/source/phase567/cpu/er567_overlay.c": "f3dd16c2df9a1ed526dad3a21effc44480736a6f9bc28e233f2f2487e7d42185",
+    "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/source/phase567/cpu/er567_scroll.inc": "939bf4ab4e467da21aac5f8d0b06478c30ff2eab0eb8a60ef82cb62d7822760d",
+    "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/source/phase567/cpu/er567_scroll_bulk.c": "9dc302bba48e1c4d2d29eaffe10df9bc2a6abe9d251374e6555cb4bc27902820",
+    "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/source/phase567/cpu/er_exact_legacy_membership.inc": "ae451f00b34c96e279faec8f460f077b5306c6574752457a4a3137befa1bc78e",
+    "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/source/phase567/cpu/er_local_fast.inc": "28eb8d8972d288370e2e34a9a394a1696c2919dfeb618a58442f33cb68139ba4",
+    "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/source/phase567/cpu/er_local_forms.inc": "9de87e8716123b96435d1d5fce4d4b1a2721d5ea50b1eff9530f16daa7e06eb0",
+    "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/source/phase567/cpu/er_native_board.inc": "dc5e3a3a8d73e9aa3a4555a85f96697a34a9affd76032aa258ad359903663504",
+    "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/source/phase567/cpu/er_native_objects.inc": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+    "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/source/phase567/cpu/er_native_pages.inc": "3f2000f5c90f225f6d41371a7465914cfed273913bcbedde08fa686e8a5953be",
+    "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/source/phase567/cpu/er_scale_actor.inc": "a0e50def81bc185cc0a3eaffcbe1370019e99efb5533c5d1bad68e3ac717e1f8",
+    "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/source/phase567/cpu/er_scale_overlay_context.inc": "ed72d0dc1e517475187f37cc187aa62d25ff6a39d637cb1eb98fa8596b1cec25"
+  },
+  "source_inputs_unchanged": true,
+  "original_fixture_expectations_unchanged": true,
+  "records": [
+    {
+      "name": "probe_default",
+      "compile_command": [
+        "cc",
+        "-O1",
+        "-DER_TRANSLATE",
+        "-DER13_OVERLAY_HOST_TEST",
+        "-I/workspace/scratch/8193d2d3004a/source/project/logic",
+        "-I/workspace/scratch/8193d2d3004a/source/project/logic/core/include",
+        "-I/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/source/phase567/cpu",
+        "/workspace/scratch/8193d2d3004a/repository/verification_tools/engine_scale/kernel_contract/contract_probe.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/m68k.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_arith.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_bit.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_control.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_logic.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_move.c",
+        "-o",
+        "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/probe_default"
+      ],
+      "compile_exit": 0,
+      "run_command": [
+        "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/probe_default"
+      ],
+      "run_exit": 0,
+      "stdout": "{\"cases\":12,\"custom_callback_contract\":true}\n",
+      "stderr": "",
+      "binary_sha256": "af75eff97ac3cd8c812650e918fabdf6b46104663b9f987fb04746a52e7f32cc"
+    },
+    {
+      "name": "probe_trusted",
+      "compile_command": [
+        "cc",
+        "-O1",
+        "-DER_TRANSLATE",
+        "-DER13_OVERLAY_HOST_TEST",
+        "-I/workspace/scratch/8193d2d3004a/source/project/logic",
+        "-I/workspace/scratch/8193d2d3004a/source/project/logic/core/include",
+        "-I/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/source/phase567/cpu",
+        "-DER_SCALE_RESIDENT_KERNELS",
+        "-DER_TEST_TRUSTED_API",
+        "/workspace/scratch/8193d2d3004a/repository/verification_tools/engine_scale/kernel_contract/contract_probe.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/m68k.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_arith.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_bit.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_control.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_logic.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_move.c",
+        "-o",
+        "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/probe_trusted"
+      ],
+      "compile_exit": 0,
+      "run_command": [
+        "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/probe_trusted"
+      ],
+      "run_exit": 0,
+      "stdout": "{\"cases\":23,\"custom_callback_contract\":true}\n",
+      "stderr": "",
+      "binary_sha256": "03cb513b490caad9cf2993f8b73ec52cbf295b189c8f5226f005013eb8809bb6"
+    },
+    {
+      "name": "probe_disabled",
+      "compile_command": [
+        "cc",
+        "-O1",
+        "-DER_TRANSLATE",
+        "-DER13_OVERLAY_HOST_TEST",
+        "-I/workspace/scratch/8193d2d3004a/source/project/logic",
+        "-I/workspace/scratch/8193d2d3004a/source/project/logic/core/include",
+        "-I/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/source/phase567/cpu",
+        "-DER_SCALE_RESIDENT_KERNELS",
+        "-DER_TEST_TRUSTED_API",
+        "-DER567_DISABLE_CPU",
+        "/workspace/scratch/8193d2d3004a/repository/verification_tools/engine_scale/kernel_contract/contract_probe.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/m68k.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_arith.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_bit.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_control.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_logic.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_move.c",
+        "-o",
+        "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/probe_disabled"
+      ],
+      "compile_exit": 0,
+      "run_command": [
+        "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/probe_disabled"
+      ],
+      "run_exit": 0,
+      "stdout": "{\"cases\":23,\"custom_callback_contract\":true}\n",
+      "stderr": "",
+      "binary_sha256": "e2993b797a3131404b1fca0d3ba4789f1b75b99ef3321beda1234dffd0d6b5cb"
+    },
+    {
+      "name": "gateway_default",
+      "compile_command": [
+        "cc",
+        "-O1",
+        "-DER_TRANSLATE",
+        "-DER13_OVERLAY_HOST_TEST",
+        "-I/workspace/scratch/8193d2d3004a/source/project/logic",
+        "-I/workspace/scratch/8193d2d3004a/source/project/logic/core/include",
+        "-I/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/source/phase567/cpu",
+        "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/gateway.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/m68k.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_arith.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_bit.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_control.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_logic.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_move.c",
+        "-o",
+        "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/gateway_default"
+      ],
+      "compile_exit": 0,
+      "run_command": [
+        "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/gateway_default"
+      ],
+      "run_exit": 0,
+      "stdout": "gateway: eight admitted/declined/uninstalled entries; four outside boundaries; frozen precedence and pending routes preserved\n",
+      "stderr": "",
+      "binary_sha256": "3940acef5184cde6bde3f9e4a7be5ff3e95538cf3f35cf2cbb54d80ecd3ecdb3"
+    },
+    {
+      "name": "gateway_trusted",
+      "compile_command": [
+        "cc",
+        "-O1",
+        "-DER_TRANSLATE",
+        "-DER13_OVERLAY_HOST_TEST",
+        "-I/workspace/scratch/8193d2d3004a/source/project/logic",
+        "-I/workspace/scratch/8193d2d3004a/source/project/logic/core/include",
+        "-I/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/source/phase567/cpu",
+        "-DER_SCALE_RESIDENT_KERNELS",
+        "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/gateway.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/m68k.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_arith.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_bit.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_control.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_logic.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_move.c",
+        "-o",
+        "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/gateway_trusted"
+      ],
+      "compile_exit": 0,
+      "run_command": [
+        "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/gateway_trusted"
+      ],
+      "run_exit": 0,
+      "stdout": "gateway: eight admitted/declined/uninstalled entries; four outside boundaries; frozen precedence and pending routes preserved\n",
+      "stderr": "",
+      "binary_sha256": "a0f0904345c9663a8f04daa092db34dddf5003195172524dca0f084a77277e0b"
+    },
+    {
+      "name": "actor_gateway_default",
+      "compile_command": [
+        "cc",
+        "-O1",
+        "-DER_TRANSLATE",
+        "-DER13_OVERLAY_HOST_TEST",
+        "-I/workspace/scratch/8193d2d3004a/source/project/logic",
+        "-I/workspace/scratch/8193d2d3004a/source/project/logic/core/include",
+        "-I/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/source/phase567/cpu",
+        "/workspace/scratch/8193d2d3004a/source/tools/phase567_perf/actor_prefix_gateway.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/m68k.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_arith.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_bit.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_control.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_logic.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_move.c",
+        "-o",
+        "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/actor_gateway_default"
+      ],
+      "compile_exit": 0,
+      "run_command": [
+        "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/actor_gateway_default"
+      ],
+      "run_exit": 0,
+      "stdout": "gateway: seventeen admitted/declined/uninstalled entries; six outside boundaries; complete actor range precedence; frozen precedence and pending routes preserved\n",
+      "stderr": "",
+      "binary_sha256": "09bcfa481f8c1e2c962fb4d4bdb6bd9228b76f50ba9037667b1c9e8e4c8c11d2"
+    },
+    {
+      "name": "actor_gateway_trusted",
+      "compile_command": [
+        "cc",
+        "-O1",
+        "-DER_TRANSLATE",
+        "-DER13_OVERLAY_HOST_TEST",
+        "-I/workspace/scratch/8193d2d3004a/source/project/logic",
+        "-I/workspace/scratch/8193d2d3004a/source/project/logic/core/include",
+        "-I/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/source/phase567/cpu",
+        "-DER_SCALE_RESIDENT_KERNELS",
+        "/workspace/scratch/8193d2d3004a/source/tools/phase567_perf/actor_prefix_gateway.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/m68k.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_arith.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_bit.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_control.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_logic.c",
+        "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_move.c",
+        "-o",
+        "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/actor_gateway_trusted"
+      ],
+      "compile_exit": 0,
+      "run_command": [
+        "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/actor_gateway_trusted"
+      ],
+      "run_exit": 0,
+      "stdout": "gateway: seventeen admitted/declined/uninstalled entries; six outside boundaries; complete actor range precedence; frozen precedence and pending routes preserved\n",
+      "stderr": "",
+      "binary_sha256": "198c86906f3ff25cfbd61b1066d8ab6487dcd24a392e7d4f48b8780c360086d6"
+    }
+  ],
+  "scope": "Installed callback, trust/revocation and gateway contract; no native timing claim."
+}

@@ -1,10 +1,14 @@
 {
-  "base": "R04 complete source/reference union plus accumulated R05, R06 and compact-engine changes",
+  "base": "R04 complete source/reference union plus accumulated R05, R06, compact-engine and native-object changes",
   "engine_scale_base_commit": "9d0293255f759e2ef538429827c405714d16f093",
   "files": {
     "README_ENGINE_SCALE.md": {
       "bytes": 966,
       "sha256": "dac64b399e3f64bcfea2da62826351b027dbd742a47f2ab188f9ebdc3b1b6db4"
+    },
+    "README_NATIVE_REGIONS.md": {
+      "bytes": 1060,
+      "sha256": "f2af8b512bad88b641a249b8bb52222a4af1d2c2daf4999c6a0843f6ea8e2ba1"
     },
     "README_R05.md": {
       "bytes": 12883,
@@ -79,8 +83,8 @@
       "sha256": "ae451f00b34c96e279faec8f460f077b5306c6574752457a4a3137befa1bc78e"
     },
     "phase567/cpu/er_local_fast.inc": {
-      "bytes": 29446,
-      "sha256": "9d42686109db83e4fbb3f60816a2896d82785296dcf265134c7ddefba2af579f"
+      "bytes": 29980,
+      "sha256": "28eb8d8972d288370e2e34a9a394a1696c2919dfeb618a58442f33cb68139ba4"
     },
     "phase567/cpu/er_local_forms.inc": {
       "bytes": 202,
@@ -89,6 +93,10 @@
     "phase567/cpu/er_native_board.inc": {
       "bytes": 16048,
       "sha256": "dc5e3a3a8d73e9aa3a4555a85f96697a34a9affd76032aa258ad359903663504"
+    },
+    "phase567/cpu/er_native_objects.inc": {
+      "bytes": 21162,
+      "sha256": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852"
     },
     "phase567/cpu/er_native_pages.inc": {
       "bytes": 1112203,
@@ -175,7 +183,8 @@
       "sha256": "66e23b4c5b2817a02459167f4c2e2adb8c6922fbab4515c09edffa847b71e1ad"
     }
   },
-  "format": "edrandy-r06-incremental-union-1",
+  "format": "edrandy-r07-incremental-union-1",
   "r05_commit": "9c562f32795bc307633048497ab1714c04797efb",
-  "scope": "Current cumulative source overlay; historical R06 manifests remain unchanged."
+  "scope": "Current cumulative source overlay; historical R06 manifests remain unchanged.",
+  "native_regions_performance_control_commit": "808d2ea8141cf960d965a2dd16e493b5a01f7258"
 }

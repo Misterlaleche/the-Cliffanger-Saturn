@@ -1,0 +1,117 @@
+{
+  "format": "cliffanger-current-residual-validation-v1",
+  "checkpoint_commit": "808d2ea8141cf960d965a2dd16e493b5a01f7258",
+  "phase": 6,
+  "checkpoint": "68400_sample",
+  "checkpoint_sha256": "23fc0ff35469ad005a8f1ef577049928b3aa3774a834fec8a7d3deef1f60e09b",
+  "start": 68400,
+  "end": 69040,
+  "warmup_jobs": 40,
+  "measured_jobs": 600,
+  "joined_states": 640,
+  "schema": {
+    "cpu": 146,
+    "cpu_extra": 68,
+    "board": 53336,
+    "ports": 512,
+    "device": 24,
+    "map_dirty": 32,
+    "row_dirty": 16,
+    "pal_dirty": 8,
+    "pal_generation": 4,
+    "raster": 550,
+    "visible_rows": 2048,
+    "board_ram_offset": 32800
+  },
+  "frame_bytes": 56744,
+  "different_frames": 0,
+  "first_differences": [],
+  "stream_sha256": {
+    "current": "cb01b2d404c61ab9f7721b1211b695e173ac04854132ed809dce0cdb294f941a",
+    "profile": "cb01b2d404c61ab9f7721b1211b695e173ac04854132ed809dce0cdb294f941a"
+  },
+  "measured_stream_sha256": {
+    "current": "94a3e3f16bd0b2fde0f711556266b014caf529c73c872ae0604af1affadf99f4",
+    "profile": "94a3e3f16bd0b2fde0f711556266b014caf529c73c872ae0604af1affadf99f4"
+  },
+  "final_erb_sha256": {
+    "current": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+    "profile": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff"
+  },
+  "native_accepted_final_erb_sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+  "commands": {
+    "current": [
+      "/workspace/scratch/5ff592c17efa/performance_recovery/combined_host/kernels_contract/host/candidate/replay",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/evidence/r03/route/68400_sample.erb",
+      "68400",
+      "69040",
+      "/tmp/cliffanger_profile_8193_final/results/f6/current"
+    ],
+    "profile": [
+      "/tmp/cliffanger_profile_8193_final/profile",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/evidence/r03/route/68400_sample.erb",
+      "68400",
+      "69040",
+      "/tmp/cliffanger_profile_8193_final/results/f6/profile"
+    ]
+  },
+  "cwd": "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base",
+  "exit_codes": {
+    "current": 0,
+    "profile": 0
+  },
+  "run_info": {
+    "current": {
+      "overlay_active_at_end": true,
+      "terminal_tick": 69040
+    },
+    "profile": {
+      "overlay_active_at_end": true,
+      "terminal_tick": 69040
+    }
+  },
+  "counts": {
+    "format": "cliffanger-current-host-residual-v1",
+    "measured_jobs": 600,
+    "first_pre_step_tick": 68440,
+    "end_pre_step_tick_exclusive": 69040,
+    "extras": {
+      "local_form_0": 27834,
+      "local_form_1": 18610,
+      "local_form_2": 14865,
+      "local_form_3": 18668,
+      "local_form_4": 12251,
+      "local_form_5": 11952,
+      "actor_group_0": 0,
+      "actor_group_1": 0,
+      "actor_group_2": 0,
+      "actor_group_3": 0,
+      "actor_group_4": 0,
+      "actor_group_5": 0,
+      "actor_group_6": 0,
+      "actor_group_7": 0,
+      "actor_group_8": 0,
+      "generic_single_retirements": 634671,
+      "generic_delegated_calls": 0,
+      "generic_declines": 18309,
+      "generic_device_retirements": 1247,
+      "generic_exit_budget": 10348,
+      "generic_exit_legacy": 18700,
+      "generic_exit_phase2": 0,
+      "generic_exit_raster": 0,
+      "generic_exit_poll": 3584,
+      "generic_exit_prefix": 1194,
+      "generic_exit_decline": 17109,
+      "generic_exit_other": 0,
+      "execute_calls": 44540,
+      "execute_requested_guest_cycles": 33494080,
+      "core_poll_cancellations": 1792,
+      "core_poll_cancelled_budget": 756352,
+      "skipped_scanlines": 119860,
+      "scroll_groups": 0,
+      "scope_resets_after_fault": 0
+    }
+  },
+  "scope": "Host path/access/guest-cycle counts. No host timing or native milliseconds attribution.",
+  "passed": true
+}

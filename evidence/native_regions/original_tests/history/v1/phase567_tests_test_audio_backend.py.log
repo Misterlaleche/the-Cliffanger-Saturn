@@ -1,0 +1,18 @@
+test_allocation_error_stage_entry_and_return_to_legacy_file (test_audio_backend.LateStageAudio.test_allocation_error_stage_entry_and_return_to_legacy_file) ... ok
+test_busy_before_io_allows_real_time_tails_and_retry_after_partial_read (test_audio_backend.LateStageAudio.test_busy_before_io_allows_real_time_tails_and_retry_after_partial_read) ... ok
+test_canonical_fifo_has_no_unrouted_or_unresident_sound_through_reset (test_audio_backend.LateStageAudio.test_canonical_fifo_has_no_unrouted_or_unresident_sound_through_reset) ... ok
+test_container_out_of_bounds_is_rejected_before_dma_then_retried (test_audio_backend.LateStageAudio.test_container_out_of_bounds_is_rejected_before_dma_then_retried) ... ok
+test_container_streams_once_from_exact_member_range (test_audio_backend.LateStageAudio.test_container_streams_once_from_exact_member_range) ... ok
+test_delayed_final_boss_move_has_its_original_effect (test_audio_backend.LateStageAudio.test_delayed_final_boss_move_has_its_original_effect) ... ok
+test_every_retained_route_keeps_effects_audible_in_its_actual_section (test_audio_backend.LateStageAudio.test_every_retained_route_keeps_effects_audible_in_its_actual_section) ... ok
+test_exact_intro_pause_resume_and_steady_loop_uses_toc (test_audio_backend.LateStageAudio.test_exact_intro_pause_resume_and_steady_loop_uses_toc) ... ok
+test_full_install_both_phases_and_every_sound (test_audio_backend.LateStageAudio.test_full_install_both_phases_and_every_sound) ... ok
+test_late_stage_entry_publishes_original_effects (test_audio_backend.LateStageAudio.test_late_stage_entry_publishes_original_effects) ... ok
+test_music_off_preserves_voices_and_credits_control_selects_original_quiet_pcm (test_audio_backend.LateStageAudio.test_music_off_preserves_voices_and_credits_control_selects_original_quiet_pcm) ... ok
+test_new_tracks_and_corrected_track_eight_have_exact_intro_loop_and_retry (test_audio_backend.LateStageAudio.test_new_tracks_and_corrected_track_eight_have_exact_intro_loop_and_retry) ... ok
+test_two_successive_bank_changes_keep_live_prefix_and_retry_failed_second (test_audio_backend.LateStageAudio.test_two_successive_bank_changes_keep_live_prefix_and_retry_failed_second) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.555s
+
+OK

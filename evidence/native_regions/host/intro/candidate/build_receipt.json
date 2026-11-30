@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "command": [
+    "cc",
+    "-O2",
+    "-std=gnu99",
+    "-DER_TRANSLATE",
+    "-DER13_OVERLAY_HOST_TEST",
+    "-DER_EXPORT",
+    "-DER_SCALE_RESIDENT_KERNELS",
+    "-I/workspace/scratch/8193d2d3004a/source/project/logic",
+    "-I/workspace/scratch/8193d2d3004a/source/project/logic/core/include",
+    "/tmp/cliffanger_region_8193/host/boot/objects_final/candidate/replay.c",
+    "/tmp/cliffanger_region_8193/host/objects_actor_words_v3/source/phase567/cpu/er567_overlay.c",
+    "/tmp/cliffanger_region_8193/host/objects_actor_words_v3/frozen.o",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/m68k.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_arith.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_bit.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_control.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_logic.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_move.c",
+    "-o",
+    "/tmp/cliffanger_region_8193/host/boot/objects_final/candidate/replay"
+  ],
+  "binary_sha256": "dcfe44714946ccaa34e5ee7fbac477c0a121fec35a1848a0fa3a832a7c5b04c8",
+  "original_build_receipt_sha256": "257cc19e74e185c3387ddbf935b82943c435e8a85e00af771afc3b98f8bdc3ba",
+  "original_replay_sha256": "c09d1896a6c02e269789c5a1bf8094b9df19396f7b93bef0451a936a4ee545e6",
+  "input_replacement_inverse_exact": true,
+  "trusted_install_preserved": true,
+  "tool_sha256": {
+    "/workspace/scratch/8193d2d3004a/repository/verification_tools/engine_scale/early_regression/build_boot.py": "3ae2aa26b99a3e54bbe00459529c1aa31d72f997020b7fdf34a1743810e9e159",
+    "/workspace/scratch/8193d2d3004a/repository/verification_tools/engine_scale/early_regression/run_boot.py": "e45df17d30471b4eb444a7d86b6262e5b6dfcb52b1825ce8bfa66d649513419e",
+    "/workspace/scratch/8193d2d3004a/repository/verification_tools/engine_scale/early_regression/run_windows.py": "a2fcece931ca70be95613fcf28db33af58a1c7e859cbe7e414b00a76ec91ffc3"
+  }
+}

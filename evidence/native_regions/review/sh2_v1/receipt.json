@@ -1,0 +1,96 @@
+{
+  "scope": "Read-only static inspection of the linked SH-2 ELF; no emulation, no performance timing claim.",
+  "version": "v1",
+  "elf": "/tmp/cliffanger_region_8193/builds/objects_v1_f7/game.elf",
+  "elf_sha256": "ede83a5d8e7324aa3ffcb1c76b6b9ace3cb84c0a6f764ef177dcf589b13fe7d4",
+  "kernel": {
+    "address": 100751096,
+    "size": 14596,
+    "section": 2,
+    "type": 2
+  },
+  "kernel_code_sha256": "5f195463f146d528817f78bb58f6a86b7330028ac1381eae824f1159c110886f",
+  "core_symbols": {
+    "_cpu": {
+      "address": 101186112,
+      "size": 320,
+      "section": 6,
+      "type": 1
+    },
+    "_er09_run.lto_priv.309": {
+      "address": 100770904,
+      "size": 6758,
+      "section": 2,
+      "type": 2
+    },
+    "_er_scale_trusted_executor.lto_priv.338": {
+      "address": 101296312,
+      "size": 4,
+      "section": 6,
+      "type": 1
+    },
+    "_er13_overlay_executor": {
+      "address": 101189044,
+      "size": 4,
+      "section": 6,
+      "type": 1
+    }
+  },
+  "stack_local_reservation_bytes": 248,
+  "saved_registers": [
+    "r8",
+    "r9",
+    "r10",
+    "r11",
+    "r12",
+    "r13",
+    "r14",
+    "PR"
+  ],
+  "total_stack_frame_bytes": 280,
+  "post_guard_pre_dispatch_intervals": [
+    {
+      "start": "0x6015782",
+      "end_exclusive": "0x60158fa",
+      "instructions": 188,
+      "mnemonics": {
+        "mov.w": 10,
+        "mov": 21,
+        "mov.l": 71,
+        "extu.w": 2,
+        "add": 56,
+        "shlr": 26,
+        "and": 1,
+        "bra": 1
+      }
+    },
+    {
+      "start": "0x6015988",
+      "end_exclusive": "0x6015b5a",
+      "instructions": 233,
+      "mnemonics": {
+        "add": 83,
+        "mov": 35,
+        "mov.l": 81,
+        "mov.w": 25,
+        "and": 9
+      }
+    }
+  ],
+  "post_guard_pre_dispatch_instructions": 421,
+  "entry_through_success_guard_instructions": 65,
+  "sampled_pcs": [
+    {
+      "pc": "0x06015700",
+      "classification": "Function prologue; saves r11."
+    },
+    {
+      "pc": "0x06015788",
+      "classification": "After all guards; initializes local SR before preparatory address calculations."
+    },
+    {
+      "pc": "0x06015ae2",
+      "classification": "After all guards; preparatory address calculations before first PC switch comparison."
+    }
+  ]
+}

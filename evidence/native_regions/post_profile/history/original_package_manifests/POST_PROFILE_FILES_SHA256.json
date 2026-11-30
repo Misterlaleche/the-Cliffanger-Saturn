@@ -1,0 +1,87 @@
+{
+  "format": "cliffanger-explicit-post-profile-files-v1",
+  "builder_revision": "optional-variant-source-root",
+  "selected_variant": "final-v3-actor-words-unfiltered",
+  "files": {
+    "COMPARISON.json": {
+      "bytes": 40856,
+      "sha256": "98827bfeb35adfc866b32d49688f3dfc663cfc95af43224175d53ed7898e4cb3"
+    },
+    "FINAL_COMPARISON.json": {
+      "bytes": 109877,
+      "sha256": "2f97dc110b5b63f0c29e7c40087d2311df085c9a9dd391d3e331f6b78d15b925"
+    },
+    "FINAL_FILES_SHA256.json": {
+      "bytes": 1204,
+      "sha256": "869661589465051e18df6fd1e9eb497ce021e0fe3676d1e3d4f1bde0a8b14ff1"
+    },
+    "FINAL_RESULTS.md": {
+      "bytes": 4559,
+      "sha256": "1126cd72b70c5b66230094e5cedfebe24b25f1fbaf52eb08df0b5ae0e98c1a61"
+    },
+    "PORTABILITY.md": {
+      "bytes": 3212,
+      "sha256": "e96bbd154b81a3eff0f44445ddb4d4dc8ebf07cfa7fe8fc8cac170c6c7d7650f"
+    },
+    "PORTABILITY_RESULT.json": {
+      "bytes": 3741,
+      "sha256": "4ff2eb211738ac42ec015c9812e2d2a363aedf13835ec97b257a9b2cdbe3308e"
+    },
+    "POST_PROFILE_V4_FILES_SHA256.json": {
+      "bytes": 1457,
+      "sha256": "9a79a1829e8217654bc3408e6b5a4cb2f091bd6ec80244648e0ab9f84fc782e4"
+    },
+    "README.md": {
+      "bytes": 9724,
+      "sha256": "c638d383ec92e931f09c387f6a810b7215b40c4655b791319ee4fd767743eeba"
+    },
+    "V4_COMPARISON.json": {
+      "bytes": 34229,
+      "sha256": "d036e55c63733158a9d405325b63c6774a5b91ea6061c3a0b70079e13c78919a"
+    },
+    "V4_RESULTS.md": {
+      "bytes": 3714,
+      "sha256": "ca51709b47f36cd13e2b07fd7b36296edef4db4acf9f0afc464f1ef2bb140e39"
+    },
+    "build_post_profile.py": {
+      "bytes": 9381,
+      "sha256": "64e25ba5720c560920306f02d1a300ff7044dc8cfd4dc88f0b65cb9d78ec4a4c"
+    },
+    "post_counters.h": {
+      "bytes": 4789,
+      "sha256": "8cf35978a60b5f34af0e47c4528fe177741ef790fa756713e5aaf79f395ed542"
+    },
+    "run_post_profile.py": {
+      "bytes": 11062,
+      "sha256": "eeb431402bf9f39c73aee86726a4e4151a190f58dca76aa78f8b12e94beb709b"
+    },
+    "variant_control.json": {
+      "bytes": 1556,
+      "sha256": "c3441a8a70552d0f4f53335be29008530cd1776b5a582ab2eaed2034f72bc82c"
+    },
+    "variant_final.json": {
+      "bytes": 1093,
+      "sha256": "0041be056a59faa4258b6171abd1f91901ff686986d681312dfa5e20e5377aea"
+    },
+    "variant_v1.json": {
+      "bytes": 1083,
+      "sha256": "0a90c7c012d6157dc2e420fa0a9c7b4f5da5cbf9b53ee0e609db72854b4f0338"
+    },
+    "variant_v4.json": {
+      "bytes": 1311,
+      "sha256": "5613fcbfc463e255797b8dabcfc2bdd65722ec691f5110a2804ce7d65c458be5"
+    },
+    "versions/POST_PROFILE_FILES_SHA256_v1.json": {
+      "bytes": 1040,
+      "sha256": "424b3f2c021af7201953072817d0b877b9a028f9c0f56db272e67d5d711bdd51"
+    },
+    "versions/POST_PROFILE_V4_FILES_SHA256_pre_portability.json": {
+      "bytes": 909,
+      "sha256": "3e41f2aa790fa7502aac36eaf0dad72c9192893fdb614dd8f768adc1ce9ffbf4"
+    },
+    "versions/build_post_profile_v1.py": {
+      "bytes": 8607,
+      "sha256": "a4231faeecc543da6ef8df2a7b24b8e5ad6064efbadd701c67db7377138bb608"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "command": [
+    "cc",
+    "-O2",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-I/workspace/scratch/8193d2d3004a/object_native/heads_red_stub",
+    "/workspace/scratch/8193d2d3004a/object_native/heads_red_stub/heads_oracle.c",
+    "-o",
+    "/workspace/scratch/8193d2d3004a/object_native/heads_red_stub/heads_oracle"
+  ],
+  "run": [
+    "/workspace/scratch/8193d2d3004a/object_native/heads_red_stub/heads_oracle"
+  ],
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "membership mismatch pc=00060510 got=0 expected=1\n",
+  "kernel_unchanged": true,
+  "copied_inputs_unchanged": true,
+  "manifest_sha256": "114c55cfd75d9be74452386868a5f84f8b2f3c327ec7cfb6584108dc9dd53148",
+  "kernel": "/workspace/scratch/8193d2d3004a/object_native/er_native_objects_actor_words.inc",
+  "kernel_sha256": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+  "copied_inputs": {
+    "er_native_object_heads.inc": "b900d30fda52b6018b29b2162c8ef520ba284952f76e9023f8a90b41fe961399",
+    "heads_oracle.c": "b3105d63dce9574d7299443713995abdaf702abf1ce8eaa2e84189ffc8ac4ba2"
+  },
+  "runner_sha256": "4d05bbc4cfcbd71a800d40cbeb24077b1edfedcf918d831583874c5a23820124",
+  "mutant": null
+}

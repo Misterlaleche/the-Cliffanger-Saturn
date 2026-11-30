@@ -1,0 +1,9 @@
+{
+  "base_selector_sha256": "2d5c7567279c03d6845d74c40f63df420860c7e3063eb9ea03ec8e2c5bd97776",
+  "header_sha256": "0b2810c7b51e5a7c665988a154fa60fc908ae9fd4d686ba9aae182c21379e4f3",
+  "generator_sha256": "d49607347caed6677055ffd20aa2a68ceaa1ac3a0da7486dfd329ee02d414e9b",
+  "bitmap_bytes": 137,
+  "mask_bytes": 8,
+  "head_count": 78,
+  "semantic_delta": "none; variable mask shift replaced by constant eight-entry mask table"
+}

@@ -1,0 +1,681 @@
+--- original/phase567/cpu/er567_board.c
++++ diagnostic/phase567/cpu/er567_board.c
+@@ -1,3 +1,4 @@
++#include "/workspace/scratch/8193d2d3004a/profile_tools/residual_profile.h"
+ /* Add one routing boundary while compiling every frozen Board/core helper
+  * from its original source. Nothing in project/logic is replaced or edited. */
+ #define er_fast er567_frozen_fast
+@@ -14,7 +15,8 @@
+  * therefore resumes the unchanged dispatcher with no guest state retired.
+  * Keep this call present in ER567_DISABLE_CPU builds to measure its overhead. */
+ __attribute__((optimize("Os")))
+-int er_fast(unsigned pc)
++int er_fast(unsigned pc);
++int rp_impl_er_fast(unsigned pc)
+ {
+ #if defined(ER_SATURN) || defined(ER13_OVERLAY_HOST_TEST)
+ #if defined(ER_SCALE_RESIDENT_KERNELS) && !defined(ER567_DISABLE_CPU)
+@@ -30,3 +32,10 @@
+ #endif
+  return er567_frozen_fast(pc);
+ }
++int er_fast(unsigned pc)
++{
++ unsigned token=rp_enter(RP_OUTER,pc,cpu.cycles_remaining);
++ int result=rp_impl_er_fast(pc);
++ 
++ rp_leave(token,cpu.cycles_remaining,result,cpu.pc);return result;
++}
+--- original/phase567/cpu/er_native_pages.inc
++++ diagnostic/phase567/cpu/er_native_pages.inc
+@@ -70058,7 +70058,9 @@
+  fp415, /* 415 */
+  fp416, /* 416 */
+ };
+-static int translated(unsigned int pc){
++static int translated(unsigned int pc);
++static int rp_impl_translated(unsigned int pc)
++{
+  if(pc>=427008u)return 0;
+ #ifdef ER_SATURN
+  _Static_assert(sizeof(er16_page_fn)==4,"Native page pointer size");
+@@ -70067,3 +70069,10 @@
+  return er16_pages[pc>>10](pc);
+ #endif
+ }
++static int translated(unsigned int pc)
++{
++ unsigned token=rp_enter(RP_LEGACY,pc,cpu.cycles_remaining);
++ int result=rp_impl_translated(pc);
++ 
++ rp_leave(token,cpu.cycles_remaining,result,cpu.pc);return result;
++}
+--- original/project/logic/phase2_cpu.inc
++++ diagnostic/project/logic/phase2_cpu.inc
+@@ -383,7 +383,8 @@
+  }
+ }
+ 
+-static int phase2_translated(unsigned pc)
++static int phase2_translated(unsigned pc);
++static int rp_impl_phase2_translated(unsigned pc)
+ {
+  if(pc<0x68ff2u||pc>=0x69370u)return 0;
+  if(cpu.cycles_remaining<=0||cpu.stopped||cpu.nmi_pending||(cpu.sr&0x8000u)||
+@@ -395,6 +396,13 @@
+  if(pc>=0x69310u&&pc<0x69370u)return er17_actor_position(pc);
+  return 0;
+ }
++static int phase2_translated(unsigned pc)
++{
++ unsigned token=rp_enter(RP_PHASE2,pc,cpu.cycles_remaining);
++ int result=rp_impl_phase2_translated(pc);
++ 
++ rp_leave(token,cpu.cycles_remaining,result,cpu.pc);return result;
++}
+ 
+ #undef ER17_FINISH
+ #endif
+--- original/project/logic/raster_cpu.inc
++++ diagnostic/project/logic/raster_cpu.inc
+@@ -27,7 +27,8 @@
+  if(cpu.cycles_remaining<=0)return 1; \
+ } while(0)
+ 
+-static __attribute__((noinline,optimize("Os"))) int er09_raster(unsigned pc)
++static __attribute__((noinline,optimize("Os"))) int er09_raster(unsigned pc);
++static __attribute__((noinline,optimize("Os"))) int rp_impl_er09_raster(unsigned pc)
+ {
+  if(pc<0xb920u||pc>=0xb94eu||!er09_ready(pc))return 0;
+  unsigned sr=cpu.sr;int progressed=0;
+@@ -114,5 +115,12 @@
+  }
+  return 1;
+ }
++static __attribute__((noinline,optimize("Os"))) int er09_raster(unsigned pc)
++{
++ unsigned token=rp_enter(RP_RASTER,pc,cpu.cycles_remaining);
++ int result=rp_impl_er09_raster(pc);
++ 
++ rp_leave(token,cpu.cycles_remaining,result,cpu.pc);return result;
++}
+ #undef ER09_RASTER_FINISH
+ #endif
+--- original/phase567/cpu/er_scale_actor.inc
++++ diagnostic/phase567/cpu/er_scale_actor.inc
+@@ -8,7 +8,7 @@
+ extern void er567_data_trace(unsigned,unsigned,unsigned,unsigned);
+ #define SCALE_DATA(w,n,a,v) er567_data_trace(w,n,a,v)
+ #else
+-#define SCALE_DATA(w,n,a,v) ((void)0)
++#define SCALE_DATA(w,n,a,v) rp_direct((w),(n),(a))
+ #endif
+ static __attribute__((always_inline)) inline unsigned scale_r2(const Er13OverlayContext *ctx,unsigned a)
+ {unsigned v=*(const u16 *)((const u8 *)ctx->board->ram+(a-0x194000u));SCALE_DATA(0,2,a,v);return v;}
+@@ -141,10 +141,20 @@
+ }
+ /* Reject interior PCs before the executor creates its large register frame. */
+ static __attribute__((always_inline)) inline int
+-er_scale_actor(unsigned pc,const Er13OverlayContext *ctx)
++er_scale_actor(unsigned pc,const Er13OverlayContext *ctx);
++static __attribute__((always_inline)) inline int
++rp_impl_er_scale_actor(unsigned pc,const Er13OverlayContext *ctx)
+ {
+  if(pc!=0x62b56u&&pc!=0x62b5cu&&pc!=0x62b7cu&&pc!=0x62b9cu&&pc!=0x62bacu&&pc!=0x62bdeu&&pc!=0x62c16u&&pc!=0x62c34u&&pc!=0x62c54u)return 0;
+  return er_scale_actor_run(pc,ctx);
+ }
++static __attribute__((always_inline)) inline int
++er_scale_actor(unsigned pc,const Er13OverlayContext *ctx)
++{
++ unsigned token=rp_enter(RP_ACTOR,pc,ctx->cpu->cycles_remaining);
++ int result=rp_impl_er_scale_actor(pc,ctx);
++ 
++ rp_leave(token,ctx->cpu->cycles_remaining,result,ctx->cpu->pc);return result;
++}
+ #undef SCALE_DATA
+ #endif
+--- original/phase567/cpu/er567_scroll_bulk.c
++++ diagnostic/phase567/cpu/er567_scroll_bulk.c
+@@ -11,7 +11,7 @@
+ extern void er567_data_trace(unsigned,unsigned,unsigned,unsigned);
+ #define ER567_BULK_DATA(w,n,a,v) er567_data_trace(w,n,a,v)
+ #else
+-#define ER567_BULK_DATA(w,n,a,v) ((void)0)
++#define ER567_BULK_DATA(w,n,a,v) rp_direct((w),(n),(a))
+ #endif
+ #ifdef ER567_TEST_BULK
+ extern unsigned er567_test_bulk_batches,er567_test_bulk_groups;
+@@ -34,7 +34,8 @@
+  p[1]=(u16)v;ER567_BULK_DATA(1,2,a+2,(u16)v);
+ }
+ 
+-int er567_scroll_bulk(u32 pc,const Er13OverlayContext *ctx)
++int er567_scroll_bulk(u32 pc,const Er13OverlayContext *ctx);
++int rp_impl_er567_scroll_bulk(u32 pc,const Er13OverlayContext *ctx)
+ {
+  /* Reject partial instructions before consulting any mutable guest state. */
+  if(pc-0x5d38eu>=0xa00u||(pc-0x5d38eu)%10u||
+@@ -103,6 +104,7 @@
+  c->sr=(c->sr&~31u)|(carry<<4)|(masked?0u:4u);
+  c->fault_pc=c->pc;c->fault_pc_valid=1;
+  c->cycles_remaining-=(int)(groups*(reverse?62u:60u));
++ rp_extra(RP_X_SCROLL_GROUPS,groups);
+ #ifdef ER567_TEST_BULK
+  er567_test_bulk_batches++;er567_test_bulk_groups+=groups;
+ #endif
+@@ -111,4 +113,11 @@
+ #endif
+  return 1;
+ }
++int er567_scroll_bulk(u32 pc,const Er13OverlayContext *ctx)
++{
++ unsigned token=rp_enter(RP_SCROLL,pc,ctx->cpu->cycles_remaining);
++ int result=rp_impl_er567_scroll_bulk(pc,ctx);
++ 
++ rp_leave(token,ctx->cpu->cycles_remaining,result,ctx->cpu->pc);return result;
++}
+ #undef ER567_BULK_DATA
+--- original/phase567/cpu/er_native_board.inc
++++ diagnostic/phase567/cpu/er_native_board.inc
+@@ -102,7 +102,8 @@
+ }
+ /* DECO bit4 selects raster1 (IRQ3) when set, raster2 (IRQ4) when clear. */
+ static void irq(void){m68k_set_irq(&cpu,irqv?5:irqr?((irqmode&16)?3:4):0);}
+-static u16 read16(M68kCpu *unused,u32 a)
++static u16 read16(M68kCpu *unused,u32 a);
++static u16 rp_impl_read16(M68kCpu *unused,u32 a)
+ {
+     (void)unused;
+     #ifdef PROFILE
+@@ -124,7 +125,12 @@
+     }
+     return 0xffff;
+ }
+-static void put(u32 a,u16 d,u16 mask)
++static u16 read16(M68kCpu *unused,u32 a)
++{
++ rp_access_begin(RP_H_READ16,0,2,a);u16 value=rp_impl_read16(unused,a);rp_access_end();return value;
++}
++static void put(u32 a,u16 d,u16 mask);
++static void rp_impl_put(u32 a,u16 d,u16 mask)
+ {
+     if(a>=0x140000 && a<0x198000){
+         BusPage *page=&map_pages[(a-0x140000)>>12];
+@@ -154,6 +160,10 @@
+         else if((a&6)==2)raster=d;else if((a&6)==4){irqv=0;irq();}
+     }
+ }
++static void put(u32 a,u16 d,u16 mask)
++{
++ rp_access_begin(RP_H_PUT,1,2,a);rp_impl_put(a,d,mask);rp_access_end();
++}
+ int er_poll_unchanged(unsigned int pc)
+ {
+     if(pc==0xb1c4)return vblank;
+@@ -179,7 +189,8 @@
+ #endif
+  return read16(&cpu,a);
+ }
+-static __attribute__((noinline,noclone)) u16 fr2(u32 a)
++static __attribute__((noinline,noclone)) u16 fr2(u32 a);
++static __attribute__((noinline,noclone)) u16 rp_impl_fr2(u32 a)
+ {
+  if((a&0xffc000)==0x194000)return *(u16 *)((u8 *)board.ram+(a&0x3ffeu));
+  a&=0xffffff;
+@@ -190,6 +201,10 @@
+  }
+ #endif
+  return fr2_slow(a);
++}
++static __attribute__((noinline,noclone)) u16 fr2(u32 a)
++{
++ rp_access_begin(RP_H_FR2,0,2,a);unsigned value=rp_impl_fr2(a);rp_access_end();return value;
+ }
+ /* Keep the common RAM read a leaf on SH-2. The noinline boundaries prevent
+    the ROM decoder and device callbacks from adding register saves to it. */
+@@ -204,7 +219,8 @@
+ #endif
+  u32 h=fr2(a);return (h<<16)|fr2(a+2);
+ }
+-static __attribute__((noinline,noclone)) u32 fr4(u32 a)
++static __attribute__((noinline,noclone)) u32 fr4(u32 a);
++static __attribute__((noinline,noclone)) u32 rp_impl_fr4(u32 a)
+ {
+ #ifdef ER_SATURN
+  if((a&0x00ffc002u)==0x00194000u)return *(const ram_long *)((const u8 *)board.ram+(a&0x3ffcu));
+@@ -216,6 +232,10 @@
+  }
+  return fr4_slow(a);
+ }
++static __attribute__((noinline,noclone)) u32 fr4(u32 a)
++{
++ rp_access_begin(RP_H_FR4,0,4,a);unsigned value=rp_impl_fr4(a);rp_access_end();return value;
++}
+ static __attribute__((noinline,noclone)) u8 fr1_slow(u32 a)
+ {
+ #ifdef ER_SATURN
+@@ -223,7 +243,8 @@
+ #endif
+  u16 v=fr2(a&~1u);return a&1?v:v>>8;
+ }
+-static __attribute__((noinline,noclone)) u8 fr1(u32 a)
++static __attribute__((noinline,noclone)) u8 fr1(u32 a);
++static __attribute__((noinline,noclone)) u8 rp_impl_fr1(u32 a)
+ {
+  if((a&0xffc000)==0x194000){
+ #ifdef ER_SATURN
+@@ -241,18 +262,34 @@
+ #endif
+  return fr1_slow(a);
+ }
+-static inline void fw2(u32 a,u16 v){
++static __attribute__((noinline,noclone)) u8 fr1(u32 a)
++{
++ rp_access_begin(RP_H_FR1,0,1,a);unsigned value=rp_impl_fr1(a);rp_access_end();return value;
++}
++static inline void fw2(u32 a,u16 v);
++static inline void rp_impl_fw2(u32 a,u16 v)
++{
+  a&=0xffffff;
+  if((a&0xffc000)==0x194000){*(u16 *)((u8 *)board.ram+(a&0x3ffeu))=v;return;}
+  if((a&0xfff800)==0x1bc000){*(u16 *)((u8 *)board.sprites+(a&2046u))=v;return;}
+  put(a,v,65535);
+ }
+-static inline void fw1(u32 a,u8 v){
++static inline void fw2(u32 a,u16 v)
++{
++ rp_access_begin(RP_H_FW2,1,2,a);rp_impl_fw2(a,v);rp_access_end();
++}
++static inline void fw1(u32 a,u8 v);
++static inline void rp_impl_fw1(u32 a,u8 v)
++{
+  a&=0xffffff;
+ #ifdef ER_SATURN
+  if((a&0xffc000)==0x194000){((u8 *)board.ram)[a&0x3fff]=v;return;}
+ #endif
+  write8(&cpu,a,v);
++}
++static inline void fw1(u32 a,u8 v)
++{
++ rp_access_begin(RP_H_FW1,1,1,a);rp_impl_fw1(a,v);rp_access_end();
+ }
+ /* Ordered non-RAM writes retain the normal bus helpers. The RAM path can
+    tail-call this function without a stack frame of its own. */
+@@ -260,7 +297,8 @@
+ {
+  fw2(a,v>>16);fw2(a+2,v);
+ }
+-static __attribute__((noinline,noclone)) void fw4(u32 a,u32 v)
++static __attribute__((noinline,noclone)) void fw4(u32 a,u32 v);
++static __attribute__((noinline,noclone)) void rp_impl_fw4(u32 a,u32 v)
+ {
+ #ifdef ER_SATURN
+  if((a&0x00ffc003u)==0x00194000u){*(ram_long *)((u8 *)board.ram+(a&0x3ffcu))=v;return;}
+@@ -269,6 +307,10 @@
+  if(a>=0x194000 && a<0x197ffe){u16 *p=(u16 *)((u8 *)board.ram+(a&0x3ffeu));
+   p[0]=v>>16;p[1]=v;return;}
+  fw4_slow(a,v);
++}
++static __attribute__((noinline,noclone)) void fw4(u32 a,u32 v)
++{
++ rp_access_begin(RP_H_FW4,1,4,a);rp_impl_fw4(a,v);rp_access_end();
+ }
+ #define MAKE_FLAGS(n,type,sign) \
+ static __attribute__((always_inline)) inline unsigned fnz##n(unsigned sr,unsigned z){return (sr&~15u)|(!(type)z?4:0)|((z&sign)?8:0);} \
+@@ -340,6 +382,7 @@
+             cpu.irq_level<=(int)((cpu.sr>>8)&7)) {
+             unsigned int next=line<8?8:line<248?248:274;
+             if (!(irqmode&2) && raster>=8 && raster>line && raster<next)next=raster;
++            rp_extra(RP_X_SKIPPED_SCANLINES,next-line-1);
+             line=next-1;
+         }
+     }
+--- original/phase567/cpu/er_local_fast.inc
++++ diagnostic/phase567/cpu/er_local_fast.inc
+@@ -35,7 +35,9 @@
+ }
+ #define ER09_FETCH16(a) er09_fetch16(a)
+ #else
+-#define ER09_FETCH16(a) ER09_R2(a)
++static inline unsigned rp_generic_fetch(unsigned a)
++{unsigned old=rp_intent;rp_intent=RP_FETCH;rp_region_pc=cpu.pc;rp_fetch(0,a==cpu.pc);unsigned v=ER09_R2(a);rp_intent=old;return v;}
++#define ER09_FETCH16(a) rp_generic_fetch(a)
+ #endif
+ static const unsigned char er09_sizes[4]={1,2,4,8};
+ 
+@@ -109,6 +111,8 @@
+  * access: 0 address only, 1 read, 2 write. No device access occurs here.
+  */
+ static __attribute__((always_inline)) inline int er10_resolve(Er09Ea *e,unsigned code,unsigned size,
++ unsigned *next,unsigned changed,unsigned changed_value,int access);
++static __attribute__((always_inline)) inline int rp_impl_er10_resolve(Er09Ea *e,unsigned code,unsigned size,
+  unsigned *next,unsigned changed,unsigned changed_value,int access)
+ {
+  unsigned mode=(code>>3)&7u,reg=code&7u,ext,base;
+@@ -151,6 +155,11 @@
+ checked:
+  return !access || er09_span(e->address,size,access==2);
+ }
++static __attribute__((always_inline)) inline int er10_resolve(Er09Ea *e,unsigned code,unsigned size,
++ unsigned *next,unsigned changed,unsigned changed_value,int access)
++{
++ int result=rp_impl_er10_resolve(e,code,size,next,changed,changed_value,access);rp_decode(code,size,access,result);return result;
++}
+ /* MOVE with two bus operands must validate both addresses before reading. */
+ static __attribute__((noinline)) int er09_ea(Er09Ea *e,unsigned code,unsigned size,
+  unsigned *next,unsigned changed,unsigned changed_value,int access)
+@@ -243,6 +252,8 @@
+  * An opcode mismatch feeds the word already fetched to the generic executor. */
+ enum {ER11_PENDING=2,ER11_PREFIX_REJECT=3};
+ static __attribute__((noinline,optimize("Os"))) int er11_stream(unsigned pc,
++ unsigned op,unsigned *pending);
++static __attribute__((noinline,optimize("Os"))) int rp_impl_er11_stream(unsigned pc,
+  unsigned op,unsigned *pending)
+ {
+  unsigned sr=cpu.sr,a,src,dst,val,retired=0;
+@@ -327,6 +338,14 @@
+ #undef ER11_EXPECT
+ #undef ER11_RETIRE
+ }
++static __attribute__((noinline,optimize("Os"))) int er11_stream(unsigned pc,
++ unsigned op,unsigned *pending)
++{
++ unsigned token=rp_enter(RP_GENERIC_STREAM,pc,cpu.cycles_remaining);
++ int result=rp_impl_er11_stream(pc,op,pending);
++ 
++ rp_leave(token,cpu.cycles_remaining,result,cpu.pc);return result;
++}
+ 
+ /* Only the rejected Dn -> d16(An) word MOVE reaches this helper.
+  * er09_ea already consumed its real extension, without a guest data access.
+@@ -345,7 +364,8 @@
+ }
+ 
+ #include "er_local_forms.inc"
+-static __attribute__((always_inline)) inline int er09_instruction(unsigned pc,unsigned op,unsigned *pending)
++static __attribute__((always_inline)) inline int er09_instruction(unsigned pc,unsigned op,unsigned *pending);
++static __attribute__((always_inline)) inline int rp_impl_er09_instruction(unsigned pc,unsigned op,unsigned *pending)
+ {
+  unsigned next=pc+2,sr=cpu.sr,cost=0;
+  /* Branches use no effective-address fields. Resolve this frequent family
+@@ -698,6 +718,20 @@
+  cpu.pc=next;cpu.ppc=pc;cpu.ir=op;cpu.sr=sr;cpu.cycles_remaining-=cost;
+  return 1;
+ }
++static __attribute__((always_inline)) inline int er09_instruction(unsigned pc,unsigned op,unsigned *pending)
++{
++ int budget=cpu.cycles_remaining;rp_region_pc=pc;
++ unsigned token=rp_enter(RP_GENERIC_INSTRUCTION,pc,budget);
++ int delegated=pending && ((op==0x34d0u && pc==0x9b20u) ||
++   (op==0x9398u && pc-0x6836cu<0x90u)
++#ifdef ER13_HAVE_STREAM
++   || (er13_overlay_executor && ((op==0x536du && pc==0x6b82eu) || (op==0x0c52u && pc==0x68716u)))
++#endif
++ );
++ int result=rp_impl_er09_instruction(pc,op,pending);
++ rp_instruction(pc,op,result,delegated,budget-cpu.cycles_remaining);
++ rp_leave(token,cpu.cycles_remaining,result,cpu.pc);return result;
++}
+ /* Exposed inside this translation unit for the independent single-step
+  * oracle. Production uses the same body inside the bounded run below. */
+ static inline int er09_step(unsigned pc)
+@@ -708,7 +742,8 @@
+ }
+ 
+ #define ER09_HAVE_RUN 1
+-static __attribute__((noinline,optimize("Os"))) int er09_run(unsigned pc)
++static __attribute__((noinline,optimize("Os"))) int er09_run(unsigned pc);
++static __attribute__((noinline,optimize("Os"))) int rp_impl_er09_run(unsigned pc)
+ {
+  if(!er09_ready(pc))return 0;
+  int progressed=0;
+@@ -746,4 +781,19 @@
+  if(progressed)er09_sync_fault(cpu.ppc,cpu.ir);
+  return progressed;
+ }
+-#endif
++static __attribute__((noinline,optimize("Os"))) int er09_run(unsigned pc)
++{
++ unsigned token=rp_enter(RP_GENERIC_RUN,pc,cpu.cycles_remaining);
++ rp_last_generic_result=99;
++ int result=rp_impl_er09_run(pc);
++ unsigned next=cpu.pc,why=RP_X_RUN_OTHER;
++ if(cpu.cycles_remaining<=0)why=RP_X_RUN_BUDGET;
++ else if((next==0x4d66u&&cpu.ppc==0x4d70u)||(next==0xb1c4u&&cpu.ppc==0xb1ccu))why=RP_X_RUN_POLL;
++ else if(next<0x68400u&&(er_legacy_buckets_exact[next>>4]&er_legacy_masks[(next>>1)&7u]))why=RP_X_RUN_LEGACY;
++ else if((next>=0x68ff2u&&next<0x69370u)&&(next<0x6904eu||(next>=0x69298u&&next<0x692c8u)||(next>=0x692d4u&&next<0x69304u)||next>=0x69310u))why=RP_X_RUN_PHASE2;
++ else if(next>=0xb920u&&next<0xb94eu)why=RP_X_RUN_RASTER;
++ else if(rp_last_generic_result==3)why=RP_X_RUN_PREFIX;
++ else if(!result||rp_last_generic_result==0)why=RP_X_RUN_DECLINE;
++ rp_extra(why,1);rp_leave(token,cpu.cycles_remaining,result,next);return result;
++}
++#endif
+--- original/phase567/cpu/er_scale_overlay_context.inc
++++ diagnostic/phase567/cpu/er_scale_overlay_context.inc
+@@ -7,12 +7,16 @@
+  * Both are32 bits on SH2; retain exact function pointer types in the ABI. */
+ static u16 er13_rom16(u32 address){return er_rom16((unsigned)address);}
+ #endif
++#ifndef ER_SATURN
++static u16 rp_overlay_fetch(u32 a)
++{unsigned old=rp_intent;rp_intent=RP_FETCH;rp_fetch(1,0);u16 v=fr2(a);rp_intent=old;return v;}
++#endif
+ static const Er13OverlayContext er13_overlay_context={
+  ER13_OVERLAY_ABI_VERSION,ER13_OVERLAY_CONTEXT_BYTES,&cpu,&board,
+ #ifdef ER_SATURN
+  er_pages,er13_rom16,
+ #else
+- 0,fr2,
++ 0,rp_overlay_fetch,
+ #endif
+  fr1,fr2,fr4,fw1,fw2,fw4
+ };
+--- original/phase567/cpu/er567_overlay.c
++++ diagnostic/phase567/cpu/er567_overlay.c
+@@ -1,3 +1,4 @@
++#include "/workspace/scratch/8193d2d3004a/profile_tools/residual_profile.h"
+ /* Additive phase-specific overlay. The frozen ABI3 image is linked unchanged
+  * except for its public entry symbol, renamed by the isolated build tool. */
+ #include "overlay_api.h"
+@@ -43,7 +44,8 @@
+ }
+ 
+ __attribute__((used,section(".text.erov_entry")))
+-int erov_entry(u32 pc,const Er13OverlayContext *ctx,u32 opcode,unsigned *pending)
++int erov_entry(u32 pc,const Er13OverlayContext *ctx,u32 opcode,unsigned *pending);
++int rp_impl_erov_entry(u32 pc,const Er13OverlayContext *ctx,u32 opcode,unsigned *pending)
+ {
+ #ifndef ER567_DISABLE_CPU
+  /* The complete actor owns its public range, including safe declines. Keep
+@@ -58,3 +60,10 @@
+ #endif
+  return er567_frozen_overlay(pc,ctx,opcode,pending);
+ }
++int erov_entry(u32 pc,const Er13OverlayContext *ctx,u32 opcode,unsigned *pending)
++{
++ unsigned token=rp_enter(RP_OVERLAY,pc,ctx->cpu->cycles_remaining);
++ int result=rp_impl_erov_entry(pc,ctx,opcode,pending);
++ 
++ rp_leave(token,ctx->cpu->cycles_remaining,result,ctx->cpu->pc);return result;
++}
+--- original/phase567/cpu/er567_actor_full.inc
++++ diagnostic/phase567/cpu/er567_actor_full.inc
+@@ -4,7 +4,9 @@
+ #include "er567_actor_full_data.inc"
+ 
+ static __attribute__((noinline,noclone,optimize("Os"))) int
+-er567_actor_full(unsigned pc,const Er13OverlayContext *ctx)
++er567_actor_full(unsigned pc,const Er13OverlayContext *ctx);
++static __attribute__((noinline,noclone,optimize("Os"))) int
++rp_impl_er567_actor_full(unsigned pc,const Er13OverlayContext *ctx)
+ {
+  if(!er567_ready(pc,ctx))return 0;
+  M68kCpu*c=ctx->cpu;unsigned actor=c->a_regs[5].l;
+@@ -136,3 +138,11 @@
+ #undef ACT_W
+ #undef ACT_EXT
+ }
++static __attribute__((noinline,noclone,optimize("Os"))) int
++er567_actor_full(unsigned pc,const Er13OverlayContext *ctx)
++{
++ unsigned token=rp_enter(RP_OVERLAY_ACTOR,pc,ctx->cpu->cycles_remaining);
++ int result=rp_impl_er567_actor_full(pc,ctx);
++ 
++ rp_leave(token,ctx->cpu->cycles_remaining,result,ctx->cpu->pc);return result;
++}
+--- original/phase567/cpu/er567_collision.inc
++++ diagnostic/phase567/cpu/er567_collision.inc
+@@ -65,7 +65,8 @@
+ {
+  ER567_COL_TRACE(1,2,a,(u16)value);ctx->board->ram[((a&0xffffffu)-0x194000u)>>1]=(u16)value;
+ }
+-static int er567_collision(const Er13OverlayContext*ctx,unsigned pc)
++static int er567_collision(const Er13OverlayContext*ctx,unsigned pc);
++static int rp_impl_er567_collision(const Er13OverlayContext*ctx,unsigned pc)
+ {
+  M68kCpu*c=ctx->cpu;unsigned actor=c->a_regs[5].l&0xffffffu;
+  if(c->cycles_remaining<=0||c->a_regs[6].l!=0x194000u||actor<0x194000u||actor>0x197fdeu||(actor&1u))return 0;
+@@ -196,5 +197,12 @@
+ #undef COL_A
+  return progressed;
+ }
++static int er567_collision(const Er13OverlayContext*ctx,unsigned pc)
++{
++ unsigned token=rp_enter(RP_COLLISION,pc,ctx->cpu->cycles_remaining);
++ int result=rp_impl_er567_collision(ctx,pc);
++ 
++ rp_leave(token,ctx->cpu->cycles_remaining,result,ctx->cpu->pc);return result;
++}
+ #undef ER567_COL_TRACE
+ #endif
+--- original/phase567/cpu/er567_scroll.inc
++++ diagnostic/phase567/cpu/er567_scroll.inc
+@@ -40,7 +40,8 @@
+  if(c->cycles_remaining<=0)return 1; \
+ } while(0)
+ 
+-static int er567_scroll_word(const Er13OverlayContext *ctx,unsigned pc)
++static int er567_scroll_word(const Er13OverlayContext *ctx,unsigned pc);
++static int rp_impl_er567_scroll_word(const Er13OverlayContext *ctx,unsigned pc)
+ {
+  M68kCpu*c=ctx->cpu;unsigned sr=c->sr,part=(pc-0x5d1e0u)%12u;
+  unsigned a,v,x;int progress=0;
+@@ -72,8 +73,16 @@
+  }
+  return progress;
+ }
++static int er567_scroll_word(const Er13OverlayContext *ctx,unsigned pc)
++{
++ unsigned token=rp_enter(RP_SCROLL_WORD,pc,ctx->cpu->cycles_remaining);
++ int result=rp_impl_er567_scroll_word(ctx,pc);
++ 
++ rp_leave(token,ctx->cpu->cycles_remaining,result,ctx->cpu->pc);return result;
++}
+ 
+-static int er567_scroll_long(const Er13OverlayContext *ctx,unsigned pc)
++static int er567_scroll_long(const Er13OverlayContext *ctx,unsigned pc);
++static int rp_impl_er567_scroll_long(const Er13OverlayContext *ctx,unsigned pc)
+ {
+  M68kCpu*c=ctx->cpu;unsigned sr=c->sr,part=(pc-0x5d38eu)%10u;
+  unsigned a,v,x;int progress=0;
+@@ -117,6 +126,13 @@
+  }
+  return progress;
+ }
++static int er567_scroll_long(const Er13OverlayContext *ctx,unsigned pc)
++{
++ unsigned token=rp_enter(RP_SCROLL_LONG,pc,ctx->cpu->cycles_remaining);
++ int result=rp_impl_er567_scroll_long(ctx,pc);
++ 
++ rp_leave(token,ctx->cpu->cycles_remaining,result,ctx->cpu->pc);return result;
++}
+ 
+ static int er567_map_pairs(const Er13OverlayContext *ctx,unsigned pc)
+ {
+--- original/phase567/cpu/er567_map_continuation.inc
++++ diagnostic/phase567/cpu/er567_map_continuation.inc
+@@ -8,7 +8,8 @@
+  if(c->cycles_remaining<=0)return 1; \
+ } while(0)
+ 
+-static int er567_map_pairs(const Er13OverlayContext *ctx,unsigned pc)
++static int er567_map_pairs(const Er13OverlayContext *ctx,unsigned pc);
++static int rp_impl_er567_map_pairs(const Er13OverlayContext *ctx,unsigned pc)
+ {
+  M68kCpu*c=ctx->cpu;
+  unsigned base=pc>=0x5de8eu?0x5de8eu:0x5de40u;
+@@ -53,4 +54,11 @@
+  }
+  return progress;
+ }
++static int er567_map_pairs(const Er13OverlayContext *ctx,unsigned pc)
++{
++ unsigned token=rp_enter(RP_MAP,pc,ctx->cpu->cycles_remaining);
++ int result=rp_impl_er567_map_pairs(ctx,pc);
++ 
++ rp_leave(token,ctx->cpu->cycles_remaining,result,ctx->cpu->pc);return result;
++}
+ #undef ER567_MAP_RETIRE
+--- original/project/logic/core/src/m68k/m68k.c
++++ diagnostic/project/logic/core/src/m68k/m68k.c
+@@ -1,3 +1,4 @@
++#include "/workspace/scratch/8193d2d3004a/profile_tools/residual_profile.h"
+ /**
+  * @file m68k.c
+  * @brief Core CPU state, memory access, execution, and exception handling.
+@@ -421,7 +422,9 @@
+     }
+ }
+ 
+-u16 m68k_fetch(M68kCpu* cpu) {
++u16 m68k_fetch(M68kCpu* cpu);
++u16 rp_impl_m68k_fetch(M68kCpu* cpu)
++{
+ #ifdef ER_SATURN
+     if ((cpu->pc&0xfff00001u)==0) {
+         unsigned int pc=cpu->pc;cpu->pc+=2;
+@@ -461,6 +464,10 @@
+ 
+     cpu->pc += 2;
+     return opcode;
++}
++u16 m68k_fetch(M68kCpu* cpu)
++{
++ unsigned old=rp_intent;rp_intent=RP_FETCH;rp_fetch(2,cpu->pc==cpu->ppc);u16 v=rp_impl_m68k_fetch(cpu);rp_intent=old;return v;
+ }
+ 
+ u32 fetch_extension(M68kCpu* cpu) { return m68k_fetch(cpu); }
+@@ -1009,13 +1016,15 @@
+     }
+ }
+ 
+-void m68k_step_ex(M68kCpu* cpu, bool check_exceptions) {
++void m68k_step_ex(M68kCpu* cpu, bool check_exceptions);
++void rp_impl_m68k_step_ex(M68kCpu* cpu, bool check_exceptions)
++{
+     /* The arcade's two polling loops wait exclusively for a video interrupt or
+        vblank edge. A taken back-edge has already performed all side effects. */
+     if ((cpu->pc==0x4d66 && cpu->ppc==0x4d70) ||
+         (cpu->pc==0xb1c4 && cpu->ppc==0xb1cc)) {
+         if (!cpu->irq_level || cpu->irq_level<=(int)((cpu->sr>>8)&7)) {
+-            if (er_poll_unchanged(cpu->pc)) {cpu->cycles_remaining=0;return;}
++            if (er_poll_unchanged(cpu->pc)) {rp_extra(RP_X_CORE_POLL,1);rp_extra(RP_X_CORE_POLL_CHARGE,cpu->cycles_remaining);cpu->cycles_remaining=0;return;}
+         }
+     }
+     // These are re-entrancy guards for access helpers, not architectural state.
+@@ -1763,10 +1772,15 @@
+     }
+     cpu->cycles_remaining -= cycles;
+ }
++void m68k_step_ex(M68kCpu* cpu, bool check_exceptions)
++{
++ unsigned token=rp_enter(RP_CORE,cpu->pc,cpu->cycles_remaining);unsigned old=rp_intent,old_depth=rp_access_depth;rp_impl_m68k_step_ex(cpu,check_exceptions);rp_intent=old;rp_access_depth=old_depth;rp_leave(token,cpu->cycles_remaining,1,cpu->pc);
++}
+ 
+ void m68k_step(M68kCpu* cpu) { m68k_step_ex(cpu, true); }
+ 
+ int m68k_execute(M68kCpu* cpu, int cycles_requested) {
++    rp_extra(RP_X_EXECUTE,1);rp_extra(RP_X_EXECUTE_REQUESTED,cycles_requested);
+     cpu->cycles_remaining += cycles_requested;
+     cpu->target_cycles += cycles_requested;
+ 

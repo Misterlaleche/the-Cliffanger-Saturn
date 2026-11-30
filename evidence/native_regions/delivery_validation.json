@@ -1,0 +1,50 @@
+{
+  "format": "cliffanger-r07-delivery-final-check-v1",
+  "passed": true,
+  "adoption_sha256": "90e865021c3448bdaa82343df99d830a33f69b87b0024c5d3588092bef256259",
+  "selected_source": {
+    "phase567/cpu/er_local_fast.inc": {
+      "bytes": 29980,
+      "sha256": "28eb8d8972d288370e2e34a9a394a1696c2919dfeb618a58442f33cb68139ba4"
+    },
+    "phase567/cpu/er_native_objects.inc": {
+      "bytes": 21162,
+      "sha256": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852"
+    }
+  },
+  "adoption_references_verified": 36,
+  "historical_documents_unchanged": 10,
+  "cumulative_source_files": 45,
+  "binary_index_entries_included": 147,
+  "archives": [
+    {
+      "filename": "The_Cliffanger_R07_Disco_Ordinario.zip",
+      "bytes": 203902148,
+      "sha256": "0bb6cb93913d255e74538e4bde3dd4d0dff455a1fa51aabd27dba4b149a5aa1d",
+      "members": 10,
+      "crc_verified": true,
+      "payload_sha256_verified_after_compression": true
+    },
+    {
+      "filename": "The_Cliffanger_R07_Verificacion_Nativa.zip",
+      "bytes": 19460713,
+      "sha256": "5dfd84ee793a1ae1420bba1ebbf13bd73eef76df2ab25daf1f4c5b997cc963cd",
+      "members": 343,
+      "crc_verified": true,
+      "payload_sha256_verified_after_compression": true
+    }
+  ],
+  "scope": "Packaging, source identity and document closure only; no additional performance measurement or full campaign.",
+  "repository_payloads": {
+    "binary_payloads_in_git": 0,
+    "reconstructible_control_profile_binaries_omitted": 13,
+    "omissions": "evidence/native_regions/profile/BINARY_OMISSIONS.json"
+  },
+  "whitespace_check": {
+    "selected_product_and_new_documents_passed": true,
+    "full_diff_exit": 2,
+    "preserved_evidence_findings": 3842,
+    "files": 35,
+    "reason": "Verbatim historical logs, emulator configuration, source snapshots and disassembly retain their trailing whitespace; editing them would invalidate the preserved hashes."
+  }
+}

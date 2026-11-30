@@ -1,0 +1,41 @@
+{
+  "phase": "GREEN",
+  "passed": true,
+  "receipt": "/tmp/cliffanger_region_8193/object_contract_green_01/receipt.json",
+  "receipt_sha256": "971cd8e55f4aee50355f490a7decebfec732b09a02c66ebf8f60717966a1620f",
+  "source_inputs_unchanged": true,
+  "original_probe_sha256": "c26b9f6c55ca591a6a9027c5cc456cc2bc0be48db76d376bb8fe70293774050f",
+  "new_probe_sha256": "017dabcd71d42872e84b28b55f91524bc76828d08fa764aa6823b5b7226cbaf9",
+  "same_probe_as_red": true,
+  "source_changes_from_red": [
+    "phase567/cpu/er_native_objects.inc"
+  ],
+  "header_sha256": "463848f703e69cb1689aab3b7071c6d9c4746929851b5844dfba7ee7a5ee6ded",
+  "dispatch_sha256": "28eb8d8972d288370e2e34a9a394a1696c2919dfeb618a58442f33cb68139ba4",
+  "records": [
+    {
+      "name": "default",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "stdout": "{\"cases\":12,\"custom_callback_contract\":true}\n{\"object_cases\":5,\"object_admissions\":0,\"object_group_id\":0,\"object_fallbacks\":5,\"callback_priority_cases\":21,\"pending_cases\":10,\"raw_cpu_board_reference\":true,\"original_contract_expectations_unchanged\":true}\n",
+      "stderr": "",
+      "binary_sha256": "76effe5accfc17ccf518fa445e535f1c1f5109fd540e6f88f0c0151336b2e3cd"
+    },
+    {
+      "name": "trusted",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "stdout": "{\"cases\":23,\"custom_callback_contract\":true}\n{\"object_cases\":8,\"object_admissions\":2,\"object_group_id\":395530,\"object_fallbacks\":6,\"callback_priority_cases\":21,\"pending_cases\":16,\"raw_cpu_board_reference\":true,\"original_contract_expectations_unchanged\":true}\n",
+      "stderr": "",
+      "binary_sha256": "bc18bd1770439dc0df4e9eee98939cdc59f92492b099a910eb8970a798d44616"
+    },
+    {
+      "name": "disabled",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "stdout": "{\"cases\":23,\"custom_callback_contract\":true}\n{\"object_cases\":8,\"object_admissions\":0,\"object_group_id\":0,\"object_fallbacks\":8,\"callback_priority_cases\":21,\"pending_cases\":16,\"raw_cpu_board_reference\":true,\"original_contract_expectations_unchanged\":true}\n",
+      "stderr": "",
+      "binary_sha256": "e33b05979bd2f3786872693959c53ab4a424327517c86c51b1aa2829ea260fe5"
+    }
+  ]
+}

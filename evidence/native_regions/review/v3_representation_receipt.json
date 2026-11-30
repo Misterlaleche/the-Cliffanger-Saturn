@@ -1,0 +1,11 @@
+{
+  "v1_sha256": "463848f703e69cb1689aab3b7071c6d9c4746929851b5844dfba7ee7a5ee6ded",
+  "v3_sha256": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+  "inverse_actor_representation_restores_v1_group_body_exactly": true,
+  "direct_actor_accesses": 83,
+  "all_actor_offsets_in_validated_64_byte_span": true,
+  "all_actor_word_long_offsets_even": true,
+  "a5_not_written_inside_kernel": true,
+  "maximum_direct_actor_byte_address_offset": 63,
+  "new_restrict_annotations": false
+}

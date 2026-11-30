@@ -1,0 +1,18 @@
+{
+  "command": [
+    "/workspace/scratch/8193d2d3004a/independent_review/bounds_v2/oracle",
+    "fuzz"
+  ],
+  "cwd": "/workspace/scratch/8193d2d3004a/source",
+  "returncode": 0,
+  "stdout": "{\"cases\":350000,\"hits\":280134,\"declines\":69866,\"original_steps\":1898957,\"groups\":78,\"group_heads\":[\"060510\",\"060520\",\"060524\",\"06052c\",\"060530\",\"060532\",\"060544\",\"06055a\",\"060576\",\"060586\",\"06058a\",\"060596\",\"0605ac\",\"0605c0\",\"0605c6\",\"0605d8\",\"0605e0\",\"0605e6\",\"0605ee\",\"060602\",\"060606\",\"06083c\",\"060844\",\"06084e\",\"060854\",\"06086a\",\"06087e\",\"060886\",\"06089c\",\"0608a6\",\"0608ae\",\"0608b0\",\"0608b8\",\"0608c2\",\"0608ca\",\"0608cc\",\"0608d4\",\"0608de\",\"0608e6\",\"0608e8\",\"0608f0\",\"0608fa\",\"060908\",\"06090a\",\"06092c\",\"06093e\",\"060968\",\"06098c\",\"06099a\",\"06099c\",\"0609a6\",\"060a3a\",\"060a64\",\"060a8c\",\"060aa0\",\"060aaa\",\"060b30\",\"060b64\",\"060b6e\",\"060b80\",\"060b86\",\"060ba8\",\"060bc6\",\"060bd4\",\"060bec\",\"060bfc\",\"060c04\",\"060c1c\",\"060cbe\",\"060ce8\",\"060d06\",\"060d28\",\"060d2e\",\"060d62\",\"060d74\",\"060d76\",\"060d86\",\"060d90\"]}\n",
+  "stderr": "",
+  "executable_sha256": "abe36f3ff7a4cc1696312bed6d708a7b2f20cc0e236dde7201f5a47d4751ba38",
+  "executable_unchanged": true,
+  "compiled_header_sha256": "94332763fac434521796622cbb336a21bf18588de401aef7f88f733593fe18cb",
+  "decoder_sha256": "72c2c28092728e049f242e4afbcdf1065b048fa723cbb7eeaf9d1f42cf3b4ca1",
+  "rom_sha256": "899cda0a02f78a2adca384162d868a86c0523e904f99f68b64bcdab308538ffe",
+  "source_unchanged": true,
+  "compiled_input_unchanged": true,
+  "scope": "Additional entry-state tests against the pinned original decoder, CPU/Board/all ordered data access checks unchanged. No Saturn performance claim."
+}

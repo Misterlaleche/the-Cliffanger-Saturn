@@ -1,0 +1,10 @@
+{
+  "kernel": "/workspace/scratch/8193d2d3004a/object_native/er_native_objects_actor_words.inc",
+  "kernel_sha256": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+  "copied_inputs": {
+    "er_native_object_heads.inc": "c02ca2a79cba89d6e1f204fc2f8e11bfb9991d061e91cd6a8c5df2d5ef1b93ea",
+    "heads_oracle.c": "b3105d63dce9574d7299443713995abdaf702abf1ce8eaa2e84189ffc8ac4ba2"
+  },
+  "runner_sha256": "4d05bbc4cfcbd71a800d40cbeb24077b1edfedcf918d831583874c5a23820124",
+  "mutant": "extra"
+}

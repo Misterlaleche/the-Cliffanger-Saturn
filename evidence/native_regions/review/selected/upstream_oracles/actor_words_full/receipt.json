@@ -1,0 +1,44 @@
+{
+  "command": [
+    "cc",
+    "-O2",
+    "-std=gnu99",
+    "-DER_TRANSLATE",
+    "-DER34_DISABLE_CPU",
+    "-I/workspace/scratch/8193d2d3004a/object_native/actor_words_full",
+    "-I/workspace/scratch/8193d2d3004a/object_native",
+    "-I/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic",
+    "-I/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/include",
+    "/workspace/scratch/8193d2d3004a/object_native/actor_words_full/oracle.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/m68k.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/ops_arith.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/ops_bit.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/ops_control.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/ops_logic.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/ops_move.c",
+    "-o",
+    "/workspace/scratch/8193d2d3004a/object_native/actor_words_full/oracle"
+  ],
+  "run": [
+    "/workspace/scratch/8193d2d3004a/object_native/actor_words_full/oracle"
+  ],
+  "cwd": "/workspace/scratch/5ff592c17efa/performance_recovery/work",
+  "control_source": "/workspace/scratch/5ff592c17efa/performance_recovery/work",
+  "returncode": 0,
+  "stdout": "{\"cases\":168981,\"hits\":111381,\"declines\":57600,\"original_steps\":1190626,\"groups\":59,\"group_heads\":[\"060510\",\"060520\",\"060524\",\"060532\",\"060544\",\"06055a\",\"060576\",\"060586\",\"06058a\",\"060596\",\"0605ac\",\"0605c0\",\"0605c6\",\"0605d8\",\"0605e6\",\"060606\",\"06083c\",\"060844\",\"060854\",\"06086a\",\"06087e\",\"0608b0\",\"0608cc\",\"0608e8\",\"06090a\",\"06092c\",\"06093e\",\"060968\",\"06098c\",\"06099a\",\"06099c\",\"0609a6\",\"060a3a\",\"060a64\",\"060a8c\",\"060aa0\",\"060aaa\",\"060b30\",\"060b64\",\"060b6e\",\"060b80\",\"060b86\",\"060ba8\",\"060bc6\",\"060bd4\",\"060bec\",\"060bfc\",\"060c04\",\"060c1c\",\"060cbe\",\"060ce8\",\"060d06\",\"060d28\",\"060d2e\",\"060d62\",\"060d74\",\"060d76\",\"060d86\",\"060d90\"]}\n",
+  "stderr": "",
+  "source_unchanged": true,
+  "input_unchanged": true,
+  "inputs_manifest_sha256": "4457b5fe906975f4a1a604f2e5d18a9c09a640d2d4433ceb2db1d46024e90fde",
+  "inputs": {
+    "er_native_objects.inc": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+    "oracle.c": "22f807cd8d212519daae25fee52dc63ea8cf030275e9fa3a56eae14c1e9f5edc",
+    "oracle_fast.inc": "5896196a9b07c7def7e3ecbf6d5722b77c0d24e14ed11b8e998cb4f9fdbaa34c",
+    "oracle_board.inc": "2a7895c415b8c6e2e17d2adfcf60715a4f2dbe8e3bcdc382f88309be92e70890"
+  },
+  "decoder_sha256": "72c2c28092728e049f242e4afbcdf1065b048fa723cbb7eeaf9d1f42cf3b4ca1",
+  "rom_sha256": "899cda0a02f78a2adca384162d868a86c0523e904f99f68b64bcdab308538ffe",
+  "mutant": null,
+  "header_sha256": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+  "oracle_sha256": "22f807cd8d212519daae25fee52dc63ea8cf030275e9fa3a56eae14c1e9f5edc"
+}

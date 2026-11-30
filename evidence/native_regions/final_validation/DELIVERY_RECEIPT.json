@@ -1,0 +1,47 @@
+{
+  "format": "cliffanger-native-region-audit-delivery-v1",
+  "passed": true,
+  "allowed_roots": [
+    "verification_tools/native_regions/post_profile",
+    "verification_tools/native_regions/contract",
+    "evidence/native_regions/post_profile",
+    "evidence/native_regions/contracts",
+    "evidence/native_regions/original_tests",
+    "evidence/native_regions/disabled_host",
+    "evidence/native_regions/final_validation"
+  ],
+  "copied_files": 450,
+  "copied_bytes": 1347120,
+  "copied_hashes_verified": 450,
+  "original_test_logs_verified": {
+    "final": 42,
+    "history/v1": 42,
+    "history/v4": 42
+  },
+  "final_source_hash_count": 308,
+  "final_source_unchanged": true,
+  "final_identity": {
+    "er_local_fast.inc": "28eb8d8972d288370e2e34a9a394a1696c2919dfeb618a58442f33cb68139ba4",
+    "er_native_objects.inc": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852"
+  },
+  "head_selector_absent": true,
+  "global_final_receipt_sha256": "fe31d6c96717d91ac3dfef2f155ba31625783e30f27315f612a6ce5207713cd2",
+  "historical_reports_unchanged": true,
+  "original_portable_package_files_unchanged": 8,
+  "binary_payloads_in_git": 0,
+  "core_snapshots_in_git": 0,
+  "binary_index_path": "evidence/native_regions/final_validation/BINARY_ARTIFACTS.json",
+  "binary_index_sha256": "19d3427262d6f763ef2a4e4e424e95a40d9dbd1536400309b4046ee762055b48",
+  "binary_index_frozen": true,
+  "external_binary_count": 147,
+  "external_binary_sources_verified": 147,
+  "packaged_commands": {
+    "passed": true,
+    "profile_states": 1920,
+    "contract_configurations": 3,
+    "explicit_variant_source_root": true,
+    "explicit_original_probe": true
+  },
+  "manifest": "evidence/native_regions/final_validation/DELIVERY_MANIFEST.json",
+  "source_mutation_scope": "Only the seven listed tool/evidence subdirectories were populated; no product changes."
+}

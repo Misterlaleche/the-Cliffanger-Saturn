@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/8193d2d3004a/post_profile/build_post_profile.py", line 165, in <module>
+    main()
+  File "/workspace/scratch/8193d2d3004a/post_profile/build_post_profile.py", line 69, in main
+    raise ValueError('Pinned input differs: ' + path)
+ValueError: Pinned input differs: /workspace/scratch/8193d2d3004a/source/phase567/cpu/er_native_object_heads.inc

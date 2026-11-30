@@ -1,0 +1,7 @@
+{
+  "status": "promising_F7_only",
+  "kernel_sha256": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+  "change": "Single canonical actor RAM base and literal offsets; same graph, groups, budgets and event ordering as V1",
+  "next_step": "Exact-head filter V4 evaluated separately; final adoption requires F5/F6/F7, original193, contracts, relevant host regression, ordinary disc and review",
+  "adopted": false
+}

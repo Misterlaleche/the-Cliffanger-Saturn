@@ -1,0 +1,27 @@
+{
+  "format": "cliffanger-explicit-post-profile-summary-v1",
+  "label": "final-objects-v3-actor-words-unfiltered-explicit",
+  "passed": true,
+  "inputs_unchanged": true,
+  "phases": [
+    {
+      "phase": 7,
+      "passed": true,
+      "measured_jobs": 600
+    },
+    {
+      "phase": 5,
+      "passed": true,
+      "measured_jobs": 600
+    },
+    {
+      "phase": 6,
+      "passed": true,
+      "measured_jobs": 600
+    }
+  ],
+  "build_receipt_sha256": "5763cb0ddde6664080db3cf89fe4a8d00ca3cb6342e38e9f1276c55fd47b3f18",
+  "baseline_pins_sha256": "ef2f4be0d8ef6d15adfc6db5b81e828e0ac2c57ae887f3b76f34409da9ed8c2d",
+  "baseline_format": "cliffanger-portable-current-host-control-v1",
+  "runner_sha256": "eeb431402bf9f39c73aee86726a4e4151a190f58dca76aa78f8b12e94beb709b"
+}

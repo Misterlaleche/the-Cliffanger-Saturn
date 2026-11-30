@@ -1,0 +1,38 @@
+{
+  "phase": "RED",
+  "passed": false,
+  "expected_red_only_trusted_activation_verified": true,
+  "receipt": "/tmp/cliffanger_region_8193/object_contract_red_01/receipt.json",
+  "receipt_sha256": "714d66f31edf503dcfb688d616bd995f42e3bfe5972832fef87e8406bf73b9be",
+  "source_inputs_unchanged": true,
+  "original_probe_sha256": "c26b9f6c55ca591a6a9027c5cc456cc2bc0be48db76d376bb8fe70293774050f",
+  "new_probe_sha256": "017dabcd71d42872e84b28b55f91524bc76828d08fa764aa6823b5b7226cbaf9",
+  "header_sha256": "fc9b3c78b12a86610d23b272afcbb8388c06f44669bf207f9198b23489629d15",
+  "dispatch_sha256": "28eb8d8972d288370e2e34a9a394a1696c2919dfeb618a58442f33cb68139ba4",
+  "records": [
+    {
+      "name": "default",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "stdout": "{\"cases\":12,\"custom_callback_contract\":true}\n{\"object_cases\":5,\"object_admissions\":0,\"object_group_id\":0,\"object_fallbacks\":5,\"callback_priority_cases\":21,\"pending_cases\":10,\"raw_cpu_board_reference\":true,\"original_contract_expectations_unchanged\":true}\n",
+      "stderr": "",
+      "binary_sha256": "a202b57eaf2c8871bee49728084408d04c0cd5b08e5111ad878b12fd8ddc9dc0"
+    },
+    {
+      "name": "trusted",
+      "compile_exit": 0,
+      "run_exit": -6,
+      "stdout": "",
+      "stderr": "object admission contract: publication=1 groups=0 expected=1\ntrusted: /tmp/cliffanger_region_8193/object_contract_red_01/object_contract_probe.c:119: object_publication_case: Assertion `0' failed.\n",
+      "binary_sha256": "3aacd5fe038cc567f095f8e01d229bd8afd4ce89b36cf151e672a92e80843a3d"
+    },
+    {
+      "name": "disabled",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "stdout": "{\"cases\":23,\"custom_callback_contract\":true}\n{\"object_cases\":8,\"object_admissions\":0,\"object_group_id\":0,\"object_fallbacks\":8,\"callback_priority_cases\":21,\"pending_cases\":16,\"raw_cpu_board_reference\":true,\"original_contract_expectations_unchanged\":true}\n",
+      "stderr": "",
+      "binary_sha256": "ec1e153077338743a30d5f8cbba191cc777efa3401069233be9ebb6ea41f15a4"
+    }
+  ]
+}

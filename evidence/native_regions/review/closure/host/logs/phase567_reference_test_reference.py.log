@@ -1,0 +1,9 @@
+test_ending_requires_final_scene_and_reset_not_ordinal_alone (test_reference.ReferenceTests.test_ending_requires_final_scene_and_reset_not_ordinal_alone) ... ok
+test_restored_state_requires_exact_erb_framing (test_reference.ReferenceTests.test_restored_state_requires_exact_erb_framing) ... ok
+test_row_policy_handles_original_clear_exceptions (test_reference.ReferenceTests.test_row_policy_handles_original_clear_exceptions) ... ok
+test_slow_final_route_covers_actual_extra_records (test_reference.ReferenceTests.test_slow_final_route_covers_actual_extra_records) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.707s
+
+OK

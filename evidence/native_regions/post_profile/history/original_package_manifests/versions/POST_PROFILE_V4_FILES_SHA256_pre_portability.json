@@ -1,0 +1,29 @@
+{
+  "format": "cliffanger-explicit-post-profile-v4-files-v1",
+  "files": {
+    "build_post_profile.py": {
+      "bytes": 8607,
+      "sha256": "a4231faeecc543da6ef8df2a7b24b8e5ad6064efbadd701c67db7377138bb608"
+    },
+    "run_post_profile.py": {
+      "bytes": 11062,
+      "sha256": "eeb431402bf9f39c73aee86726a4e4151a190f58dca76aa78f8b12e94beb709b"
+    },
+    "post_counters.h": {
+      "bytes": 4789,
+      "sha256": "8cf35978a60b5f34af0e47c4528fe177741ef790fa756713e5aaf79f395ed542"
+    },
+    "variant_v4.json": {
+      "bytes": 1311,
+      "sha256": "5613fcbfc463e255797b8dabcfc2bdd65722ec691f5110a2804ce7d65c458be5"
+    },
+    "V4_COMPARISON.json": {
+      "bytes": 34229,
+      "sha256": "d036e55c63733158a9d405325b63c6774a5b91ea6061c3a0b70079e13c78919a"
+    },
+    "V4_RESULTS.md": {
+      "bytes": 3714,
+      "sha256": "ca51709b47f36cd13e2b07fd7b36296edef4db4acf9f0afc464f1ef2bb140e39"
+    }
+  }
+}

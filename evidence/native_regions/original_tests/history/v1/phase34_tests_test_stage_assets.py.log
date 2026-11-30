@@ -1,0 +1,12 @@
+test_active_and_retained_banks_cover_the_original_semantic_route (test_stage_assets.StageGraphicsTests.test_active_and_retained_banks_cover_the_original_semantic_route) ... ok
+test_baseline_cannot_be_output (test_stage_assets.StageGraphicsTests.test_baseline_cannot_be_output) ... ok
+test_corrupted_source_aborts_before_writing (test_stage_assets.StageGraphicsTests.test_corrupted_source_aborts_before_writing) ... ok
+test_hold_modes_can_only_use_the_last_active_bank (test_stage_assets.StageGraphicsTests.test_hold_modes_can_only_use_the_last_active_bank) ... ok
+test_overflow_requires_observed_segments_and_preserves_every_key (test_stage_assets.StageGraphicsTests.test_overflow_requires_observed_segments_and_preserves_every_key) ... ok
+test_saved_route_packs_rebuild_byte_for_byte (test_stage_assets.StageGraphicsTests.test_saved_route_packs_rebuild_byte_for_byte) ... ok
+test_stage_names_background_and_every_original_record (test_stage_assets.StageGraphicsTests.test_stage_names_background_and_every_original_record) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 11.276s
+
+OK

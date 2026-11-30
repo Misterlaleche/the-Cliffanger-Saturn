@@ -698,6 +698,10 @@ finish:
  cpu.pc=next;cpu.ppc=pc;cpu.ir=op;cpu.sr=sr;cpu.cycles_remaining-=cost;
  return 1;
 }
+#if (defined(ER_SATURN) || defined(ER13_OVERLAY_HOST_TEST)) && defined(ER_SCALE_RESIDENT_KERNELS) && !defined(ER567_DISABLE_CPU)
+#define ER_HAVE_NATIVE_OBJECTS 1
+#include "er_native_objects.inc"
+#endif
 /* Exposed inside this translation unit for the independent single-step
  * oracle. Production uses the same body inside the bounded run below. */
 static inline int er09_step(unsigned pc)
@@ -713,6 +717,12 @@ static __attribute__((noinline,optimize("Os"))) int er09_run(unsigned pc)
  if(!er09_ready(pc))return 0;
  int progressed=0;
  do{
+#ifdef ER_HAVE_NATIVE_OBJECTS
+  /* These complete object bodies are reached inside a generic batch. Keep
+   * the original boundary/fault tail and private publication contract. */
+  if(pc-0x60510u<0x882u && er_scale_resident_enabled() &&
+     er_native_objects(pc))goto retired;
+#endif
   unsigned op=ER09_FETCH16(pc),pending;
 execute:;
   int result=er09_instruction(pc,op,&pending);
@@ -722,6 +732,9 @@ execute:;
    if(result==ER11_PREFIX_REJECT)break;
    op=pending;goto execute;
   }
+#ifdef ER_HAVE_NATIVE_OBJECTS
+retired:
+#endif
   progressed=1;pc=cpu.pc;
   /* Preserve every original execution boundary. Exact legacy bits keep
    * translated first refusal; a nonzero byte is proved equivalent to the

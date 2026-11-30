@@ -1,0 +1,2127 @@
+{
+  "identity": {
+    "format": "cliffanger-r07-binary-delivery-v1",
+    "performance_control_commit": "808d2ea8141cf960d965a2dd16e493b5a01f7258",
+    "semantic_reference_commit": "9d0293255f759e2ef538429827c405714d16f093",
+    "selected_source": {
+      "phase567/cpu/er_local_fast.inc": {
+        "bytes": 29980,
+        "sha256": "28eb8d8972d288370e2e34a9a394a1696c2919dfeb618a58442f33cb68139ba4"
+      },
+      "phase567/cpu/er_native_objects.inc": {
+        "bytes": 21162,
+        "sha256": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852"
+      }
+    },
+    "full_native_continuous_campaign": false,
+    "physical_saturn_tested": false
+  },
+  "archives": [
+    {
+      "filename": "The_Cliffanger_R07_Disco_Ordinario.zip",
+      "files": [
+        {
+          "path": "disc/game.bin",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_final_production/game.bin",
+          "bytes": 280746480,
+          "sha256": "14bbecdaa0e9f4733ecefedc4805710a655da0e63e2f79873e0d10cf128574fc"
+        },
+        {
+          "path": "disc/game.cue",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_final_production/game.cue",
+          "bytes": 576,
+          "sha256": "e635b40be1acf374c6226d1c7bb1f750452a2e0f1ca11b35bd981d38f573992f"
+        },
+        {
+          "path": "receipts/rebuild_receipt.json",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_final_production/rebuild_receipt.json",
+          "bytes": 152394,
+          "sha256": "08d3466c8d55cc974028adf738f8f5181e02b5a8505d2c5ac53dac879c830d78"
+        },
+        {
+          "path": "receipts/memory_admission.json",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_final_production/memory_admission.json",
+          "bytes": 489,
+          "sha256": "bd35121eb357e05a5202371727280322c83f09f650d5c85369a7bc533e792c56"
+        },
+        {
+          "path": "receipts/iso_capacity_receipt.json",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_final_production/iso_capacity_receipt.json",
+          "bytes": 10620,
+          "sha256": "94ac26f5c1871b8926dbbd3fda69282178ea7cbf1352f4813ad2270c79fa43f6"
+        },
+        {
+          "path": "cold_start/controller_result.json",
+          "source": "/tmp/cliffanger_region_8193/native/objects_final_cold_start/controller_result.json",
+          "bytes": 11681,
+          "sha256": "f965b968bd327f4ac9922d7a1f859587b7ba03f68e6dd7c9786080376e58ca4d"
+        },
+        {
+          "path": "cold_start/plan.json",
+          "source": "/tmp/cliffanger_region_8193/native/objects_final_cold_start/plan.json",
+          "bytes": 1937,
+          "sha256": "c012c030e6f8e9c7b01e79effcabb59685b963650ad030fe4850961082f79c2f"
+        },
+        {
+          "path": "cold_start/F1.png",
+          "source": "/tmp/cliffanger_region_8193/native/objects_final_cold_start/native/snaps/game-0000.png",
+          "bytes": 30534,
+          "sha256": "6a1f1b132dc9bbc7e989cda396ce5b0cd3371d480f8f4b6191b0758616bd51c9"
+        }
+      ],
+      "readme": "# The Cliffanger / Edward Randy — R07\n\nSelección: objetos comunes V3 actor_words, sin selector exterior de cabezas.\nControl de rendimiento: 808d2ea8141cf960d965a2dd16e493b5a01f7258.\nReferencia semántica: R06 9d0293255f759e2ef538429827c405714d16f093.\nCódigo y evidencia: https://github.com/Misterlaleche/the-Cliffanger-Saturn/tree/perf/r07-native-regions\n\n| Ventana | Lógica, ms | Estados nuevos/s |\n|---|---:|---:|\n| F5 | 41,5200 | 23,6000 |\n| F6 | 39,4133 | 24,7727 |\n| F7 | 48,0667 | 20,4301 |\n\nCada ventana mide 600 estados tras 40 de calentamiento con el mismo diagnóstico FRT/VBlank de Saturn emulada. Los estados terminales coinciden con el control. No son medias de fase ni tiempos host. El objetivo de 53–55 estados nuevos/s sigue abierto.\n\nValidación: 193/193 pruebas originales, oráculos de estado y orden de accesos, publicación privada y revocación pública, 11.720 estados host activos iguales y 1.920 desactivados, controles originales de memoria/recursos y arranque frío ordinario hasta F1 activa.\n\nNo se ha validado con este binario la campaña nativa continua arranque → F1 → F7 → créditos → regreso → nueva partida ni Saturn física. No se acredita una nueva mejora de rendimiento CD en F2/F3/F4.\n\nCONTENTS_SHA256.json identifica cada miembro y su hash; las lecturas del ZIP se comprobaron tras comprimir. Las rutas absolutas de los recibos son procedencia histórica, no requisitos de instalación.\n\n## Abrir el disco\n\nExtrae el ZIP. Mantén disc/game.cue junto a disc/game.bin y abre game.cue. El CUE conserva las pistas de datos y CDDA. Es el disco ordinario, sin inicialización diagnóstica. BIOS y emulador son entradas externas. La imagen F1 procede del arranque frío de este disco exacto.\n"
+    },
+    {
+      "filename": "The_Cliffanger_R07_Verificacion_Nativa.zip",
+      "files": [
+        {
+          "path": "verification_binaries/post_profile/final/build/frozen.o",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_profile_build/frozen.o",
+          "bytes": 16216,
+          "sha256": "7a4d7463325890660de3b358739bc238af483941a1d684edfdfb71815fe475dd"
+        },
+        {
+          "path": "verification_binaries/post_profile/final/build/profile",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_profile_build/profile",
+          "bytes": 624288,
+          "sha256": "0de1f8d183091e1d23c77aac7d0d749cc74a57ae4e01254c1cc63d7b0993798e"
+        },
+        {
+          "path": "verification_binaries/post_profile/final/results/f7/oracle.final.erb",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_profile_results/f7/oracle.final.erb",
+          "bytes": 53902,
+          "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e"
+        },
+        {
+          "path": "verification_binaries/post_profile/final/results/f7/oracle.final.state",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_profile_results/f7/oracle.final.state",
+          "bytes": 56744,
+          "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d"
+        },
+        {
+          "path": "verification_binaries/post_profile/final/results/f7/profile.final.erb",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_profile_results/f7/profile.final.erb",
+          "bytes": 53902,
+          "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e"
+        },
+        {
+          "path": "verification_binaries/post_profile/final/results/f7/profile.final.state",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_profile_results/f7/profile.final.state",
+          "bytes": 56744,
+          "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d"
+        },
+        {
+          "path": "verification_binaries/post_profile/final/results/f5/oracle.final.erb",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_profile_results/f5/oracle.final.erb",
+          "bytes": 53902,
+          "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5"
+        },
+        {
+          "path": "verification_binaries/post_profile/final/results/f5/oracle.final.state",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_profile_results/f5/oracle.final.state",
+          "bytes": 56744,
+          "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae"
+        },
+        {
+          "path": "verification_binaries/post_profile/final/results/f5/profile.final.erb",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_profile_results/f5/profile.final.erb",
+          "bytes": 53902,
+          "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5"
+        },
+        {
+          "path": "verification_binaries/post_profile/final/results/f5/profile.final.state",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_profile_results/f5/profile.final.state",
+          "bytes": 56744,
+          "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae"
+        },
+        {
+          "path": "verification_binaries/post_profile/final/results/f6/oracle.final.erb",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_profile_results/f6/oracle.final.erb",
+          "bytes": 53902,
+          "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff"
+        },
+        {
+          "path": "verification_binaries/post_profile/final/results/f6/oracle.final.state",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_profile_results/f6/oracle.final.state",
+          "bytes": 56744,
+          "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499"
+        },
+        {
+          "path": "verification_binaries/post_profile/final/results/f6/profile.final.erb",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_profile_results/f6/profile.final.erb",
+          "bytes": 53902,
+          "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff"
+        },
+        {
+          "path": "verification_binaries/post_profile/final/results/f6/profile.final.state",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_profile_results/f6/profile.final.state",
+          "bytes": 56744,
+          "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/control/build/frozen.o",
+          "source": "/tmp/cliffanger_region_8193/post_profile/control_build/frozen.o",
+          "bytes": 16216,
+          "sha256": "7a4d7463325890660de3b358739bc238af483941a1d684edfdfb71815fe475dd"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/control/build/profile",
+          "source": "/tmp/cliffanger_region_8193/post_profile/control_build/profile",
+          "bytes": 607272,
+          "sha256": "e7ae0c7838b5fb7dd493103ad345b1e50b725f1994b93c18101a14cb1bedf90c"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/control/results/f7/oracle.final.erb",
+          "source": "/tmp/cliffanger_region_8193/post_profile/control_results/f7/oracle.final.erb",
+          "bytes": 53902,
+          "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/control/results/f7/oracle.final.state",
+          "source": "/tmp/cliffanger_region_8193/post_profile/control_results/f7/oracle.final.state",
+          "bytes": 56744,
+          "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/control/results/f7/profile.final.erb",
+          "source": "/tmp/cliffanger_region_8193/post_profile/control_results/f7/profile.final.erb",
+          "bytes": 53902,
+          "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/control/results/f7/profile.final.state",
+          "source": "/tmp/cliffanger_region_8193/post_profile/control_results/f7/profile.final.state",
+          "bytes": 56744,
+          "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/control/results/f5/oracle.final.erb",
+          "source": "/tmp/cliffanger_region_8193/post_profile/control_results/f5/oracle.final.erb",
+          "bytes": 53902,
+          "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/control/results/f5/oracle.final.state",
+          "source": "/tmp/cliffanger_region_8193/post_profile/control_results/f5/oracle.final.state",
+          "bytes": 56744,
+          "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/control/results/f5/profile.final.erb",
+          "source": "/tmp/cliffanger_region_8193/post_profile/control_results/f5/profile.final.erb",
+          "bytes": 53902,
+          "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/control/results/f5/profile.final.state",
+          "source": "/tmp/cliffanger_region_8193/post_profile/control_results/f5/profile.final.state",
+          "bytes": 56744,
+          "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/control/results/f6/oracle.final.erb",
+          "source": "/tmp/cliffanger_region_8193/post_profile/control_results/f6/oracle.final.erb",
+          "bytes": 53902,
+          "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/control/results/f6/oracle.final.state",
+          "source": "/tmp/cliffanger_region_8193/post_profile/control_results/f6/oracle.final.state",
+          "bytes": 56744,
+          "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/control/results/f6/profile.final.erb",
+          "source": "/tmp/cliffanger_region_8193/post_profile/control_results/f6/profile.final.erb",
+          "bytes": 53902,
+          "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/control/results/f6/profile.final.state",
+          "source": "/tmp/cliffanger_region_8193/post_profile/control_results/f6/profile.final.state",
+          "bytes": 56744,
+          "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/v1/build/frozen.o",
+          "source": "/tmp/cliffanger_region_8193/post_profile/v1_build/frozen.o",
+          "bytes": 16216,
+          "sha256": "7a4d7463325890660de3b358739bc238af483941a1d684edfdfb71815fe475dd"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/v1/build/profile",
+          "source": "/tmp/cliffanger_region_8193/post_profile/v1_build/profile",
+          "bytes": 628384,
+          "sha256": "a2646d51e6a80181e14d942b7dc9dbe058627d601164eca60f1a180d8e9c8abe"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/v1/results/f7/oracle.final.erb",
+          "source": "/tmp/cliffanger_region_8193/post_profile/v1_results/f7/oracle.final.erb",
+          "bytes": 53902,
+          "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/v1/results/f7/oracle.final.state",
+          "source": "/tmp/cliffanger_region_8193/post_profile/v1_results/f7/oracle.final.state",
+          "bytes": 56744,
+          "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/v1/results/f7/profile.final.erb",
+          "source": "/tmp/cliffanger_region_8193/post_profile/v1_results/f7/profile.final.erb",
+          "bytes": 53902,
+          "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/v1/results/f7/profile.final.state",
+          "source": "/tmp/cliffanger_region_8193/post_profile/v1_results/f7/profile.final.state",
+          "bytes": 56744,
+          "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/v1/results/f5/oracle.final.erb",
+          "source": "/tmp/cliffanger_region_8193/post_profile/v1_results/f5/oracle.final.erb",
+          "bytes": 53902,
+          "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/v1/results/f5/oracle.final.state",
+          "source": "/tmp/cliffanger_region_8193/post_profile/v1_results/f5/oracle.final.state",
+          "bytes": 56744,
+          "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/v1/results/f5/profile.final.erb",
+          "source": "/tmp/cliffanger_region_8193/post_profile/v1_results/f5/profile.final.erb",
+          "bytes": 53902,
+          "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/v1/results/f5/profile.final.state",
+          "source": "/tmp/cliffanger_region_8193/post_profile/v1_results/f5/profile.final.state",
+          "bytes": 56744,
+          "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/v1/results/f6/oracle.final.erb",
+          "source": "/tmp/cliffanger_region_8193/post_profile/v1_results/f6/oracle.final.erb",
+          "bytes": 53902,
+          "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/v1/results/f6/oracle.final.state",
+          "source": "/tmp/cliffanger_region_8193/post_profile/v1_results/f6/oracle.final.state",
+          "bytes": 56744,
+          "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/v1/results/f6/profile.final.erb",
+          "source": "/tmp/cliffanger_region_8193/post_profile/v1_results/f6/profile.final.erb",
+          "bytes": 53902,
+          "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/v1/results/f6/profile.final.state",
+          "source": "/tmp/cliffanger_region_8193/post_profile/v1_results/f6/profile.final.state",
+          "bytes": 56744,
+          "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/v4/build/frozen.o",
+          "source": "/tmp/cliffanger_region_8193/final_v4/profile_build/frozen.o",
+          "bytes": 16216,
+          "sha256": "7a4d7463325890660de3b358739bc238af483941a1d684edfdfb71815fe475dd"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/v4/build/profile",
+          "source": "/tmp/cliffanger_region_8193/final_v4/profile_build/profile",
+          "bytes": 624336,
+          "sha256": "b2bce902d56f60b71bbf353e0a86f4eeb632849bc6bd45e5bbf473e02b66b085"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/v4/results/f7/oracle.final.erb",
+          "source": "/tmp/cliffanger_region_8193/final_v4/profile_results/f7/oracle.final.erb",
+          "bytes": 53902,
+          "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/v4/results/f7/oracle.final.state",
+          "source": "/tmp/cliffanger_region_8193/final_v4/profile_results/f7/oracle.final.state",
+          "bytes": 56744,
+          "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/v4/results/f7/profile.final.erb",
+          "source": "/tmp/cliffanger_region_8193/final_v4/profile_results/f7/profile.final.erb",
+          "bytes": 53902,
+          "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/v4/results/f7/profile.final.state",
+          "source": "/tmp/cliffanger_region_8193/final_v4/profile_results/f7/profile.final.state",
+          "bytes": 56744,
+          "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/v4/results/f5/oracle.final.erb",
+          "source": "/tmp/cliffanger_region_8193/final_v4/profile_results/f5/oracle.final.erb",
+          "bytes": 53902,
+          "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/v4/results/f5/oracle.final.state",
+          "source": "/tmp/cliffanger_region_8193/final_v4/profile_results/f5/oracle.final.state",
+          "bytes": 56744,
+          "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/v4/results/f5/profile.final.erb",
+          "source": "/tmp/cliffanger_region_8193/final_v4/profile_results/f5/profile.final.erb",
+          "bytes": 53902,
+          "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/v4/results/f5/profile.final.state",
+          "source": "/tmp/cliffanger_region_8193/final_v4/profile_results/f5/profile.final.state",
+          "bytes": 56744,
+          "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/v4/results/f6/oracle.final.erb",
+          "source": "/tmp/cliffanger_region_8193/final_v4/profile_results/f6/oracle.final.erb",
+          "bytes": 53902,
+          "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/v4/results/f6/oracle.final.state",
+          "source": "/tmp/cliffanger_region_8193/final_v4/profile_results/f6/oracle.final.state",
+          "bytes": 56744,
+          "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/v4/results/f6/profile.final.erb",
+          "source": "/tmp/cliffanger_region_8193/final_v4/profile_results/f6/profile.final.erb",
+          "bytes": 53902,
+          "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/v4/results/f6/profile.final.state",
+          "source": "/tmp/cliffanger_region_8193/final_v4/profile_results/f6/profile.final.state",
+          "bytes": 56744,
+          "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/remapping/build/frozen.o",
+          "source": "/tmp/cliffanger_region_8193/final_v4/profile_portable_build/frozen.o",
+          "bytes": 16216,
+          "sha256": "7a4d7463325890660de3b358739bc238af483941a1d684edfdfb71815fe475dd"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/remapping/build/profile",
+          "source": "/tmp/cliffanger_region_8193/final_v4/profile_portable_build/profile",
+          "bytes": 624336,
+          "sha256": "b2bce902d56f60b71bbf353e0a86f4eeb632849bc6bd45e5bbf473e02b66b085"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/remapping/results/f7/oracle.final.erb",
+          "source": "/tmp/cliffanger_region_8193/final_v4/profile_portable_results/f7/oracle.final.erb",
+          "bytes": 53902,
+          "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/remapping/results/f7/oracle.final.state",
+          "source": "/tmp/cliffanger_region_8193/final_v4/profile_portable_results/f7/oracle.final.state",
+          "bytes": 56744,
+          "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/remapping/results/f7/profile.final.erb",
+          "source": "/tmp/cliffanger_region_8193/final_v4/profile_portable_results/f7/profile.final.erb",
+          "bytes": 53902,
+          "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e"
+        },
+        {
+          "path": "verification_binaries/post_profile/history/remapping/results/f7/profile.final.state",
+          "source": "/tmp/cliffanger_region_8193/final_v4/profile_portable_results/f7/profile.final.state",
+          "bytes": 56744,
+          "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d"
+        },
+        {
+          "path": "verification_binaries/oracles/portable_control",
+          "source": "/tmp/cliffanger_portable_profile_8193/baseline",
+          "bytes": 606456,
+          "sha256": "4f425560ccc6f97b98972c27e136d7dd8829d87a68fd4917b4e3faebafb375df"
+        },
+        {
+          "path": "verification_binaries/oracles/r06_original",
+          "source": "/workspace/scratch/5ff592c17efa/performance_recovery/generic_profile/baseline",
+          "bytes": 647976,
+          "sha256": "f876cb04aef977b277231f659571b38f08b5976a632bc2d25b142ca3d15853e5"
+        },
+        {
+          "path": "verification_binaries/contracts/final/original/actor_gateway_default",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/actor_gateway_default",
+          "bytes": 568136,
+          "sha256": "09bcfa481f8c1e2c962fb4d4bdb6bd9228b76f50ba9037667b1c9e8e4c8c11d2"
+        },
+        {
+          "path": "verification_binaries/contracts/final/original/actor_gateway_trusted",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/actor_gateway_trusted",
+          "bytes": 580704,
+          "sha256": "198c86906f3ff25cfbd61b1066d8ab6487dcd24a392e7d4f48b8780c360086d6"
+        },
+        {
+          "path": "verification_binaries/contracts/final/original/gateway_default",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/gateway_default",
+          "bytes": 568128,
+          "sha256": "3940acef5184cde6bde3f9e4a7be5ff3e95538cf3f35cf2cbb54d80ecd3ecdb3"
+        },
+        {
+          "path": "verification_binaries/contracts/final/original/gateway_trusted",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/gateway_trusted",
+          "bytes": 580688,
+          "sha256": "a0f0904345c9663a8f04daa092db34dddf5003195172524dca0f084a77277e0b"
+        },
+        {
+          "path": "verification_binaries/contracts/final/original/probe_default",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/probe_default",
+          "bytes": 568264,
+          "sha256": "af75eff97ac3cd8c812650e918fabdf6b46104663b9f987fb04746a52e7f32cc"
+        },
+        {
+          "path": "verification_binaries/contracts/final/original/probe_disabled",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/probe_disabled",
+          "bytes": 572544,
+          "sha256": "e2993b797a3131404b1fca0d3ba4789f1b75b99ef3321beda1234dffd0d6b5cb"
+        },
+        {
+          "path": "verification_binaries/contracts/final/original/probe_trusted",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/probe_trusted",
+          "bytes": 585008,
+          "sha256": "03cb513b490caad9cf2993f8b73ec52cbf295b189c8f5226f005013eb8809bb6"
+        },
+        {
+          "path": "verification_binaries/contracts/final/objects/default",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_object_contract/default",
+          "bytes": 585424,
+          "sha256": "1687edf4d83251085a4a92ace90c8cc37605eea36b2851216e88b738269a5449"
+        },
+        {
+          "path": "verification_binaries/contracts/final/objects/disabled",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_object_contract/disabled",
+          "bytes": 585576,
+          "sha256": "d81051c432f6caea24423286d11421d1fe8dca2c60316f689bb08bc1135e013a"
+        },
+        {
+          "path": "verification_binaries/contracts/final/objects/trusted",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_object_contract/trusted",
+          "bytes": 602264,
+          "sha256": "ee55ac490b6806dcf567584ccf1c5d7261549e1535912d53e401f6d504a2e8f3"
+        },
+        {
+          "path": "verification_binaries/contracts/history/v1/original/actor_gateway_default",
+          "source": "/tmp/cliffanger_region_8193/original_contract_object_01/actor_gateway_default",
+          "bytes": 568136,
+          "sha256": "09bcfa481f8c1e2c962fb4d4bdb6bd9228b76f50ba9037667b1c9e8e4c8c11d2"
+        },
+        {
+          "path": "verification_binaries/contracts/history/v1/original/actor_gateway_trusted",
+          "source": "/tmp/cliffanger_region_8193/original_contract_object_01/actor_gateway_trusted",
+          "bytes": 584800,
+          "sha256": "0b10f7144c5a261b32a30d78e4a3ead1d5a088f171d527f5c24ce57f45fedb63"
+        },
+        {
+          "path": "verification_binaries/contracts/history/v1/original/gateway_default",
+          "source": "/tmp/cliffanger_region_8193/original_contract_object_01/gateway_default",
+          "bytes": 568128,
+          "sha256": "035331ef495dbd62609cc568836a4079f90adc2ab4fa0555aedd217301375c37"
+        },
+        {
+          "path": "verification_binaries/contracts/history/v1/original/gateway_trusted",
+          "source": "/tmp/cliffanger_region_8193/original_contract_object_01/gateway_trusted",
+          "bytes": 584784,
+          "sha256": "f2db66d93dde551690211ec1caca0317c24b0096ef58f99f684ba20f13c2ef18"
+        },
+        {
+          "path": "verification_binaries/contracts/history/v1/original/probe_default",
+          "source": "/tmp/cliffanger_region_8193/original_contract_object_01/probe_default",
+          "bytes": 568264,
+          "sha256": "af75eff97ac3cd8c812650e918fabdf6b46104663b9f987fb04746a52e7f32cc"
+        },
+        {
+          "path": "verification_binaries/contracts/history/v1/original/probe_disabled",
+          "source": "/tmp/cliffanger_region_8193/original_contract_object_01/probe_disabled",
+          "bytes": 572544,
+          "sha256": "e2993b797a3131404b1fca0d3ba4789f1b75b99ef3321beda1234dffd0d6b5cb"
+        },
+        {
+          "path": "verification_binaries/contracts/history/v1/original/probe_trusted",
+          "source": "/tmp/cliffanger_region_8193/original_contract_object_01/probe_trusted",
+          "bytes": 589104,
+          "sha256": "e2494f93a6f5d571d05310a3f021b0c5fbd0970e57c7f3905feb2f1526bc28ff"
+        },
+        {
+          "path": "verification_binaries/contracts/history/v1/objects/default",
+          "source": "/tmp/cliffanger_region_8193/object_contract_green_01/default",
+          "bytes": 585424,
+          "sha256": "76effe5accfc17ccf518fa445e535f1c1f5109fd540e6f88f0c0151336b2e3cd"
+        },
+        {
+          "path": "verification_binaries/contracts/history/v1/objects/disabled",
+          "source": "/tmp/cliffanger_region_8193/object_contract_green_01/disabled",
+          "bytes": 585576,
+          "sha256": "e33b05979bd2f3786872693959c53ab4a424327517c86c51b1aa2829ea260fe5"
+        },
+        {
+          "path": "verification_binaries/contracts/history/v1/objects/trusted",
+          "source": "/tmp/cliffanger_region_8193/object_contract_green_01/trusted",
+          "bytes": 602264,
+          "sha256": "bc18bd1770439dc0df4e9eee98939cdc59f92492b099a910eb8970a798d44616"
+        },
+        {
+          "path": "verification_binaries/contracts/history/red/default",
+          "source": "/tmp/cliffanger_region_8193/object_contract_red_01/default",
+          "bytes": 585424,
+          "sha256": "a202b57eaf2c8871bee49728084408d04c0cd5b08e5111ad878b12fd8ddc9dc0"
+        },
+        {
+          "path": "verification_binaries/contracts/history/red/disabled",
+          "source": "/tmp/cliffanger_region_8193/object_contract_red_01/disabled",
+          "bytes": 585576,
+          "sha256": "ec1e153077338743a30d5f8cbba191cc777efa3401069233be9ebb6ea41f15a4"
+        },
+        {
+          "path": "verification_binaries/contracts/history/red/trusted",
+          "source": "/tmp/cliffanger_region_8193/object_contract_red_01/trusted",
+          "bytes": 589936,
+          "sha256": "3aacd5fe038cc567f095f8e01d229bd8afd4ce89b36cf151e672a92e80843a3d"
+        },
+        {
+          "path": "verification_binaries/contracts/history/v4/original/actor_gateway_default",
+          "source": "/tmp/cliffanger_region_8193/final_v4/original_contract/actor_gateway_default",
+          "bytes": 568136,
+          "sha256": "09bcfa481f8c1e2c962fb4d4bdb6bd9228b76f50ba9037667b1c9e8e4c8c11d2"
+        },
+        {
+          "path": "verification_binaries/contracts/history/v4/original/actor_gateway_trusted",
+          "source": "/tmp/cliffanger_region_8193/final_v4/original_contract/actor_gateway_trusted",
+          "bytes": 580752,
+          "sha256": "6df4f56cc4b3b256d512b2fe480b537cce52977d304ccc30558d1253e3f5f585"
+        },
+        {
+          "path": "verification_binaries/contracts/history/v4/original/gateway_default",
+          "source": "/tmp/cliffanger_region_8193/final_v4/original_contract/gateway_default",
+          "bytes": 568128,
+          "sha256": "eb1c14cc4377913127e5e625410acead8ba02b88333f2fee21a0ea12314f2bf8"
+        },
+        {
+          "path": "verification_binaries/contracts/history/v4/original/gateway_trusted",
+          "source": "/tmp/cliffanger_region_8193/final_v4/original_contract/gateway_trusted",
+          "bytes": 580744,
+          "sha256": "74366eb28585489e320bf87100660a87f904fa56c48627c89895a596f1c1068f"
+        },
+        {
+          "path": "verification_binaries/contracts/history/v4/original/probe_default",
+          "source": "/tmp/cliffanger_region_8193/final_v4/original_contract/probe_default",
+          "bytes": 568264,
+          "sha256": "af75eff97ac3cd8c812650e918fabdf6b46104663b9f987fb04746a52e7f32cc"
+        },
+        {
+          "path": "verification_binaries/contracts/history/v4/original/probe_disabled",
+          "source": "/tmp/cliffanger_region_8193/final_v4/original_contract/probe_disabled",
+          "bytes": 572544,
+          "sha256": "e2993b797a3131404b1fca0d3ba4789f1b75b99ef3321beda1234dffd0d6b5cb"
+        },
+        {
+          "path": "verification_binaries/contracts/history/v4/original/probe_trusted",
+          "source": "/tmp/cliffanger_region_8193/final_v4/original_contract/probe_trusted",
+          "bytes": 585056,
+          "sha256": "34af89667528a02427dcced47272579944c7cd1ce0f9f3357d83c3a5997070d2"
+        },
+        {
+          "path": "verification_binaries/contracts/history/v4/objects/default",
+          "source": "/tmp/cliffanger_region_8193/final_v4/object_contract/default",
+          "bytes": 585424,
+          "sha256": "790c2d8dceb130b91299eea65662501e29bb80ae5de7d609d1c92a6c8d7b02fd"
+        },
+        {
+          "path": "verification_binaries/contracts/history/v4/objects/disabled",
+          "source": "/tmp/cliffanger_region_8193/final_v4/object_contract/disabled",
+          "bytes": 585576,
+          "sha256": "0c4d027fbcc066b7b8c7f065af0b18970f3e77582d3bee1bb9aa08a189d7d699"
+        },
+        {
+          "path": "verification_binaries/contracts/history/v4/objects/trusted",
+          "source": "/tmp/cliffanger_region_8193/final_v4/object_contract/trusted",
+          "bytes": 602312,
+          "sha256": "8acb91f7ea1617c00be800078c17dee77b97af88d553fa04dfcc5cc4eb16409a"
+        },
+        {
+          "path": "verification_binaries/disabled_host/final/build/frozen.o",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_disabled_build/frozen.o",
+          "bytes": 16216,
+          "sha256": "7a4d7463325890660de3b358739bc238af483941a1d684edfdfb71815fe475dd"
+        },
+        {
+          "path": "verification_binaries/disabled_host/final/build/replay",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_disabled_build/replay",
+          "bytes": 597888,
+          "sha256": "e176b5335d978282ba7a6daeced774a529be0075fa29c6b4b720bbe8cc38b5c3"
+        },
+        {
+          "path": "verification_binaries/disabled_host/final/results/f7/baseline.final.state",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_disabled_windows/f7/baseline.final.state",
+          "bytes": 56744,
+          "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d"
+        },
+        {
+          "path": "verification_binaries/disabled_host/final/results/f7/candidate.final.erb",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_disabled_windows/f7/candidate.final.erb",
+          "bytes": 53902,
+          "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e"
+        },
+        {
+          "path": "verification_binaries/disabled_host/final/results/f7/candidate.final.state",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_disabled_windows/f7/candidate.final.state",
+          "bytes": 56744,
+          "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d"
+        },
+        {
+          "path": "verification_binaries/disabled_host/final/results/f5/baseline.final.state",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_disabled_windows/f5/baseline.final.state",
+          "bytes": 56744,
+          "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae"
+        },
+        {
+          "path": "verification_binaries/disabled_host/final/results/f5/candidate.final.erb",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_disabled_windows/f5/candidate.final.erb",
+          "bytes": 53902,
+          "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5"
+        },
+        {
+          "path": "verification_binaries/disabled_host/final/results/f5/candidate.final.state",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_disabled_windows/f5/candidate.final.state",
+          "bytes": 56744,
+          "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae"
+        },
+        {
+          "path": "verification_binaries/disabled_host/final/results/f6/baseline.final.state",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_disabled_windows/f6/baseline.final.state",
+          "bytes": 56744,
+          "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499"
+        },
+        {
+          "path": "verification_binaries/disabled_host/final/results/f6/candidate.final.erb",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_disabled_windows/f6/candidate.final.erb",
+          "bytes": 53902,
+          "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff"
+        },
+        {
+          "path": "verification_binaries/disabled_host/final/results/f6/candidate.final.state",
+          "source": "/tmp/cliffanger_region_8193/final_selected_v3/final_disabled_windows/f6/candidate.final.state",
+          "bytes": 56744,
+          "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499"
+        },
+        {
+          "path": "verification_binaries/disabled_host/history/v4/build/frozen.o",
+          "source": "/tmp/cliffanger_region_8193/final_v4/replay_disabled/frozen.o",
+          "bytes": 16216,
+          "sha256": "7a4d7463325890660de3b358739bc238af483941a1d684edfdfb71815fe475dd"
+        },
+        {
+          "path": "verification_binaries/disabled_host/history/v4/build/replay",
+          "source": "/tmp/cliffanger_region_8193/final_v4/replay_disabled/replay",
+          "bytes": 597888,
+          "sha256": "e176b5335d978282ba7a6daeced774a529be0075fa29c6b4b720bbe8cc38b5c3"
+        },
+        {
+          "path": "verification_binaries/disabled_host/history/v4/results/f7/baseline.final.state",
+          "source": "/tmp/cliffanger_region_8193/final_v4/replay_disabled_windows/f7/baseline.final.state",
+          "bytes": 56744,
+          "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d"
+        },
+        {
+          "path": "verification_binaries/disabled_host/history/v4/results/f7/candidate.final.erb",
+          "source": "/tmp/cliffanger_region_8193/final_v4/replay_disabled_windows/f7/candidate.final.erb",
+          "bytes": 53902,
+          "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e"
+        },
+        {
+          "path": "verification_binaries/disabled_host/history/v4/results/f7/candidate.final.state",
+          "source": "/tmp/cliffanger_region_8193/final_v4/replay_disabled_windows/f7/candidate.final.state",
+          "bytes": 56744,
+          "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d"
+        },
+        {
+          "path": "verification_binaries/disabled_host/history/v4/results/f5/baseline.final.state",
+          "source": "/tmp/cliffanger_region_8193/final_v4/replay_disabled_windows/f5/baseline.final.state",
+          "bytes": 56744,
+          "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae"
+        },
+        {
+          "path": "verification_binaries/disabled_host/history/v4/results/f5/candidate.final.erb",
+          "source": "/tmp/cliffanger_region_8193/final_v4/replay_disabled_windows/f5/candidate.final.erb",
+          "bytes": 53902,
+          "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5"
+        },
+        {
+          "path": "verification_binaries/disabled_host/history/v4/results/f5/candidate.final.state",
+          "source": "/tmp/cliffanger_region_8193/final_v4/replay_disabled_windows/f5/candidate.final.state",
+          "bytes": 56744,
+          "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae"
+        },
+        {
+          "path": "verification_binaries/disabled_host/history/v4/results/f6/baseline.final.state",
+          "source": "/tmp/cliffanger_region_8193/final_v4/replay_disabled_windows/f6/baseline.final.state",
+          "bytes": 56744,
+          "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499"
+        },
+        {
+          "path": "verification_binaries/disabled_host/history/v4/results/f6/candidate.final.erb",
+          "source": "/tmp/cliffanger_region_8193/final_v4/replay_disabled_windows/f6/candidate.final.erb",
+          "bytes": 53902,
+          "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff"
+        },
+        {
+          "path": "verification_binaries/disabled_host/history/v4/results/f6/candidate.final.state",
+          "source": "/tmp/cliffanger_region_8193/final_v4/replay_disabled_windows/f6/candidate.final.state",
+          "bytes": 56744,
+          "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499"
+        },
+        {
+          "path": "verification_binaries/disabled_host/history/v1/build/frozen.o",
+          "source": "/tmp/cliffanger_region_8193/host/objects_v1_disabled/frozen.o",
+          "bytes": 16216,
+          "sha256": "7a4d7463325890660de3b358739bc238af483941a1d684edfdfb71815fe475dd"
+        },
+        {
+          "path": "verification_binaries/disabled_host/history/v1/build/replay",
+          "source": "/tmp/cliffanger_region_8193/host/objects_v1_disabled/replay",
+          "bytes": 597888,
+          "sha256": "e176b5335d978282ba7a6daeced774a529be0075fa29c6b4b720bbe8cc38b5c3"
+        },
+        {
+          "path": "verification_binaries/disabled_host/history/v1/results/f7/baseline.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_v1_disabled_windows/f7/baseline.final.state",
+          "bytes": 56744,
+          "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d"
+        },
+        {
+          "path": "verification_binaries/disabled_host/history/v1/results/f7/candidate.final.erb",
+          "source": "/tmp/cliffanger_region_8193/host/objects_v1_disabled_windows/f7/candidate.final.erb",
+          "bytes": 53902,
+          "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e"
+        },
+        {
+          "path": "verification_binaries/disabled_host/history/v1/results/f7/candidate.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_v1_disabled_windows/f7/candidate.final.state",
+          "bytes": 56744,
+          "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d"
+        },
+        {
+          "path": "verification_binaries/disabled_host/history/v1/results/f5/baseline.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_v1_disabled_windows/f5/baseline.final.state",
+          "bytes": 56744,
+          "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae"
+        },
+        {
+          "path": "verification_binaries/disabled_host/history/v1/results/f5/candidate.final.erb",
+          "source": "/tmp/cliffanger_region_8193/host/objects_v1_disabled_windows/f5/candidate.final.erb",
+          "bytes": 53902,
+          "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5"
+        },
+        {
+          "path": "verification_binaries/disabled_host/history/v1/results/f5/candidate.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_v1_disabled_windows/f5/candidate.final.state",
+          "bytes": 56744,
+          "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae"
+        },
+        {
+          "path": "verification_binaries/disabled_host/history/v1/results/f6/baseline.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_v1_disabled_windows/f6/baseline.final.state",
+          "bytes": 56744,
+          "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499"
+        },
+        {
+          "path": "verification_binaries/disabled_host/history/v1/results/f6/candidate.final.erb",
+          "source": "/tmp/cliffanger_region_8193/host/objects_v1_disabled_windows/f6/candidate.final.erb",
+          "bytes": 53902,
+          "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff"
+        },
+        {
+          "path": "verification_binaries/disabled_host/history/v1/results/f6/candidate.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_v1_disabled_windows/f6/candidate.final.state",
+          "bytes": 56744,
+          "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499"
+        },
+        {
+          "path": "verification_binaries/final_validation/packaged_commands/profile/build/frozen.o",
+          "source": "/tmp/cliffanger_region_8193/delivery_smoke/profile_build/frozen.o",
+          "bytes": 16216,
+          "sha256": "7a4d7463325890660de3b358739bc238af483941a1d684edfdfb71815fe475dd"
+        },
+        {
+          "path": "verification_binaries/final_validation/packaged_commands/profile/build/profile",
+          "source": "/tmp/cliffanger_region_8193/delivery_smoke/profile_build/profile",
+          "bytes": 624288,
+          "sha256": "0de1f8d183091e1d23c77aac7d0d749cc74a57ae4e01254c1cc63d7b0993798e"
+        },
+        {
+          "path": "verification_binaries/final_validation/packaged_commands/profile/results/f7/oracle.final.erb",
+          "source": "/tmp/cliffanger_region_8193/delivery_smoke/profile_results/f7/oracle.final.erb",
+          "bytes": 53902,
+          "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e"
+        },
+        {
+          "path": "verification_binaries/final_validation/packaged_commands/profile/results/f7/oracle.final.state",
+          "source": "/tmp/cliffanger_region_8193/delivery_smoke/profile_results/f7/oracle.final.state",
+          "bytes": 56744,
+          "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d"
+        },
+        {
+          "path": "verification_binaries/final_validation/packaged_commands/profile/results/f7/profile.final.erb",
+          "source": "/tmp/cliffanger_region_8193/delivery_smoke/profile_results/f7/profile.final.erb",
+          "bytes": 53902,
+          "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e"
+        },
+        {
+          "path": "verification_binaries/final_validation/packaged_commands/profile/results/f7/profile.final.state",
+          "source": "/tmp/cliffanger_region_8193/delivery_smoke/profile_results/f7/profile.final.state",
+          "bytes": 56744,
+          "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d"
+        },
+        {
+          "path": "verification_binaries/final_validation/packaged_commands/profile/results/f5/oracle.final.erb",
+          "source": "/tmp/cliffanger_region_8193/delivery_smoke/profile_results/f5/oracle.final.erb",
+          "bytes": 53902,
+          "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5"
+        },
+        {
+          "path": "verification_binaries/final_validation/packaged_commands/profile/results/f5/oracle.final.state",
+          "source": "/tmp/cliffanger_region_8193/delivery_smoke/profile_results/f5/oracle.final.state",
+          "bytes": 56744,
+          "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae"
+        },
+        {
+          "path": "verification_binaries/final_validation/packaged_commands/profile/results/f5/profile.final.erb",
+          "source": "/tmp/cliffanger_region_8193/delivery_smoke/profile_results/f5/profile.final.erb",
+          "bytes": 53902,
+          "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5"
+        },
+        {
+          "path": "verification_binaries/final_validation/packaged_commands/profile/results/f5/profile.final.state",
+          "source": "/tmp/cliffanger_region_8193/delivery_smoke/profile_results/f5/profile.final.state",
+          "bytes": 56744,
+          "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae"
+        },
+        {
+          "path": "verification_binaries/final_validation/packaged_commands/profile/results/f6/oracle.final.erb",
+          "source": "/tmp/cliffanger_region_8193/delivery_smoke/profile_results/f6/oracle.final.erb",
+          "bytes": 53902,
+          "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff"
+        },
+        {
+          "path": "verification_binaries/final_validation/packaged_commands/profile/results/f6/oracle.final.state",
+          "source": "/tmp/cliffanger_region_8193/delivery_smoke/profile_results/f6/oracle.final.state",
+          "bytes": 56744,
+          "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499"
+        },
+        {
+          "path": "verification_binaries/final_validation/packaged_commands/profile/results/f6/profile.final.erb",
+          "source": "/tmp/cliffanger_region_8193/delivery_smoke/profile_results/f6/profile.final.erb",
+          "bytes": 53902,
+          "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff"
+        },
+        {
+          "path": "verification_binaries/final_validation/packaged_commands/profile/results/f6/profile.final.state",
+          "source": "/tmp/cliffanger_region_8193/delivery_smoke/profile_results/f6/profile.final.state",
+          "bytes": 56744,
+          "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499"
+        },
+        {
+          "path": "verification_binaries/final_validation/packaged_commands/contract/default",
+          "source": "/tmp/cliffanger_region_8193/delivery_smoke/contract/default",
+          "bytes": 585424,
+          "sha256": "5a56dd7f09acdec3e5077cb43e7f35818b0b31747f66566d287917d78a87bdbb"
+        },
+        {
+          "path": "verification_binaries/final_validation/packaged_commands/contract/disabled",
+          "source": "/tmp/cliffanger_region_8193/delivery_smoke/contract/disabled",
+          "bytes": 585576,
+          "sha256": "0a6fcb5712a3d24fb4221e1e50c701dfbc0aea9ac99c2e4247ae540bf176994c"
+        },
+        {
+          "path": "verification_binaries/final_validation/packaged_commands/contract/trusted",
+          "source": "/tmp/cliffanger_region_8193/delivery_smoke/contract/trusted",
+          "bytes": 602264,
+          "sha256": "9b93034aa1e9d2e2ffe7aca398675a2a3c585b945d7e1a4e0f91c4f9af8c66ce"
+        },
+        {
+          "path": "host/r06/replay",
+          "source": "/workspace/scratch/5ff592c17efa/performance_recovery/generic_profile/baseline",
+          "bytes": 647976,
+          "sha256": "f876cb04aef977b277231f659571b38f08b5976a632bc2d25b142ca3d15853e5"
+        },
+        {
+          "path": "host/r06_intro/replay",
+          "source": "/tmp/cliffanger_region_8193/host/boot/objects_final/baseline/replay",
+          "bytes": 648064,
+          "sha256": "b92f1b9b9aafa1fa2925cad10fa65e29fdc454a063e549442542aa5a8535edfc"
+        },
+        {
+          "path": "host/r06_intro/build_receipt.json",
+          "source": "/tmp/cliffanger_region_8193/host/boot/objects_final/baseline/build_receipt.json",
+          "bytes": 12128,
+          "sha256": "b181ce8e0e17dc3af317d2923435055a5631b93e4dc79c7f7c87fc4ce0ae12fc"
+        },
+        {
+          "path": "host/selected/replay",
+          "source": "/tmp/cliffanger_region_8193/host/objects_actor_words_v3/replay",
+          "bytes": 619048,
+          "sha256": "dfc5d17579137fd2a045157506c4886e3a15c1a185deb83d9f7ac32cedaaafaa"
+        },
+        {
+          "path": "host/selected/build_receipt.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_actor_words_v3/build_receipt.json",
+          "bytes": 15745,
+          "sha256": "257cc19e74e185c3387ddbf935b82943c435e8a85e00af771afc3b98f8bdc3ba"
+        },
+        {
+          "path": "host/selected_intro/replay",
+          "source": "/tmp/cliffanger_region_8193/host/boot/objects_final/candidate/replay",
+          "bytes": 619048,
+          "sha256": "dcfe44714946ccaa34e5ee7fbac477c0a121fec35a1848a0fa3a832a7c5b04c8"
+        },
+        {
+          "path": "host/selected_intro/build_receipt.json",
+          "source": "/tmp/cliffanger_region_8193/host/boot/objects_final/candidate/build_receipt.json",
+          "bytes": 2100,
+          "sha256": "ed5897ed184d63dab7075fa8665e0b1d8c7eeab6cb8a2c07e7094efb3966f480"
+        },
+        {
+          "path": "native/f5/game.elf",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_final_f5/game.elf",
+          "bytes": 509596,
+          "sha256": "67a9a407527441707a7ef205df780aade436aef69cf53004076374d8144cc8f3"
+        },
+        {
+          "path": "native/f5/game.raw",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_final_f5/game.raw",
+          "bytes": 447736,
+          "sha256": "b9c95454fc06f06b08fa9bc74a228eb9b28ada23bb59ba8d26a64f84dbad3872"
+        },
+        {
+          "path": "native/f5/game.map",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_final_f5/game.map",
+          "bytes": 191021,
+          "sha256": "a8fbd02ae8ee92c758e6b53e3e2029df2b057760bdd56ddbc2425afd0eefe8c5"
+        },
+        {
+          "path": "native/f5/game.cue",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_final_f5/game.cue",
+          "bytes": 576,
+          "sha256": "04ae26fcc994c55f10ea9575d4deda579e9d8c115b46e598ad235d2f973238c6"
+        },
+        {
+          "path": "native/f5/rebuild_receipt.json",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_final_f5/rebuild_receipt.json",
+          "bytes": 157434,
+          "sha256": "9712b0f8cb44b73476294c8737d17db7ff9adac22b5e2c473c2c5e8f4f509b0d"
+        },
+        {
+          "path": "native/f5/memory_admission.json",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_final_f5/memory_admission.json",
+          "bytes": 488,
+          "sha256": "b23d4b2f3dae96a614328661353ee8ac399e744fc9ba9b8a41cece38d0b0ed99"
+        },
+        {
+          "path": "native/f5/iso_capacity_receipt.json",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_final_f5/iso_capacity_receipt.json",
+          "bytes": 10769,
+          "sha256": "de218fceefdede9828576e666cf684eb49a773b613fd7a256f775a846b55f45d"
+        },
+        {
+          "path": "native/f5/diagnostic/manifest.json",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_final_f5/diagnostic/manifest.json",
+          "bytes": 5257,
+          "sha256": "2d7c4a29a7fc4ab3a79091acb9fe671f6e0b3aec0db6660746bfacecc12fd80b"
+        },
+        {
+          "path": "native/f6/game.elf",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_final_f6/game.elf",
+          "bytes": 509768,
+          "sha256": "79c30b98f0308a278bcd0b2338493bfd668b5aa145972646f837b4c890bcabc4"
+        },
+        {
+          "path": "native/f6/game.raw",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_final_f6/game.raw",
+          "bytes": 447800,
+          "sha256": "7127bf167d933c2d183c01851bb5e160fa23ad33ea7adc8f35561947dcb09755"
+        },
+        {
+          "path": "native/f6/game.map",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_final_f6/game.map",
+          "bytes": 190794,
+          "sha256": "d3b04cf1adf4b7b9a159334b81f7fe1ff35378849cfaf00db4623c66ce8ba15d"
+        },
+        {
+          "path": "native/f6/game.cue",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_final_f6/game.cue",
+          "bytes": 576,
+          "sha256": "04ae26fcc994c55f10ea9575d4deda579e9d8c115b46e598ad235d2f973238c6"
+        },
+        {
+          "path": "native/f6/rebuild_receipt.json",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_final_f6/rebuild_receipt.json",
+          "bytes": 157379,
+          "sha256": "a81d6f8669defa1c9e94a26d148b748bd0ae3ee0c2c669ecad32d4709fad0a84"
+        },
+        {
+          "path": "native/f6/memory_admission.json",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_final_f6/memory_admission.json",
+          "bytes": 488,
+          "sha256": "891c70d18ea3824e5fd3e702b3781a2d63ee7b8ccd8bbc5e4ea082d7e8e97477"
+        },
+        {
+          "path": "native/f6/iso_capacity_receipt.json",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_final_f6/iso_capacity_receipt.json",
+          "bytes": 10769,
+          "sha256": "6b8de97e75dd288f8af0b8f2e5c51de992f9966a9bc72138cbbf6f88ba70a7fe"
+        },
+        {
+          "path": "native/f6/diagnostic/manifest.json",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_final_f6/diagnostic/manifest.json",
+          "bytes": 5214,
+          "sha256": "fed73d11485e21197ee1c2ae3c63f6a89a0d67d788517d98a185518f9ee9be3e"
+        },
+        {
+          "path": "native/f7/game.elf",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_actor_words_v3_f7/game.elf",
+          "bytes": 509596,
+          "sha256": "d972341f4ef4d3424b1bd94248e4c5aa0fdd98d27fb181a54e905ecbeedd86e9"
+        },
+        {
+          "path": "native/f7/game.raw",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_actor_words_v3_f7/game.raw",
+          "bytes": 447736,
+          "sha256": "e1bb8ba11a13d61e63a3d45df39d28870aca7316c221403bb5ca0e292744f4ac"
+        },
+        {
+          "path": "native/f7/game.map",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_actor_words_v3_f7/game.map",
+          "bytes": 198662,
+          "sha256": "393b8dbcd0bba4bc2663be6f4d905682335ce88e710114b55fe3c9d59ae15745"
+        },
+        {
+          "path": "native/f7/game.cue",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_actor_words_v3_f7/game.cue",
+          "bytes": 576,
+          "sha256": "04ae26fcc994c55f10ea9575d4deda579e9d8c115b46e598ad235d2f973238c6"
+        },
+        {
+          "path": "native/f7/rebuild_receipt.json",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_actor_words_v3_f7/rebuild_receipt.json",
+          "bytes": 158352,
+          "sha256": "627e529ae273b87918d7793542cced4daeb6206886568b650240806140f4b802"
+        },
+        {
+          "path": "native/f7/memory_admission.json",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_actor_words_v3_f7/memory_admission.json",
+          "bytes": 488,
+          "sha256": "b23d4b2f3dae96a614328661353ee8ac399e744fc9ba9b8a41cece38d0b0ed99"
+        },
+        {
+          "path": "native/f7/iso_capacity_receipt.json",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_actor_words_v3_f7/iso_capacity_receipt.json",
+          "bytes": 10778,
+          "sha256": "2f0c0044b01e801a00b15c3c256fc6b147419fbaeaf29f356181ac46f2593fe2"
+        },
+        {
+          "path": "native/f7/diagnostic/manifest.json",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_actor_words_v3_f7/diagnostic/manifest.json",
+          "bytes": 5257,
+          "sha256": "325b325cd2ae425cfad96f7bf61365d2987a08f213d5834a463a29edc832c60a"
+        },
+        {
+          "path": "native/ordinary/game.elf",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_final_production/game.elf",
+          "bytes": 511700,
+          "sha256": "c1191fb2fd8bf6b837717607946e9b1c35be6050a07aa2c3d3a635bc7a0a0e07"
+        },
+        {
+          "path": "native/ordinary/game.raw",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_final_production/game.raw",
+          "bytes": 449960,
+          "sha256": "058b38d24ae0c13cae10f81730da0ecd2ca7679e91b21e717634d3975a2dbfe5"
+        },
+        {
+          "path": "native/ordinary/game.map",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_final_production/game.map",
+          "bytes": 197837,
+          "sha256": "8d991e45a9b2bf9c85719df849a8e416b86a0619401d11943762117998a0ff63"
+        },
+        {
+          "path": "native/ordinary/game.cue",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_final_production/game.cue",
+          "bytes": 576,
+          "sha256": "e635b40be1acf374c6226d1c7bb1f750452a2e0f1ca11b35bd981d38f573992f"
+        },
+        {
+          "path": "native/ordinary/rebuild_receipt.json",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_final_production/rebuild_receipt.json",
+          "bytes": 152394,
+          "sha256": "08d3466c8d55cc974028adf738f8f5181e02b5a8505d2c5ac53dac879c830d78"
+        },
+        {
+          "path": "native/ordinary/memory_admission.json",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_final_production/memory_admission.json",
+          "bytes": 489,
+          "sha256": "bd35121eb357e05a5202371727280322c83f09f650d5c85369a7bc533e792c56"
+        },
+        {
+          "path": "native/ordinary/iso_capacity_receipt.json",
+          "source": "/tmp/cliffanger_region_8193/builds/objects_final_production/iso_capacity_receipt.json",
+          "bytes": 10620,
+          "sha256": "94ac26f5c1871b8926dbbd3fda69282178ea7cbf1352f4813ad2270c79fa43f6"
+        },
+        {
+          "path": "native_windows/f5/selected/final.erb",
+          "source": "/tmp/cliffanger_region_8193/native/objects_final_f5/final.erb",
+          "bytes": 53902,
+          "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5"
+        },
+        {
+          "path": "native_windows/f5/selected/final.json",
+          "source": "/tmp/cliffanger_region_8193/native/objects_final_f5/final.json",
+          "bytes": 1097,
+          "sha256": "250ba5e638986522ae969014b59b7470591f9c97db6c11660e6e18b57b10d0fd"
+        },
+        {
+          "path": "native_windows/f5/selected/benchmark_summary.json",
+          "source": "/tmp/cliffanger_region_8193/native/objects_final_f5/benchmark_summary.json",
+          "bytes": 9620,
+          "sha256": "ed97ccdcc7082804d1af5623ae920ec431eaa3daf96c961c5bf5296fe78181ad"
+        },
+        {
+          "path": "native_windows/f5/selected/benchmark_manifest.json",
+          "source": "/tmp/cliffanger_region_8193/native/objects_final_f5/benchmark_manifest.json",
+          "bytes": 5257,
+          "sha256": "2d7c4a29a7fc4ab3a79091acb9fe671f6e0b3aec0db6660746bfacecc12fd80b"
+        },
+        {
+          "path": "native_windows/f5/selected/controller_result.json",
+          "source": "/tmp/cliffanger_region_8193/native/objects_final_f5/controller_result.json",
+          "bytes": 8700,
+          "sha256": "acd1a25564886eae2a190796a2fd045ab80c2079e3ace71b1bfae0026e94d81d"
+        },
+        {
+          "path": "native_windows/f5/selected/cadence.json",
+          "source": "/tmp/cliffanger_region_8193/native/objects_final_f5/cadence.json",
+          "bytes": 516,
+          "sha256": "c5f3d24b21e50c1f08f5ac694216fb4207b210584007e530b6462f32b872a235"
+        },
+        {
+          "path": "native_windows/f5/selected/plan.json",
+          "source": "/tmp/cliffanger_region_8193/native/objects_final_f5/plan.json",
+          "bytes": 5535,
+          "sha256": "1620bf4b508f00abecbb19d5f533324b23eb8bee92839d272604d2b6893c449b"
+        },
+        {
+          "path": "native_windows/f5/control/final.erb",
+          "source": "/tmp/cliffanger_region_8193/native/control_f5/final.erb",
+          "bytes": 53902,
+          "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5"
+        },
+        {
+          "path": "native_windows/f5/control/final.json",
+          "source": "/tmp/cliffanger_region_8193/native/control_f5/final.json",
+          "bytes": 1097,
+          "sha256": "a9612779076ec80a01deec7b15f69ba9e9ede4717a6bd3e1a90ee3a6523a3266"
+        },
+        {
+          "path": "native_windows/f5/control/benchmark_summary.json",
+          "source": "/tmp/cliffanger_region_8193/native/control_f5/benchmark_summary.json",
+          "bytes": 9572,
+          "sha256": "d864e49fb849719460c8547e87aa5f5cab3a64bb6b9846ef4c5b283cfc36f728"
+        },
+        {
+          "path": "native_windows/f5/control/benchmark_manifest.json",
+          "source": "/tmp/cliffanger_region_8193/native/control_f5/benchmark_manifest.json",
+          "bytes": 5257,
+          "sha256": "2d7c4a29a7fc4ab3a79091acb9fe671f6e0b3aec0db6660746bfacecc12fd80b"
+        },
+        {
+          "path": "native_windows/f5/control/controller_result.json",
+          "source": "/tmp/cliffanger_region_8193/native/control_f5/controller_result.json",
+          "bytes": 8637,
+          "sha256": "e2cd818defb51cf94985c8a1b3fe54e12810c3a8973cff0b8eb5a92b3d61f7ae"
+        },
+        {
+          "path": "native_windows/f5/control/cadence.json",
+          "source": "/tmp/cliffanger_region_8193/native/control_f5/cadence.json",
+          "bytes": 514,
+          "sha256": "3e0cf734341a1e50a53b471553f293a5c07d5d4da4bb77219bc3d457cd756c37"
+        },
+        {
+          "path": "native_windows/f5/control/plan.json",
+          "source": "/tmp/cliffanger_region_8193/native/control_f5/plan.json",
+          "bytes": 5487,
+          "sha256": "e91f6a08b54e7525a8fdfe927f811c7a7d0457d406077bf4c739789658937aad"
+        },
+        {
+          "path": "native_windows/f5/comparison.json",
+          "source": "/workspace/scratch/8193d2d3004a/repository/evidence/native_regions/native/f5/comparison.json",
+          "bytes": 903,
+          "sha256": "3ce892d316d3a3a46897e1e0d351d5f7755c9b7762043e140be90999e9f4fe69"
+        },
+        {
+          "path": "native_windows/f6/selected/final.erb",
+          "source": "/tmp/cliffanger_region_8193/native/objects_final_f6/final.erb",
+          "bytes": 53902,
+          "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff"
+        },
+        {
+          "path": "native_windows/f6/selected/final.json",
+          "source": "/tmp/cliffanger_region_8193/native/objects_final_f6/final.json",
+          "bytes": 1101,
+          "sha256": "a9602d5e3aa934efb0eaf10ceb67879dacfe342b997088d75a0a14c36647e33b"
+        },
+        {
+          "path": "native_windows/f6/selected/benchmark_summary.json",
+          "source": "/tmp/cliffanger_region_8193/native/objects_final_f6/benchmark_summary.json",
+          "bytes": 9615,
+          "sha256": "7d84d247881e23b456f37d4e90014186b2e2bd83798cd935f7ed2a6bcefd279a"
+        },
+        {
+          "path": "native_windows/f6/selected/benchmark_manifest.json",
+          "source": "/tmp/cliffanger_region_8193/native/objects_final_f6/benchmark_manifest.json",
+          "bytes": 5214,
+          "sha256": "fed73d11485e21197ee1c2ae3c63f6a89a0d67d788517d98a185518f9ee9be3e"
+        },
+        {
+          "path": "native_windows/f6/selected/controller_result.json",
+          "source": "/tmp/cliffanger_region_8193/native/objects_final_f6/controller_result.json",
+          "bytes": 8697,
+          "sha256": "4636f0545948b6b11632a2d8877fe8eea60027223aceb324967468670dcd5b6d"
+        },
+        {
+          "path": "native_windows/f6/selected/cadence.json",
+          "source": "/tmp/cliffanger_region_8193/native/objects_final_f6/cadence.json",
+          "bytes": 516,
+          "sha256": "411238d75a668565ec22100375d995c218749ced5b486d709905b0ebb03be131"
+        },
+        {
+          "path": "native_windows/f6/selected/plan.json",
+          "source": "/tmp/cliffanger_region_8193/native/objects_final_f6/plan.json",
+          "bytes": 5533,
+          "sha256": "347df8c7910d10382b31f70b70040cd673d3661b01a4c828a19fac043966abee"
+        },
+        {
+          "path": "native_windows/f6/control/final.erb",
+          "source": "/tmp/cliffanger_region_8193/native/control_f6/final.erb",
+          "bytes": 53902,
+          "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff"
+        },
+        {
+          "path": "native_windows/f6/control/final.json",
+          "source": "/tmp/cliffanger_region_8193/native/control_f6/final.json",
+          "bytes": 1101,
+          "sha256": "1cd79b8de522e8f186418e73f126cfd04996f522e5689a6027e7904145d1e59d"
+        },
+        {
+          "path": "native_windows/f6/control/benchmark_summary.json",
+          "source": "/tmp/cliffanger_region_8193/native/control_f6/benchmark_summary.json",
+          "bytes": 9586,
+          "sha256": "13fdfd367529b77f34830ffbda2df217ecb9328b7bd5baa424074d709abb7d57"
+        },
+        {
+          "path": "native_windows/f6/control/benchmark_manifest.json",
+          "source": "/tmp/cliffanger_region_8193/native/control_f6/benchmark_manifest.json",
+          "bytes": 5214,
+          "sha256": "fed73d11485e21197ee1c2ae3c63f6a89a0d67d788517d98a185518f9ee9be3e"
+        },
+        {
+          "path": "native_windows/f6/control/controller_result.json",
+          "source": "/tmp/cliffanger_region_8193/native/control_f6/controller_result.json",
+          "bytes": 8639,
+          "sha256": "ad100532c12e8398407accfb16b4ba4da566e31a722f7f5c89ef21bc446f55dc"
+        },
+        {
+          "path": "native_windows/f6/control/cadence.json",
+          "source": "/tmp/cliffanger_region_8193/native/control_f6/cadence.json",
+          "bytes": 515,
+          "sha256": "d9043012e34a23a1581e34f880a7252aafcd3e9c7ba0322aa5288cc0c9aeb67e"
+        },
+        {
+          "path": "native_windows/f6/control/plan.json",
+          "source": "/tmp/cliffanger_region_8193/native/control_f6/plan.json",
+          "bytes": 5485,
+          "sha256": "66f841ff2a79c5848907d75ebebda0a3c6fa63467e314ec26a2a55847c88a69e"
+        },
+        {
+          "path": "native_windows/f6/comparison.json",
+          "source": "/workspace/scratch/8193d2d3004a/repository/evidence/native_regions/native/f6/comparison.json",
+          "bytes": 930,
+          "sha256": "980dd06a1d3549ca558aeb6cc968ee7e00e6f99fd7d134ed6303167429bc4a98"
+        },
+        {
+          "path": "native_windows/f7/selected/final.erb",
+          "source": "/tmp/cliffanger_region_8193/native/objects_actor_words_v3_f7/final.erb",
+          "bytes": 53902,
+          "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e"
+        },
+        {
+          "path": "native_windows/f7/selected/final.json",
+          "source": "/tmp/cliffanger_region_8193/native/objects_actor_words_v3_f7/final.json",
+          "bytes": 1104,
+          "sha256": "b12dbf728ace4e78fd3d3e43c4686514dc7966bf23bd091581442cfb51f20758"
+        },
+        {
+          "path": "native_windows/f7/selected/benchmark_summary.json",
+          "source": "/tmp/cliffanger_region_8193/native/objects_actor_words_v3_f7/benchmark_summary.json",
+          "bytes": 9771,
+          "sha256": "721e68748c6c0e05176c78f5d35776766479b8baca78fc9d337158872a15ef67"
+        },
+        {
+          "path": "native_windows/f7/selected/benchmark_manifest.json",
+          "source": "/tmp/cliffanger_region_8193/native/objects_actor_words_v3_f7/benchmark_manifest.json",
+          "bytes": 5257,
+          "sha256": "325b325cd2ae425cfad96f7bf61365d2987a08f213d5834a463a29edc832c60a"
+        },
+        {
+          "path": "native_windows/f7/selected/controller_result.json",
+          "source": "/tmp/cliffanger_region_8193/native/objects_actor_words_v3_f7/controller_result.json",
+          "bytes": 8805,
+          "sha256": "27d3140e166360b5a63afb97e1399cbc0f736a5d17e4daefee4d5b8f236a8972"
+        },
+        {
+          "path": "native_windows/f7/selected/cadence.json",
+          "source": "/tmp/cliffanger_region_8193/native/objects_actor_words_v3_f7/cadence.json",
+          "bytes": 515,
+          "sha256": "db80d02c3222e0416866e041210397219f0b0dd12fbdc1e2bf8e4fb3f775b0b6"
+        },
+        {
+          "path": "native_windows/f7/selected/plan.json",
+          "source": "/tmp/cliffanger_region_8193/native/objects_actor_words_v3_f7/plan.json",
+          "bytes": 5607,
+          "sha256": "b69c44bc2a71a3fe4e78db121b2891d398c0f022e79b318e78d3d44e62aebb2e"
+        },
+        {
+          "path": "native_windows/f7/control/final.erb",
+          "source": "/tmp/cliffanger_region_8193/native/control_f7/final.erb",
+          "bytes": 53902,
+          "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e"
+        },
+        {
+          "path": "native_windows/f7/control/final.json",
+          "source": "/tmp/cliffanger_region_8193/native/control_f7/final.json",
+          "bytes": 1104,
+          "sha256": "b96c1366724d41bc2dccafa8bcc3dfc80d9a96a1813cad715ae544e7404fc709"
+        },
+        {
+          "path": "native_windows/f7/control/benchmark_summary.json",
+          "source": "/tmp/cliffanger_region_8193/native/control_f7/benchmark_summary.json",
+          "bytes": 9634,
+          "sha256": "92db393f528357de260064eaba9690489fa6c7662d2812358cc9f7c2edde68d6"
+        },
+        {
+          "path": "native_windows/f7/control/benchmark_manifest.json",
+          "source": "/tmp/cliffanger_region_8193/native/control_f7/benchmark_manifest.json",
+          "bytes": 5257,
+          "sha256": "325b325cd2ae425cfad96f7bf61365d2987a08f213d5834a463a29edc832c60a"
+        },
+        {
+          "path": "native_windows/f7/control/controller_result.json",
+          "source": "/tmp/cliffanger_region_8193/native/control_f7/controller_result.json",
+          "bytes": 8648,
+          "sha256": "0d7f391295f51c3921aa2c74ef37194ece016d59b51e61c3f2a38de88b0a15ab"
+        },
+        {
+          "path": "native_windows/f7/control/cadence.json",
+          "source": "/tmp/cliffanger_region_8193/native/control_f7/cadence.json",
+          "bytes": 517,
+          "sha256": "6e6d9372cd0623c1e1341c2768bd8215d2359935f2d8f67e0c24a35e851bcc09"
+        },
+        {
+          "path": "native_windows/f7/control/plan.json",
+          "source": "/tmp/cliffanger_region_8193/native/control_f7/plan.json",
+          "bytes": 5487,
+          "sha256": "8e9d5766e23cf6b54639c61c65c1fbb8c5a1dfce67faf1d6d8287a04d111d611"
+        },
+        {
+          "path": "native_windows/f7/comparison.json",
+          "source": "/workspace/scratch/8193d2d3004a/repository/evidence/native_regions/native/f7/comparison.json",
+          "bytes": 939,
+          "sha256": "db10a57cfabc17784674983937f2072052364e727d7ab8c68578ca9db7fc67c1"
+        },
+        {
+          "path": "host_states/late/f5/baseline.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_actor_words_v3_windows/f5/baseline.final.state",
+          "bytes": 56744,
+          "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae"
+        },
+        {
+          "path": "host_states/late/f5/candidate.final.erb",
+          "source": "/tmp/cliffanger_region_8193/host/objects_actor_words_v3_windows/f5/candidate.final.erb",
+          "bytes": 53902,
+          "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5"
+        },
+        {
+          "path": "host_states/late/f5/candidate.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_actor_words_v3_windows/f5/candidate.final.state",
+          "bytes": 56744,
+          "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae"
+        },
+        {
+          "path": "host_states/late/f5/candidate.info.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_actor_words_v3_windows/f5/candidate.info.json",
+          "bytes": 563,
+          "sha256": "1b9251fc0f383f56951c70aeab373596ca3beff2ca87913628a29cef3d3ab131"
+        },
+        {
+          "path": "host_states/late/f5/validation.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_actor_words_v3_windows/f5/validation.json",
+          "bytes": 3384,
+          "sha256": "adc33a593e3a6879da9403bf3f5a5856f9f0d7891af22021b2e2165bc4c563a4"
+        },
+        {
+          "path": "host_states/late/f6/baseline.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_actor_words_v3_windows/f6/baseline.final.state",
+          "bytes": 56744,
+          "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499"
+        },
+        {
+          "path": "host_states/late/f6/candidate.final.erb",
+          "source": "/tmp/cliffanger_region_8193/host/objects_actor_words_v3_windows/f6/candidate.final.erb",
+          "bytes": 53902,
+          "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff"
+        },
+        {
+          "path": "host_states/late/f6/candidate.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_actor_words_v3_windows/f6/candidate.final.state",
+          "bytes": 56744,
+          "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499"
+        },
+        {
+          "path": "host_states/late/f6/candidate.info.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_actor_words_v3_windows/f6/candidate.info.json",
+          "bytes": 535,
+          "sha256": "63ed01570ede8d0c3ee7b2b754d4eac3091ec9dd30daac607e390d55ad73f63c"
+        },
+        {
+          "path": "host_states/late/f6/validation.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_actor_words_v3_windows/f6/validation.json",
+          "bytes": 3340,
+          "sha256": "a3432a7adbcd89ff3412f091c468f24fcd0f2fafe62167d09dcb600362b7b2a6"
+        },
+        {
+          "path": "host_states/late/f7/baseline.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_actor_words_v3_windows/f7/baseline.final.state",
+          "bytes": 56744,
+          "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d"
+        },
+        {
+          "path": "host_states/late/f7/candidate.final.erb",
+          "source": "/tmp/cliffanger_region_8193/host/objects_actor_words_v3_windows/f7/candidate.final.erb",
+          "bytes": 53902,
+          "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e"
+        },
+        {
+          "path": "host_states/late/f7/candidate.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_actor_words_v3_windows/f7/candidate.final.state",
+          "bytes": 56744,
+          "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d"
+        },
+        {
+          "path": "host_states/late/f7/candidate.info.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_actor_words_v3_windows/f7/candidate.info.json",
+          "bytes": 756,
+          "sha256": "7f0eb1bf377aadba9a28d62c94faf2b7e7cc68679c89cc601e0ffff5ece66667"
+        },
+        {
+          "path": "host_states/late/f7/validation.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_actor_words_v3_windows/f7/validation.json",
+          "bytes": 3713,
+          "sha256": "c6b04b142e4e5331e2a08243220dd80e00a44b74df9c33dacc05068c0d4fcc2b"
+        },
+        {
+          "path": "host_states/late/summary.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_actor_words_v3_windows/summary.json",
+          "bytes": 3808,
+          "sha256": "5b90ea73a00eb34d8bb2a0881abedbfc34fe40a2ca8e67f1ffc8d6f76b85d44e"
+        },
+        {
+          "path": "host_states/early/credits_middle/baseline.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/credits_middle/baseline.final.state",
+          "bytes": 56744,
+          "sha256": "9bb0a67991a6d2e6f740128cc6d879214c2cc41868aa32d0ec04e0128c980607"
+        },
+        {
+          "path": "host_states/early/credits_middle/candidate.final.erb",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/credits_middle/candidate.final.erb",
+          "bytes": 53902,
+          "sha256": "2af3f4cfcec8e0767faab59bd6dadd15bb84b0d685721437c505fd11fba3ae6a"
+        },
+        {
+          "path": "host_states/early/credits_middle/candidate.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/credits_middle/candidate.final.state",
+          "bytes": 56744,
+          "sha256": "9bb0a67991a6d2e6f740128cc6d879214c2cc41868aa32d0ec04e0128c980607"
+        },
+        {
+          "path": "host_states/early/credits_middle/candidate.info.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/credits_middle/candidate.info.json",
+          "bytes": 79,
+          "sha256": "e14d1bf65fa6666bc4a2cb0938a76fd0c1fc507c030712bfb8155db1334ba555"
+        },
+        {
+          "path": "host_states/early/credits_middle/validation.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/credits_middle/validation.json",
+          "bytes": 110025,
+          "sha256": "13e89dc59721d51242f87c2886ce0468446c3291e7dd1d3bfd536aa3af185490"
+        },
+        {
+          "path": "host_states/early/credits_terminal/baseline.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/credits_terminal/baseline.final.state",
+          "bytes": 56744,
+          "sha256": "7eb59cb29742691c9f137d61bdf89efb39546377b6873987737f8603195ac018"
+        },
+        {
+          "path": "host_states/early/credits_terminal/candidate.final.erb",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/credits_terminal/candidate.final.erb",
+          "bytes": 53902,
+          "sha256": "701b7cdc59001ec6f161b04f98617bf89c106114d3ad153ebf2117ebc5e40968"
+        },
+        {
+          "path": "host_states/early/credits_terminal/candidate.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/credits_terminal/candidate.final.state",
+          "bytes": 56744,
+          "sha256": "7eb59cb29742691c9f137d61bdf89efb39546377b6873987737f8603195ac018"
+        },
+        {
+          "path": "host_states/early/credits_terminal/candidate.info.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/credits_terminal/candidate.info.json",
+          "bytes": 79,
+          "sha256": "294e435e68f40824a80bb998f18e57c93c9b200438cf48458616beda7a1b843a"
+        },
+        {
+          "path": "host_states/early/credits_terminal/validation.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/credits_terminal/validation.json",
+          "bytes": 3685,
+          "sha256": "a413da3ce1413b0ca6b266962ee03c57ee3279bb2ce5d2f5abe21573c5835256"
+        },
+        {
+          "path": "host_states/early/f1_early/baseline.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f1_early/baseline.final.state",
+          "bytes": 56744,
+          "sha256": "2f0c9ed2b07be2794027fcfa901790e36a3e412e162d90e69421ee2d7c2b7c8f"
+        },
+        {
+          "path": "host_states/early/f1_early/candidate.final.erb",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f1_early/candidate.final.erb",
+          "bytes": 53902,
+          "sha256": "b9ab59eaec57e082da60ecca976a5d888001c83fd6ec7555e20abaf55a392db3"
+        },
+        {
+          "path": "host_states/early/f1_early/candidate.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f1_early/candidate.final.state",
+          "bytes": 56744,
+          "sha256": "2f0c9ed2b07be2794027fcfa901790e36a3e412e162d90e69421ee2d7c2b7c8f"
+        },
+        {
+          "path": "host_states/early/f1_early/candidate.info.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f1_early/candidate.info.json",
+          "bytes": 78,
+          "sha256": "02255e49cd8b3f77679ac48cf3623e90e5c562e43b4f860e209ff091c269df92"
+        },
+        {
+          "path": "host_states/early/f1_early/validation.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f1_early/validation.json",
+          "bytes": 3541,
+          "sha256": "16abfed1a0fd9a0462e0a9e43808308a80e0d3a64ce03d7833931b27dea3dbac"
+        },
+        {
+          "path": "host_states/early/f1_f2/baseline.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f1_f2/baseline.final.state",
+          "bytes": 56744,
+          "sha256": "dbbc24ce8fa06a4cbbc623c1c9ddbeb17e3199a264211fb8e0c70ce36923b810"
+        },
+        {
+          "path": "host_states/early/f1_f2/candidate.final.erb",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f1_f2/candidate.final.erb",
+          "bytes": 53902,
+          "sha256": "134eac55be64ea112d6cbbacc7726816799a39e08d6c5c59211f8b415510147f"
+        },
+        {
+          "path": "host_states/early/f1_f2/candidate.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f1_f2/candidate.final.state",
+          "bytes": 56744,
+          "sha256": "dbbc24ce8fa06a4cbbc623c1c9ddbeb17e3199a264211fb8e0c70ce36923b810"
+        },
+        {
+          "path": "host_states/early/f1_f2/candidate.info.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f1_f2/candidate.info.json",
+          "bytes": 79,
+          "sha256": "129ca7253447c26027d17c6f23e18f4bd2b4454cf014387ea410b7377e7f011e"
+        },
+        {
+          "path": "host_states/early/f1_f2/validation.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f1_f2/validation.json",
+          "bytes": 4250,
+          "sha256": "ab7eff3d2ddb32b2504c395d4ccb005c0f5b4a1e3f511525cc59cb7c0852dea3"
+        },
+        {
+          "path": "host_states/early/f1_late/baseline.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f1_late/baseline.final.state",
+          "bytes": 56744,
+          "sha256": "f35d348b76cf392be5202f80e32ab21e3cba527c46e9bf8ddff88df2bcff8b97"
+        },
+        {
+          "path": "host_states/early/f1_late/candidate.final.erb",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f1_late/candidate.final.erb",
+          "bytes": 53902,
+          "sha256": "c4f2e6ad433b5818993c7ec23d574d20e0537a249991d3376175842633a87e71"
+        },
+        {
+          "path": "host_states/early/f1_late/candidate.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f1_late/candidate.final.state",
+          "bytes": 56744,
+          "sha256": "f35d348b76cf392be5202f80e32ab21e3cba527c46e9bf8ddff88df2bcff8b97"
+        },
+        {
+          "path": "host_states/early/f1_late/candidate.info.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f1_late/candidate.info.json",
+          "bytes": 78,
+          "sha256": "287b40ed338bd21ce162112adf0594babfb6740e365ed2188bdca4e805b1fa0d"
+        },
+        {
+          "path": "host_states/early/f1_late/validation.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f1_late/validation.json",
+          "bytes": 3549,
+          "sha256": "074a3eec9101f154e653d3e3674d1da24de7429f86255265ee5f0f382b7a1790"
+        },
+        {
+          "path": "host_states/early/f2_early/baseline.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f2_early/baseline.final.state",
+          "bytes": 56744,
+          "sha256": "5fea7cfd59dc184e55460234c0350f4f04c96a6bc085fd99c7883dd0cbc68c7a"
+        },
+        {
+          "path": "host_states/early/f2_early/candidate.final.erb",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f2_early/candidate.final.erb",
+          "bytes": 53902,
+          "sha256": "bca6925a7aa6e101565a1f3239650ac47f18f2fc6151f62c83439227996b102d"
+        },
+        {
+          "path": "host_states/early/f2_early/candidate.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f2_early/candidate.final.state",
+          "bytes": 56744,
+          "sha256": "5fea7cfd59dc184e55460234c0350f4f04c96a6bc085fd99c7883dd0cbc68c7a"
+        },
+        {
+          "path": "host_states/early/f2_early/candidate.info.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f2_early/candidate.info.json",
+          "bytes": 79,
+          "sha256": "a94eadebb82a3993419529d64800f5055a0e2f0c5a61514fec6d95165bf148a4"
+        },
+        {
+          "path": "host_states/early/f2_early/validation.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f2_early/validation.json",
+          "bytes": 3559,
+          "sha256": "72ce545781aa6811255dd549062819655a82caa542e3423a7d2da70d270baafa"
+        },
+        {
+          "path": "host_states/early/f2_f3/baseline.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f2_f3/baseline.final.state",
+          "bytes": 56744,
+          "sha256": "64902db8e81be94f68d6b8f74f4ea720cabdd758d978aa5a16638605ed445c50"
+        },
+        {
+          "path": "host_states/early/f2_f3/candidate.final.erb",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f2_f3/candidate.final.erb",
+          "bytes": 53902,
+          "sha256": "d547a5a467a47399d732c7e7303c2abb91ead875faa61e155f58f3f88ea1726e"
+        },
+        {
+          "path": "host_states/early/f2_f3/candidate.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f2_f3/candidate.final.state",
+          "bytes": 56744,
+          "sha256": "64902db8e81be94f68d6b8f74f4ea720cabdd758d978aa5a16638605ed445c50"
+        },
+        {
+          "path": "host_states/early/f2_f3/candidate.info.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f2_f3/candidate.info.json",
+          "bytes": 79,
+          "sha256": "382bf24cfc17714cb96fe0dddbab48d8becc4a2289e9a95aee1c53233edf60ba"
+        },
+        {
+          "path": "host_states/early/f2_f3/validation.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f2_f3/validation.json",
+          "bytes": 4253,
+          "sha256": "f4b8d9cae79aa145970fcfb729616e73ac38c0343ce5e51ba492d7f8dec2dff8"
+        },
+        {
+          "path": "host_states/early/f2_late/baseline.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f2_late/baseline.final.state",
+          "bytes": 56744,
+          "sha256": "21e820d257d42bebdddcbc0e3c47a40fcf900e58d6727b471c4bcb7dafdbdf79"
+        },
+        {
+          "path": "host_states/early/f2_late/candidate.final.erb",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f2_late/candidate.final.erb",
+          "bytes": 53902,
+          "sha256": "e76e89287e4de0ddabc62c10c8b75984e5e2f4c75042798b613100e5698f098b"
+        },
+        {
+          "path": "host_states/early/f2_late/candidate.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f2_late/candidate.final.state",
+          "bytes": 56744,
+          "sha256": "21e820d257d42bebdddcbc0e3c47a40fcf900e58d6727b471c4bcb7dafdbdf79"
+        },
+        {
+          "path": "host_states/early/f2_late/candidate.info.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f2_late/candidate.info.json",
+          "bytes": 79,
+          "sha256": "427fa4bcdbabd74b6146fc85f9f5426fb1dc49c3bdbee31941e2fa0dc2d94d3f"
+        },
+        {
+          "path": "host_states/early/f2_late/validation.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f2_late/validation.json",
+          "bytes": 3556,
+          "sha256": "ac689514478fc5d42cf40e9bd673c0003f6932a4a382ad62b3b9af9f7a1b438f"
+        },
+        {
+          "path": "host_states/early/f3_early/baseline.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f3_early/baseline.final.state",
+          "bytes": 56744,
+          "sha256": "c5299efd9ec2e212aa5c7b8121393b6aac7eb62100d53586affaa8642f6b8f73"
+        },
+        {
+          "path": "host_states/early/f3_early/candidate.final.erb",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f3_early/candidate.final.erb",
+          "bytes": 53902,
+          "sha256": "a5b6d9e382f4a52e0b84c4d96fea949ac48b604aa009d5013c8453ac435d3cfd"
+        },
+        {
+          "path": "host_states/early/f3_early/candidate.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f3_early/candidate.final.state",
+          "bytes": 56744,
+          "sha256": "c5299efd9ec2e212aa5c7b8121393b6aac7eb62100d53586affaa8642f6b8f73"
+        },
+        {
+          "path": "host_states/early/f3_early/candidate.info.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f3_early/candidate.info.json",
+          "bytes": 79,
+          "sha256": "34298eb5f11e7d9caea642a93691b9ccf086044180c3ab3a01a6d5193b4287e6"
+        },
+        {
+          "path": "host_states/early/f3_early/validation.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f3_early/validation.json",
+          "bytes": 3555,
+          "sha256": "f38b4880391447fba15d6399c2eb7ece28b505322cc9d4af35010466a0d656ba"
+        },
+        {
+          "path": "host_states/early/f3_f4/baseline.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f3_f4/baseline.final.state",
+          "bytes": 56744,
+          "sha256": "9ca5d247419567b7ecac38611ec1adaae6229c5c69380fd28e14c29c6fcc1e48"
+        },
+        {
+          "path": "host_states/early/f3_f4/candidate.final.erb",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f3_f4/candidate.final.erb",
+          "bytes": 53902,
+          "sha256": "0e0152ca240dffd8776f3fab5b86ff370dfa47e8da62c959ee160f0fa9f41b59"
+        },
+        {
+          "path": "host_states/early/f3_f4/candidate.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f3_f4/candidate.final.state",
+          "bytes": 56744,
+          "sha256": "9ca5d247419567b7ecac38611ec1adaae6229c5c69380fd28e14c29c6fcc1e48"
+        },
+        {
+          "path": "host_states/early/f3_f4/candidate.info.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f3_f4/candidate.info.json",
+          "bytes": 79,
+          "sha256": "a16b1b41d11a92b0bdfd57eaa1024c20f6d96db9385728e2ee6e4da28679e988"
+        },
+        {
+          "path": "host_states/early/f3_f4/validation.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f3_f4/validation.json",
+          "bytes": 4260,
+          "sha256": "de0e3a5cc7aa7622e2c839712706f851f76d45c4633904f50653803359032cc5"
+        },
+        {
+          "path": "host_states/early/f3_late/baseline.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f3_late/baseline.final.state",
+          "bytes": 56744,
+          "sha256": "4b370a152e1decc5eff39a34e52df61a0d0dc0dd387c8b9ab0f547276cd8e6ed"
+        },
+        {
+          "path": "host_states/early/f3_late/candidate.final.erb",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f3_late/candidate.final.erb",
+          "bytes": 53902,
+          "sha256": "b80cd9030fbe3099cf8a40cddb82e8129a9b2b32c499681f0065f501ff1642ea"
+        },
+        {
+          "path": "host_states/early/f3_late/candidate.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f3_late/candidate.final.state",
+          "bytes": 56744,
+          "sha256": "4b370a152e1decc5eff39a34e52df61a0d0dc0dd387c8b9ab0f547276cd8e6ed"
+        },
+        {
+          "path": "host_states/early/f3_late/candidate.info.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f3_late/candidate.info.json",
+          "bytes": 79,
+          "sha256": "fbe690fe7af03d70cff868df6989b77850141b9ee7fc2e187f8a800cf46de52c"
+        },
+        {
+          "path": "host_states/early/f3_late/validation.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f3_late/validation.json",
+          "bytes": 3562,
+          "sha256": "176a941878d90a76f230ae68a044533a5e366810a74dce63363a9d8cff1c3422"
+        },
+        {
+          "path": "host_states/early/f4_early/baseline.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f4_early/baseline.final.state",
+          "bytes": 56744,
+          "sha256": "780ece9295bab21ba467ec82bfbb34ffb7231880d85e8cb7b9a8bf69715ea138"
+        },
+        {
+          "path": "host_states/early/f4_early/candidate.final.erb",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f4_early/candidate.final.erb",
+          "bytes": 53902,
+          "sha256": "a629ad3017642f745bb2adfebfe6995a281e5714abdf8be31a8194371292db2f"
+        },
+        {
+          "path": "host_states/early/f4_early/candidate.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f4_early/candidate.final.state",
+          "bytes": 56744,
+          "sha256": "780ece9295bab21ba467ec82bfbb34ffb7231880d85e8cb7b9a8bf69715ea138"
+        },
+        {
+          "path": "host_states/early/f4_early/candidate.info.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f4_early/candidate.info.json",
+          "bytes": 79,
+          "sha256": "f44d0b70fe2b1387635af4799298be7ce7f69d5f3ed561fe66f5893bcc9b2751"
+        },
+        {
+          "path": "host_states/early/f4_early/validation.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f4_early/validation.json",
+          "bytes": 3562,
+          "sha256": "66016a1a96333a4c30a8d9e93ad014961aeb7ef5df0de01a4c0cac78e057f49f"
+        },
+        {
+          "path": "host_states/early/f4_f5/baseline.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f4_f5/baseline.final.state",
+          "bytes": 56744,
+          "sha256": "b36deb2fdf3f2357f704a23260bcc6b2a22a9ed3b25b90d8c7a7387f48fb98b8"
+        },
+        {
+          "path": "host_states/early/f4_f5/candidate.final.erb",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f4_f5/candidate.final.erb",
+          "bytes": 53902,
+          "sha256": "7172769e42ac187506399c5b33e29a31fa4a2377406fc710f373e210c8899494"
+        },
+        {
+          "path": "host_states/early/f4_f5/candidate.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f4_f5/candidate.final.state",
+          "bytes": 56744,
+          "sha256": "b36deb2fdf3f2357f704a23260bcc6b2a22a9ed3b25b90d8c7a7387f48fb98b8"
+        },
+        {
+          "path": "host_states/early/f4_f5/candidate.info.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f4_f5/candidate.info.json",
+          "bytes": 567,
+          "sha256": "3369b609b61c7bb946ce2d15ccdd85f6bf9a00228eab74efbb18d955d48f9b4d"
+        },
+        {
+          "path": "host_states/early/f4_f5/validation.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f4_f5/validation.json",
+          "bytes": 5063,
+          "sha256": "929c12fc96a8b4118333e8c030d8b118f21f1bdf13b40439fb8228af904d0785"
+        },
+        {
+          "path": "host_states/early/f4_late/baseline.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f4_late/baseline.final.state",
+          "bytes": 56744,
+          "sha256": "76e1771b28c10a6330e90d24d51cec03189cab0f0d387250e5848bb5186c3406"
+        },
+        {
+          "path": "host_states/early/f4_late/candidate.final.erb",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f4_late/candidate.final.erb",
+          "bytes": 53902,
+          "sha256": "74103ae35caf4796c9f54ff5103176506d8c12fa75c67941863e106d1a8a95c5"
+        },
+        {
+          "path": "host_states/early/f4_late/candidate.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f4_late/candidate.final.state",
+          "bytes": 56744,
+          "sha256": "76e1771b28c10a6330e90d24d51cec03189cab0f0d387250e5848bb5186c3406"
+        },
+        {
+          "path": "host_states/early/f4_late/candidate.info.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f4_late/candidate.info.json",
+          "bytes": 79,
+          "sha256": "52589c1b94fc7db3e521a6db9beb8e47f0cd33096947b585f67423b8ba6b4ae8"
+        },
+        {
+          "path": "host_states/early/f4_late/validation.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/f4_late/validation.json",
+          "bytes": 3565,
+          "sha256": "f3e6ec0da461985a408e4b2cd98f901d3e72f5ba50e631945e9d330c7279f48e"
+        },
+        {
+          "path": "host_states/early/plan.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/plan.json",
+          "bytes": 3605,
+          "sha256": "a1d1b05782c864cff54f017476eb47a0a8adc46269a8bce3cd44805b3b434f74"
+        },
+        {
+          "path": "host_states/early/summary.json",
+          "source": "/tmp/cliffanger_region_8193/host/objects_final_early/summary.json",
+          "bytes": 4964,
+          "sha256": "8a74c9869753e17a63b39310cfd8b3f0cfcf9a96df5f13218be37a32b6f6780a"
+        },
+        {
+          "path": "host_states/intro/baseline.final.erb",
+          "source": "/tmp/cliffanger_region_8193/host/boot/objects_final/validation/baseline.final.erb",
+          "bytes": 53902,
+          "sha256": "a0385d716d72d4d5276e1b51e37af04c470938902b6ecff6361c22e0bb4fc640"
+        },
+        {
+          "path": "host_states/intro/baseline.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/boot/objects_final/validation/baseline.final.state",
+          "bytes": 56744,
+          "sha256": "592b88377609e05d919acf6021304ef76b900f195d84c471d8778a0ee955ad3b"
+        },
+        {
+          "path": "host_states/intro/baseline.info.json",
+          "source": "/tmp/cliffanger_region_8193/host/boot/objects_final/validation/baseline.info.json",
+          "bytes": 51,
+          "sha256": "c11f7bb3776ebe547b0b81a2cc32aa1d0dbfa231b2c6d03e2a4265b6bdf08b1c"
+        },
+        {
+          "path": "host_states/intro/candidate.final.erb",
+          "source": "/tmp/cliffanger_region_8193/host/boot/objects_final/validation/candidate.final.erb",
+          "bytes": 53902,
+          "sha256": "a0385d716d72d4d5276e1b51e37af04c470938902b6ecff6361c22e0bb4fc640"
+        },
+        {
+          "path": "host_states/intro/candidate.final.state",
+          "source": "/tmp/cliffanger_region_8193/host/boot/objects_final/validation/candidate.final.state",
+          "bytes": 56744,
+          "sha256": "592b88377609e05d919acf6021304ef76b900f195d84c471d8778a0ee955ad3b"
+        },
+        {
+          "path": "host_states/intro/candidate.info.json",
+          "source": "/tmp/cliffanger_region_8193/host/boot/objects_final/validation/candidate.info.json",
+          "bytes": 77,
+          "sha256": "e5fb9373c6f58292eb5e9c6ecb3a0c406395925d4f965b7f3bd80647726ac5bb"
+        },
+        {
+          "path": "host_states/intro/inputs.tsv",
+          "source": "/tmp/cliffanger_region_8193/host/boot/objects_final/validation/inputs.tsv",
+          "bytes": 8962,
+          "sha256": "a53e8325b3d23fac01bb42b35ef716c27fd22105285b1823c440fa50be012866"
+        },
+        {
+          "path": "host_states/intro/validation.json",
+          "source": "/tmp/cliffanger_region_8193/host/boot/objects_final/validation/validation.json",
+          "bytes": 3681,
+          "sha256": "ccdeff71119504282db8138495a1953097dfcf16e5e0a8cdb96f4ca4cfca5adc"
+        },
+        {
+          "path": "cold_start/controller_result.json",
+          "source": "/tmp/cliffanger_region_8193/native/objects_final_cold_start/controller_result.json",
+          "bytes": 11681,
+          "sha256": "f965b968bd327f4ac9922d7a1f859587b7ba03f68e6dd7c9786080376e58ca4d"
+        },
+        {
+          "path": "cold_start/plan.json",
+          "source": "/tmp/cliffanger_region_8193/native/objects_final_cold_start/plan.json",
+          "bytes": 1937,
+          "sha256": "c012c030e6f8e9c7b01e79effcabb59685b963650ad030fe4850961082f79c2f"
+        },
+        {
+          "path": "cold_start/cadence.json",
+          "source": "/tmp/cliffanger_region_8193/native/objects_final_cold_start/cadence.json",
+          "bytes": 274,
+          "sha256": "8b4a2ceb0a0b738513b6df9701f3db21db0a07da8856e79c731f9386f9f54364"
+        },
+        {
+          "path": "cold_start/captures.jsonl",
+          "source": "/tmp/cliffanger_region_8193/native/objects_final_cold_start/captures.jsonl",
+          "bytes": 15728,
+          "sha256": "f8a29ca15a60ed6f555dcc1ce9da0f63151e7105c49bbb7d7ffcc27342d14a58"
+        },
+        {
+          "path": "cold_start/observations.jsonl",
+          "source": "/tmp/cliffanger_region_8193/native/objects_final_cold_start/observations.jsonl",
+          "bytes": 160053,
+          "sha256": "d22ff117b37a9e01f2683e1b28deb65658983002f04c23e3514c9996e9857f90"
+        },
+        {
+          "path": "cold_start/live_events.jsonl",
+          "source": "/tmp/cliffanger_region_8193/native/objects_final_cold_start/live_events.jsonl",
+          "bytes": 111539,
+          "sha256": "4e00c6d8d08029d180fbb650946a0e1fd05eae644864e0af22c9a86a3a06b422"
+        },
+        {
+          "path": "cold_start/native/snaps/game-0000.png",
+          "source": "/tmp/cliffanger_region_8193/native/objects_final_cold_start/native/snaps/game-0000.png",
+          "bytes": 30534,
+          "sha256": "6a1f1b132dc9bbc7e989cda396ce5b0cd3371d480f8f4b6191b0758616bd51c9"
+        },
+        {
+          "path": "cold_start/native/checkpoints/latest_verified.mc0",
+          "source": "/tmp/cliffanger_region_8193/native/objects_final_cold_start/native/checkpoints/latest_verified.mc0",
+          "bytes": 2256053,
+          "sha256": "7b3b5572ce421e841247379fb1c242303097b564728bf6fda0d8c60b647db5f9"
+        },
+        {
+          "path": "cold_start/native/checkpoints/061_0032.560.mc0",
+          "source": "/tmp/cliffanger_region_8193/native/objects_final_cold_start/native/checkpoints/061_0032.560.mc0",
+          "bytes": 2254442,
+          "sha256": "d600ab8961d4a5aa5540f240f1e0d1f40e96deccbcb846a38ee948ba631864cf"
+        },
+        {
+          "path": "receipts/BASE_R04.json",
+          "source": "/workspace/scratch/8193d2d3004a/repository/BASE_R04.json",
+          "bytes": 357,
+          "sha256": "50655cd6865daa2123f51ee66338acef9827731a5c985d8f0b531c28c289a648"
+        },
+        {
+          "path": "receipts/NATIVE_REGIONS_FILES_SHA256.json",
+          "source": "/workspace/scratch/8193d2d3004a/repository/NATIVE_REGIONS_FILES_SHA256.json",
+          "bytes": 613,
+          "sha256": "f0a0720ed1830a8eb16eaf4426cda8e92ac0e4e9d87ed48239c7532cfd4077b2"
+        },
+        {
+          "path": "receipts/native_windows.json",
+          "source": "/workspace/scratch/8193d2d3004a/repository/evidence/native_regions/native_windows.json",
+          "bytes": 3352,
+          "sha256": "5a84efdf6283d1ad22619593c959b7c7d3b247238e46959c0ab5213d1bd6d00e"
+        },
+        {
+          "path": "receipts/adoption.json",
+          "source": "/workspace/scratch/8193d2d3004a/repository/evidence/native_regions/adoption.json",
+          "bytes": 14911,
+          "sha256": "90e865021c3448bdaa82343df99d830a33f69b87b0024c5d3588092bef256259"
+        },
+        {
+          "path": "receipts/FINAL_VALIDATION.json",
+          "source": "/workspace/scratch/8193d2d3004a/repository/evidence/native_regions/final_validation/FINAL_VALIDATION.json",
+          "bytes": 6452,
+          "sha256": "fe31d6c96717d91ac3dfef2f155ba31625783e30f27315f612a6ce5207713cd2"
+        },
+        {
+          "path": "receipts/closure_receipt.json",
+          "source": "/workspace/scratch/8193d2d3004a/repository/evidence/native_regions/review/closure_receipt.json",
+          "bytes": 13225,
+          "sha256": "f915ab0da42b85a4ecf18880e11870992fd99bea01a2db2a06233544630bde1c"
+        }
+      ],
+      "readme": "# The Cliffanger / Edward Randy — R07\n\nSelección: objetos comunes V3 actor_words, sin selector exterior de cabezas.\nControl de rendimiento: 808d2ea8141cf960d965a2dd16e493b5a01f7258.\nReferencia semántica: R06 9d0293255f759e2ef538429827c405714d16f093.\nCódigo y evidencia: https://github.com/Misterlaleche/the-Cliffanger-Saturn/tree/perf/r07-native-regions\n\n| Ventana | Lógica, ms | Estados nuevos/s |\n|---|---:|---:|\n| F5 | 41,5200 | 23,6000 |\n| F6 | 39,4133 | 24,7727 |\n| F7 | 48,0667 | 20,4301 |\n\nCada ventana mide 600 estados tras 40 de calentamiento con el mismo diagnóstico FRT/VBlank de Saturn emulada. Los estados terminales coinciden con el control. No son medias de fase ni tiempos host. El objetivo de 53–55 estados nuevos/s sigue abierto.\n\nValidación: 193/193 pruebas originales, oráculos de estado y orden de accesos, publicación privada y revocación pública, 11.720 estados host activos iguales y 1.920 desactivados, controles originales de memoria/recursos y arranque frío ordinario hasta F1 activa.\n\nNo se ha validado con este binario la campaña nativa continua arranque → F1 → F7 → créditos → regreso → nueva partida ni Saturn física. No se acredita una nueva mejora de rendimiento CD en F2/F3/F4.\n\nCONTENTS_SHA256.json identifica cada miembro y su hash; las lecturas del ZIP se comprobaron tras comprimir. Las rutas absolutas de los recibos son procedencia histórica, no requisitos de instalación.\n\n## Contenido técnico\n\nIncluye ELF/raw/map de F5/F6/F7 y producción, ERB terminales de control/candidato, replays host originales fijados, candidato, estados finales, binarios de contratos/perfiles y checkpoints del arranque. Los antecedentes V1/V4 están identificados como históricos dentro de verification_binaries.\n\nLos CUE diagnósticos se conservan como identidad; sus BIN de disco no se duplican aquí. Se reconstruyen usando las fuentes y recibos del repositorio. El disco ordinario completo está en el ZIP de disco separado.\n\nLa guía principal es verification_tools/native_regions/README.md del repositorio. host/r06/replay y host/r06_intro corresponden a sus ejemplos. El perfil posterior usa verification_binaries/oracles/portable_control. Los replays son Linux x86_64; restaura permiso de ejecución si el descompresor no lo conserva.\n\nLa reconstrucción necesita los dos ZIP R04 de BASE_R04.json, JoEngine, ROM, BIOS y runtime fijados. Conserva separados R06 original, control 808d2ea y R07. Los recibos refieren fuentes externas; el ejecutable por sí solo no reconstruye sus fuentes.\n"
+    }
+  ]
+}

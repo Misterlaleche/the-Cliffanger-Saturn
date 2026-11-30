@@ -1,0 +1,41 @@
+{
+  "command": [
+    "cc",
+    "-O2",
+    "-std=gnu99",
+    "-DER_TRANSLATE",
+    "-DER34_DISABLE_CPU",
+    "-I/workspace/scratch/8193d2d3004a/object_native/negative_debt",
+    "-I/workspace/scratch/8193d2d3004a/object_native",
+    "-I/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic",
+    "-I/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/include",
+    "/workspace/scratch/8193d2d3004a/object_native/negative_debt/oracle.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/m68k.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/ops_arith.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/ops_bit.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/ops_control.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/ops_logic.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/ops_move.c",
+    "-o",
+    "/workspace/scratch/8193d2d3004a/object_native/negative_debt/oracle"
+  ],
+  "run": [
+    "/workspace/scratch/8193d2d3004a/object_native/negative_debt/oracle",
+    "smoke"
+  ],
+  "cwd": "/workspace/scratch/5ff592c17efa/performance_recovery/work",
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "budget overshoot pc=06090a\n",
+  "source_unchanged": true,
+  "input_unchanged": true,
+  "inputs": {
+    "er_native_objects.inc": "5f2c1a2cfccbfe3218739f656a0d10439b3e0a2c723070ff0bea7fa1b6afaf11",
+    "oracle.c": "bf721e0407b56d2b16a07a5232bfe5be18a4b9f2d9a9fe474a81f2f3da8de3cf",
+    "oracle_fast.inc": "5896196a9b07c7def7e3ecbf6d5722b77c0d24e14ed11b8e998cb4f9fdbaa34c",
+    "oracle_board.inc": "5ccf34d46d16e869f66a39de041dc3f65bcedb4f73f0a4d5f10f800290e7ba41"
+  },
+  "mutant": "debt",
+  "header_sha256": "5f2c1a2cfccbfe3218739f656a0d10439b3e0a2c723070ff0bea7fa1b6afaf11",
+  "oracle_sha256": "bf721e0407b56d2b16a07a5232bfe5be18a4b9f2d9a9fe474a81f2f3da8de3cf"
+}

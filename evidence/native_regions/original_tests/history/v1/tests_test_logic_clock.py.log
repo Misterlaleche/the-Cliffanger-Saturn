@@ -1,0 +1,10 @@
+test_continuously_changing_clock_is_bounded_and_still_runs_logic (test_logic_clock.LogicClockTests.test_continuously_changing_clock_is_bounded_and_still_runs_logic) ... ok
+test_incoherent_anchor_rejects_time_without_losing_the_job (test_logic_clock.LogicClockTests.test_incoherent_anchor_rejects_time_without_losing_the_job) ... ok
+test_reset_invalidates_the_previous_measurement_epoch (test_logic_clock.LogicClockTests.test_reset_invalidates_the_previous_measurement_epoch) ... ok
+test_short_and_multiple_wrap_jobs_report_the_whole_duration (test_logic_clock.LogicClockTests.test_short_and_multiple_wrap_jobs_report_the_whole_duration) ... ok
+test_vblank_counter_rollover_preserves_duration (test_logic_clock.LogicClockTests.test_vblank_counter_rollover_preserves_duration) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.062s
+
+OK

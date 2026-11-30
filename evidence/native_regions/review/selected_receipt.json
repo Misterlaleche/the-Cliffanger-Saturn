@@ -1,0 +1,27 @@
+{
+  "format": "selected-native-objects-independent-review-v1",
+  "selection": "V3 actor_words kernel with the original V1 range hook; no external head selector.",
+  "expected_sources": {
+    "er_local_fast.inc": "28eb8d8972d288370e2e34a9a394a1696c2919dfeb618a58442f33cb68139ba4",
+    "er_native_objects.inc": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852"
+  },
+  "sources_checked": "source/phase567/cpu",
+  "selected_source_and_kernel_match": true,
+  "head_selector_absent": true,
+  "strip_only_native_hook_recovers_whole_control_fast_source": true,
+  "original_decoder_sha256": "72c2c28092728e049f242e4afbcdf1065b048fa723cbb7eeaf9d1f42cf3b4ca1",
+  "private_publication_and_revocation_source_unchanged": true,
+  "no_legacy_bucket_inside_native_interval": true,
+  "selected_build_source_identity_matches": true,
+  "selected_build_receipt_sha256": "627e529ae273b87918d7793542cced4daeb6206886568b650240806140f4b802",
+  "selected_f7_elf_sha256": "d972341f4ef4d3424b1bd94248e4c5aa0fdd98d27fb181a54e905ecbeedd86e9",
+  "real_elf_checked_this_run": true,
+  "selected_f7_comparison_passed": true,
+  "kernel_representation_receipt": "v3_representation_receipt.json",
+  "kernel_assembly_receipt": "sh2_v3/receipt.json",
+  "pending_not_assumed_complete": [
+    "F5/F6 and ordinary selected builds and their gates",
+    "Final 193-test selected-source suite and final contracts"
+  ],
+  "scope": "No new fuzz or emulator run. Static identity/composition checked; copied prior F7 native receipts reviewed. This receipt does not certify pending gates."
+}

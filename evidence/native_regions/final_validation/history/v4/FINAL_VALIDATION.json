@@ -1,0 +1,135 @@
+{
+  "format": "cliffanger-final-v4-independent-validation-v1",
+  "passed": true,
+  "identity": {
+    "source": "/workspace/scratch/8193d2d3004a/source",
+    "v4_sha256": {
+      "er_local_fast.inc": "951d8a544fa0c704bbd10e53cc8c6784d8afafd796b279028450b95d30526e9c",
+      "er_native_objects.inc": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+      "er_native_object_heads.inc": "2d5c7567279c03d6845d74c40f63df420860c7e3063eb9ea03ec8e2c5bd97776"
+    },
+    "new_probe_sha256": "017dabcd71d42872e84b28b55f91524bc76828d08fa764aa6823b5b7226cbaf9"
+  },
+  "source_frozen_and_unchanged_at_close": true,
+  "original_tests": {
+    "passed": true,
+    "tests": 193,
+    "modules": 42,
+    "tracked_sources_unchanged": 309,
+    "module_log_hashes_verified": 42,
+    "source_before_sha256": "6c99be2d307b1114a566bbe98c4a8d0a87c7aedd974d22b1ee05d6939650f743"
+  },
+  "original_contract": {
+    "passed": true,
+    "configurations": 7,
+    "unchanged_inputs": 31
+  },
+  "object_contract": {
+    "passed": true,
+    "configurations": 3,
+    "probe_sha256": "017dabcd71d42872e84b28b55f91524bc76828d08fa764aa6823b5b7226cbaf9",
+    "original_probe_sha256": "c26b9f6c55ca591a6a9027c5cc456cc2bc0be48db76d376bb8fe70293774050f",
+    "expectations_unchanged": true,
+    "records": {
+      "default": [
+        {
+          "cases": 12,
+          "custom_callback_contract": true
+        },
+        {
+          "object_cases": 5,
+          "object_admissions": 0,
+          "object_group_id": 0,
+          "object_fallbacks": 5,
+          "callback_priority_cases": 21,
+          "pending_cases": 10,
+          "raw_cpu_board_reference": true,
+          "original_contract_expectations_unchanged": true
+        }
+      ],
+      "trusted": [
+        {
+          "cases": 23,
+          "custom_callback_contract": true
+        },
+        {
+          "object_cases": 8,
+          "object_admissions": 2,
+          "object_group_id": 395530,
+          "object_fallbacks": 6,
+          "callback_priority_cases": 21,
+          "pending_cases": 16,
+          "raw_cpu_board_reference": true,
+          "original_contract_expectations_unchanged": true
+        }
+      ],
+      "disabled": [
+        {
+          "cases": 23,
+          "custom_callback_contract": true
+        },
+        {
+          "object_cases": 8,
+          "object_admissions": 0,
+          "object_group_id": 0,
+          "object_fallbacks": 8,
+          "callback_priority_cases": 21,
+          "pending_cases": 16,
+          "raw_cpu_board_reference": true,
+          "original_contract_expectations_unchanged": true
+        }
+      ]
+    }
+  },
+  "disabled_replay": {
+    "passed": true,
+    "states": 1920,
+    "differences": 0,
+    "groups": 0,
+    "binary_sha256": "e176b5335d978282ba7a6daeced774a529be0075fa29c6b4b720bbe8cc38b5c3",
+    "binary_identical_to_v1_disabled": true
+  },
+  "profile": {
+    "passed": true,
+    "states": 1920,
+    "differences": 0,
+    "comparative_report": "/workspace/scratch/8193d2d3004a/post_profile/V4_COMPARISON.json",
+    "comparative_report_sha256": "d036e55c63733158a9d405325b63c6774a5b91ea6061c3a0b70079e13c78919a",
+    "only_counters_changed_vs_v1": [
+      "native_kernel_calls",
+      "native_kernel_declines"
+    ],
+    "unsupported_entry_attempts": 0
+  },
+  "evidence": {
+    "original_tests": {
+      "path": "/tmp/cliffanger_region_8193/final_v4/original_tests/summary.json",
+      "sha256": "e59033a647f143c1c293211965a54733c7c417566f6db4b81ed2dad19bd645f9"
+    },
+    "original_contract": {
+      "path": "/tmp/cliffanger_region_8193/final_v4/original_contract/receipt.json",
+      "sha256": "0faf3aac491eeff025e97ed9597d55d1e59bd8f0a6130d5db5e84262f6423c5c"
+    },
+    "object_contract": {
+      "path": "/tmp/cliffanger_region_8193/final_v4/object_contract/receipt.json",
+      "sha256": "56d1ac0ce0bb93507f57848f52ff2da21bf12bf47e5a5ac9500b7fd6557f0692"
+    },
+    "disabled_build": {
+      "path": "/tmp/cliffanger_region_8193/final_v4/replay_disabled/build_receipt.json",
+      "sha256": "8d21e74f41d05409e348032e3bf671004425482df43924126454e70e2d333830"
+    },
+    "disabled_replay": {
+      "path": "/tmp/cliffanger_region_8193/final_v4/replay_disabled_windows/summary.json",
+      "sha256": "9c3148bd4122782465c624f9b3534beabe9060560f49733341b7980205fd9018"
+    },
+    "profile_build": {
+      "path": "/tmp/cliffanger_region_8193/final_v4/profile_build/build_receipt.json",
+      "sha256": "981bc90501658f67c80934152ff0af3fa599d1055f1896d2da13cb032e26c22b"
+    },
+    "profile": {
+      "path": "/tmp/cliffanger_region_8193/final_v4/profile_results/summary.json",
+      "sha256": "1c980e0964ed09eb7b961dcc9c04490980dbe00698f3e8e1821a0f37ce673eaa"
+    }
+  },
+  "scope": "Host validation of exact V4 source only. No emulator or native timing in this task. V5 must be identified and validated separately."
+}

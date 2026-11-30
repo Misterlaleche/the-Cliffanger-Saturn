@@ -1,0 +1,17 @@
+test_changed_boundary_fixture_is_rejected (test_stage567_collision_dispatch.Stage567CollisionDispatch.test_changed_boundary_fixture_is_rejected)
+An extension substituted for a real head cannot silently be authorized. ... ok
+test_corrupt_rom_is_rejected_before_output_is_replaced (test_stage567_collision_dispatch.Stage567CollisionDispatch.test_corrupt_rom_is_rejected_before_output_is_replaced)
+A changed ROM, including changes outside this routine, cannot emit a table. ... ok
+test_generation_is_reproducible_and_matches_the_consumed_header (test_stage567_collision_dispatch.Stage567CollisionDispatch.test_generation_is_reproducible_and_matches_the_consumed_header)
+A stale checked-in table or output depending on its destination must fail. ... ok
+test_known_instruction_heads_select_their_original_operation (test_stage567_collision_dispatch.Stage567CollisionDispatch.test_known_instruction_heads_select_their_original_operation)
+Misrouting a supported opcode to another body must fail. ... ok
+test_table_admits_all_original_boundaries_and_no_extension_words (test_stage567_collision_dispatch.Stage567CollisionDispatch.test_table_admits_all_original_boundaries_and_no_extension_words)
+A missing head or any extension-word admission must fail. ... ok
+test_unknown_opcodes_are_rejected (test_stage567_collision_dispatch.Stage567CollisionDispatch.test_unknown_opcodes_are_rejected)
+MOVEM, RTS, unrelated branches and illegal words must decline. ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.161s
+
+OK

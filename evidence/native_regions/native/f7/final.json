@@ -1,0 +1,60 @@
+{
+  "file": "final.erb",
+  "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+  "source": "074_0061.088.mc0",
+  "source_sha256": "ba1560769c5292e5e33dc6e2f87362650662f47964f4de01826adb9fb5425ad0",
+  "elf_sha256": "d972341f4ef4d3424b1bd94248e4c5aa0fdd98d27fb181a54e905ecbeedd86e9",
+  "guest_tick": 76841,
+  "working_logic": 0,
+  "scene": {
+    "mode": 8,
+    "selector": 24,
+    "ordinal4": 24,
+    "script": 128
+  },
+  "d_regs": [
+    65535,
+    13238528,
+    4294910816,
+    0,
+    4096,
+    0,
+    65535,
+    0
+  ],
+  "a_regs": [
+    38286,
+    133,
+    157,
+    561712,
+    1820672,
+    1662208,
+    1654784,
+    1671162
+  ],
+  "pc": 45508,
+  "ppc": 45516,
+  "sr": 9472,
+  "usp": 0,
+  "ssp": 0,
+  "tail": {
+    "bx": 65535,
+    "bmask": 0,
+    "latchaddr": 88,
+    "latchdata": 0,
+    "bank": 0,
+    "latched": 0,
+    "region": 6,
+    "raster": 9,
+    "irqmode": 200,
+    "irqv": 1,
+    "irqr": 0,
+    "vblank": 1
+  },
+  "board_pad": 65519,
+  "board_system": 65527,
+  "sound_count": 0,
+  "sound_commands": [],
+  "active_track_at_capture": 8,
+  "resident_audio_section": 0
+}

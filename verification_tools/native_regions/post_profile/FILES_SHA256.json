@@ -1,0 +1,41 @@
+{
+  "format": "cliffanger-native-region-delivery-subtree-files-v1",
+  "files": {
+    "README.md": {
+      "bytes": 1907,
+      "sha256": "08463ee948c1a3a01b733f58a5fdfc87285ee4df5d1038a69d95d9d650ca4208"
+    },
+    "build_post_profile.py": {
+      "bytes": 9381,
+      "sha256": "64e25ba5720c560920306f02d1a300ff7044dc8cfd4dc88f0b65cb9d78ec4a4c"
+    },
+    "post_counters.h": {
+      "bytes": 4789,
+      "sha256": "8cf35978a60b5f34af0e47c4528fe177741ef790fa756713e5aaf79f395ed542"
+    },
+    "run_post_profile.py": {
+      "bytes": 11062,
+      "sha256": "eeb431402bf9f39c73aee86726a4e4151a190f58dca76aa78f8b12e94beb709b"
+    },
+    "variant_control.json": {
+      "bytes": 1556,
+      "sha256": "c3441a8a70552d0f4f53335be29008530cd1776b5a582ab2eaed2034f72bc82c"
+    },
+    "variant_final.json": {
+      "bytes": 1093,
+      "sha256": "0041be056a59faa4258b6171abd1f91901ff686986d681312dfa5e20e5377aea"
+    },
+    "variant_v1.json": {
+      "bytes": 1083,
+      "sha256": "0a90c7c012d6157dc2e420fa0a9c7b4f5da5cbf9b53ee0e609db72854b4f0338"
+    },
+    "variant_v4.json": {
+      "bytes": 1311,
+      "sha256": "5613fcbfc463e255797b8dabcfc2bdd65722ec691f5110a2804ce7d65c458be5"
+    },
+    "versions/build_post_profile_v1.py": {
+      "bytes": 8607,
+      "sha256": "a4231faeecc543da6ef8df2a7b24b8e5ad6064efbadd701c67db7377138bb608"
+    }
+  }
+}

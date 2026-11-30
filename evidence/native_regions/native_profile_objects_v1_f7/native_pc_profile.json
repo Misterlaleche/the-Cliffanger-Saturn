@@ -1,0 +1,1924 @@
+{
+  "format": "edrandy-readonly-native-pc-samples-v1",
+  "scope": "Biased emulator frame-boundary PC samples, not exclusive cycles or CPU-time shares.",
+  "instrumented_product": false,
+  "emulated_memory_writes": false,
+  "state_loads": false,
+  "samples": 105,
+  "active_logic_samples": 104,
+  "interval_host_seconds": 0.06,
+  "source_hashes": {
+    "/workspace/scratch/8193d2d3004a/source/tools/phase567_perf/run_benchmark.py": "3c78d9650ccb183f2d092077741a0cf3f5d4951ee6625ce7500cf521c9b91426",
+    "/workspace/scratch/8193d2d3004a/repository/verification_tools/native_regions/native_samples.py": "fe5d2d182d3d97e601ed152d6a887dae69e6ac0c0be2a8c2f8d23c46058266fe"
+  },
+  "exact_elf_sha256": "ede83a5d8e7324aa3ffcb1c76b6b9ace3cb84c0a6f764ef177dcf589b13fe7d4",
+  "totals": {
+    "SH2-M": [
+      [
+        "_frame.lto_priv.176",
+        87
+      ],
+      [
+        "_er_video_late_raster_lines.lto_priv.356",
+        10
+      ],
+      [
+        "_video_world",
+        4
+      ],
+      [
+        "___ashrsi3",
+        2
+      ],
+      [
+        "<outside-text-symbols>",
+        1
+      ],
+      [
+        "_jo_memcpy",
+        1
+      ]
+    ],
+    "SH2-S": [
+      [
+        "_er09_run.lto_priv.309",
+        41
+      ],
+      [
+        "<outside-text-symbols>",
+        15
+      ],
+      [
+        "_er_native_objects",
+        3
+      ],
+      [
+        "_check_interrupts.constprop.45",
+        3
+      ],
+      [
+        "_er567_frozen_fast",
+        3
+      ],
+      [
+        "_er09_math",
+        3
+      ],
+      [
+        "_m68k_exec_move.constprop.58",
+        3
+      ],
+      [
+        "_put",
+        2
+      ],
+      [
+        "_board_step",
+        2
+      ],
+      [
+        "___ashlsi3",
+        2
+      ],
+      [
+        "_er10_operand",
+        2
+      ],
+      [
+        "_er567_scroll_bulk.part.4.constprop.41",
+        2
+      ],
+      [
+        "_read16",
+        2
+      ],
+      [
+        "_m68k_calc_ea.constprop.130",
+        1
+      ],
+      [
+        "_fp51.lto_priv.210",
+        1
+      ],
+      [
+        "_sprite_chain_28_0.lto_priv.324",
+        1
+      ],
+      [
+        "_er09_raster",
+        1
+      ],
+      [
+        "_jo_slave_main",
+        1
+      ],
+      [
+        "_er09_span",
+        1
+      ],
+      [
+        "_m68k_read_32.constprop.142",
+        1
+      ],
+      [
+        "_fp54.lto_priv.213",
+        1
+      ],
+      [
+        "_fr4.lto_priv.160",
+        1
+      ],
+      [
+        "_fp57.lto_priv.216",
+        1
+      ],
+      [
+        "_fp111.lto_priv.229",
+        1
+      ],
+      [
+        "_m68k_fetch.constprop.133",
+        1
+      ],
+      [
+        "_er09_ea",
+        1
+      ],
+      [
+        "_fw4.lto_priv.163",
+        1
+      ],
+      [
+        "_m68k_calc_ea_addr.constprop.100",
+        1
+      ],
+      [
+        "_er09_sync_fault",
+        1
+      ],
+      [
+        "_er_fast",
+        1
+      ],
+      [
+        "_fr4_slow",
+        1
+      ],
+      [
+        "_er_scale_actor_run",
+        1
+      ],
+      [
+        "_er09_condition",
+        1
+      ],
+      [
+        "_fw1.lto_priv.161",
+        1
+      ],
+      [
+        "_er09_ready.lto_priv.179",
+        1
+      ]
+    ]
+  },
+  "active_totals": {
+    "SH2-M": [
+      [
+        "_frame.lto_priv.176",
+        87
+      ],
+      [
+        "_er_video_late_raster_lines.lto_priv.356",
+        10
+      ],
+      [
+        "_video_world",
+        4
+      ],
+      [
+        "___ashrsi3",
+        2
+      ],
+      [
+        "<outside-text-symbols>",
+        1
+      ]
+    ],
+    "SH2-S": [
+      [
+        "_er09_run.lto_priv.309",
+        41
+      ],
+      [
+        "<outside-text-symbols>",
+        15
+      ],
+      [
+        "_er_native_objects",
+        3
+      ],
+      [
+        "_check_interrupts.constprop.45",
+        3
+      ],
+      [
+        "_er567_frozen_fast",
+        3
+      ],
+      [
+        "_er09_math",
+        3
+      ],
+      [
+        "_m68k_exec_move.constprop.58",
+        3
+      ],
+      [
+        "_put",
+        2
+      ],
+      [
+        "_board_step",
+        2
+      ],
+      [
+        "___ashlsi3",
+        2
+      ],
+      [
+        "_er10_operand",
+        2
+      ],
+      [
+        "_er567_scroll_bulk.part.4.constprop.41",
+        2
+      ],
+      [
+        "_read16",
+        2
+      ],
+      [
+        "_m68k_calc_ea.constprop.130",
+        1
+      ],
+      [
+        "_fp51.lto_priv.210",
+        1
+      ],
+      [
+        "_sprite_chain_28_0.lto_priv.324",
+        1
+      ],
+      [
+        "_er09_raster",
+        1
+      ],
+      [
+        "_er09_span",
+        1
+      ],
+      [
+        "_m68k_read_32.constprop.142",
+        1
+      ],
+      [
+        "_fp54.lto_priv.213",
+        1
+      ],
+      [
+        "_fr4.lto_priv.160",
+        1
+      ],
+      [
+        "_fp57.lto_priv.216",
+        1
+      ],
+      [
+        "_fp111.lto_priv.229",
+        1
+      ],
+      [
+        "_m68k_fetch.constprop.133",
+        1
+      ],
+      [
+        "_er09_ea",
+        1
+      ],
+      [
+        "_fw4.lto_priv.163",
+        1
+      ],
+      [
+        "_m68k_calc_ea_addr.constprop.100",
+        1
+      ],
+      [
+        "_er09_sync_fault",
+        1
+      ],
+      [
+        "_er_fast",
+        1
+      ],
+      [
+        "_fr4_slow",
+        1
+      ],
+      [
+        "_er_scale_actor_run",
+        1
+      ],
+      [
+        "_er09_condition",
+        1
+      ],
+      [
+        "_fw1.lto_priv.161",
+        1
+      ],
+      [
+        "_er09_ready.lto_priv.179",
+        1
+      ]
+    ]
+  },
+  "observations": [
+    {
+      "tick": 76241,
+      "displayed_tick": 76241,
+      "working_logic": 1,
+      "video_clock": 1116,
+      "state_sha256": "c12c961ab49e4fa420cb865cf35621b1878d697253557e3c1ec0251f62806357",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6093638",
+        "symbol": "<outside-text-symbols>"
+      }
+    },
+    {
+      "tick": 76245,
+      "displayed_tick": 76245,
+      "working_logic": 1,
+      "video_clock": 1129,
+      "state_sha256": "bd58ed1b086fad9b8f865311e760476e5d511712a99b7ebc920b5b3c47ecd207",
+      "SH2-M": {
+        "pc": "0x60606de",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6006ec2",
+        "symbol": "_m68k_calc_ea.constprop.130"
+      }
+    },
+    {
+      "tick": 76250,
+      "displayed_tick": 76250,
+      "working_logic": 1,
+      "video_clock": 1146,
+      "state_sha256": "3b2c3b86478813d6c2f396262969d6fbd8232b74e105bdf3bacb137efdec5e80",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x60545e4",
+        "symbol": "_put"
+      }
+    },
+    {
+      "tick": 76255,
+      "displayed_tick": 76255,
+      "working_logic": 1,
+      "video_clock": 1162,
+      "state_sha256": "ebcbb55f2210c3bd2143c8db31183ac7ce0a5a003ee8c8d34074a23fe219e0bf",
+      "SH2-M": {
+        "pc": "0x6060948",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601bcec",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76259,
+      "displayed_tick": 76259,
+      "working_logic": 1,
+      "video_clock": 1175,
+      "state_sha256": "8de4706a75b6145d534bc46e6e4bfc7904e827a97d6f5a3ca01fbde5e4563dd2",
+      "SH2-M": {
+        "pc": "0x6060948",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601514e",
+        "symbol": "_board_step"
+      }
+    },
+    {
+      "tick": 76263,
+      "displayed_tick": 76263,
+      "working_logic": 1,
+      "video_clock": 1188,
+      "state_sha256": "0d4bc1b726adfc12ddb3eb0a1253fced9ae17ab0e9337aa240b99cfb09ebe5b2",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601a9d6",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76269,
+      "displayed_tick": 76269,
+      "working_logic": 1,
+      "video_clock": 1207,
+      "state_sha256": "2e37061726156e94f1e2bee85882fc3e4e4cb2a8ab4d90ee95d442746fff2f46",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601a516",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76276,
+      "displayed_tick": 76276,
+      "working_logic": 1,
+      "video_clock": 1229,
+      "state_sha256": "4d63a62e31f773819404f9c9e320843c51d2fa381c1d1b03d454df001de0d416",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x60043d4",
+        "symbol": "___ashlsi3"
+      }
+    },
+    {
+      "tick": 76282,
+      "displayed_tick": 76282,
+      "working_logic": 1,
+      "video_clock": 1248,
+      "state_sha256": "fd19084a4aece468daa2f82d22f8d8241f58cffc938e1d33fdd0487e60852d32",
+      "SH2-M": {
+        "pc": "0x6060946",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601bc60",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76287,
+      "displayed_tick": 76287,
+      "working_logic": 1,
+      "video_clock": 1264,
+      "state_sha256": "f3c1610c1afe39630c6332f230734bab347e4f30db89418c0e7855068fb5c355",
+      "SH2-M": {
+        "pc": "0x6060946",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6046998",
+        "symbol": "_fp51.lto_priv.210"
+      }
+    },
+    {
+      "tick": 76294,
+      "displayed_tick": 76293,
+      "working_logic": 1,
+      "video_clock": 1285,
+      "state_sha256": "79038911f7b75058c68d62ffeed46a9b5f989a14f5d232dc4c5d60f2999acaed",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601af76",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76299,
+      "displayed_tick": 76299,
+      "working_logic": 1,
+      "video_clock": 1302,
+      "state_sha256": "d20a7a63a48f7a4aed6f69b7c040910478d4ef8d06d4521cc469df65baab461c",
+      "SH2-M": {
+        "pc": "0x60606de",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x60545ba",
+        "symbol": "_put"
+      }
+    },
+    {
+      "tick": 76305,
+      "displayed_tick": 76304,
+      "working_logic": 1,
+      "video_clock": 1318,
+      "state_sha256": "11021aad0d34678b3e59e599db91b022f77a4519b451385e072a0e56b47f90cd",
+      "SH2-M": {
+        "pc": "0x605fca6",
+        "symbol": "_er_video_late_raster_lines.lto_priv.356"
+      },
+      "SH2-S": {
+        "pc": "0x601a98c",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76309,
+      "displayed_tick": 76309,
+      "working_logic": 1,
+      "video_clock": 1333,
+      "state_sha256": "72bfd22daf8c53dbb3bf64cb22e079b7fed084b86c8da5ade33bffc1eccf9417",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601a6e2",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76315,
+      "displayed_tick": 76314,
+      "working_logic": 1,
+      "video_clock": 1350,
+      "state_sha256": "292b45b18c5d40df33b69d8c12b1b85842c069e729c41f994b9b7214c955872b",
+      "SH2-M": {
+        "pc": "0x6004084",
+        "symbol": "<outside-text-symbols>"
+      },
+      "SH2-S": {
+        "pc": "0x601b0dc",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76321,
+      "displayed_tick": 76321,
+      "working_logic": 1,
+      "video_clock": 1369,
+      "state_sha256": "72072b1b94f2ad5929a520e043a0b51d64f14e7941be0ee1f82b4bd7095b2ab3",
+      "SH2-M": {
+        "pc": "0x6060946",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601a6e2",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76327,
+      "displayed_tick": 76326,
+      "working_logic": 1,
+      "video_clock": 1386,
+      "state_sha256": "74465308b56e9183cdd06d1bc3c77528e0bf5b0eedb354cc29f411c06fbf4762",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x60199e2",
+        "symbol": "_er10_operand"
+      }
+    },
+    {
+      "tick": 76332,
+      "displayed_tick": 76332,
+      "working_logic": 1,
+      "video_clock": 1402,
+      "state_sha256": "b1aed01cf60c1b0569bc7d5747e3c61682e3162ed533ba273f629eda7ee92fc9",
+      "SH2-M": {
+        "pc": "0x6060946",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6058348",
+        "symbol": "_sprite_chain_28_0.lto_priv.324"
+      }
+    },
+    {
+      "tick": 76337,
+      "displayed_tick": 76336,
+      "working_logic": 1,
+      "video_clock": 1416,
+      "state_sha256": "50e14fae884224f11e4bce9735dd53a99a85c0ae6c9eebe6932e668b06059104",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601bc54",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76342,
+      "displayed_tick": 76342,
+      "working_logic": 1,
+      "video_clock": 1434,
+      "state_sha256": "48b5299799564c6dfda6611f379b3fa6a6f33c7d2d9e2e79898c86c12af41531",
+      "SH2-M": {
+        "pc": "0x6060948",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601ba10",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76348,
+      "displayed_tick": 76347,
+      "working_logic": 1,
+      "video_clock": 1450,
+      "state_sha256": "0798835ce021cf0961afc01b2af19f34fdbe3ebcae565fddada13a73fbd4f12c",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x600cac8",
+        "symbol": "_er567_scroll_bulk.part.4.constprop.41"
+      }
+    },
+    {
+      "tick": 76354,
+      "displayed_tick": 76353,
+      "working_logic": 1,
+      "video_clock": 1468,
+      "state_sha256": "59b5cbd5cbf0d9be7c0884ef53a61b36746b3ad463e943ac8129ef318aeeac1e",
+      "SH2-M": {
+        "pc": "0x605fda6",
+        "symbol": "_er_video_late_raster_lines.lto_priv.356"
+      },
+      "SH2-S": {
+        "pc": "0x600f41c",
+        "symbol": "_er09_raster"
+      }
+    },
+    {
+      "tick": 76359,
+      "displayed_tick": 76359,
+      "working_logic": 1,
+      "video_clock": 1485,
+      "state_sha256": "7c519145152a7dca0b5063f6d11a76d09e9738da8adaa24fe09e2f13fab33f18",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6057a22",
+        "symbol": "_read16"
+      }
+    },
+    {
+      "tick": 76365,
+      "displayed_tick": 76365,
+      "working_logic": 1,
+      "video_clock": 1503,
+      "state_sha256": "68337054402b5857b760b26c467c5062938431b034c74ba1fb086983f89effc5",
+      "SH2-M": {
+        "pc": "0x6060946",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601a56c",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76371,
+      "displayed_tick": 76371,
+      "working_logic": 1,
+      "video_clock": 1522,
+      "state_sha256": "0c4a329145a1359de200e2e63331fc8b13666ad2e10bd91781f8e280f60355b2",
+      "SH2-M": {
+        "pc": "0x6060946",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601bcca",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76378,
+      "displayed_tick": 76377,
+      "working_logic": 1,
+      "video_clock": 1542,
+      "state_sha256": "987c69679dc6c708986320abc0b61963127746b1c557b3bc0532df78584cc8e1",
+      "SH2-M": {
+        "pc": "0x6060948",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601a506",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76384,
+      "displayed_tick": 76383,
+      "working_logic": 1,
+      "video_clock": 1559,
+      "state_sha256": "c73a749c65a4b4f7ded43c38c748f6ac5989a8aa319373210e20e620fc43819a",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601bc5a",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76389,
+      "displayed_tick": 76389,
+      "working_logic": 1,
+      "video_clock": 1576,
+      "state_sha256": "827a3ed7e5c7d5cf031a201732594901eb8cd3ed8a656413b9cd84364f04265b",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601a992",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76395,
+      "displayed_tick": 76394,
+      "working_logic": 0,
+      "video_clock": 1591,
+      "state_sha256": "01e883f8f243fce265dae51181b3d7e9ab4eef08136996a4bdc20d8bc111d119",
+      "SH2-M": {
+        "pc": "0x60118d6",
+        "symbol": "_jo_memcpy"
+      },
+      "SH2-S": {
+        "pc": "0x600deaa",
+        "symbol": "_jo_slave_main"
+      }
+    },
+    {
+      "tick": 76400,
+      "displayed_tick": 76399,
+      "working_logic": 1,
+      "video_clock": 1607,
+      "state_sha256": "648ef82ff8f5873cdbe77dfb1fac00825c99b39a3c78f91ea45469a21f0c9264",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6015700",
+        "symbol": "_er_native_objects"
+      }
+    },
+    {
+      "tick": 76406,
+      "displayed_tick": 76406,
+      "working_logic": 1,
+      "video_clock": 1626,
+      "state_sha256": "4f01d465a33e53d4e4f28e1ee6d792d0231d21ae22154c7c32a808942ab9571d",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x600425c",
+        "symbol": "<outside-text-symbols>"
+      }
+    },
+    {
+      "tick": 76413,
+      "displayed_tick": 76413,
+      "working_logic": 1,
+      "video_clock": 1646,
+      "state_sha256": "f2be19dcb6b57b5736af215631d1e1a62ac7ca12ceceff16f6be5eb2dec5ef38",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6015506",
+        "symbol": "_er09_span"
+      }
+    },
+    {
+      "tick": 76419,
+      "displayed_tick": 76418,
+      "working_logic": 1,
+      "video_clock": 1663,
+      "state_sha256": "68a575d0fead2d4f14a1b4d1b710868debb05ea3466ebdd6ed5ca8d0496d76b6",
+      "SH2-M": {
+        "pc": "0x6060948",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601515a",
+        "symbol": "_board_step"
+      }
+    },
+    {
+      "tick": 76425,
+      "displayed_tick": 76424,
+      "working_logic": 1,
+      "video_clock": 1681,
+      "state_sha256": "a67ac640ab58be0134b12f9f40044e34c88dd13324752a798ffd11741b0f6d09",
+      "SH2-M": {
+        "pc": "0x6060946",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6093186",
+        "symbol": "<outside-text-symbols>"
+      }
+    },
+    {
+      "tick": 76431,
+      "displayed_tick": 76431,
+      "working_logic": 1,
+      "video_clock": 1700,
+      "state_sha256": "cd93d2d829f3516a81152ddad63b7e88415e4a540676bbacb353b0c524fbc393",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x600694c",
+        "symbol": "_check_interrupts.constprop.45"
+      }
+    },
+    {
+      "tick": 76440,
+      "displayed_tick": 76439,
+      "working_logic": 1,
+      "video_clock": 1725,
+      "state_sha256": "33d295f2f2fdd6c0d5f4a59495dd5395b664209fb18619957b21daf13cadfbad",
+      "SH2-M": {
+        "pc": "0x60606dc",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601a546",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76447,
+      "displayed_tick": 76446,
+      "working_logic": 1,
+      "video_clock": 1745,
+      "state_sha256": "d2d1ebeeda21441961b0bcc14de53b12a36c0ebb88c16955095be2e37323cc34",
+      "SH2-M": {
+        "pc": "0x605fd3e",
+        "symbol": "_er_video_late_raster_lines.lto_priv.356"
+      },
+      "SH2-S": {
+        "pc": "0x6005672",
+        "symbol": "_m68k_read_32.constprop.142"
+      }
+    },
+    {
+      "tick": 76452,
+      "displayed_tick": 76451,
+      "working_logic": 1,
+      "video_clock": 1761,
+      "state_sha256": "a7495026c7cb1e87f533ae5b72a6518596c8a98237937b96dc584bcb865ece63",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6019ade",
+        "symbol": "_er10_operand"
+      }
+    },
+    {
+      "tick": 76458,
+      "displayed_tick": 76458,
+      "working_logic": 1,
+      "video_clock": 1779,
+      "state_sha256": "1efad7cd0fcfc607859f3bd417b23ba284aa4105a407165464eb5691e89a4fa3",
+      "SH2-M": {
+        "pc": "0x60606de",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x60452d0",
+        "symbol": "_fp54.lto_priv.213"
+      }
+    },
+    {
+      "tick": 76464,
+      "displayed_tick": 76463,
+      "working_logic": 1,
+      "video_clock": 1796,
+      "state_sha256": "f25f29469198720ef6804abd83467fa37bed83f8e0694b1ee62d291fedf97f44",
+      "SH2-M": {
+        "pc": "0x6060948",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6015ae2",
+        "symbol": "_er_native_objects"
+      }
+    },
+    {
+      "tick": 76470,
+      "displayed_tick": 76469,
+      "working_logic": 1,
+      "video_clock": 1814,
+      "state_sha256": "216dbdddc135acfdcd7b28d9f80d7c93e3323404522d622a651d8f600ae9032b",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601a748",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76476,
+      "displayed_tick": 76475,
+      "working_logic": 1,
+      "video_clock": 1832,
+      "state_sha256": "b172bf011fa1e1ad2690ac8e1c86b805ff20721ff89422f7564d6c7105a879e7",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6058686",
+        "symbol": "_fr4.lto_priv.160"
+      }
+    },
+    {
+      "tick": 76480,
+      "displayed_tick": 76480,
+      "working_logic": 1,
+      "video_clock": 1846,
+      "state_sha256": "5dc04e1e5188bbeee5191f3e81d72dff000d666142e75bcde35c11190cfdd7f2",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6010128",
+        "symbol": "_er567_frozen_fast"
+      }
+    },
+    {
+      "tick": 76486,
+      "displayed_tick": 76485,
+      "working_logic": 1,
+      "video_clock": 1862,
+      "state_sha256": "8bf4a53250d673fa9d90fd04d45f7880bfe5b004bd0e862f668d0c3254edb558",
+      "SH2-M": {
+        "pc": "0x6060948",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x609350e",
+        "symbol": "<outside-text-symbols>"
+      }
+    },
+    {
+      "tick": 76493,
+      "displayed_tick": 76492,
+      "working_logic": 1,
+      "video_clock": 1882,
+      "state_sha256": "e96903e1efc83a73cf5700b6f62f597954d7e85cb2d57fdce7a28fe19f6cb493",
+      "SH2-M": {
+        "pc": "0x605fd98",
+        "symbol": "_er_video_late_raster_lines.lto_priv.356"
+      },
+      "SH2-S": {
+        "pc": "0x6093ee2",
+        "symbol": "<outside-text-symbols>"
+      }
+    },
+    {
+      "tick": 76499,
+      "displayed_tick": 76498,
+      "working_logic": 1,
+      "video_clock": 1901,
+      "state_sha256": "dd570e325cd866dceda2337e19e082041527292ee969001f53562ed1f3ec4237",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x60949e0",
+        "symbol": "<outside-text-symbols>"
+      }
+    },
+    {
+      "tick": 76505,
+      "displayed_tick": 76505,
+      "working_logic": 1,
+      "video_clock": 1920,
+      "state_sha256": "4699ae41d1061fab5f747f65cbe65f1e0b856fcee6c9d53ccc225914026e540b",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x60155f4",
+        "symbol": "_er09_math"
+      }
+    },
+    {
+      "tick": 76512,
+      "displayed_tick": 76512,
+      "working_logic": 1,
+      "video_clock": 1940,
+      "state_sha256": "adde01de7632405ed4dff155f59688c58bd0d7267ecc61632de0af4b4b728023",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601b5ec",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76517,
+      "displayed_tick": 76517,
+      "working_logic": 1,
+      "video_clock": 1956,
+      "state_sha256": "94f87b816a81e2f982a3d1f06bf8e91e6a7fcd7f6c33a7a29e7f20a1dd77b90d",
+      "SH2-M": {
+        "pc": "0x6060948",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6008a00",
+        "symbol": "_m68k_exec_move.constprop.58"
+      }
+    },
+    {
+      "tick": 76523,
+      "displayed_tick": 76523,
+      "working_logic": 1,
+      "video_clock": 1973,
+      "state_sha256": "634a97341d302dac3ef3ed5ddb703c91b06a18d64a2723e8b304f0146796888e",
+      "SH2-M": {
+        "pc": "0x6060946",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x604382e",
+        "symbol": "_fp57.lto_priv.216"
+      }
+    },
+    {
+      "tick": 76528,
+      "displayed_tick": 76528,
+      "working_logic": 1,
+      "video_clock": 1988,
+      "state_sha256": "951464d506ea253075d8782b73514b84f34b232940903bb02de40bf5ff7f9ea6",
+      "SH2-M": {
+        "pc": "0x6060948",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601a524",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76533,
+      "displayed_tick": 76533,
+      "working_logic": 1,
+      "video_clock": 2004,
+      "state_sha256": "3a97412e6b9e25a6d094b58c5f6ca68ce587bc85c89c2ee4ee96174da1587e66",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601a47e",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76539,
+      "displayed_tick": 76539,
+      "working_logic": 1,
+      "video_clock": 2022,
+      "state_sha256": "3f16ca0c8dab22740990cfa1072a221cccda6af5f112832ce7d6b47b2c616574",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601bc8e",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76545,
+      "displayed_tick": 76544,
+      "working_logic": 1,
+      "video_clock": 2038,
+      "state_sha256": "76a5e99441bc3d2b4f3234b44c0a0be7a04ab1a3c5f1d092e0d2b2021c04bfa1",
+      "SH2-M": {
+        "pc": "0x605fce4",
+        "symbol": "_er_video_late_raster_lines.lto_priv.356"
+      },
+      "SH2-S": {
+        "pc": "0x601a52a",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76550,
+      "displayed_tick": 76550,
+      "working_logic": 1,
+      "video_clock": 2055,
+      "state_sha256": "6cd998827d9ea72c7781602879e046ebc38e478e41eddcdb962b8cae4efa4b3b",
+      "SH2-M": {
+        "pc": "0x6060948",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6041580",
+        "symbol": "_fp111.lto_priv.229"
+      }
+    },
+    {
+      "tick": 76556,
+      "displayed_tick": 76556,
+      "working_logic": 1,
+      "video_clock": 2074,
+      "state_sha256": "646268fe5a31cb13dea0abad1cc0e0e6c1ac0782ddd3169a506fad102712733a",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x600646e",
+        "symbol": "_m68k_fetch.constprop.133"
+      }
+    },
+    {
+      "tick": 76562,
+      "displayed_tick": 76562,
+      "working_logic": 1,
+      "video_clock": 2093,
+      "state_sha256": "7dc23d90a5875be0b37968f7d2d3d45b462522153a7d32a4c373c2c1e161e0d8",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6019efc",
+        "symbol": "_er09_ea"
+      }
+    },
+    {
+      "tick": 76568,
+      "displayed_tick": 76567,
+      "working_logic": 1,
+      "video_clock": 2108,
+      "state_sha256": "0eac7f1662a8fd46ae5045c780e5e513383d5a5b1610059545b265164622018a",
+      "SH2-M": {
+        "pc": "0x605fd46",
+        "symbol": "_er_video_late_raster_lines.lto_priv.356"
+      },
+      "SH2-S": {
+        "pc": "0x6010204",
+        "symbol": "_er567_frozen_fast"
+      }
+    },
+    {
+      "tick": 76573,
+      "displayed_tick": 76573,
+      "working_logic": 1,
+      "video_clock": 2126,
+      "state_sha256": "c48635b050e95029876795ce948f37697c1d39892a9e084450943b84d4fc25b5",
+      "SH2-M": {
+        "pc": "0x6060948",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601a510",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76580,
+      "displayed_tick": 76579,
+      "working_logic": 1,
+      "video_clock": 2145,
+      "state_sha256": "b8686e4ae91548e65effd605169a02bee0ecc16f02a4d58e39fe394b08e435e9",
+      "SH2-M": {
+        "pc": "0x6060946",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x600c92a",
+        "symbol": "_er567_scroll_bulk.part.4.constprop.41"
+      }
+    },
+    {
+      "tick": 76585,
+      "displayed_tick": 76584,
+      "working_logic": 1,
+      "video_clock": 2161,
+      "state_sha256": "1dbc1da3b38c90e318d4b4bb4e26b8a6b45fd9620f8f9a71616c24e78d2f25ae",
+      "SH2-M": {
+        "pc": "0x6060948",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6015614",
+        "symbol": "_er09_math"
+      }
+    },
+    {
+      "tick": 76590,
+      "displayed_tick": 76590,
+      "working_logic": 1,
+      "video_clock": 2178,
+      "state_sha256": "d43b464642e6d46fae02df5968f362db5c2e58798b239e9a169a9d9cc7553979",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601bcfe",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76596,
+      "displayed_tick": 76596,
+      "working_logic": 1,
+      "video_clock": 2195,
+      "state_sha256": "734495d01a2ce90cf795adbdc816427ff57fb6df3a8800e98fc4d7f91b2f2c12",
+      "SH2-M": {
+        "pc": "0x6060948",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6057ad6",
+        "symbol": "_read16"
+      }
+    },
+    {
+      "tick": 76601,
+      "displayed_tick": 76601,
+      "working_logic": 1,
+      "video_clock": 2210,
+      "state_sha256": "2689df98b41cf9afbda5991716c81b972bfd894cfecbef9347acf263d64cfd2a",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6004256",
+        "symbol": "<outside-text-symbols>"
+      }
+    },
+    {
+      "tick": 76607,
+      "displayed_tick": 76606,
+      "working_logic": 1,
+      "video_clock": 2226,
+      "state_sha256": "39c43ac1849eedcb1e8cee27fae5efabd9f028744aaade25bfed854a6d54032d",
+      "SH2-M": {
+        "pc": "0x605fd34",
+        "symbol": "_er_video_late_raster_lines.lto_priv.356"
+      },
+      "SH2-S": {
+        "pc": "0x601b06a",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76613,
+      "displayed_tick": 76612,
+      "working_logic": 1,
+      "video_clock": 2245,
+      "state_sha256": "399310aee6413c1aba80d0843f3622e213c5008c4fa9828324118df6eb85ce12",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6008846",
+        "symbol": "_m68k_exec_move.constprop.58"
+      }
+    },
+    {
+      "tick": 76619,
+      "displayed_tick": 76618,
+      "working_logic": 1,
+      "video_clock": 2264,
+      "state_sha256": "52012394322f244cbcb000ef212ae1115419e836a150ae855b752215dd61b90e",
+      "SH2-M": {
+        "pc": "0x6060946",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601a526",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76623,
+      "displayed_tick": 76623,
+      "working_logic": 1,
+      "video_clock": 2277,
+      "state_sha256": "ceff34a9d6a0cf3f146abba4b245155aa9be9ad2369b1f56483a676d7d7a8ee5",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6054b46",
+        "symbol": "_fw4.lto_priv.163"
+      }
+    },
+    {
+      "tick": 76628,
+      "displayed_tick": 76628,
+      "working_logic": 1,
+      "video_clock": 2293,
+      "state_sha256": "0bd02beecae2666f3ed946655e6b06db1bf09b209aa8c5df5043daa6a242afd4",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601a4fe",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76635,
+      "displayed_tick": 76635,
+      "working_logic": 1,
+      "video_clock": 2313,
+      "state_sha256": "f29206a17c2aa6c029132a4a47bf728e2fa5dab6785988e93c40a18b0c18969f",
+      "SH2-M": {
+        "pc": "0x60606de",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601bc5a",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76642,
+      "displayed_tick": 76641,
+      "working_logic": 1,
+      "video_clock": 2332,
+      "state_sha256": "7b5e9f6083edb61d9ea3194fadde7059834342f886c163e5ca0f1413af774034",
+      "SH2-M": {
+        "pc": "0x605cdc6",
+        "symbol": "_video_world"
+      },
+      "SH2-S": {
+        "pc": "0x601b5e6",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76648,
+      "displayed_tick": 76647,
+      "working_logic": 1,
+      "video_clock": 2350,
+      "state_sha256": "3634fe816d57296f53c5e44a03710e8ff22d96292682a0348b86e915d577e9c2",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6008448",
+        "symbol": "_m68k_calc_ea_addr.constprop.100"
+      }
+    },
+    {
+      "tick": 76654,
+      "displayed_tick": 76653,
+      "working_logic": 1,
+      "video_clock": 2367,
+      "state_sha256": "ce4caa1c23a8e9f31a3e3d39dc3a5dde9ccf45a6de36695d24f925678be4adbc",
+      "SH2-M": {
+        "pc": "0x600434e",
+        "symbol": "___ashrsi3"
+      },
+      "SH2-S": {
+        "pc": "0x6093e14",
+        "symbol": "<outside-text-symbols>"
+      }
+    },
+    {
+      "tick": 76660,
+      "displayed_tick": 76659,
+      "working_logic": 1,
+      "video_clock": 2385,
+      "state_sha256": "39e34f2f12f71f690cc1ca850080a17d777ccdde4d7011179de015da6ae3e9ec",
+      "SH2-M": {
+        "pc": "0x605fd24",
+        "symbol": "_er_video_late_raster_lines.lto_priv.356"
+      },
+      "SH2-S": {
+        "pc": "0x60945a2",
+        "symbol": "<outside-text-symbols>"
+      }
+    },
+    {
+      "tick": 76665,
+      "displayed_tick": 76665,
+      "working_logic": 1,
+      "video_clock": 2402,
+      "state_sha256": "6221bc03f878a3cee3cf43c0bdfb4f0b10e185b8a4a8a4d6761b89c487b6f44f",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601a67c",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76671,
+      "displayed_tick": 76670,
+      "working_logic": 1,
+      "video_clock": 2418,
+      "state_sha256": "9d9a196a1a0aebc1227014b5d155a707c69b707c7f79d50c710d9af11f84c1b1",
+      "SH2-M": {
+        "pc": "0x6060946",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x60931a4",
+        "symbol": "<outside-text-symbols>"
+      }
+    },
+    {
+      "tick": 76676,
+      "displayed_tick": 76676,
+      "working_logic": 1,
+      "video_clock": 2434,
+      "state_sha256": "dede3af05bf3be5b1bf99fad934694d29dae032d557932d478514f784a48198e",
+      "SH2-M": {
+        "pc": "0x6060948",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6015312",
+        "symbol": "_er09_sync_fault"
+      }
+    },
+    {
+      "tick": 76682,
+      "displayed_tick": 76681,
+      "working_logic": 1,
+      "video_clock": 2450,
+      "state_sha256": "1ab94d7befd2a52e4bd609c7ae3429ca902be12b90d034bf23d6d151609ac13b",
+      "SH2-M": {
+        "pc": "0x60043b2",
+        "symbol": "___ashrsi3"
+      },
+      "SH2-S": {
+        "pc": "0x60043ce",
+        "symbol": "___ashlsi3"
+      }
+    },
+    {
+      "tick": 76687,
+      "displayed_tick": 76687,
+      "working_logic": 1,
+      "video_clock": 2467,
+      "state_sha256": "d5c2856ea04424495039a1f70f0cd7bc9ad3a690fee5641deb56dc73d388b5dd",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601b2aa",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76692,
+      "displayed_tick": 76692,
+      "working_logic": 1,
+      "video_clock": 2483,
+      "state_sha256": "a8d78c01b05eb61922ce74531872cf043765447c3f594b4d61c2353c14916db1",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601a6fa",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76697,
+      "displayed_tick": 76697,
+      "working_logic": 1,
+      "video_clock": 2498,
+      "state_sha256": "e2e0e91335c1eb7eb5bec26876a95007ba7b1d4c36682d069becab46be0f9549",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x60103f8",
+        "symbol": "_er_fast"
+      }
+    },
+    {
+      "tick": 76703,
+      "displayed_tick": 76702,
+      "working_logic": 1,
+      "video_clock": 2514,
+      "state_sha256": "e5651a3eab4696976713f7faab3262ba129e785f2fbaa95bbbcb91b30571c5aa",
+      "SH2-M": {
+        "pc": "0x605fcb0",
+        "symbol": "_er_video_late_raster_lines.lto_priv.356"
+      },
+      "SH2-S": {
+        "pc": "0x605860e",
+        "symbol": "_fr4_slow"
+      }
+    },
+    {
+      "tick": 76709,
+      "displayed_tick": 76709,
+      "working_logic": 1,
+      "video_clock": 2534,
+      "state_sha256": "032820ab1291eb6b5295feafe8091db91f66732fc6cdb0991840d85ff6e1dde9",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6006962",
+        "symbol": "_check_interrupts.constprop.45"
+      }
+    },
+    {
+      "tick": 76715,
+      "displayed_tick": 76714,
+      "working_logic": 1,
+      "video_clock": 2551,
+      "state_sha256": "c6daf05cda7d9e3f8a16fc4b2284ee90e38454df0e8cbd1dcec63de852a5c018",
+      "SH2-M": {
+        "pc": "0x6060946",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601a75e",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76721,
+      "displayed_tick": 76720,
+      "working_logic": 1,
+      "video_clock": 2568,
+      "state_sha256": "4169f8f376a04c0badc224113b62ccb7d309a9321222a06bc7ded11a2385beb5",
+      "SH2-M": {
+        "pc": "0x6060948",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601a862",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76727,
+      "displayed_tick": 76726,
+      "working_logic": 1,
+      "video_clock": 2586,
+      "state_sha256": "766956b181ac767ab780ec3c39b8fe9d0d5c302737b495615a1150c588cab741",
+      "SH2-M": {
+        "pc": "0x6060948",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x600f93a",
+        "symbol": "_er_scale_actor_run"
+      }
+    },
+    {
+      "tick": 76735,
+      "displayed_tick": 76734,
+      "working_logic": 1,
+      "video_clock": 2610,
+      "state_sha256": "019ebceaddb061d0dd28a3316d0dcf6c8596d6370096114631599acdc33275c6",
+      "SH2-M": {
+        "pc": "0x6060946",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6093046",
+        "symbol": "<outside-text-symbols>"
+      }
+    },
+    {
+      "tick": 76740,
+      "displayed_tick": 76740,
+      "working_logic": 1,
+      "video_clock": 2627,
+      "state_sha256": "43ef57fc52ab61bea223fcc83c301e4a02775ac8b1f535d70f91e3074f2ee234",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601553e",
+        "symbol": "_er09_condition"
+      }
+    },
+    {
+      "tick": 76746,
+      "displayed_tick": 76745,
+      "working_logic": 1,
+      "video_clock": 2643,
+      "state_sha256": "2cb6dccbc595a00e78ec550e0c4a07c2f636b4aaa123700d677be1f9a28f61e8",
+      "SH2-M": {
+        "pc": "0x605d00a",
+        "symbol": "_video_world"
+      },
+      "SH2-S": {
+        "pc": "0x601b60a",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76751,
+      "displayed_tick": 76751,
+      "working_logic": 1,
+      "video_clock": 2660,
+      "state_sha256": "9a75651a2dc640607d8575f91cc02a215bf0484ddacc7553009f86036615107c",
+      "SH2-M": {
+        "pc": "0x6060946",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6054c42",
+        "symbol": "_fw1.lto_priv.161"
+      }
+    },
+    {
+      "tick": 76758,
+      "displayed_tick": 76757,
+      "working_logic": 1,
+      "video_clock": 2680,
+      "state_sha256": "98b8280072d6210e4b929c4087ca1fbf7276e3dc572815662b5561d7f84eb183",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601a762",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76763,
+      "displayed_tick": 76763,
+      "working_logic": 1,
+      "video_clock": 2696,
+      "state_sha256": "83c2ef6aad9552dead1035a503893a8a3234f2e97b58a0b039172ee9ceab1367",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601aeaa",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76769,
+      "displayed_tick": 76768,
+      "working_logic": 1,
+      "video_clock": 2714,
+      "state_sha256": "18b612d21f26cf6731c7a93379367a4ae2f6a129814eb7ce90bccedfc288d5c0",
+      "SH2-M": {
+        "pc": "0x6060946",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601a4e2",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76775,
+      "displayed_tick": 76774,
+      "working_logic": 1,
+      "video_clock": 2731,
+      "state_sha256": "34a2859a128bd045ee5052689e5246a9d427e6e829b5824acfbd8e326f73f93f",
+      "SH2-M": {
+        "pc": "0x605ce74",
+        "symbol": "_video_world"
+      },
+      "SH2-S": {
+        "pc": "0x6094520",
+        "symbol": "<outside-text-symbols>"
+      }
+    },
+    {
+      "tick": 76779,
+      "displayed_tick": 76779,
+      "working_logic": 1,
+      "video_clock": 2746,
+      "state_sha256": "f16bb106b9f598f2fd092abed1299f5cd07bab8482ae81a6d280699b4e65e096",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6008742",
+        "symbol": "_m68k_exec_move.constprop.58"
+      }
+    },
+    {
+      "tick": 76786,
+      "displayed_tick": 76785,
+      "working_logic": 1,
+      "video_clock": 2765,
+      "state_sha256": "ec19d1db8dd153ed4fe261760d0256b8c0568b910f9a730e21f8980425375b80",
+      "SH2-M": {
+        "pc": "0x605d1be",
+        "symbol": "_video_world"
+      },
+      "SH2-S": {
+        "pc": "0x60945a2",
+        "symbol": "<outside-text-symbols>"
+      }
+    },
+    {
+      "tick": 76791,
+      "displayed_tick": 76790,
+      "working_logic": 1,
+      "video_clock": 2781,
+      "state_sha256": "f3e0637bc63555b4eebfd4c37f6612be6b565da472930203ba9055c997ffa0e3",
+      "SH2-M": {
+        "pc": "0x6060948",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6093578",
+        "symbol": "<outside-text-symbols>"
+      }
+    },
+    {
+      "tick": 76799,
+      "displayed_tick": 76799,
+      "working_logic": 1,
+      "video_clock": 2807,
+      "state_sha256": "ed957081a74aba03b1b593734d52fc19895ebf51d0eb15edf845435684b456b5",
+      "SH2-M": {
+        "pc": "0x6060946",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601bd1e",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    },
+    {
+      "tick": 76804,
+      "displayed_tick": 76803,
+      "working_logic": 1,
+      "video_clock": 2822,
+      "state_sha256": "1739cc5d9642f8d5efbb7ec16b842d73b733ac736a6dc97368c74a64d0a3d0b4",
+      "SH2-M": {
+        "pc": "0x6060948",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6010200",
+        "symbol": "_er567_frozen_fast"
+      }
+    },
+    {
+      "tick": 76810,
+      "displayed_tick": 76809,
+      "working_logic": 1,
+      "video_clock": 2841,
+      "state_sha256": "8467aef2c8f1ab830f8a5d957832101296a72b8fef61bb8ebf1113ae86cc1845",
+      "SH2-M": {
+        "pc": "0x6060946",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6015788",
+        "symbol": "_er_native_objects"
+      }
+    },
+    {
+      "tick": 76815,
+      "displayed_tick": 76815,
+      "working_logic": 1,
+      "video_clock": 2858,
+      "state_sha256": "c26fdacaa5d675d89c0a889cc8d2803557b06ed93cc19d7fd27402b1e3879cf0",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x6006952",
+        "symbol": "_check_interrupts.constprop.45"
+      }
+    },
+    {
+      "tick": 76821,
+      "displayed_tick": 76821,
+      "working_logic": 1,
+      "video_clock": 2875,
+      "state_sha256": "5cd58cab47be864c7955e747b2802a35288ca573124ac8861a5caaed955461ad",
+      "SH2-M": {
+        "pc": "0x6060948",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x60155f0",
+        "symbol": "_er09_math"
+      }
+    },
+    {
+      "tick": 76828,
+      "displayed_tick": 76827,
+      "working_logic": 1,
+      "video_clock": 2895,
+      "state_sha256": "ff365820654f483ddddeff47f7f152738ed83bf88a90c128b05c8d498451247e",
+      "SH2-M": {
+        "pc": "0x605fcaa",
+        "symbol": "_er_video_late_raster_lines.lto_priv.356"
+      },
+      "SH2-S": {
+        "pc": "0x60944fe",
+        "symbol": "<outside-text-symbols>"
+      }
+    },
+    {
+      "tick": 76833,
+      "displayed_tick": 76833,
+      "working_logic": 1,
+      "video_clock": 2913,
+      "state_sha256": "213e9b5c86c6acc3da5b1ef674ad5680a62f1d55c2b965b2f2b18ef40f42fd61",
+      "SH2-M": {
+        "pc": "0x6060944",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601a3d8",
+        "symbol": "_er09_ready.lto_priv.179"
+      }
+    },
+    {
+      "tick": 76840,
+      "displayed_tick": 76840,
+      "working_logic": 1,
+      "video_clock": 2933,
+      "state_sha256": "600447305f9219c627f16c863dc0777cc23c5a3e390986ec63401dee1c0f42a9",
+      "SH2-M": {
+        "pc": "0x6060946",
+        "symbol": "_frame.lto_priv.176"
+      },
+      "SH2-S": {
+        "pc": "0x601aa42",
+        "symbol": "_er09_run.lto_priv.309"
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+test_all_slots_wrap_without_overwriting_protected_patterns (test_sprite_cache.SpriteCacheTests.test_all_slots_wrap_without_overwriting_protected_patterns) ... ok
+test_epoch_wrap_preserves_four_versus_five_frame_boundary (test_sprite_cache.SpriteCacheTests.test_epoch_wrap_preserves_four_versus_five_frame_boundary) ... ok
+test_native_pressure_fixture_retains_every_pinned_group (test_sprite_cache.SpriteCacheTests.test_native_pressure_fixture_retains_every_pinned_group) ... ok
+test_phase_two_reuses_only_space_before_font_and_phase_one_keeps_its_stash (test_sprite_cache.SpriteCacheTests.test_phase_two_reuses_only_space_before_font_and_phase_one_keeps_its_stash) ... ok
+test_protected_five_epochs_are_never_evicted_and_expired_slot_is_reused (test_sprite_cache.SpriteCacheTests.test_protected_five_epochs_are_never_evicted_and_expired_slot_is_reused) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.036s
+
+OK

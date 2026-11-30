@@ -1,0 +1,7 @@
+test_original_actor_rom_and_boundaries (test_stage567_actor_full.Stage567ActorFull.test_original_actor_rom_and_boundaries) ... ok
+test_public_entry_matches_original_core_bus_and_auxiliary_state (test_stage567_actor_full.Stage567ActorFull.test_public_entry_matches_original_core_bus_and_auxiliary_state) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 16.193s
+
+OK

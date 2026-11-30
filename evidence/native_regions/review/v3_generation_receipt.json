@@ -1,0 +1,10 @@
+{
+  "command": [
+    "python3",
+    "/workspace/scratch/8193d2d3004a/independent_review/generation_v3/make_actor_words.py"
+  ],
+  "returncode": 0,
+  "stdout": "sha256 79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852\n",
+  "generated_matches_v3": true,
+  "generated_sha256": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852"
+}

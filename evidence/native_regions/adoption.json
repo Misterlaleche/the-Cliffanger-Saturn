@@ -1,0 +1,368 @@
+{
+  "format": "edrandy-r07-native-regions-adoption-v1",
+  "date": "2026-11-30",
+  "decision": "adopt V3 actor_words without exterior exact-head filter as the next performance checkpoint",
+  "performance_control_commit": "808d2ea8141cf960d965a2dd16e493b5a01f7258",
+  "semantic_reference_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "selected_variant": "objects_actor_words_v3_without_exact_head_filter",
+  "product_files": {
+    "phase567/cpu/er_local_fast.inc": {
+      "bytes": 29980,
+      "sha256": "28eb8d8972d288370e2e34a9a394a1696c2919dfeb618a58442f33cb68139ba4"
+    },
+    "phase567/cpu/er_native_objects.inc": {
+      "bytes": 21162,
+      "sha256": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852"
+    }
+  },
+  "head_selector_absent": true,
+  "native_windows": [
+    {
+      "passed": true,
+      "phase": 5,
+      "completed_jobs": 600,
+      "warmup_jobs": 40,
+      "control_logic_ms": 43.74,
+      "candidate_logic_ms": 41.52,
+      "logic_reduction_percent": 5.075445816186552,
+      "control_presented_per_second": 22.42077655970589,
+      "candidate_presented_per_second": 23.60004159900666,
+      "presentation_increase_percent": 5.259697567389865,
+      "final_erb_sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+      "exact_final_cpu_board_inputs_match": true,
+      "same_diagnostic_sources": true,
+      "same_runtime_and_bios": true,
+      "same_native_observer_and_configuration": true,
+      "physical_saturn_tested": false,
+      "control": "/tmp/cliffanger_region_8193/native/control_f5",
+      "candidate": "/tmp/cliffanger_region_8193/native/objects_final_f5",
+      "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
+    },
+    {
+      "passed": true,
+      "phase": 6,
+      "completed_jobs": 600,
+      "warmup_jobs": 40,
+      "control_logic_ms": 41.276666666666664,
+      "candidate_logic_ms": 39.413333333333334,
+      "logic_reduction_percent": 4.514253411935709,
+      "control_presented_per_second": 23.693507110289854,
+      "candidate_presented_per_second": 24.77271447349146,
+      "presentation_increase_percent": 4.554865424430643,
+      "final_erb_sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+      "exact_final_cpu_board_inputs_match": true,
+      "same_diagnostic_sources": true,
+      "same_runtime_and_bios": true,
+      "same_native_observer_and_configuration": true,
+      "physical_saturn_tested": false,
+      "control": "/tmp/cliffanger_region_8193/native/control_f6",
+      "candidate": "/tmp/cliffanger_region_8193/native/objects_final_f6",
+      "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
+    },
+    {
+      "passed": true,
+      "phase": 7,
+      "completed_jobs": 600,
+      "warmup_jobs": 40,
+      "control_logic_ms": 49.29833333333333,
+      "candidate_logic_ms": 48.06666666666667,
+      "logic_reduction_percent": 2.498394130971293,
+      "control_presented_per_second": 19.930962394274918,
+      "candidate_presented_per_second": 20.430087235110488,
+      "presentation_increase_percent": 2.5042686397268143,
+      "final_erb_sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+      "exact_final_cpu_board_inputs_match": true,
+      "same_diagnostic_sources": true,
+      "same_runtime_and_bios": true,
+      "same_native_observer_and_configuration": true,
+      "physical_saturn_tested": false,
+      "control": "/tmp/cliffanger_region_8193/native/control_f7",
+      "candidate": "/tmp/cliffanger_region_8193/native/objects_actor_words_v3_f7",
+      "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
+    }
+  ],
+  "host_states": {
+    "active_total": 11720,
+    "late": 1920,
+    "early_transitions_credits": 9160,
+    "intro": 640,
+    "disabled_additional": 1920,
+    "different_states": 0,
+    "continuous_campaign": false
+  },
+  "gates": {
+    "original_tests": {
+      "passed": true,
+      "tests": 193,
+      "modules": 42,
+      "tracked_sources_unchanged": 308,
+      "module_log_hashes_verified": 42,
+      "source_before_sha256": "0f2023c24423bdea3b82edf8e7f79122ae23e2abb46b964893a4cd7f14330978"
+    },
+    "original_contract_configurations": 7,
+    "object_contract_configurations": 3,
+    "all_native_comparisons_passed": true,
+    "private_publication_and_public_revocation_preserved": true,
+    "ordinary_memory_passed": true,
+    "ordinary_resources_passed": true,
+    "ordinary_cold_start_passed": true,
+    "cold_start_final_phase": 1,
+    "cold_start_final_board_tick": 305,
+    "cold_start_state_loads": false,
+    "cold_start_emulated_memory_writes": false,
+    "independent_review_passed": true
+  },
+  "ordinary_artifacts": {
+    "game.elf": {
+      "bytes": 511700,
+      "sha256": "c1191fb2fd8bf6b837717607946e9b1c35be6050a07aa2c3d3a635bc7a0a0e07"
+    },
+    "game.raw": {
+      "bytes": 449960,
+      "sha256": "058b38d24ae0c13cae10f81730da0ecd2ca7679e91b21e717634d3975a2dbfe5"
+    },
+    "game.map": {
+      "bytes": 197837,
+      "sha256": "8d991e45a9b2bf9c85719df849a8e416b86a0619401d11943762117998a0ff63"
+    },
+    "game.bin": {
+      "bytes": 280746480,
+      "sha256": "14bbecdaa0e9f4733ecefedc4805710a655da0e63e2f79873e0d10cf128574fc"
+    },
+    "game.cue": {
+      "bytes": 576,
+      "sha256": "e635b40be1acf374c6226d1c7bb1f750452a2e0f1ca11b35bd981d38f573992f"
+    }
+  },
+  "ordinary_memory": {
+    "program_end": "0x60de1c0",
+    "engine_work_start": "0x60e0000",
+    "engine_work_end": "0x60ef9a8",
+    "middle_bytes": 7744,
+    "auxiliary_bytes": 49744,
+    "trace_allocation_bytes": 0,
+    "snapshot_allocation_bytes": 27300,
+    "diagnostic_phase1_trace_disabled": false,
+    "legacy_phase1_trace_omitted": true,
+    "passed": true,
+    "remaining_middle_auxiliary": [
+      7744,
+      22444
+    ],
+    "scope": "Linked WRAM admission; actual allocation is checked separately in native F5 observations."
+  },
+  "preserved_historical_documents": {
+    "README_ENGINE_SCALE.md": "b74738bb52fda979e377564040da11aa4f4bcf6319ab3ad70e9acffc47396bd6",
+    "ENGINE_SCALE_FILES_SHA256.json": "2016878546b292310eeaa53080b1a0a8f22e417c8191ddbf7178c95f5adfd8dd",
+    "evidence/engine_scale/adoption.json": "acc4c69f83f03427a8f6912ce8321f8d8d3bc90063a4e12f99bd1d7f3639d980",
+    "evidence/engine_scale/native_windows.json": "d6baee93bf3d42f66f1a8793663c32c012169e15eee9fad6556a81cbe9e8ab50",
+    "evidence/engine_scale/review/REVIEW.md": "26a7d2446e79b71708e20de678eb3c3a37537a5baca2bde0a74d58bea71c8792",
+    "verification_tools/engine_scale/README.md": "71ba6038371292bfeb9faf2c9890dad5017dddda1adacf426afe6518e7975b43",
+    "BASE_R04.json": "50655cd6865daa2123f51ee66338acef9827731a5c985d8f0b531c28c289a648",
+    "verification_tools/compare_native.py": "7e38ee2c8e3cb2aadb2fc759082001a3f516a9bdaa2365594ccab8f8399e8af3",
+    "verification_tools/run_engine_scale_tests.py": "e90c51870561a6f8b69dff63c1ea0bf52f1ef000cd2a1c8537c0e42c15ec49c2",
+    "verification_tools/engine_scale_test_inventory.json": "727c9dbac4d15d3a925771cf967a3f73bba96c15fabb0c287b46f6a15b868788"
+  },
+  "evidence": [
+    {
+      "path": "NATIVE_REGIONS_FILES_SHA256.json",
+      "sha256": "f0a0720ed1830a8eb16eaf4426cda8e92ac0e4e9d87ed48239c7532cfd4077b2",
+      "bytes": 613
+    },
+    {
+      "path": "CHANGES_SHA256.json",
+      "sha256": "977355dfae05a551e9529b72a085a8ea8d7c8d5cc51ec333bb15605381eda7d5",
+      "bytes": 7547
+    },
+    {
+      "path": "evidence/native_regions/base/BASE_AUDIT.md",
+      "sha256": "9f27855304d283f0fc2f5acfb0d47e31d2781181d19573297f4b4ad7277b6c9a",
+      "bytes": 8628
+    },
+    {
+      "path": "evidence/native_regions/source_preservation.json",
+      "sha256": "737ceae2274eb4f4c9c477241c1b529df28d7af5b77dff4febc63a4a47a61dc2",
+      "bytes": 143661
+    },
+    {
+      "path": "evidence/native_regions/native_windows.json",
+      "sha256": "5a84efdf6283d1ad22619593c959b7c7d3b247238e46959c0ab5213d1bd6d00e",
+      "bytes": 3352
+    },
+    {
+      "path": "evidence/native_regions/experiments.json",
+      "sha256": "a2e028ee69f0c5861f0417f14e136174eb5cb89cb9652e222fdd074d8623c3f0",
+      "bytes": 8091
+    },
+    {
+      "path": "evidence/native_regions/final_validation/FINAL_VALIDATION.json",
+      "sha256": "fe31d6c96717d91ac3dfef2f155ba31625783e30f27315f612a6ce5207713cd2",
+      "bytes": 6452
+    },
+    {
+      "path": "evidence/native_regions/host/late/summary.json",
+      "sha256": "5b90ea73a00eb34d8bb2a0881abedbfc34fe40a2ca8e67f1ffc8d6f76b85d44e",
+      "bytes": 3808
+    },
+    {
+      "path": "evidence/native_regions/host/late/build_receipt.json",
+      "sha256": "257cc19e74e185c3387ddbf935b82943c435e8a85e00af771afc3b98f8bdc3ba",
+      "bytes": 15745
+    },
+    {
+      "path": "evidence/native_regions/host/early/summary.json",
+      "sha256": "8a74c9869753e17a63b39310cfd8b3f0cfcf9a96df5f13218be37a32b6f6780a",
+      "bytes": 4964
+    },
+    {
+      "path": "evidence/native_regions/host/intro/validation/validation.json",
+      "sha256": "ccdeff71119504282db8138495a1953097dfcf16e5e0a8cdb96f4ca4cfca5adc",
+      "bytes": 3681
+    },
+    {
+      "path": "evidence/native_regions/builds/ordinary/rebuild_receipt.json",
+      "sha256": "08d3466c8d55cc974028adf738f8f5181e02b5a8505d2c5ac53dac879c830d78",
+      "bytes": 152394
+    },
+    {
+      "path": "evidence/native_regions/builds/ordinary/memory_admission.json",
+      "sha256": "bd35121eb357e05a5202371727280322c83f09f650d5c85369a7bc533e792c56",
+      "bytes": 489
+    },
+    {
+      "path": "evidence/native_regions/builds/ordinary/iso_capacity_receipt.json",
+      "sha256": "94ac26f5c1871b8926dbbd3fda69282178ea7cbf1352f4813ad2270c79fa43f6",
+      "bytes": 10620
+    },
+    {
+      "path": "evidence/native_regions/cold_start/controller_result.json",
+      "sha256": "f965b968bd327f4ac9922d7a1f859587b7ba03f68e6dd7c9786080376e58ca4d",
+      "bytes": 11681
+    },
+    {
+      "path": "evidence/native_regions/object_oracles/DELIVERY_VERIFY.json",
+      "sha256": "5d8e5e0d309077aa0ff3153bde7090e0310718830a888a2feec7b8319508773d",
+      "bytes": 295
+    },
+    {
+      "path": "evidence/native_regions/object_oracles/DELIVERY_MANIFEST.json",
+      "sha256": "ff8e246c577300f346f70d9b9f84692d68b44f6a30206f65e009e24d54c0f51b",
+      "bytes": 378372
+    },
+    {
+      "path": "evidence/native_regions/review/FINAL_SELECTED.md",
+      "sha256": "1cbdb93dd6d663250e4b3eb29c29a932959aab7ca4279e1af123217273ac972a",
+      "bytes": 9144
+    },
+    {
+      "path": "evidence/native_regions/review/selected_receipt.json",
+      "sha256": "4134b6286a9751eb3bf3495349f53a96a4c69abfb568eec1d7ca459d667773ca",
+      "bytes": 1559
+    },
+    {
+      "path": "evidence/native_regions/post_profile/final/FINAL_RESULTS.md",
+      "sha256": "1126cd72b70c5b66230094e5cedfebe24b25f1fbaf52eb08df0b5ae0e98c1a61",
+      "bytes": 4559
+    },
+    {
+      "path": "evidence/native_regions/native/f5/comparison.json",
+      "sha256": "3ce892d316d3a3a46897e1e0d351d5f7755c9b7762043e140be90999e9f4fe69",
+      "bytes": 903
+    },
+    {
+      "path": "evidence/native_regions/builds/f5/rebuild_receipt.json",
+      "sha256": "9712b0f8cb44b73476294c8737d17db7ff9adac22b5e2c473c2c5e8f4f509b0d",
+      "bytes": 157434
+    },
+    {
+      "path": "evidence/native_regions/controls/f5/benchmark_summary.json",
+      "sha256": "d864e49fb849719460c8547e87aa5f5cab3a64bb6b9846ef4c5b283cfc36f728",
+      "bytes": 9572
+    },
+    {
+      "path": "evidence/native_regions/control_builds/f5/rebuild_receipt.json",
+      "sha256": "afeafcf437413aa9de4bc37ff41c9f49f5b98cb93952f766f25f9b4ac7fd4c00",
+      "bytes": 156712
+    },
+    {
+      "path": "evidence/native_regions/native/f6/comparison.json",
+      "sha256": "980dd06a1d3549ca558aeb6cc968ee7e00e6f99fd7d134ed6303167429bc4a98",
+      "bytes": 930
+    },
+    {
+      "path": "evidence/native_regions/builds/f6/rebuild_receipt.json",
+      "sha256": "a81d6f8669defa1c9e94a26d148b748bd0ae3ee0c2c669ecad32d4709fad0a84",
+      "bytes": 157379
+    },
+    {
+      "path": "evidence/native_regions/controls/f6/benchmark_summary.json",
+      "sha256": "13fdfd367529b77f34830ffbda2df217ecb9328b7bd5baa424074d709abb7d57",
+      "bytes": 9586
+    },
+    {
+      "path": "evidence/native_regions/control_builds/f6/rebuild_receipt.json",
+      "sha256": "e08f2069497f8b63f8bb9eec83f3c4d3ce1a03c062494cb3045200e451b5ee01",
+      "bytes": 156657
+    },
+    {
+      "path": "evidence/native_regions/native/f7/comparison.json",
+      "sha256": "db10a57cfabc17784674983937f2072052364e727d7ab8c68578ca9db7fc67c1",
+      "bytes": 939
+    },
+    {
+      "path": "evidence/native_regions/builds/f7/rebuild_receipt.json",
+      "sha256": "627e529ae273b87918d7793542cced4daeb6206886568b650240806140f4b802",
+      "bytes": 158352
+    },
+    {
+      "path": "evidence/native_regions/controls/f7/benchmark_summary.json",
+      "sha256": "92db393f528357de260064eaba9690489fa6c7662d2812358cc9f7c2edde68d6",
+      "bytes": 9634
+    },
+    {
+      "path": "evidence/native_regions/control_builds/f7/rebuild_receipt.json",
+      "sha256": "8536ca1b4d5569ac1a914aacc352cea8b4107398fa8980875693196d34c16855",
+      "bytes": 156712
+    },
+    {
+      "path": "evidence/native_regions/review/CLOSURE.md",
+      "bytes": 13571,
+      "sha256": "d287a80aa6883d493a33f45cf5b9d39dc1116fdc0f7887789ba9d1cf5d4c3502"
+    },
+    {
+      "path": "evidence/native_regions/review/closure_receipt.json",
+      "bytes": 13225,
+      "sha256": "f915ab0da42b85a4ecf18880e11870992fd99bea01a2db2a06233544630bde1c"
+    },
+    {
+      "path": "evidence/native_regions/final_validation/DELIVERY_MANIFEST.json",
+      "bytes": 92940,
+      "sha256": "74b182370a6b04d045a8c6499e706778c3f31afb1bbe757eea69fe6ce4b2f7f6"
+    },
+    {
+      "path": "evidence/native_regions/final_validation/BINARY_ARTIFACTS.json",
+      "bytes": 51426,
+      "sha256": "19d3427262d6f763ef2a4e4e424e95a40d9dbd1536400309b4046ee762055b48"
+    }
+  ],
+  "scope": {
+    "warmup_states_per_native_window": 40,
+    "measured_states_per_native_window": 600,
+    "timing": "Emulated Saturn FRT/VBlank, not host timing",
+    "whole_phase_average": false,
+    "target_new_states_per_second": [
+      53,
+      55
+    ],
+    "target_reached": false,
+    "full_native_continuous_campaign_on_this_binary": false,
+    "physical_saturn_tested": false,
+    "new_f2_f3_f4_native_cd_performance_campaign": false
+  },
+  "next_candidates": [
+    "Special common-object path from 0x60640 still generic",
+    "Geometry from 0x2902 shared by current F6/F7 windows",
+    "Game-CPU graphics preparation from 0x9ae6; not by itself a Saturn-renderer diagnosis"
+  ],
+  "historical_receipts": "Preserved byte for byte; temporary absolute paths record original provenance. New indexes provide relative delivery locations. No historical pending status is rewritten."
+}
