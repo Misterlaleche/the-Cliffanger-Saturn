@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/8193d2d3004a/post_profile/build_post_profile.py", line 165, in <module>
+    main()
+  File "/workspace/scratch/8193d2d3004a/post_profile/build_post_profile.py", line 60, in main
+    raise ValueError('Variant path conflicts with a pinned baseline input: ' + str(path))
+ValueError: Variant path conflicts with a pinned baseline input: /workspace/scratch/5ff592c17efa/performance_recovery/work/phase567/cpu/er_local_fast.inc

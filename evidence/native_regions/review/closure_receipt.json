@@ -1,0 +1,349 @@
+{
+  "format": "independent-review-selected-v3-closure-v1",
+  "passed": true,
+  "mode": "archived-evidence-plus-read-only-original-hashes",
+  "selected_sources": {
+    "er_local_fast.inc": "28eb8d8972d288370e2e34a9a394a1696c2919dfeb618a58442f33cb68139ba4",
+    "er_native_objects.inc": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852"
+  },
+  "head_selector_absent": true,
+  "historical_final_selected_sha256": "1cbdb93dd6d663250e4b3eb29c29a932959aab7ca4279e1af123217273ac972a",
+  "historical_manifest_sha256": "cf682080500177e7cab9250f59f9317aba1ef77f6e69a777f57b637fcf3b8911",
+  "historical_files_preserved": 143,
+  "archived_input_files_verified": 109,
+  "static_composition": {
+    "selected_source_and_kernel_match": true,
+    "head_selector_absent": true,
+    "strip_only_native_hook_recovers_whole_control_fast_source": true,
+    "private_publication_and_revocation_source_unchanged": true,
+    "no_legacy_bucket_inside_native_interval": true,
+    "selected_build_source_identity_matches": true
+  },
+  "static_checker_historical_pending_list_superseded_only_by_this_closure": true,
+  "host_gates": {
+    "original_tests": 193,
+    "modules": 42,
+    "logs_verified": 42,
+    "source_freeze_entries": 308,
+    "contracts": {
+      "original_contract": {
+        "configurations": 7,
+        "source_inputs": 30
+      },
+      "object_contract": {
+        "configurations": 3,
+        "source_inputs": 56
+      }
+    },
+    "object_admissions": {
+      "default": 0,
+      "trusted": 2,
+      "disabled": 0
+    },
+    "disabled_replay_states": 1920,
+    "disabled_replay_differences": 0,
+    "disabled_native_groups": 0,
+    "profile_states": 1920,
+    "profile_counters_identical_to_v1": true
+  },
+  "builds": {
+    "f5": {
+      "receipt_sha256": "9712b0f8cb44b73476294c8737d17db7ff9adac22b5e2c473c2c5e8f4f509b0d",
+      "artifacts": {
+        "game.elf": {
+          "bytes": 509596,
+          "sha256": "67a9a407527441707a7ef205df780aade436aef69cf53004076374d8144cc8f3"
+        },
+        "game.raw": {
+          "bytes": 447736,
+          "sha256": "b9c95454fc06f06b08fa9bc74a228eb9b28ada23bb59ba8d26a64f84dbad3872"
+        },
+        "game.map": {
+          "bytes": 191021,
+          "sha256": "a8fbd02ae8ee92c758e6b53e3e2029df2b057760bdd56ddbc2425afd0eefe8c5"
+        },
+        "game.bin": {
+          "bytes": 280807632,
+          "sha256": "1ae432740354d331ca3c05c881a7287a20f2c86668b904558b6d5e1fdab57754"
+        },
+        "game.cue": {
+          "bytes": 576,
+          "sha256": "04ae26fcc994c55f10ea9575d4deda579e9d8c115b46e598ad235d2f973238c6"
+        }
+      },
+      "memory_admission": {
+        "program_end": "0x60dd940",
+        "engine_work_start": "0x60e0000",
+        "engine_work_end": "0x60ef9a8",
+        "middle_bytes": 9920,
+        "auxiliary_bytes": 49744,
+        "trace_allocation_bytes": 0,
+        "snapshot_allocation_bytes": 27300,
+        "diagnostic_phase1_trace_disabled": true,
+        "legacy_phase1_trace_omitted": true,
+        "passed": true,
+        "remaining_middle_auxiliary": [
+          9920,
+          22444
+        ],
+        "scope": "Linked WRAM admission; actual allocation is checked separately in native F5 observations."
+      },
+      "source_identity_count": 112,
+      "selected_sources_match": true,
+      "resource_memory_iso_cdda_gates": true,
+      "maximum_iso_records": 63,
+      "diagnostic_initialization": true,
+      "bench_payload_present": true
+    },
+    "f6": {
+      "receipt_sha256": "a81d6f8669defa1c9e94a26d148b748bd0ae3ee0c2c669ecad32d4709fad0a84",
+      "artifacts": {
+        "game.elf": {
+          "bytes": 509768,
+          "sha256": "79c30b98f0308a278bcd0b2338493bfd668b5aa145972646f837b4c890bcabc4"
+        },
+        "game.raw": {
+          "bytes": 447800,
+          "sha256": "7127bf167d933c2d183c01851bb5e160fa23ad33ea7adc8f35561947dcb09755"
+        },
+        "game.map": {
+          "bytes": 190794,
+          "sha256": "d3b04cf1adf4b7b9a159334b81f7fe1ff35378849cfaf00db4623c66ce8ba15d"
+        },
+        "game.bin": {
+          "bytes": 280807632,
+          "sha256": "3cda4218482ae8923f0cacb2808f1ce66c1a9eee96f28c725706556067143fcc"
+        },
+        "game.cue": {
+          "bytes": 576,
+          "sha256": "04ae26fcc994c55f10ea9575d4deda579e9d8c115b46e598ad235d2f973238c6"
+        }
+      },
+      "memory_admission": {
+        "program_end": "0x60dd980",
+        "engine_work_start": "0x60e0000",
+        "engine_work_end": "0x60ef9a8",
+        "middle_bytes": 9856,
+        "auxiliary_bytes": 49744,
+        "trace_allocation_bytes": 0,
+        "snapshot_allocation_bytes": 27300,
+        "diagnostic_phase1_trace_disabled": true,
+        "legacy_phase1_trace_omitted": true,
+        "passed": true,
+        "remaining_middle_auxiliary": [
+          9856,
+          22444
+        ],
+        "scope": "Linked WRAM admission; actual allocation is checked separately in native F5 observations."
+      },
+      "source_identity_count": 112,
+      "selected_sources_match": true,
+      "resource_memory_iso_cdda_gates": true,
+      "maximum_iso_records": 63,
+      "diagnostic_initialization": true,
+      "bench_payload_present": true
+    },
+    "f7": {
+      "receipt_sha256": "627e529ae273b87918d7793542cced4daeb6206886568b650240806140f4b802",
+      "artifacts": {
+        "game.elf": {
+          "bytes": 509596,
+          "sha256": "d972341f4ef4d3424b1bd94248e4c5aa0fdd98d27fb181a54e905ecbeedd86e9"
+        },
+        "game.raw": {
+          "bytes": 447736,
+          "sha256": "e1bb8ba11a13d61e63a3d45df39d28870aca7316c221403bb5ca0e292744f4ac"
+        },
+        "game.map": {
+          "bytes": 198662,
+          "sha256": "393b8dbcd0bba4bc2663be6f4d905682335ce88e710114b55fe3c9d59ae15745"
+        },
+        "game.bin": {
+          "bytes": 280807632,
+          "sha256": "37478b68efa1139833a00717acf2e61162c476dddc89077c2180b1a325df99e0"
+        },
+        "game.cue": {
+          "bytes": 576,
+          "sha256": "04ae26fcc994c55f10ea9575d4deda579e9d8c115b46e598ad235d2f973238c6"
+        }
+      },
+      "memory_admission": {
+        "program_end": "0x60dd940",
+        "engine_work_start": "0x60e0000",
+        "engine_work_end": "0x60ef9a8",
+        "middle_bytes": 9920,
+        "auxiliary_bytes": 49744,
+        "trace_allocation_bytes": 0,
+        "snapshot_allocation_bytes": 27300,
+        "diagnostic_phase1_trace_disabled": true,
+        "legacy_phase1_trace_omitted": true,
+        "passed": true,
+        "remaining_middle_auxiliary": [
+          9920,
+          22444
+        ],
+        "scope": "Linked WRAM admission; actual allocation is checked separately in native F5 observations."
+      },
+      "source_identity_count": 112,
+      "selected_sources_match": true,
+      "resource_memory_iso_cdda_gates": true,
+      "maximum_iso_records": 63,
+      "diagnostic_initialization": true,
+      "bench_payload_present": true
+    },
+    "production": {
+      "receipt_sha256": "08d3466c8d55cc974028adf738f8f5181e02b5a8505d2c5ac53dac879c830d78",
+      "artifacts": {
+        "game.elf": {
+          "bytes": 511700,
+          "sha256": "c1191fb2fd8bf6b837717607946e9b1c35be6050a07aa2c3d3a635bc7a0a0e07"
+        },
+        "game.raw": {
+          "bytes": 449960,
+          "sha256": "058b38d24ae0c13cae10f81730da0ecd2ca7679e91b21e717634d3975a2dbfe5"
+        },
+        "game.map": {
+          "bytes": 197837,
+          "sha256": "8d991e45a9b2bf9c85719df849a8e416b86a0619401d11943762117998a0ff63"
+        },
+        "game.bin": {
+          "bytes": 280746480,
+          "sha256": "14bbecdaa0e9f4733ecefedc4805710a655da0e63e2f79873e0d10cf128574fc"
+        },
+        "game.cue": {
+          "bytes": 576,
+          "sha256": "e635b40be1acf374c6226d1c7bb1f750452a2e0f1ca11b35bd981d38f573992f"
+        }
+      },
+      "memory_admission": {
+        "program_end": "0x60de1c0",
+        "engine_work_start": "0x60e0000",
+        "engine_work_end": "0x60ef9a8",
+        "middle_bytes": 7744,
+        "auxiliary_bytes": 49744,
+        "trace_allocation_bytes": 0,
+        "snapshot_allocation_bytes": 27300,
+        "diagnostic_phase1_trace_disabled": false,
+        "legacy_phase1_trace_omitted": true,
+        "passed": true,
+        "remaining_middle_auxiliary": [
+          7744,
+          22444
+        ],
+        "scope": "Linked WRAM admission; actual allocation is checked separately in native F5 observations."
+      },
+      "source_identity_count": 112,
+      "selected_sources_match": true,
+      "resource_memory_iso_cdda_gates": true,
+      "maximum_iso_records": 62,
+      "diagnostic_initialization": false,
+      "bench_payload_present": false
+    }
+  },
+  "native_comparisons": {
+    "f5": {
+      "passed": true,
+      "phase": 5,
+      "completed_jobs": 600,
+      "warmup_jobs": 40,
+      "control_logic_ms": 43.74,
+      "candidate_logic_ms": 41.52,
+      "logic_reduction_percent": 5.075445816186552,
+      "control_presented_per_second": 22.42077655970589,
+      "candidate_presented_per_second": 23.60004159900666,
+      "presentation_increase_percent": 5.259697567389865,
+      "final_erb_sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+      "exact_final_cpu_board_inputs_match": true,
+      "same_diagnostic_sources": true,
+      "same_runtime_and_bios": true,
+      "same_native_observer_and_configuration": true,
+      "physical_saturn_tested": false,
+      "control": "/tmp/cliffanger_region_8193/native/control_f5",
+      "candidate": "/tmp/cliffanger_region_8193/native/objects_final_f5",
+      "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
+    },
+    "f6": {
+      "passed": true,
+      "phase": 6,
+      "completed_jobs": 600,
+      "warmup_jobs": 40,
+      "control_logic_ms": 41.276666666666664,
+      "candidate_logic_ms": 39.413333333333334,
+      "logic_reduction_percent": 4.514253411935709,
+      "control_presented_per_second": 23.693507110289854,
+      "candidate_presented_per_second": 24.77271447349146,
+      "presentation_increase_percent": 4.554865424430643,
+      "final_erb_sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+      "exact_final_cpu_board_inputs_match": true,
+      "same_diagnostic_sources": true,
+      "same_runtime_and_bios": true,
+      "same_native_observer_and_configuration": true,
+      "physical_saturn_tested": false,
+      "control": "/tmp/cliffanger_region_8193/native/control_f6",
+      "candidate": "/tmp/cliffanger_region_8193/native/objects_final_f6",
+      "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
+    },
+    "f7": {
+      "passed": true,
+      "phase": 7,
+      "completed_jobs": 600,
+      "warmup_jobs": 40,
+      "control_logic_ms": 49.29833333333333,
+      "candidate_logic_ms": 48.06666666666667,
+      "logic_reduction_percent": 2.498394130971293,
+      "control_presented_per_second": 19.930962394274918,
+      "candidate_presented_per_second": 20.430087235110488,
+      "presentation_increase_percent": 2.5042686397268143,
+      "final_erb_sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+      "exact_final_cpu_board_inputs_match": true,
+      "same_diagnostic_sources": true,
+      "same_runtime_and_bios": true,
+      "same_native_observer_and_configuration": true,
+      "physical_saturn_tested": false,
+      "control": "/tmp/cliffanger_region_8193/native/control_f7",
+      "candidate": "/tmp/cliffanger_region_8193/native/objects_actor_words_v3_f7",
+      "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
+    }
+  },
+  "cold_start": {
+    "passed": true,
+    "ordinary_build_artifacts_match": true,
+    "game_phase": 1,
+    "board_ticks": 305,
+    "displayed_tick": 302,
+    "screen": "play",
+    "ordinary_controller_events": 12,
+    "observed_stages": [
+      1
+    ],
+    "state_loads": false,
+    "emulated_memory_writes": false,
+    "diagnostic_initialization": false,
+    "restart_verified": false
+  },
+  "live_checks": {
+    "performed": true,
+    "build_artifacts": 20,
+    "compiled_source_files": 112,
+    "frozen_test_source_files": 308,
+    "native_input_files": 57,
+    "native_comparators_recomputed_with_real_erb_bytes": 3,
+    "contract_binary_hashes": 10,
+    "host_disabled_and_profile_binary_hashes": 2
+  },
+  "pending_from_final_selected_closed": [
+    "selected F5/F6 and ordinary builds",
+    "F5/F6 paired native gates",
+    "final 193-test suite and 7+3 contract configurations"
+  ],
+  "emulator_or_fuzz_run_by_closure": false,
+  "physical_saturn_tested": false,
+  "limits": [
+    "Native F5/F6/F7 measurements are separate bounded 600-state windows after 40 warmup states.",
+    "FRT/VBlank evidence is from emulated Saturn, not host timing or physical Saturn.",
+    "Diagnostic initialization does not establish ordinary full-game continuity.",
+    "Ordinary cold boot stops in F1 at board tick305; restart and later phases are not covered.",
+    "ERB final equality covers architectural CPU/Board/input export, not all SH2/SCSP/raster state.",
+    "No repeated-run confidence interval or whole-phase average is claimed."
+  ]
+}

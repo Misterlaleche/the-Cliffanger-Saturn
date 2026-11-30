@@ -1,0 +1,17 @@
+route	calls	nonzero_results	guest_charge_inclusive	guest_charge_exclusive	zero_charge_calls	min_entry_budget	max_entry_budget	positive_entry_budget_sum
+outer_dispatch	205153	188212	32468156	0	16941	2	752	88753930
+legacy_translated	148234	147034	21901732	21901732	1200	2	752	61888700
+phase2_translated	50935	0	0	0	50935	2	752	23057968
+generic_run	50935	33994	7836536	0	16941	2	752	23057968
+generic_instruction	652980	634671	7836536	7836536	18309	2	752	239799552
+generic_stream	0	0	0	0	0	0	0	0
+resident_actor	0	0	0	0	0	0	0	0
+resident_scroll	0	0	0	0	0	0	0	0
+overlay_entry	10754	7184	2729888	0	3570	2	752	5726574
+overlay_actor	0	0	0	0	0	0	0	0
+overlay_collision	6554	4184	1259732	1259732	2370	2	752	3319894
+overlay_scroll_word	1200	1200	555756	555756	0	740	752	899394
+overlay_scroll_long	0	0	0	0	0	0	0	0
+overlay_map	1800	1800	914400	914400	0	180	750	1034550
+core_step	17541	17541	1025924	1025924	0	2	752	6608688
+raster	0	0	0	0	0	0	0	0

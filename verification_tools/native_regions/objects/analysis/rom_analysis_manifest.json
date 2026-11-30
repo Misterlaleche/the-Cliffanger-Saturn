@@ -1,0 +1,64 @@
+{
+  "program_sha256": "899cda0a02f78a2adca384162d868a86c0523e904f99f68b64bcdab308538ffe",
+  "scope": "Read-only ROM disassembly and analysis; no code changes or builds",
+  "files": {
+    "objects.asm.txt": {
+      "sha256": "56cf8e9844d4e247888b0df37b168e018fad9d31849c08dd02a644ab9dacc1c0",
+      "ranges": [
+        [
+          "0x60510",
+          "0x60608"
+        ],
+        [
+          "0x60640",
+          "0x60736"
+        ],
+        [
+          "0x6074a",
+          "0x60940"
+        ],
+        [
+          "0x60968",
+          "0x60aac"
+        ],
+        [
+          "0x60aec",
+          "0x60b88"
+        ],
+        [
+          "0x60ba8",
+          "0x60d92"
+        ]
+      ],
+      "instruction_heads": 523
+    },
+    "graphics.asm.txt": {
+      "sha256": "f7c6cea059cc60a01d08c9ac4c6a79ee85306796cd9000d233476eca7c0feed1",
+      "ranges": [
+        [
+          "0x99f8",
+          "0x9da4"
+        ],
+        [
+          "0xafb0",
+          "0xb1d6"
+        ],
+        [
+          "0xb5f6",
+          "0xb6f4"
+        ]
+      ],
+      "instruction_heads": 660
+    },
+    "geometry.asm.txt": {
+      "sha256": "e247fd289b9c26f5a8134fe190ef2d422f362f2b8b8bda497f46a1e96a7403b6",
+      "ranges": [
+        [
+          "0x2902",
+          "0x2f1a"
+        ]
+      ],
+      "instruction_heads": 485
+    }
+  }
+}

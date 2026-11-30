@@ -1,0 +1,75 @@
+{
+  "format": "cliffanger-post-profile-portability-validation-v1",
+  "passed": true,
+  "builder_sha256": "64e25ba5720c560920306f02d1a300ff7044dc8cfd4dc88f0b65cb9d78ec4a4c",
+  "archived_original_builder": "/workspace/scratch/8193d2d3004a/post_profile/versions/build_post_profile_v1.py",
+  "archived_original_builder_sha256": "a4231faeecc543da6ef8df2a7b24b8e5ad6064efbadd701c67db7377138bb608",
+  "variant_manifest_sha256": "5613fcbfc463e255797b8dabcfc2bdd65722ec691f5110a2804ce7d65c458be5",
+  "all_three_variant_manifests_unchanged": true,
+  "resolved_source_root": "/tmp/cliffanger_region_8193/host/objects_v4/source",
+  "resolved_source_changes": {
+    "phase567/cpu/er_local_fast.inc": "/tmp/cliffanger_region_8193/host/objects_v4/source/phase567/cpu/er_local_fast.inc",
+    "phase567/cpu/er_native_objects.inc": "/tmp/cliffanger_region_8193/host/objects_v4/source/phase567/cpu/er_native_objects.inc",
+    "phase567/cpu/er_native_object_heads.inc": "/tmp/cliffanger_region_8193/host/objects_v4/source/phase567/cpu/er_native_object_heads.inc"
+  },
+  "all_variant_snapshot_files_identical": true,
+  "binary_identical_to_original_v4_profile": true,
+  "binary_sha256": "b2bce902d56f60b71bbf353e0a86f4eeb632849bc6bd45e5bbf473e02b66b085",
+  "f7_joined_states": 640,
+  "f7_differences": 0,
+  "f7_all_counts_and_pc_rows_identical": true,
+  "native_groups": 23182,
+  "native_calls": 5548,
+  "build_inputs_unchanged": 70,
+  "negative_checks": [
+    {
+      "name": "default_changed_source",
+      "passed": true,
+      "command": [
+        "python3",
+        "-B",
+        "/workspace/scratch/8193d2d3004a/post_profile/build_post_profile.py",
+        "--baseline-source",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/work",
+        "--portable-tools",
+        "/workspace/scratch/8193d2d3004a/profile_tools/portable",
+        "--variant",
+        "/workspace/scratch/8193d2d3004a/post_profile/variant_v4.json",
+        "--output",
+        "/tmp/cliffanger_region_8193/final_v4/negative_default_changed_source"
+      ],
+      "exit_code": 1,
+      "expected_error": "Pinned input differs:",
+      "no_output_directory": true
+    },
+    {
+      "name": "conflicting_baseline_path",
+      "passed": true,
+      "command": [
+        "python3",
+        "-B",
+        "/workspace/scratch/8193d2d3004a/post_profile/build_post_profile.py",
+        "--baseline-source",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/work",
+        "--portable-tools",
+        "/workspace/scratch/8193d2d3004a/profile_tools/portable",
+        "--variant",
+        "/workspace/scratch/8193d2d3004a/post_profile/variant_v4.json",
+        "--variant-source-root",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/work",
+        "--output",
+        "/tmp/cliffanger_region_8193/final_v4/negative_conflicting_baseline_path"
+      ],
+      "exit_code": 1,
+      "expected_error": "Variant path conflicts with a pinned baseline input:",
+      "no_output_directory": true
+    }
+  ],
+  "evidence": {
+    "/tmp/cliffanger_region_8193/final_v4/profile_portable_build/build_receipt.json": "f7128d861889272926d8701afdfd2cdb722dabdf71564b63789ae8e7e7fdce3a",
+    "/tmp/cliffanger_region_8193/final_v4/profile_portable_results/f7/validation.json": "d866d640b1855eadfd8f2ab5725a42c6833bd1db128bb3efb4913026315cdecf",
+    "/tmp/cliffanger_region_8193/final_v4/profile_portable_results/summary.json": "8af041687b6fb0b57c831dbfd2e66f604d60b17f2280e2876a98ba05dcbd212b",
+    "/tmp/cliffanger_region_8193/final_v4/profile_portability_negatives_final.json": "ee7184be4d0cb85fbce76617c1aef23943fe29f087733e6c430c2afd3d586b2e"
+  },
+  "scope": "Optional path remapping only. All source/state hashes preserved. V4 snapshot validation; not V5 validation."
+}

@@ -1,0 +1,11 @@
+{
+  "command": [
+    "python3",
+    "/workspace/scratch/8193d2d3004a/independent_review/generation/make_direct.py"
+  ],
+  "returncode": 0,
+  "stdout": "78 entry labels; sha256 94332763fac434521796622cbb336a21bf18588de401aef7f88f733593fe18cb\n",
+  "stderr": "",
+  "generated_matches_frozen_v2": true,
+  "generated_sha256": "94332763fac434521796622cbb336a21bf18588de401aef7f88f733593fe18cb"
+}

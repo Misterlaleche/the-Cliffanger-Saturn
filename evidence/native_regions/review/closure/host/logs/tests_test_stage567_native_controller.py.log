@@ -1,0 +1,8 @@
+test_legacy_completion_screen_is_rejected_in_seven_stage_run (test_stage567_native_controller.NativeSevenStageProtocol.test_legacy_completion_screen_is_rejected_in_seven_stage_run) ... ok
+test_native_phase567_capture_waits_for_graphics_audio_and_display (test_stage567_native_controller.NativeSevenStageProtocol.test_native_phase567_capture_waits_for_graphics_audio_and_display) ... ok
+test_phase4_clear_keeps_playing_and_only_phase7_can_finish (test_stage567_native_controller.NativeSevenStageProtocol.test_phase4_clear_keeps_playing_and_only_phase7_can_finish) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.008s
+
+OK

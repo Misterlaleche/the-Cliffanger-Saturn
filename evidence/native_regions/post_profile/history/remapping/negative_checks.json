@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "builder_sha256": "64e25ba5720c560920306f02d1a300ff7044dc8cfd4dc88f0b65cb9d78ec4a4c",
+  "records": [
+    {
+      "name": "default_changed_source",
+      "passed": true,
+      "command": [
+        "python3",
+        "-B",
+        "/workspace/scratch/8193d2d3004a/post_profile/build_post_profile.py",
+        "--baseline-source",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/work",
+        "--portable-tools",
+        "/workspace/scratch/8193d2d3004a/profile_tools/portable",
+        "--variant",
+        "/workspace/scratch/8193d2d3004a/post_profile/variant_v4.json",
+        "--output",
+        "/tmp/cliffanger_region_8193/final_v4/negative_default_changed_source"
+      ],
+      "exit_code": 1,
+      "expected_error": "Pinned input differs:",
+      "no_output_directory": true
+    },
+    {
+      "name": "conflicting_baseline_path",
+      "passed": true,
+      "command": [
+        "python3",
+        "-B",
+        "/workspace/scratch/8193d2d3004a/post_profile/build_post_profile.py",
+        "--baseline-source",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/work",
+        "--portable-tools",
+        "/workspace/scratch/8193d2d3004a/profile_tools/portable",
+        "--variant",
+        "/workspace/scratch/8193d2d3004a/post_profile/variant_v4.json",
+        "--variant-source-root",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/work",
+        "--output",
+        "/tmp/cliffanger_region_8193/final_v4/negative_conflicting_baseline_path"
+      ],
+      "exit_code": 1,
+      "expected_error": "Variant path conflicts with a pinned baseline input:",
+      "no_output_directory": true
+    }
+  ]
+}

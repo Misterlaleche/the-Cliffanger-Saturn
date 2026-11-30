@@ -1,0 +1,437 @@
+{
+  "format": "cliffanger-explicit-post-profile-validation-v1",
+  "label": "objects-v4-actor-words-exact-heads-explicit",
+  "phase": 5,
+  "passed": true,
+  "checks": {
+    "all_states_identical": true,
+    "exit_codes_zero": true,
+    "fixed_complete_streams_match": true,
+    "fixed_measured_streams_match": true,
+    "fixed_final_erb_match": true,
+    "fixed_final_state_match": true,
+    "active_and_terminal": true,
+    "measured_window_exact": true,
+    "native_accounting_exact": true,
+    "native_pc_tables_exact": true,
+    "generic_return_accounting_exact": true,
+    "variant_activation_verified": true,
+    "pinned_control_work_counts_match": true
+  },
+  "joined_states": 640,
+  "warmup_jobs": 40,
+  "measured_jobs": 600,
+  "different_frames": 0,
+  "first_differences": [],
+  "schema": {
+    "cpu": 146,
+    "cpu_extra": 68,
+    "board": 53336,
+    "ports": 512,
+    "device": 24,
+    "map_dirty": 32,
+    "row_dirty": 16,
+    "pal_dirty": 8,
+    "pal_generation": 4,
+    "raster": 550,
+    "visible_rows": 2048,
+    "board_ram_offset": 32800
+  },
+  "frame_bytes": 56744,
+  "exit_codes": {
+    "oracle": 0,
+    "profile": 0
+  },
+  "stream_sha256": {
+    "oracle": "cfe336391936c79ed2eaf51416c7763e790e165b0541204a6bf06b1ff2037736",
+    "profile": "cfe336391936c79ed2eaf51416c7763e790e165b0541204a6bf06b1ff2037736"
+  },
+  "measured_stream_sha256": {
+    "oracle": "c7f367518910c6e5fb782fa1c8ad8d30ae0f3ee7919bc6d47338f45e8f633b5f",
+    "profile": "c7f367518910c6e5fb782fa1c8ad8d30ae0f3ee7919bc6d47338f45e8f633b5f"
+  },
+  "final_erb_sha256": {
+    "oracle": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+    "profile": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5"
+  },
+  "final_state_sha256": {
+    "oracle": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae",
+    "profile": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae"
+  },
+  "counts": {
+    "format": "cliffanger-explicit-post-profile-counts-v1",
+    "measured_jobs": 600,
+    "first_pre_step_tick": 54422,
+    "end_pre_step_tick_exclusive": 55022,
+    "outer_dispatch_calls": 272365,
+    "generic_run_calls": 65645,
+    "generic_instruction_calls": 411431,
+    "generic_instruction_object_region_calls": 8091,
+    "generic_instruction_return_0": 27181,
+    "generic_instruction_return_1": 383050,
+    "generic_instruction_return_2": 0,
+    "generic_instruction_return_3": 1200,
+    "generic_opcode_fetch_words": 411431,
+    "generic_extension_fetch_words": 332037,
+    "object_region_opcode_fetch_words": 8091,
+    "object_region_extension_fetch_words": 6922,
+    "ea_resolution_calls": 218372,
+    "ea_resolution_success": 198400,
+    "ea_resolution_decline": 19972,
+    "native_kernel_calls": 5490,
+    "native_kernel_declines": 1413,
+    "native_kernel_accepts": 4077,
+    "native_object_groups": 27602,
+    "native_data_read_requests": 63825,
+    "native_data_write_requests": 35662,
+    "native_data_read_bytes": 122022,
+    "native_data_write_bytes": 68842,
+    "native_pc_outside_region": 0
+  },
+  "native_pc_rows": [
+    {
+      "pc": "060510",
+      "calls": 1200,
+      "declines": 73,
+      "accepts": 1127,
+      "groups": 1127,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060520",
+      "calls": 88,
+      "declines": 0,
+      "accepts": 88,
+      "groups": 1200,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060524",
+      "calls": 36,
+      "declines": 22,
+      "accepts": 14,
+      "groups": 1178,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060532",
+      "calls": 90,
+      "declines": 60,
+      "accepts": 30,
+      "groups": 1140,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060544",
+      "calls": 114,
+      "declines": 84,
+      "accepts": 30,
+      "groups": 164,
+      "implemented_entry": true
+    },
+    {
+      "pc": "06055a",
+      "calls": 138,
+      "declines": 79,
+      "accepts": 59,
+      "groups": 873,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060576",
+      "calls": 276,
+      "declines": 89,
+      "accepts": 187,
+      "groups": 1111,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060586",
+      "calls": 109,
+      "declines": 0,
+      "accepts": 109,
+      "groups": 1200,
+      "implemented_entry": true
+    },
+    {
+      "pc": "06058a",
+      "calls": 1200,
+      "declines": 36,
+      "accepts": 1164,
+      "groups": 1164,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060596",
+      "calls": 117,
+      "declines": 67,
+      "accepts": 50,
+      "groups": 1133,
+      "implemented_entry": true
+    },
+    {
+      "pc": "0605ac",
+      "calls": 89,
+      "declines": 51,
+      "accepts": 38,
+      "groups": 549,
+      "implemented_entry": true
+    },
+    {
+      "pc": "0605c0",
+      "calls": 53,
+      "declines": 0,
+      "accepts": 53,
+      "groups": 352,
+      "implemented_entry": true
+    },
+    {
+      "pc": "0605c6",
+      "calls": 76,
+      "declines": 37,
+      "accepts": 39,
+      "groups": 1163,
+      "implemented_entry": true
+    },
+    {
+      "pc": "0605d8",
+      "calls": 70,
+      "declines": 26,
+      "accepts": 44,
+      "groups": 1174,
+      "implemented_entry": true
+    },
+    {
+      "pc": "0605e6",
+      "calls": 62,
+      "declines": 25,
+      "accepts": 37,
+      "groups": 1175,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060606",
+      "calls": 41,
+      "declines": 0,
+      "accepts": 41,
+      "groups": 1200,
+      "implemented_entry": true
+    },
+    {
+      "pc": "06083c",
+      "calls": 14,
+      "declines": 6,
+      "accepts": 8,
+      "groups": 1194,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060844",
+      "calls": 0,
+      "declines": 0,
+      "accepts": 0,
+      "groups": 1,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060854",
+      "calls": 0,
+      "declines": 0,
+      "accepts": 0,
+      "groups": 1,
+      "implemented_entry": true
+    },
+    {
+      "pc": "06086a",
+      "calls": 0,
+      "declines": 0,
+      "accepts": 0,
+      "groups": 1,
+      "implemented_entry": true
+    },
+    {
+      "pc": "06087e",
+      "calls": 0,
+      "declines": 0,
+      "accepts": 0,
+      "groups": 1,
+      "implemented_entry": true
+    },
+    {
+      "pc": "0608b0",
+      "calls": 0,
+      "declines": 0,
+      "accepts": 0,
+      "groups": 1,
+      "implemented_entry": true
+    },
+    {
+      "pc": "0608cc",
+      "calls": 1,
+      "declines": 1,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": true
+    },
+    {
+      "pc": "0608e8",
+      "calls": 1,
+      "declines": 0,
+      "accepts": 1,
+      "groups": 1,
+      "implemented_entry": true
+    },
+    {
+      "pc": "06090a",
+      "calls": 219,
+      "declines": 166,
+      "accepts": 53,
+      "groups": 1034,
+      "implemented_entry": true
+    },
+    {
+      "pc": "06092c",
+      "calls": 225,
+      "declines": 37,
+      "accepts": 188,
+      "groups": 1163,
+      "implemented_entry": true
+    },
+    {
+      "pc": "06093e",
+      "calls": 63,
+      "declines": 0,
+      "accepts": 63,
+      "groups": 1200,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060968",
+      "calls": 17,
+      "declines": 17,
+      "accepts": 0,
+      "groups": 231,
+      "implemented_entry": true
+    },
+    {
+      "pc": "06098c",
+      "calls": 40,
+      "declines": 15,
+      "accepts": 25,
+      "groups": 233,
+      "implemented_entry": true
+    },
+    {
+      "pc": "06099c",
+      "calls": 28,
+      "declines": 7,
+      "accepts": 21,
+      "groups": 241,
+      "implemented_entry": true
+    },
+    {
+      "pc": "0609a6",
+      "calls": 7,
+      "declines": 0,
+      "accepts": 7,
+      "groups": 248,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060ba8",
+      "calls": 114,
+      "declines": 111,
+      "accepts": 3,
+      "groups": 841,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060bc6",
+      "calls": 182,
+      "declines": 65,
+      "accepts": 117,
+      "groups": 887,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060bd4",
+      "calls": 169,
+      "declines": 82,
+      "accepts": 87,
+      "groups": 870,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060bec",
+      "calls": 215,
+      "declines": 109,
+      "accepts": 106,
+      "groups": 843,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060bfc",
+      "calls": 147,
+      "declines": 33,
+      "accepts": 114,
+      "groups": 919,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060c04",
+      "calls": 159,
+      "declines": 115,
+      "accepts": 44,
+      "groups": 837,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060c1c",
+      "calls": 130,
+      "declines": 0,
+      "accepts": 130,
+      "groups": 952,
+      "implemented_entry": true
+    }
+  ],
+  "unsupported_entry_attempts": 0,
+  "unsupported_entry_declines": 0,
+  "commands": {
+    "oracle": [
+      "/tmp/cliffanger_portable_profile_8193/baseline",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/work/evidence/r03/route/54382_active.erb",
+      "54382",
+      "55022",
+      "/tmp/cliffanger_region_8193/final_v4/profile_results/f5/oracle"
+    ],
+    "profile": [
+      "/tmp/cliffanger_region_8193/final_v4/profile_build/profile",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/work/evidence/r03/route/54382_active.erb",
+      "54382",
+      "55022",
+      "/tmp/cliffanger_region_8193/final_v4/profile_results/f5/profile"
+    ]
+  },
+  "cwd": "/workspace/scratch/5ff592c17efa/performance_recovery/work",
+  "run_info": {
+    "oracle": {
+      "overlay_active_at_end": true,
+      "terminal_tick": 55022
+    },
+    "profile": {
+      "overlay_active_at_end": true,
+      "terminal_tick": 55022
+    }
+  },
+  "build_receipt_sha256": "981bc90501658f67c80934152ff0af3fa599d1055f1896d2da13cb032e26c22b",
+  "baseline_receipt_sha256": "42f2cbba4264fcace968c7cf947f5f794f3e5600a366094d10734a15af8b5ec6",
+  "baseline_binary_sha256": "4f425560ccc6f97b98972c27e136d7dd8829d87a68fd4917b4e3faebafb375df",
+  "profile_binary_sha256": "b2bce902d56f60b71bbf353e0a86f4eeb632849bc6bd45e5bbf473e02b66b085",
+  "baseline_pins_sha256": "ef2f4be0d8ef6d15adfc6db5b81e828e0ac2c57ae887f3b76f34409da9ed8c2d",
+  "variant_manifest_sha256": "5613fcbfc463e255797b8dabcfc2bdd65722ec691f5110a2804ce7d65c458be5",
+  "count_files_sha256": {
+    "profile.post_counts.json": "adea2ca1027c642d75c1729330e1e4718342944f3a53119918869068299ef3a4",
+    "profile.native_pcs.tsv": "a1a8ce86c19603e069e045271c75a43ba2fbafdb78fa5c4d7b4940020046330b"
+  },
+  "scope": "Explicit post-optimization work counts; unchanged full-state expectations. No host timing or work percentage is Saturn performance."
+}

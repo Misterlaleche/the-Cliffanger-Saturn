@@ -1,0 +1,97 @@
+{
+  "files": [
+    {
+      "repository_path": "evidence/native_regions/profile/profile",
+      "retained_local_path": "/tmp/cliffanger_region_8193/omitted_profile_binaries/profile",
+      "bytes": 629160,
+      "sha256": "1994e126ba7d37f112da9ab36a2c6d4e2f5857f48f188d0b5aa1db655cc703a4",
+      "reason": "Reconstructible host profile binary/state. Text repository retains build receipts, stream hashes and fixed reproduction expectations."
+    },
+    {
+      "repository_path": "evidence/native_regions/profile/results/f5/current.final.erb",
+      "retained_local_path": "/tmp/cliffanger_region_8193/omitted_profile_binaries/results/f5/current.final.erb",
+      "bytes": 53902,
+      "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+      "reason": "Reconstructible host profile binary/state. Text repository retains build receipts, stream hashes and fixed reproduction expectations."
+    },
+    {
+      "repository_path": "evidence/native_regions/profile/results/f5/current.final.state",
+      "retained_local_path": "/tmp/cliffanger_region_8193/omitted_profile_binaries/results/f5/current.final.state",
+      "bytes": 56744,
+      "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae",
+      "reason": "Reconstructible host profile binary/state. Text repository retains build receipts, stream hashes and fixed reproduction expectations."
+    },
+    {
+      "repository_path": "evidence/native_regions/profile/results/f5/profile.final.erb",
+      "retained_local_path": "/tmp/cliffanger_region_8193/omitted_profile_binaries/results/f5/profile.final.erb",
+      "bytes": 53902,
+      "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+      "reason": "Reconstructible host profile binary/state. Text repository retains build receipts, stream hashes and fixed reproduction expectations."
+    },
+    {
+      "repository_path": "evidence/native_regions/profile/results/f5/profile.final.state",
+      "retained_local_path": "/tmp/cliffanger_region_8193/omitted_profile_binaries/results/f5/profile.final.state",
+      "bytes": 56744,
+      "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae",
+      "reason": "Reconstructible host profile binary/state. Text repository retains build receipts, stream hashes and fixed reproduction expectations."
+    },
+    {
+      "repository_path": "evidence/native_regions/profile/results/f6/current.final.erb",
+      "retained_local_path": "/tmp/cliffanger_region_8193/omitted_profile_binaries/results/f6/current.final.erb",
+      "bytes": 53902,
+      "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+      "reason": "Reconstructible host profile binary/state. Text repository retains build receipts, stream hashes and fixed reproduction expectations."
+    },
+    {
+      "repository_path": "evidence/native_regions/profile/results/f6/current.final.state",
+      "retained_local_path": "/tmp/cliffanger_region_8193/omitted_profile_binaries/results/f6/current.final.state",
+      "bytes": 56744,
+      "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499",
+      "reason": "Reconstructible host profile binary/state. Text repository retains build receipts, stream hashes and fixed reproduction expectations."
+    },
+    {
+      "repository_path": "evidence/native_regions/profile/results/f6/profile.final.erb",
+      "retained_local_path": "/tmp/cliffanger_region_8193/omitted_profile_binaries/results/f6/profile.final.erb",
+      "bytes": 53902,
+      "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+      "reason": "Reconstructible host profile binary/state. Text repository retains build receipts, stream hashes and fixed reproduction expectations."
+    },
+    {
+      "repository_path": "evidence/native_regions/profile/results/f6/profile.final.state",
+      "retained_local_path": "/tmp/cliffanger_region_8193/omitted_profile_binaries/results/f6/profile.final.state",
+      "bytes": 56744,
+      "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499",
+      "reason": "Reconstructible host profile binary/state. Text repository retains build receipts, stream hashes and fixed reproduction expectations."
+    },
+    {
+      "repository_path": "evidence/native_regions/profile/results/f7/current.final.erb",
+      "retained_local_path": "/tmp/cliffanger_region_8193/omitted_profile_binaries/results/f7/current.final.erb",
+      "bytes": 53902,
+      "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+      "reason": "Reconstructible host profile binary/state. Text repository retains build receipts, stream hashes and fixed reproduction expectations."
+    },
+    {
+      "repository_path": "evidence/native_regions/profile/results/f7/current.final.state",
+      "retained_local_path": "/tmp/cliffanger_region_8193/omitted_profile_binaries/results/f7/current.final.state",
+      "bytes": 56744,
+      "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d",
+      "reason": "Reconstructible host profile binary/state. Text repository retains build receipts, stream hashes and fixed reproduction expectations."
+    },
+    {
+      "repository_path": "evidence/native_regions/profile/results/f7/profile.final.erb",
+      "retained_local_path": "/tmp/cliffanger_region_8193/omitted_profile_binaries/results/f7/profile.final.erb",
+      "bytes": 53902,
+      "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+      "reason": "Reconstructible host profile binary/state. Text repository retains build receipts, stream hashes and fixed reproduction expectations."
+    },
+    {
+      "repository_path": "evidence/native_regions/profile/results/f7/profile.final.state",
+      "retained_local_path": "/tmp/cliffanger_region_8193/omitted_profile_binaries/results/f7/profile.final.state",
+      "bytes": 56744,
+      "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d",
+      "reason": "Reconstructible host profile binary/state. Text repository retains build receipts, stream hashes and fixed reproduction expectations."
+    }
+  ],
+  "reproduction": "verification_tools/native_regions/profile/README.md",
+  "scope": "These baseline-profile generated binaries are not claimed as delivered in the verification ZIP. Rebuild from the pinned sources with the portable profile tools."
+}

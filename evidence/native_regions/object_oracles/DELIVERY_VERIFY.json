@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "files_verified": 219,
+  "bytes_verified": 1163328,
+  "delivered_hashes_verified": 111,
+  "explicit_omitted_external_or_unavailable_hashes": 89,
+  "receipts_verified": 28,
+  "delivery_manifest_sha256": "ff8e246c577300f346f70d9b9f84692d68b44f6a30206f65e009e24d54c0f51b"
+}

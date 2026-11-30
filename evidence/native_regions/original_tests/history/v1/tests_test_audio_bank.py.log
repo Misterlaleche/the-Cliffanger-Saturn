@@ -1,0 +1,7 @@
+test_original_bank_entries_remain_valid (test_audio_bank.AudioBankTest.test_original_bank_entries_remain_valid) ... ok
+test_rejects_truncated_oversized_and_invalid_records (test_audio_bank.AudioBankTest.test_rejects_truncated_oversized_and_invalid_records) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.027s
+
+OK

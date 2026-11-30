@@ -1,0 +1,6 @@
+test_frozen_machine_sections_survive_real_sh2_entry_chaining (test_stage567_overlay_build.Stage567OverlayBuild.test_frozen_machine_sections_survive_real_sh2_entry_chaining) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 7.630s
+
+OK

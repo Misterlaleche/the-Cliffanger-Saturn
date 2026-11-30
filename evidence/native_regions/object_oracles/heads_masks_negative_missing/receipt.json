@@ -1,0 +1,30 @@
+{
+  "command": [
+    "cc",
+    "-O2",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-I/workspace/scratch/8193d2d3004a/object_native/heads_masks_negative_missing",
+    "/workspace/scratch/8193d2d3004a/object_native/heads_masks_negative_missing/heads_oracle.c",
+    "-o",
+    "/workspace/scratch/8193d2d3004a/object_native/heads_masks_negative_missing/heads_oracle"
+  ],
+  "run": [
+    "/workspace/scratch/8193d2d3004a/object_native/heads_masks_negative_missing/heads_oracle"
+  ],
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "membership mismatch pc=0006090a got=0 expected=1\n",
+  "kernel_unchanged": true,
+  "copied_inputs_unchanged": true,
+  "manifest_sha256": "33d1c1ebb6b07affaf395f3c3b21802e939c10a7dd67169e96fdbfbab2a4f8c3",
+  "kernel": "/workspace/scratch/8193d2d3004a/object_native/er_native_objects_actor_words.inc",
+  "kernel_sha256": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+  "copied_inputs": {
+    "er_native_object_heads.inc": "0c249882b2fad077516dda69e2d136373f61b63b81b9fe5a71f81cdf649eb9e2",
+    "heads_oracle.c": "b3105d63dce9574d7299443713995abdaf702abf1ce8eaa2e84189ffc8ac4ba2"
+  },
+  "runner_sha256": "4d05bbc4cfcbd71a800d40cbeb24077b1edfedcf918d831583874c5a23820124",
+  "mutant": "missing"
+}

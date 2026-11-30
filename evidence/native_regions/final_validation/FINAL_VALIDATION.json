@@ -1,0 +1,181 @@
+{
+  "format": "cliffanger-selected-final-v3-independent-validation-v1",
+  "passed": true,
+  "identity": {
+    "source": "/workspace/scratch/8193d2d3004a/source",
+    "selected_variant": "V3 actor_words without head filter",
+    "source_sha256": {
+      "er_local_fast.inc": "28eb8d8972d288370e2e34a9a394a1696c2919dfeb618a58442f33cb68139ba4",
+      "er_native_objects.inc": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852"
+    },
+    "head_selector_absent": true,
+    "new_probe_sha256": "017dabcd71d42872e84b28b55f91524bc76828d08fa764aa6823b5b7226cbaf9"
+  },
+  "source_frozen_and_unchanged_at_close": true,
+  "original_tests": {
+    "passed": true,
+    "tests": 193,
+    "modules": 42,
+    "tracked_sources_unchanged": 308,
+    "module_log_hashes_verified": 42,
+    "source_before_sha256": "0f2023c24423bdea3b82edf8e7f79122ae23e2abb46b964893a4cd7f14330978"
+  },
+  "original_contract": {
+    "passed": true,
+    "configurations": 7,
+    "unchanged_inputs": 30,
+    "records": [
+      {
+        "name": "probe_default",
+        "compile_exit": 0,
+        "run_exit": 0,
+        "binary_sha256": "af75eff97ac3cd8c812650e918fabdf6b46104663b9f987fb04746a52e7f32cc"
+      },
+      {
+        "name": "probe_trusted",
+        "compile_exit": 0,
+        "run_exit": 0,
+        "binary_sha256": "03cb513b490caad9cf2993f8b73ec52cbf295b189c8f5226f005013eb8809bb6"
+      },
+      {
+        "name": "probe_disabled",
+        "compile_exit": 0,
+        "run_exit": 0,
+        "binary_sha256": "e2993b797a3131404b1fca0d3ba4789f1b75b99ef3321beda1234dffd0d6b5cb"
+      },
+      {
+        "name": "gateway_default",
+        "compile_exit": 0,
+        "run_exit": 0,
+        "binary_sha256": "3940acef5184cde6bde3f9e4a7be5ff3e95538cf3f35cf2cbb54d80ecd3ecdb3"
+      },
+      {
+        "name": "gateway_trusted",
+        "compile_exit": 0,
+        "run_exit": 0,
+        "binary_sha256": "a0f0904345c9663a8f04daa092db34dddf5003195172524dca0f084a77277e0b"
+      },
+      {
+        "name": "actor_gateway_default",
+        "compile_exit": 0,
+        "run_exit": 0,
+        "binary_sha256": "09bcfa481f8c1e2c962fb4d4bdb6bd9228b76f50ba9037667b1c9e8e4c8c11d2"
+      },
+      {
+        "name": "actor_gateway_trusted",
+        "compile_exit": 0,
+        "run_exit": 0,
+        "binary_sha256": "198c86906f3ff25cfbd61b1066d8ab6487dcd24a392e7d4f48b8780c360086d6"
+      }
+    ]
+  },
+  "object_contract": {
+    "passed": true,
+    "configurations": 3,
+    "probe_sha256": "017dabcd71d42872e84b28b55f91524bc76828d08fa764aa6823b5b7226cbaf9",
+    "original_probe_sha256": "c26b9f6c55ca591a6a9027c5cc456cc2bc0be48db76d376bb8fe70293774050f",
+    "expectations_unchanged": true,
+    "records": {
+      "default": [
+        {
+          "cases": 12,
+          "custom_callback_contract": true
+        },
+        {
+          "object_cases": 5,
+          "object_admissions": 0,
+          "object_group_id": 0,
+          "object_fallbacks": 5,
+          "callback_priority_cases": 21,
+          "pending_cases": 10,
+          "raw_cpu_board_reference": true,
+          "original_contract_expectations_unchanged": true
+        }
+      ],
+      "trusted": [
+        {
+          "cases": 23,
+          "custom_callback_contract": true
+        },
+        {
+          "object_cases": 8,
+          "object_admissions": 2,
+          "object_group_id": 395530,
+          "object_fallbacks": 6,
+          "callback_priority_cases": 21,
+          "pending_cases": 16,
+          "raw_cpu_board_reference": true,
+          "original_contract_expectations_unchanged": true
+        }
+      ],
+      "disabled": [
+        {
+          "cases": 23,
+          "custom_callback_contract": true
+        },
+        {
+          "object_cases": 8,
+          "object_admissions": 0,
+          "object_group_id": 0,
+          "object_fallbacks": 8,
+          "callback_priority_cases": 21,
+          "pending_cases": 16,
+          "raw_cpu_board_reference": true,
+          "original_contract_expectations_unchanged": true
+        }
+      ]
+    }
+  },
+  "disabled_replay": {
+    "passed": true,
+    "states": 1920,
+    "differences": 0,
+    "groups": 0,
+    "binary_sha256": "e176b5335d978282ba7a6daeced774a529be0075fa29c6b4b720bbe8cc38b5c3",
+    "binary_identical_to_v1_disabled": true
+  },
+  "profile": {
+    "passed": true,
+    "states": 1920,
+    "differences": 0,
+    "binary_sha256": "0de1f8d183091e1d23c77aac7d0d749cc74a57ae4e01254c1cc63d7b0993798e",
+    "comparative_report": "/workspace/scratch/8193d2d3004a/post_profile/FINAL_COMPARISON.json",
+    "comparative_report_sha256": "2f97dc110b5b63f0c29e7c40087d2311df085c9a9dd391d3e331f6b78d15b925",
+    "all_counters_and_pc_rows_identical_to_v1": true,
+    "all_count_files_byte_identical_to_v1": true,
+    "source_changes": 2,
+    "selector_absent": true,
+    "portable_original_files_unchanged": 8
+  },
+  "evidence": {
+    "original_tests": {
+      "path": "/tmp/cliffanger_region_8193/final_selected_v3/final_original_tests/summary.json",
+      "sha256": "0fcc48c01c898a9a826538b628bbdf673237ac15668424e4929894b118883824"
+    },
+    "original_contract": {
+      "path": "/tmp/cliffanger_region_8193/final_selected_v3/final_original_contract/receipt.json",
+      "sha256": "962ce7b4c3a24e0cd002760c288636d19ca5c5bebb6365499a75fac41db5d7f0"
+    },
+    "object_contract": {
+      "path": "/tmp/cliffanger_region_8193/final_selected_v3/final_object_contract/receipt.json",
+      "sha256": "60f14e781ecf10c1341d1e89c4f9a6daabae1e5159d335584a94daba0afc3f58"
+    },
+    "disabled_build": {
+      "path": "/tmp/cliffanger_region_8193/final_selected_v3/final_disabled_build/build_receipt.json",
+      "sha256": "36c38aefed9d82f61b18f2778565a7c7fd5bd257c29739b8996858aa98fd6c19"
+    },
+    "disabled_replay": {
+      "path": "/tmp/cliffanger_region_8193/final_selected_v3/final_disabled_windows/summary.json",
+      "sha256": "9c3148bd4122782465c624f9b3534beabe9060560f49733341b7980205fd9018"
+    },
+    "profile_build": {
+      "path": "/tmp/cliffanger_region_8193/final_selected_v3/final_profile_build/build_receipt.json",
+      "sha256": "4fb07266d0112cc9a2446cb853d6d4e06066fbe12c416b32558d10e2772a2622"
+    },
+    "profile": {
+      "path": "/tmp/cliffanger_region_8193/final_selected_v3/final_profile_results/summary.json",
+      "sha256": "1da0f99de0f109328b9f36a63fa65dfa21dfed2fc32268dcfcb7ec050a9de35a"
+    }
+  },
+  "scope": "Final host validation of selected V3 actor_words without head filter. No emulator or native timing in this task."
+}

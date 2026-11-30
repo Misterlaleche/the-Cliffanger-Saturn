@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "states_compared": 1920,
+  "different_states": 0,
+  "phases": [
+    {
+      "phase": 5,
+      "passed": true,
+      "run_info": {
+        "overlay_active_at_end": true,
+        "terminal_tick": 55022,
+        "native_object_groups": {}
+      }
+    },
+    {
+      "phase": 6,
+      "passed": true,
+      "run_info": {
+        "overlay_active_at_end": true,
+        "terminal_tick": 69040,
+        "native_object_groups": {}
+      }
+    },
+    {
+      "phase": 7,
+      "passed": true,
+      "run_info": {
+        "overlay_active_at_end": true,
+        "terminal_tick": 76841,
+        "native_object_groups": {}
+      }
+    }
+  ]
+}

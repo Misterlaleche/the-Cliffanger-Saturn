@@ -1,0 +1,9 @@
+test_mirrored_viewport_and_split_keep_the_same_original_area (test_viewport.ViewportTests.test_mirrored_viewport_and_split_keep_the_same_original_area) ... ok
+test_phase1_existing_viewport_and_train_split_are_preserved (test_viewport.ViewportTests.test_phase1_existing_viewport_and_train_split_are_preserved) ... ok
+test_phase2_never_exposes_offscreen_foreground_columns (test_viewport.ViewportTests.test_phase2_never_exposes_offscreen_foreground_columns) ... ok
+test_split_keeps_each_original_pixel_on_exactly_one_layer (test_viewport.ViewportTests.test_split_keeps_each_original_pixel_on_exactly_one_layer) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.091s
+
+OK

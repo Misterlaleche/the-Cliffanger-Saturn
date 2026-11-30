@@ -1,0 +1,178 @@
+[
+  {
+    "phase": 5,
+    "exit_code": 0,
+    "status": "BUILT_REQUIRES_NATIVE_VALIDATION",
+    "output": "/tmp/cliffanger_region_8193/builds/control_f5",
+    "log": "/tmp/cliffanger_region_8193/logs/control_f5.log",
+    "compiled_source_unchanged": true,
+    "memory_gate": {
+      "program_end": "0x60da880",
+      "engine_work_start": "0x60dc000",
+      "engine_work_end": "0x60eb9a8",
+      "middle_bytes": 6016,
+      "auxiliary_bytes": 66128,
+      "trace_allocation_bytes": 0,
+      "snapshot_allocation_bytes": 27300,
+      "diagnostic_phase1_trace_disabled": true,
+      "legacy_phase1_trace_omitted": true,
+      "passed": true,
+      "remaining_middle_auxiliary": [
+        6016,
+        38828
+      ],
+      "scope": "Linked WRAM admission; actual allocation is checked separately in native F5 observations."
+    },
+    "artifacts": {
+      "game.raw": {
+        "sha256": "6e669263b2c878cc8268cd6a15bea81ddf8d49168274603939e7e039b3bc4c7b",
+        "prior_sha256": "6e669263b2c878cc8268cd6a15bea81ddf8d49168274603939e7e039b3bc4c7b",
+        "identical_to_prior": true,
+        "bytes": 435256
+      },
+      "game.elf": {
+        "sha256": "45e5ab77016addf345ad0becd146b3b97b3649f0b7002f773349fd853a2e7393",
+        "prior_sha256": "35b2adb0c9c20f697c4ed64ccbf16aff9300fed1aa5c484357e4afc3386b87e9",
+        "identical_to_prior": false,
+        "bytes": 496472
+      },
+      "game.cue": {
+        "sha256": "967e5d82955e842517d8dcbb70fa2819141def76d141581ad5816757a4410271",
+        "prior_sha256": "967e5d82955e842517d8dcbb70fa2819141def76d141581ad5816757a4410271",
+        "identical_to_prior": true,
+        "bytes": 576
+      },
+      "game.bin": {
+        "sha256": "81b1155d797b99c74c5feef421f42e8959ace1c29fd35863c34d789671882304",
+        "prior_sha256": "5a3953edc44103aec9696c1be96833fbc0f40c1d05cb584a13a81fe352f43b65",
+        "identical_to_prior": false,
+        "bytes": 280793520
+      },
+      "game.map": {
+        "sha256": "109b8b949f5a71b33d6de2aa85d8e7ece84375e6c8721b526a2e6a09d133d289",
+        "prior_sha256": "aef191ac3b4aa0ba7b5a7b69015ae08deea3204070bbc2f51dc8b160dab81706",
+        "identical_to_prior": false,
+        "bytes": 178555
+      },
+      "resources/S2CPU.BIN": {
+        "sha256": "c941847c99624e6b12bcf348cdf26deb12ae6e424e2bd90d22b29cee02e204f2",
+        "prior_sha256": "c941847c99624e6b12bcf348cdf26deb12ae6e424e2bd90d22b29cee02e204f2",
+        "identical_to_prior": true,
+        "bytes": 24496
+      },
+      "diagnostic/BENCH.BIN": {
+        "sha256": "0fc280d24e35de47e7a5c59203ff6a54c771269e8cd194a413c8c8ce4d8d3bec",
+        "prior_sha256": "0fc280d24e35de47e7a5c59203ff6a54c771269e8cd194a413c8c8ce4d8d3bec",
+        "identical_to_prior": true,
+        "bytes": 53902
+      },
+      "diagnostic/inputs.tsv": {
+        "sha256": "dfb2f888b1864bd7a5b9694a947105018cd3ef33654c81772130e6bce9476e27",
+        "prior_sha256": "dfb2f888b1864bd7a5b9694a947105018cd3ef33654c81772130e6bce9476e27",
+        "identical_to_prior": true,
+        "bytes": 10256
+      },
+      "diagnostic/main_diagnostic.c": {
+        "sha256": "93be2047284405c468fbc1397b594a1a9fcbd820a4ddfdcb8f1e23a7e366be6d",
+        "prior_sha256": "93be2047284405c468fbc1397b594a1a9fcbd820a4ddfdcb8f1e23a7e366be6d",
+        "identical_to_prior": true,
+        "bytes": 22858
+      },
+      "diagnostic/render_diagnostic.c": {
+        "sha256": "254b2095cdf3ce833089e895a8d448c32c0e5798f4c73058517f98f5ff2b5a6f",
+        "prior_sha256": "7f1f639a8a74e544d586264f559f5b3e6908e99d7105907c0a6cbec30363dd40",
+        "identical_to_prior": false,
+        "bytes": 520
+      }
+    },
+    "logical_output_bytes": 600788556
+  },
+  {
+    "phase": 6,
+    "exit_code": 0,
+    "status": "BUILT_REQUIRES_NATIVE_VALIDATION",
+    "output": "/tmp/cliffanger_region_8193/builds/control_f6",
+    "log": "/tmp/cliffanger_region_8193/logs/control_f6.log",
+    "compiled_source_unchanged": true,
+    "memory_gate": {
+      "program_end": "0x60da8c0",
+      "engine_work_start": "0x60dc000",
+      "engine_work_end": "0x60eb9a8",
+      "middle_bytes": 5952,
+      "auxiliary_bytes": 66128,
+      "trace_allocation_bytes": 0,
+      "snapshot_allocation_bytes": 27300,
+      "diagnostic_phase1_trace_disabled": true,
+      "legacy_phase1_trace_omitted": true,
+      "passed": true,
+      "remaining_middle_auxiliary": [
+        5952,
+        38828
+      ],
+      "scope": "Linked WRAM admission; actual allocation is checked separately in native F5 observations."
+    },
+    "artifacts": {
+      "game.raw": {
+        "sha256": "204cffa7e4e290f09c1525573ec53e6dafd3ac10c402e301582b8b6bb8bc4fd7",
+        "prior_sha256": "204cffa7e4e290f09c1525573ec53e6dafd3ac10c402e301582b8b6bb8bc4fd7",
+        "identical_to_prior": true,
+        "bytes": 435320
+      },
+      "game.elf": {
+        "sha256": "bb7f2b729453bc9aba96323e34163c2cee47cbcc3e29693ca6ec9fc26e30d0d2",
+        "prior_sha256": "763e5d9913154cecb251910497234d410746e918c687038414925e9af1b5100f",
+        "identical_to_prior": false,
+        "bytes": 496456
+      },
+      "game.cue": {
+        "sha256": "967e5d82955e842517d8dcbb70fa2819141def76d141581ad5816757a4410271",
+        "prior_sha256": "967e5d82955e842517d8dcbb70fa2819141def76d141581ad5816757a4410271",
+        "identical_to_prior": true,
+        "bytes": 576
+      },
+      "game.bin": {
+        "sha256": "a3a9c55b5f3c48c48a52f2efff189a6d6a86e93cc7a193872ec3883eda046000",
+        "prior_sha256": "3bd0b0b1552a7ad37f76f250a7ca803f2c4868a19da28ee41470454f3cf56c16",
+        "identical_to_prior": false,
+        "bytes": 280793520
+      },
+      "game.map": {
+        "sha256": "e1654466f9e906da7d68eeded4208bda1751ae110675bca48f977d66f555ef9b",
+        "prior_sha256": "321c127a3533c414c658e149fb64d693f74986e2d82d95a9a57193053b437792",
+        "identical_to_prior": false,
+        "bytes": 178713
+      },
+      "resources/S2CPU.BIN": {
+        "sha256": "c941847c99624e6b12bcf348cdf26deb12ae6e424e2bd90d22b29cee02e204f2",
+        "prior_sha256": "c941847c99624e6b12bcf348cdf26deb12ae6e424e2bd90d22b29cee02e204f2",
+        "identical_to_prior": true,
+        "bytes": 24496
+      },
+      "diagnostic/BENCH.BIN": {
+        "sha256": "23fc0ff35469ad005a8f1ef577049928b3aa3774a834fec8a7d3deef1f60e09b",
+        "prior_sha256": "23fc0ff35469ad005a8f1ef577049928b3aa3774a834fec8a7d3deef1f60e09b",
+        "identical_to_prior": true,
+        "bytes": 53902
+      },
+      "diagnostic/inputs.tsv": {
+        "sha256": "0f453621affa06b6aa59e9a930f18f0628f61621045a943814865ddeb293872b",
+        "prior_sha256": "0f453621affa06b6aa59e9a930f18f0628f61621045a943814865ddeb293872b",
+        "identical_to_prior": true,
+        "bytes": 10256
+      },
+      "diagnostic/main_diagnostic.c": {
+        "sha256": "1c4f36cd84e9bc18d5ce98c6a52fd2fb0ef1ec2abf75735a1de1b55ccff779ea",
+        "prior_sha256": "1c4f36cd84e9bc18d5ce98c6a52fd2fb0ef1ec2abf75735a1de1b55ccff779ea",
+        "identical_to_prior": true,
+        "bytes": 22893
+      },
+      "diagnostic/render_diagnostic.c": {
+        "sha256": "254b2095cdf3ce833089e895a8d448c32c0e5798f4c73058517f98f5ff2b5a6f",
+        "prior_sha256": "7f1f639a8a74e544d586264f559f5b3e6908e99d7105907c0a6cbec30363dd40",
+        "identical_to_prior": false,
+        "bytes": 520
+      }
+    },
+    "logical_output_bytes": 600790028
+  }
+]

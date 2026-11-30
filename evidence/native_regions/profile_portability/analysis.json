@@ -1,0 +1,2064 @@
+{
+  "format": "cliffanger-current-host-residual-analysis-v1",
+  "scope": "Event counts and guest cycles only; no time shares or native milliseconds inferred.",
+  "code_regions": {
+    "objects": [
+      [
+        "0x60510",
+        "0x60608"
+      ],
+      [
+        "0x60640",
+        "0x60736"
+      ],
+      [
+        "0x6074a",
+        "0x60940"
+      ],
+      [
+        "0x60968",
+        "0x60aac"
+      ],
+      [
+        "0x60aec",
+        "0x60b88"
+      ],
+      [
+        "0x60ba8",
+        "0x60d92"
+      ]
+    ],
+    "movement_subset": [
+      [
+        "0x6090a",
+        "0x60940"
+      ],
+      [
+        "0x60968",
+        "0x60aac"
+      ],
+      [
+        "0x60aec",
+        "0x60b88"
+      ],
+      [
+        "0x60ba8",
+        "0x60d92"
+      ]
+    ],
+    "graphics": [
+      [
+        "0x9ae6",
+        "0x9b48"
+      ]
+    ],
+    "geometry": [
+      [
+        "0x2902",
+        "0x2f1a"
+      ]
+    ]
+  },
+  "phases": {
+    "5": {
+      "validated_joined_states": 640,
+      "measured_jobs": 600,
+      "guest_cycles_requested": 46933072,
+      "guest_charge_exclusive_sum": 46933072,
+      "cycle_balance_delta": 0,
+      "extras": {
+        "local_form_0": 17641,
+        "local_form_1": 18892,
+        "local_form_2": 10664,
+        "local_form_3": 7961,
+        "local_form_4": 13709,
+        "local_form_5": 5089,
+        "actor_group_0": 0,
+        "actor_group_1": 0,
+        "actor_group_2": 0,
+        "actor_group_3": 0,
+        "actor_group_4": 0,
+        "actor_group_5": 0,
+        "actor_group_6": 0,
+        "actor_group_7": 0,
+        "actor_group_8": 0,
+        "generic_single_retirements": 488350,
+        "generic_delegated_calls": 0,
+        "generic_declines": 27181,
+        "generic_device_retirements": 1200,
+        "generic_exit_budget": 9524,
+        "generic_exit_legacy": 24174,
+        "generic_exit_phase2": 0,
+        "generic_exit_raster": 0,
+        "generic_exit_poll": 3576,
+        "generic_exit_prefix": 1190,
+        "generic_exit_decline": 27181,
+        "generic_exit_other": 0,
+        "execute_calls": 62411,
+        "execute_requested_guest_cycles": 46933072,
+        "core_poll_cancellations": 1788,
+        "core_poll_cancelled_budget": 746052,
+        "skipped_scanlines": 101989,
+        "scroll_groups": 0,
+        "scope_resets_after_fault": 0
+      },
+      "regions": {
+        "objects": {
+          "calls": 112191,
+          "single_retired": 112191,
+          "declined": 0,
+          "delegated": 0,
+          "single_guest_cycles": 1455870,
+          "distinct_retired_pcs": 143,
+          "share_of_generic_single_retirements_pct": 22.973482133715574,
+          "decode_fetch": {
+            "opcode_fetch_words": 112191,
+            "extension_fetch_words": 92089,
+            "ea_resolution_success": 45738,
+            "ea_resolution_decline": 0
+          },
+          "observed_generic_accesses": {
+            "fetch/ROM": 204280,
+            "data_read/ROM": 4806,
+            "data_read/work_RAM": 50470,
+            "data_write/work_RAM": 29514
+          }
+        },
+        "movement_subset": {
+          "calls": 56164,
+          "single_retired": 56164,
+          "declined": 0,
+          "delegated": 0,
+          "single_guest_cycles": 743648,
+          "distinct_retired_pcs": 69,
+          "share_of_generic_single_retirements_pct": 11.500767891880823,
+          "decode_fetch": {
+            "opcode_fetch_words": 56164,
+            "extension_fetch_words": 38568,
+            "ea_resolution_success": 11872,
+            "ea_resolution_decline": 0
+          },
+          "observed_generic_accesses": {
+            "fetch/ROM": 94732,
+            "data_read/work_RAM": 24912,
+            "data_read/ROM": 3600,
+            "data_write/work_RAM": 15808
+          }
+        },
+        "graphics": {
+          "calls": 0,
+          "single_retired": 0,
+          "declined": 0,
+          "delegated": 0,
+          "single_guest_cycles": 0,
+          "distinct_retired_pcs": 0,
+          "share_of_generic_single_retirements_pct": 0.0,
+          "decode_fetch": {
+            "opcode_fetch_words": 0,
+            "extension_fetch_words": 0,
+            "ea_resolution_success": 0,
+            "ea_resolution_decline": 0
+          },
+          "observed_generic_accesses": {}
+        },
+        "geometry": {
+          "calls": 0,
+          "single_retired": 0,
+          "declined": 0,
+          "delegated": 0,
+          "single_guest_cycles": 0,
+          "distinct_retired_pcs": 0,
+          "share_of_generic_single_retirements_pct": 0.0,
+          "decode_fetch": {
+            "opcode_fetch_words": 0,
+            "extension_fetch_words": 0,
+            "ea_resolution_success": 0,
+            "ea_resolution_decline": 0
+          },
+          "observed_generic_accesses": {}
+        }
+      },
+      "routes": {
+        "outer_dispatch": {
+          "calls": 272365,
+          "nonzero_results": 247866,
+          "guest_charge_inclusive": 45737668,
+          "guest_charge_exclusive": 0,
+          "zero_charge_calls": 24499,
+          "min_entry_budget": 2,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 115577746
+        },
+        "legacy_translated": {
+          "calls": 197503,
+          "nonzero_results": 197503,
+          "guest_charge_inclusive": 35386232,
+          "guest_charge_exclusive": 35386232,
+          "zero_charge_calls": 0,
+          "min_entry_budget": 2,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 83002836
+        },
+        "phase2_translated": {
+          "calls": 65645,
+          "nonzero_results": 0,
+          "guest_charge_inclusive": 0,
+          "guest_charge_exclusive": 0,
+          "zero_charge_calls": 65645,
+          "min_entry_budget": 2,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 27046734
+        },
+        "generic_run": {
+          "calls": 65645,
+          "nonzero_results": 41146,
+          "guest_charge_inclusive": 6116736,
+          "guest_charge_exclusive": 0,
+          "zero_charge_calls": 24499,
+          "min_entry_budget": 2,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 27046734
+        },
+        "generic_instruction": {
+          "calls": 515531,
+          "nonzero_results": 488350,
+          "guest_charge_inclusive": 6116736,
+          "guest_charge_exclusive": 6116736,
+          "zero_charge_calls": 27181,
+          "min_entry_budget": 2,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 191876210
+        },
+        "generic_stream": {
+          "calls": 0,
+          "nonzero_results": 0,
+          "guest_charge_inclusive": 0,
+          "guest_charge_exclusive": 0,
+          "zero_charge_calls": 0,
+          "min_entry_budget": 0,
+          "max_entry_budget": 0,
+          "positive_entry_budget_sum": 0
+        },
+        "resident_actor": {
+          "calls": 0,
+          "nonzero_results": 0,
+          "guest_charge_inclusive": 0,
+          "guest_charge_exclusive": 0,
+          "zero_charge_calls": 0,
+          "min_entry_budget": 0,
+          "max_entry_budget": 0,
+          "positive_entry_budget_sum": 0
+        },
+        "resident_scroll": {
+          "calls": 0,
+          "nonzero_results": 0,
+          "guest_charge_inclusive": 0,
+          "guest_charge_exclusive": 0,
+          "zero_charge_calls": 0,
+          "min_entry_budget": 0,
+          "max_entry_budget": 0,
+          "positive_entry_budget_sum": 0
+        },
+        "overlay_entry": {
+          "calls": 16335,
+          "nonzero_results": 9217,
+          "guest_charge_inclusive": 4234700,
+          "guest_charge_exclusive": 0,
+          "zero_charge_calls": 7118,
+          "min_entry_budget": 2,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 8278932
+        },
+        "overlay_actor": {
+          "calls": 0,
+          "nonzero_results": 0,
+          "guest_charge_inclusive": 0,
+          "guest_charge_exclusive": 0,
+          "zero_charge_calls": 0,
+          "min_entry_budget": 0,
+          "max_entry_budget": 0,
+          "positive_entry_budget_sum": 0
+        },
+        "overlay_collision": {
+          "calls": 16335,
+          "nonzero_results": 9217,
+          "guest_charge_inclusive": 4234700,
+          "guest_charge_exclusive": 4234700,
+          "zero_charge_calls": 7118,
+          "min_entry_budget": 2,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 8278932
+        },
+        "overlay_scroll_word": {
+          "calls": 0,
+          "nonzero_results": 0,
+          "guest_charge_inclusive": 0,
+          "guest_charge_exclusive": 0,
+          "zero_charge_calls": 0,
+          "min_entry_budget": 0,
+          "max_entry_budget": 0,
+          "positive_entry_budget_sum": 0
+        },
+        "overlay_scroll_long": {
+          "calls": 0,
+          "nonzero_results": 0,
+          "guest_charge_inclusive": 0,
+          "guest_charge_exclusive": 0,
+          "zero_charge_calls": 0,
+          "min_entry_budget": 0,
+          "max_entry_budget": 0,
+          "positive_entry_budget_sum": 0
+        },
+        "overlay_map": {
+          "calls": 0,
+          "nonzero_results": 0,
+          "guest_charge_inclusive": 0,
+          "guest_charge_exclusive": 0,
+          "zero_charge_calls": 0,
+          "min_entry_budget": 0,
+          "max_entry_budget": 0,
+          "positive_entry_budget_sum": 0
+        },
+        "core_step": {
+          "calls": 25099,
+          "nonzero_results": 25099,
+          "guest_charge_inclusive": 1195404,
+          "guest_charge_exclusive": 1195404,
+          "zero_charge_calls": 0,
+          "min_entry_budget": 2,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 9475570
+        },
+        "raster": {
+          "calls": 0,
+          "nonzero_results": 0,
+          "guest_charge_inclusive": 0,
+          "guest_charge_exclusive": 0,
+          "zero_charge_calls": 0,
+          "min_entry_budget": 0,
+          "max_entry_budget": 0,
+          "positive_entry_budget_sum": 0
+        }
+      },
+      "observed_access_requests": {
+        "data_read/ROM": 982809,
+        "data_read/work_RAM": 648393,
+        "data_read/device": 26475,
+        "data_write/work_RAM": 271917,
+        "data_write/board_RAM": 26400,
+        "data_write/device": 23899,
+        "data_write/sprites": 24862,
+        "fetch/ROM": 1041509
+      },
+      "fetch_words_by_owner": {
+        "generic_run": 515531,
+        "generic_instruction": 417204,
+        "overlay_collision": 62729,
+        "core_step": 46045
+      },
+      "ea_resolution_calls": 260935,
+      "ea_resolution_declines": 19972,
+      "top_outer_dispatch_pcs_by_guest_charge": [
+        {
+          "route": "outer_dispatch",
+          "pc": "00d196",
+          "calls": "8856",
+          "nonzero_results": "8856",
+          "guest_charge_inclusive": "4566784",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "5126712"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00e2f4",
+          "calls": "3675",
+          "nonzero_results": "3675",
+          "guest_charge_inclusive": "1872976",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "2112034"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00e936",
+          "calls": "2396",
+          "nonzero_results": "2396",
+          "guest_charge_inclusive": "1367940",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "1560184"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "000518",
+          "calls": "3559",
+          "nonzero_results": "3559",
+          "guest_charge_inclusive": "1314990",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "1298732"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00e318",
+          "calls": "2072",
+          "nonzero_results": "2072",
+          "guest_charge_inclusive": "1274780",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "1291550"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00d504",
+          "calls": "3610",
+          "nonzero_results": "3610",
+          "guest_charge_inclusive": "1210200",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "1744656"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00d526",
+          "calls": "2306",
+          "nonzero_results": "2306",
+          "guest_charge_inclusive": "1130476",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "874918"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "0404ea",
+          "calls": "2169",
+          "nonzero_results": "2169",
+          "guest_charge_inclusive": "1074954",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "810522"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00e676",
+          "calls": "2794",
+          "nonzero_results": "2794",
+          "guest_charge_inclusive": "948844",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "1371726"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00d4fc",
+          "calls": "1666",
+          "nonzero_results": "1666",
+          "guest_charge_inclusive": "866238",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "604156"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00cd70",
+          "calls": "3656",
+          "nonzero_results": "3656",
+          "guest_charge_inclusive": "837792",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "1613742"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "04394a",
+          "calls": "1814",
+          "nonzero_results": "1814",
+          "guest_charge_inclusive": "829614",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "668812"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00cd8c",
+          "calls": "2927",
+          "nonzero_results": "2927",
+          "guest_charge_inclusive": "755722",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "1087874"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00c58a",
+          "calls": "5831",
+          "nonzero_results": "5831",
+          "guest_charge_inclusive": "721630",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "2180178"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00d4e0",
+          "calls": "2335",
+          "nonzero_results": "2335",
+          "guest_charge_inclusive": "680080",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "1099230"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00c4e6",
+          "calls": "1352",
+          "nonzero_results": "1352",
+          "guest_charge_inclusive": "647424",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "666",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "992246"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00d49c",
+          "calls": "4200",
+          "nonzero_results": "4200",
+          "guest_charge_inclusive": "548018",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "1586836"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "060510",
+          "calls": "1200",
+          "nonzero_results": "1200",
+          "guest_charge_inclusive": "511766",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "503444"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "05c518",
+          "calls": "2400",
+          "nonzero_results": "2400",
+          "guest_charge_inclusive": "489420",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "8",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "881856"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00d14e",
+          "calls": "15600",
+          "nonzero_results": "15600",
+          "guest_charge_inclusive": "466400",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "5867836"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00d158",
+          "calls": "4200",
+          "nonzero_results": "4200",
+          "guest_charge_inclusive": "420224",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "1607228"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "040674",
+          "calls": "2169",
+          "nonzero_results": "2169",
+          "guest_charge_inclusive": "396456",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "812402"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "05c20e",
+          "calls": "1703",
+          "nonzero_results": "1703",
+          "guest_charge_inclusive": "387156",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "635640"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00c4dc",
+          "calls": "3000",
+          "nonzero_results": "3000",
+          "guest_charge_inclusive": "384740",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "1111252"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00e692",
+          "calls": "1736",
+          "nonzero_results": "1736",
+          "guest_charge_inclusive": "366034",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "660652"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "0099f8",
+          "calls": "600",
+          "nonzero_results": "600",
+          "guest_charge_inclusive": "366000",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "700",
+          "max_entry_budget": "708",
+          "positive_entry_budget_sum": "424754"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "044418",
+          "calls": "683",
+          "nonzero_results": "683",
+          "guest_charge_inclusive": "334174",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "750",
+          "positive_entry_budget_sum": "255436"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "043ad0",
+          "calls": "1814",
+          "nonzero_results": "1814",
+          "guest_charge_inclusive": "324316",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "682530"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00ce68",
+          "calls": "15000",
+          "nonzero_results": "15000",
+          "guest_charge_inclusive": "300000",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "5637342"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00c46e",
+          "calls": "600",
+          "nonzero_results": "600",
+          "guest_charge_inclusive": "297008",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "488",
+          "max_entry_budget": "488",
+          "positive_entry_budget_sum": "292800"
+        }
+      ]
+    },
+    "6": {
+      "validated_joined_states": 640,
+      "measured_jobs": 600,
+      "guest_cycles_requested": 33494080,
+      "guest_charge_exclusive_sum": 33494080,
+      "cycle_balance_delta": 0,
+      "extras": {
+        "local_form_0": 27834,
+        "local_form_1": 18610,
+        "local_form_2": 14865,
+        "local_form_3": 18668,
+        "local_form_4": 12251,
+        "local_form_5": 11952,
+        "actor_group_0": 0,
+        "actor_group_1": 0,
+        "actor_group_2": 0,
+        "actor_group_3": 0,
+        "actor_group_4": 0,
+        "actor_group_5": 0,
+        "actor_group_6": 0,
+        "actor_group_7": 0,
+        "actor_group_8": 0,
+        "generic_single_retirements": 634671,
+        "generic_delegated_calls": 0,
+        "generic_declines": 18309,
+        "generic_device_retirements": 1247,
+        "generic_exit_budget": 10348,
+        "generic_exit_legacy": 18700,
+        "generic_exit_phase2": 0,
+        "generic_exit_raster": 0,
+        "generic_exit_poll": 3584,
+        "generic_exit_prefix": 1194,
+        "generic_exit_decline": 17109,
+        "generic_exit_other": 0,
+        "execute_calls": 44540,
+        "execute_requested_guest_cycles": 33494080,
+        "core_poll_cancellations": 1792,
+        "core_poll_cancelled_budget": 756352,
+        "skipped_scanlines": 119860,
+        "scroll_groups": 0,
+        "scope_resets_after_fault": 0
+      },
+      "regions": {
+        "objects": {
+          "calls": 100607,
+          "single_retired": 100607,
+          "declined": 0,
+          "delegated": 0,
+          "single_guest_cycles": 1364468,
+          "distinct_retired_pcs": 134,
+          "share_of_generic_single_retirements_pct": 15.851835045243913,
+          "decode_fetch": {
+            "opcode_fetch_words": 100607,
+            "extension_fetch_words": 91268,
+            "ea_resolution_success": 45403,
+            "ea_resolution_decline": 0
+          },
+          "observed_generic_accesses": {
+            "fetch/ROM": 191875,
+            "data_read/ROM": 5424,
+            "data_read/work_RAM": 48024,
+            "data_write/work_RAM": 28840
+          }
+        },
+        "movement_subset": {
+          "calls": 45931,
+          "single_retired": 45931,
+          "declined": 0,
+          "delegated": 0,
+          "single_guest_cycles": 657724,
+          "distinct_retired_pcs": 61,
+          "share_of_generic_single_retirements_pct": 7.236977898785355,
+          "decode_fetch": {
+            "opcode_fetch_words": 45931,
+            "extension_fetch_words": 38400,
+            "ea_resolution_success": 11131,
+            "ea_resolution_decline": 0
+          },
+          "observed_generic_accesses": {
+            "fetch/ROM": 84331,
+            "data_read/work_RAM": 22800,
+            "data_read/ROM": 4200,
+            "data_write/work_RAM": 14400
+          }
+        },
+        "graphics": {
+          "calls": 0,
+          "single_retired": 0,
+          "declined": 0,
+          "delegated": 0,
+          "single_guest_cycles": 0,
+          "distinct_retired_pcs": 0,
+          "share_of_generic_single_retirements_pct": 0.0,
+          "decode_fetch": {
+            "opcode_fetch_words": 0,
+            "extension_fetch_words": 0,
+            "ea_resolution_success": 0,
+            "ea_resolution_decline": 0
+          },
+          "observed_generic_accesses": {}
+        },
+        "geometry": {
+          "calls": 81854,
+          "single_retired": 81854,
+          "declined": 0,
+          "delegated": 0,
+          "single_guest_cycles": 771520,
+          "distinct_retired_pcs": 253,
+          "share_of_generic_single_retirements_pct": 12.897075807780725,
+          "decode_fetch": {
+            "opcode_fetch_words": 81854,
+            "extension_fetch_words": 47477,
+            "ea_resolution_success": 38237,
+            "ea_resolution_decline": 0
+          },
+          "observed_generic_accesses": {
+            "fetch/ROM": 129331,
+            "data_read/ROM": 11141,
+            "data_read/work_RAM": 14014,
+            "data_write/work_RAM": 8606
+          }
+        }
+      },
+      "routes": {
+        "outer_dispatch": {
+          "calls": 205153,
+          "nonzero_results": 188212,
+          "guest_charge_inclusive": 32468156,
+          "guest_charge_exclusive": 0,
+          "zero_charge_calls": 16941,
+          "min_entry_budget": 2,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 88753930
+        },
+        "legacy_translated": {
+          "calls": 148234,
+          "nonzero_results": 147034,
+          "guest_charge_inclusive": 21901732,
+          "guest_charge_exclusive": 21901732,
+          "zero_charge_calls": 1200,
+          "min_entry_budget": 2,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 61888700
+        },
+        "phase2_translated": {
+          "calls": 50935,
+          "nonzero_results": 0,
+          "guest_charge_inclusive": 0,
+          "guest_charge_exclusive": 0,
+          "zero_charge_calls": 50935,
+          "min_entry_budget": 2,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 23057968
+        },
+        "generic_run": {
+          "calls": 50935,
+          "nonzero_results": 33994,
+          "guest_charge_inclusive": 7836536,
+          "guest_charge_exclusive": 0,
+          "zero_charge_calls": 16941,
+          "min_entry_budget": 2,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 23057968
+        },
+        "generic_instruction": {
+          "calls": 652980,
+          "nonzero_results": 634671,
+          "guest_charge_inclusive": 7836536,
+          "guest_charge_exclusive": 7836536,
+          "zero_charge_calls": 18309,
+          "min_entry_budget": 2,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 239799552
+        },
+        "generic_stream": {
+          "calls": 0,
+          "nonzero_results": 0,
+          "guest_charge_inclusive": 0,
+          "guest_charge_exclusive": 0,
+          "zero_charge_calls": 0,
+          "min_entry_budget": 0,
+          "max_entry_budget": 0,
+          "positive_entry_budget_sum": 0
+        },
+        "resident_actor": {
+          "calls": 0,
+          "nonzero_results": 0,
+          "guest_charge_inclusive": 0,
+          "guest_charge_exclusive": 0,
+          "zero_charge_calls": 0,
+          "min_entry_budget": 0,
+          "max_entry_budget": 0,
+          "positive_entry_budget_sum": 0
+        },
+        "resident_scroll": {
+          "calls": 0,
+          "nonzero_results": 0,
+          "guest_charge_inclusive": 0,
+          "guest_charge_exclusive": 0,
+          "zero_charge_calls": 0,
+          "min_entry_budget": 0,
+          "max_entry_budget": 0,
+          "positive_entry_budget_sum": 0
+        },
+        "overlay_entry": {
+          "calls": 10754,
+          "nonzero_results": 7184,
+          "guest_charge_inclusive": 2729888,
+          "guest_charge_exclusive": 0,
+          "zero_charge_calls": 3570,
+          "min_entry_budget": 2,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 5726574
+        },
+        "overlay_actor": {
+          "calls": 0,
+          "nonzero_results": 0,
+          "guest_charge_inclusive": 0,
+          "guest_charge_exclusive": 0,
+          "zero_charge_calls": 0,
+          "min_entry_budget": 0,
+          "max_entry_budget": 0,
+          "positive_entry_budget_sum": 0
+        },
+        "overlay_collision": {
+          "calls": 6554,
+          "nonzero_results": 4184,
+          "guest_charge_inclusive": 1259732,
+          "guest_charge_exclusive": 1259732,
+          "zero_charge_calls": 2370,
+          "min_entry_budget": 2,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 3319894
+        },
+        "overlay_scroll_word": {
+          "calls": 1200,
+          "nonzero_results": 1200,
+          "guest_charge_inclusive": 555756,
+          "guest_charge_exclusive": 555756,
+          "zero_charge_calls": 0,
+          "min_entry_budget": 740,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 899394
+        },
+        "overlay_scroll_long": {
+          "calls": 0,
+          "nonzero_results": 0,
+          "guest_charge_inclusive": 0,
+          "guest_charge_exclusive": 0,
+          "zero_charge_calls": 0,
+          "min_entry_budget": 0,
+          "max_entry_budget": 0,
+          "positive_entry_budget_sum": 0
+        },
+        "overlay_map": {
+          "calls": 1800,
+          "nonzero_results": 1800,
+          "guest_charge_inclusive": 914400,
+          "guest_charge_exclusive": 914400,
+          "zero_charge_calls": 0,
+          "min_entry_budget": 180,
+          "max_entry_budget": 750,
+          "positive_entry_budget_sum": 1034550
+        },
+        "core_step": {
+          "calls": 17541,
+          "nonzero_results": 17541,
+          "guest_charge_inclusive": 1025924,
+          "guest_charge_exclusive": 1025924,
+          "zero_charge_calls": 0,
+          "min_entry_budget": 2,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 6608688
+        },
+        "raster": {
+          "calls": 0,
+          "nonzero_results": 0,
+          "guest_charge_inclusive": 0,
+          "guest_charge_exclusive": 0,
+          "zero_charge_calls": 0,
+          "min_entry_budget": 0,
+          "max_entry_budget": 0,
+          "positive_entry_budget_sum": 0
+        }
+      },
+      "observed_access_requests": {
+        "data_read/ROM": 390339,
+        "data_read/work_RAM": 503310,
+        "data_read/device": 20651,
+        "data_write/work_RAM": 223590,
+        "data_write/board_RAM": 54918,
+        "data_write/device": 23808,
+        "data_write/sprites": 14360,
+        "fetch/ROM": 1211517
+      },
+      "fetch_words_by_owner": {
+        "generic_run": 652980,
+        "generic_instruction": 504460,
+        "overlay_collision": 19610,
+        "core_step": 34467
+      },
+      "ea_resolution_calls": 329967,
+      "ea_resolution_declines": 14498,
+      "top_outer_dispatch_pcs_by_guest_charge": [
+        {
+          "route": "outer_dispatch",
+          "pc": "00e936",
+          "calls": "4630",
+          "nonzero_results": "4630",
+          "guest_charge_inclusive": "3043264",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "3203468"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00d196",
+          "calls": "2975",
+          "nonzero_results": "2975",
+          "guest_charge_inclusive": "1839360",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "1878496"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00e2f4",
+          "calls": "2966",
+          "nonzero_results": "2966",
+          "guest_charge_inclusive": "1426432",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "1672336"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00c58a",
+          "calls": "3817",
+          "nonzero_results": "3817",
+          "guest_charge_inclusive": "619976",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "1428000"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00c4ee",
+          "calls": "3180",
+          "nonzero_results": "3180",
+          "guest_charge_inclusive": "527396",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "4",
+          "max_entry_budget": "750",
+          "positive_entry_budget_sum": "1221292"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00d504",
+          "calls": "1610",
+          "nonzero_results": "1610",
+          "guest_charge_inclusive": "524852",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "778540"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "060510",
+          "calls": "1200",
+          "nonzero_results": "1200",
+          "guest_charge_inclusive": "515220",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "10",
+          "max_entry_budget": "738",
+          "positive_entry_budget_sum": "508000"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "000c14",
+          "calls": "1183",
+          "nonzero_results": "1183",
+          "guest_charge_inclusive": "503968",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "4",
+          "max_entry_budget": "748",
+          "positive_entry_budget_sum": "515878"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00d526",
+          "calls": "1047",
+          "nonzero_results": "1047",
+          "guest_charge_inclusive": "501414",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "403036"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00c4e6",
+          "calls": "1546",
+          "nonzero_results": "1546",
+          "guest_charge_inclusive": "445010",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "694",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "1134800"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00ce68",
+          "calls": "15000",
+          "nonzero_results": "15000",
+          "guest_charge_inclusive": "436096",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "5664070"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "000a0a",
+          "calls": "1185",
+          "nonzero_results": "1185",
+          "guest_charge_inclusive": "411848",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "748",
+          "positive_entry_budget_sum": "407342"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "04ee9c",
+          "calls": "1200",
+          "nonzero_results": "1200",
+          "guest_charge_inclusive": "398478",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "750",
+          "positive_entry_budget_sum": "394430"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00d14e",
+          "calls": "15483",
+          "nonzero_results": "15483",
+          "guest_charge_inclusive": "385992",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "5821530"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "009ca0",
+          "calls": "1200",
+          "nonzero_results": "1200",
+          "guest_charge_inclusive": "384000",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "286",
+          "max_entry_budget": "506",
+          "positive_entry_budget_sum": "479932"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "009d20",
+          "calls": "1200",
+          "nonzero_results": "1200",
+          "guest_charge_inclusive": "384000",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "398",
+          "max_entry_budget": "682",
+          "positive_entry_budget_sum": "652732"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "009d60",
+          "calls": "1200",
+          "nonzero_results": "1200",
+          "guest_charge_inclusive": "384000",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "78",
+          "max_entry_budget": "362",
+          "positive_entry_budget_sum": "268732"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "0099f8",
+          "calls": "600",
+          "nonzero_results": "600",
+          "guest_charge_inclusive": "382800",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "700",
+          "max_entry_budget": "708",
+          "positive_entry_budget_sum": "424766"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "05d360",
+          "calls": "600",
+          "nonzero_results": "600",
+          "guest_charge_inclusive": "351438",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "382",
+          "max_entry_budget": "646",
+          "positive_entry_budget_sum": "345686"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "061680",
+          "calls": "1200",
+          "nonzero_results": "1200",
+          "guest_charge_inclusive": "295374",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "8",
+          "max_entry_budget": "734",
+          "positive_entry_budget_sum": "451012"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00cd2c",
+          "calls": "385",
+          "nonzero_results": "385",
+          "guest_charge_inclusive": "289152",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "680",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "281176"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "05de78",
+          "calls": "450",
+          "nonzero_results": "450",
+          "guest_charge_inclusive": "277650",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "746",
+          "max_entry_budget": "750",
+          "positive_entry_budget_sum": "336600"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00da96",
+          "calls": "600",
+          "nonzero_results": "600",
+          "guest_charge_inclusive": "274434",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "229518"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00da46",
+          "calls": "619",
+          "nonzero_results": "619",
+          "guest_charge_inclusive": "272400",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "8",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "335638"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "06058a",
+          "calls": "1200",
+          "nonzero_results": "1200",
+          "guest_charge_inclusive": "261958",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "6",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "429896"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00e914",
+          "calls": "4800",
+          "nonzero_results": "4800",
+          "guest_charge_inclusive": "253200",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "1801680"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "061248",
+          "calls": "1200",
+          "nonzero_results": "1200",
+          "guest_charge_inclusive": "247752",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "750",
+          "positive_entry_budget_sum": "450500"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00ceb0",
+          "calls": "1534",
+          "nonzero_results": "1534",
+          "guest_charge_inclusive": "244188",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "623466"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "0612e2",
+          "calls": "600",
+          "nonzero_results": "600",
+          "guest_charge_inclusive": "229876",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "12",
+          "max_entry_budget": "750",
+          "positive_entry_budget_sum": "267276"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "05debe",
+          "calls": "300",
+          "nonzero_results": "300",
+          "guest_charge_inclusive": "228600",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "750",
+          "max_entry_budget": "750",
+          "positive_entry_budget_sum": "225000"
+        }
+      ]
+    },
+    "7": {
+      "validated_joined_states": 640,
+      "measured_jobs": 600,
+      "guest_cycles_requested": 49680880,
+      "guest_charge_exclusive_sum": 49680880,
+      "cycle_balance_delta": 0,
+      "extras": {
+        "local_form_0": 18198,
+        "local_form_1": 12986,
+        "local_form_2": 10444,
+        "local_form_3": 10959,
+        "local_form_4": 8439,
+        "local_form_5": 11793,
+        "actor_group_0": 4470,
+        "actor_group_1": 3740,
+        "actor_group_2": 2971,
+        "actor_group_3": 2879,
+        "actor_group_4": 1732,
+        "actor_group_5": 1189,
+        "actor_group_6": 1116,
+        "actor_group_7": 742,
+        "actor_group_8": 586,
+        "generic_single_retirements": 539492,
+        "generic_delegated_calls": 600,
+        "generic_declines": 51030,
+        "generic_device_retirements": 2332,
+        "generic_exit_budget": 8287,
+        "generic_exit_legacy": 14557,
+        "generic_exit_phase2": 0,
+        "generic_exit_raster": 0,
+        "generic_exit_poll": 4488,
+        "generic_exit_prefix": 2312,
+        "generic_exit_decline": 50430,
+        "generic_exit_other": 0,
+        "execute_calls": 66065,
+        "execute_requested_guest_cycles": 49680880,
+        "core_poll_cancellations": 2244,
+        "core_poll_cancelled_budget": 1061784,
+        "skipped_scanlines": 98335,
+        "scroll_groups": 67764,
+        "scope_resets_after_fault": 0
+      },
+      "regions": {
+        "objects": {
+          "calls": 116653,
+          "single_retired": 116416,
+          "declined": 237,
+          "delegated": 0,
+          "single_guest_cycles": 1531296,
+          "distinct_retired_pcs": 234,
+          "share_of_generic_single_retirements_pct": 21.578818592305353,
+          "decode_fetch": {
+            "opcode_fetch_words": 116653,
+            "extension_fetch_words": 99592,
+            "ea_resolution_success": 48017,
+            "ea_resolution_decline": 317
+          },
+          "observed_generic_accesses": {
+            "fetch/ROM": 216245,
+            "data_read/ROM": 6144,
+            "data_read/work_RAM": 51224,
+            "data_write/work_RAM": 30552,
+            "data_write/device": 80
+          }
+        },
+        "movement_subset": {
+          "calls": 56583,
+          "single_retired": 56583,
+          "declined": 0,
+          "delegated": 0,
+          "single_guest_cycles": 784508,
+          "distinct_retired_pcs": 111,
+          "share_of_generic_single_retirements_pct": 10.488200010380135,
+          "decode_fetch": {
+            "opcode_fetch_words": 56583,
+            "extension_fetch_words": 46040,
+            "ea_resolution_success": 13435,
+            "ea_resolution_decline": 0
+          },
+          "observed_generic_accesses": {
+            "fetch/ROM": 102623,
+            "data_read/work_RAM": 24546,
+            "data_read/ROM": 4786,
+            "data_write/work_RAM": 15546
+          }
+        },
+        "graphics": {
+          "calls": 52200,
+          "single_retired": 50400,
+          "declined": 1200,
+          "delegated": 600,
+          "single_guest_cycles": 484800,
+          "distinct_retired_pcs": 23,
+          "share_of_generic_single_retirements_pct": 9.342121847960675,
+          "decode_fetch": {
+            "opcode_fetch_words": 57000,
+            "extension_fetch_words": 28800,
+            "ea_resolution_success": 25800,
+            "ea_resolution_decline": 1200
+          },
+          "observed_generic_accesses": {
+            "fetch/ROM": 85800,
+            "data_read/work_RAM": 9600,
+            "data_write/work_RAM": 14400
+          }
+        },
+        "geometry": {
+          "calls": 92298,
+          "single_retired": 92298,
+          "declined": 0,
+          "delegated": 0,
+          "single_guest_cycles": 869492,
+          "distinct_retired_pcs": 301,
+          "share_of_generic_single_retirements_pct": 17.10831671275941,
+          "decode_fetch": {
+            "opcode_fetch_words": 92298,
+            "extension_fetch_words": 54594,
+            "ea_resolution_success": 43493,
+            "ea_resolution_decline": 0
+          },
+          "observed_generic_accesses": {
+            "fetch/ROM": 146892,
+            "data_read/ROM": 11986,
+            "data_read/work_RAM": 15666,
+            "data_write/work_RAM": 9280
+          }
+        }
+      },
+      "routes": {
+        "outer_dispatch": {
+          "calls": 280446,
+          "nonzero_results": 246032,
+          "guest_charge_inclusive": 48091084,
+          "guest_charge_exclusive": 0,
+          "zero_charge_calls": 34414,
+          "min_entry_budget": 2,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 120371782
+        },
+        "legacy_translated": {
+          "calls": 169728,
+          "nonzero_results": 169128,
+          "guest_charge_inclusive": 27253804,
+          "guest_charge_exclusive": 27253804,
+          "zero_charge_calls": 600,
+          "min_entry_budget": 2,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 69285152
+        },
+        "phase2_translated": {
+          "calls": 81278,
+          "nonzero_results": 0,
+          "guest_charge_inclusive": 0,
+          "guest_charge_exclusive": 0,
+          "zero_charge_calls": 81278,
+          "min_entry_budget": 2,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 34264412
+        },
+        "generic_run": {
+          "calls": 80074,
+          "nonzero_results": 45660,
+          "guest_charge_inclusive": 6182550,
+          "guest_charge_exclusive": 0,
+          "zero_charge_calls": 34414,
+          "min_entry_budget": 2,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 33422486
+        },
+        "generic_instruction": {
+          "calls": 591122,
+          "nonzero_results": 540092,
+          "guest_charge_inclusive": 6182550,
+          "guest_charge_exclusive": 6127350,
+          "zero_charge_calls": 51030,
+          "min_entry_budget": 2,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 221887994
+        },
+        "generic_stream": {
+          "calls": 600,
+          "nonzero_results": 600,
+          "guest_charge_inclusive": 55200,
+          "guest_charge_exclusive": 55200,
+          "zero_charge_calls": 0,
+          "min_entry_budget": 418,
+          "max_entry_budget": 422,
+          "positive_entry_budget_sum": 253196
+        },
+        "resident_actor": {
+          "calls": 9251,
+          "nonzero_results": 5195,
+          "guest_charge_inclusive": 1612928,
+          "guest_charge_exclusive": 1612928,
+          "zero_charge_calls": 4056,
+          "min_entry_budget": 2,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 5138682
+        },
+        "resident_scroll": {
+          "calls": 16330,
+          "nonzero_results": 6069,
+          "guest_charge_inclusive": 4136740,
+          "guest_charge_exclusive": 4136740,
+          "zero_charge_calls": 10261,
+          "min_entry_budget": 2,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 9441212
+        },
+        "overlay_entry": {
+          "calls": 26126,
+          "nonzero_results": 23535,
+          "guest_charge_inclusive": 8667462,
+          "guest_charge_exclusive": 0,
+          "zero_charge_calls": 2591,
+          "min_entry_budget": 2,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 12246738
+        },
+        "overlay_actor": {
+          "calls": 8815,
+          "nonzero_results": 8815,
+          "guest_charge_inclusive": 1983546,
+          "guest_charge_exclusive": 1983546,
+          "zero_charge_calls": 0,
+          "min_entry_budget": 2,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 3528430
+        },
+        "overlay_collision": {
+          "calls": 3290,
+          "nonzero_results": 2110,
+          "guest_charge_inclusive": 643104,
+          "guest_charge_exclusive": 643104,
+          "zero_charge_calls": 1180,
+          "min_entry_budget": 2,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 1603566
+        },
+        "overlay_scroll_word": {
+          "calls": 0,
+          "nonzero_results": 0,
+          "guest_charge_inclusive": 0,
+          "guest_charge_exclusive": 0,
+          "zero_charge_calls": 0,
+          "min_entry_budget": 0,
+          "max_entry_budget": 0,
+          "positive_entry_budget_sum": 0
+        },
+        "overlay_scroll_long": {
+          "calls": 10261,
+          "nonzero_results": 10261,
+          "guest_charge_inclusive": 5003764,
+          "guest_charge_exclusive": 5003764,
+          "zero_charge_calls": 0,
+          "min_entry_budget": 2,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 5083076
+        },
+        "overlay_map": {
+          "calls": 2349,
+          "nonzero_results": 2349,
+          "guest_charge_inclusive": 1037048,
+          "guest_charge_exclusive": 1037048,
+          "zero_charge_calls": 0,
+          "min_entry_budget": 168,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 1293418
+        },
+        "core_step": {
+          "calls": 36214,
+          "nonzero_results": 36214,
+          "guest_charge_inclusive": 1589796,
+          "guest_charge_exclusive": 1589796,
+          "zero_charge_calls": 0,
+          "min_entry_budget": 2,
+          "max_entry_budget": 752,
+          "positive_entry_budget_sum": 14611532
+        },
+        "raster": {
+          "calls": 1204,
+          "nonzero_results": 1204,
+          "guest_charge_inclusive": 237600,
+          "guest_charge_exclusive": 237600,
+          "zero_charge_calls": 0,
+          "min_entry_budget": 14,
+          "max_entry_budget": 746,
+          "positive_entry_budget_sum": 841926
+        }
+      },
+      "observed_access_requests": {
+        "data_read/ROM": 555298,
+        "data_read/work_RAM": 744953,
+        "data_read/device": 27034,
+        "data_write/work_RAM": 493895,
+        "data_write/board_RAM": 60820,
+        "data_write/device": 27924,
+        "data_write/sprites": 18333,
+        "fetch/ROM": 1390629
+      },
+      "fetch_words_by_owner": {
+        "generic_run": 591122,
+        "generic_instruction": 435603,
+        "generic_stream": 7800,
+        "overlay_actor": 284440,
+        "overlay_collision": 9962,
+        "core_step": 61702
+      },
+      "ea_resolution_calls": 314458,
+      "ea_resolution_declines": 43367,
+      "top_outer_dispatch_pcs_by_guest_charge": [
+        {
+          "route": "outer_dispatch",
+          "pc": "00e936",
+          "calls": "4426",
+          "nonzero_results": "4426",
+          "guest_charge_inclusive": "2903068",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "4",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "3056578"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00ceb0",
+          "calls": "7591",
+          "nonzero_results": "7591",
+          "guest_charge_inclusive": "2364640",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "3667342"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "062b56",
+          "calls": "4470",
+          "nonzero_results": "4470",
+          "guest_charge_inclusive": "1605010",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "1576784"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "009c4a",
+          "calls": "4800",
+          "nonzero_results": "4800",
+          "guest_charge_inclusive": "1536000",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "12",
+          "max_entry_budget": "672",
+          "positive_entry_budget_sum": "1708768"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "009b8a",
+          "calls": "4800",
+          "nonzero_results": "4800",
+          "guest_charge_inclusive": "1536000",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "8",
+          "max_entry_budget": "648",
+          "positive_entry_budget_sum": "1766368"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "009c0a",
+          "calls": "4800",
+          "nonzero_results": "4800",
+          "guest_charge_inclusive": "1536000",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "4",
+          "max_entry_budget": "664",
+          "positive_entry_budget_sum": "1439968"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "009bca",
+          "calls": "4800",
+          "nonzero_results": "4200",
+          "guest_charge_inclusive": "1344000",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "600",
+          "min_entry_budget": "16",
+          "max_entry_budget": "656",
+          "positive_entry_budget_sum": "1583968"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00ce68",
+          "calls": "15000",
+          "nonzero_results": "15000",
+          "guest_charge_inclusive": "1130844",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "5641476"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00d4e0",
+          "calls": "1865",
+          "nonzero_results": "1865",
+          "guest_charge_inclusive": "1015564",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "1112424"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "0625ee",
+          "calls": "1410",
+          "nonzero_results": "1410",
+          "guest_charge_inclusive": "918984",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "550696"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00c4ee",
+          "calls": "8190",
+          "nonzero_results": "8190",
+          "guest_charge_inclusive": "709138",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "2945108"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00d196",
+          "calls": "1351",
+          "nonzero_results": "1351",
+          "guest_charge_inclusive": "683216",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "4",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "774968"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00e2f4",
+          "calls": "1375",
+          "nonzero_results": "1375",
+          "guest_charge_inclusive": "655928",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "769748"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00c58a",
+          "calls": "1808",
+          "nonzero_results": "1808",
+          "guest_charge_inclusive": "534674",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "686164"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "060510",
+          "calls": "1200",
+          "nonzero_results": "1200",
+          "guest_charge_inclusive": "480686",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "471704"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00d14e",
+          "calls": "15600",
+          "nonzero_results": "15600",
+          "guest_charge_inclusive": "399448",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "5864544"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00c4e6",
+          "calls": "1459",
+          "nonzero_results": "1459",
+          "guest_charge_inclusive": "382886",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "420",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "1064252"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00d4fc",
+          "calls": "604",
+          "nonzero_results": "604",
+          "guest_charge_inclusive": "370184",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "220776"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00c4ce",
+          "calls": "600",
+          "nonzero_results": "600",
+          "guest_charge_inclusive": "346188",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "20",
+          "max_entry_budget": "738",
+          "positive_entry_budget_sum": "338206"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00c582",
+          "calls": "529",
+          "nonzero_results": "529",
+          "guest_charge_inclusive": "328390",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "458",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "386738"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "05dd8e",
+          "calls": "600",
+          "nonzero_results": "600",
+          "guest_charge_inclusive": "320970",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "10",
+          "max_entry_budget": "750",
+          "positive_entry_budget_sum": "316788"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "06058a",
+          "calls": "1200",
+          "nonzero_results": "1200",
+          "guest_charge_inclusive": "315028",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "519336"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00dae4",
+          "calls": "601",
+          "nonzero_results": "601",
+          "guest_charge_inclusive": "303562",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "444",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "396118"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00da96",
+          "calls": "600",
+          "nonzero_results": "600",
+          "guest_charge_inclusive": "275026",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "221902"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00da46",
+          "calls": "625",
+          "nonzero_results": "625",
+          "guest_charge_inclusive": "272400",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "4",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "337928"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00cd2c",
+          "calls": "421",
+          "nonzero_results": "421",
+          "guest_charge_inclusive": "270700",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "468",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "305616"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "05deda",
+          "calls": "600",
+          "nonzero_results": "600",
+          "guest_charge_inclusive": "269556",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "4",
+          "max_entry_budget": "738",
+          "positive_entry_budget_sum": "265182"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "0099f8",
+          "calls": "600",
+          "nonzero_results": "600",
+          "guest_charge_inclusive": "265200",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "704",
+          "max_entry_budget": "708",
+          "positive_entry_budget_sum": "424796"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00cecc",
+          "calls": "5105",
+          "nonzero_results": "5105",
+          "guest_charge_inclusive": "255250",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "1935848"
+        },
+        {
+          "route": "outer_dispatch",
+          "pc": "00e914",
+          "calls": "4800",
+          "nonzero_results": "4800",
+          "guest_charge_inclusive": "253200",
+          "guest_charge_exclusive": "0",
+          "zero_charge_calls": "0",
+          "min_entry_budget": "2",
+          "max_entry_budget": "752",
+          "positive_entry_budget_sum": "1795402"
+        }
+      ]
+    }
+  }
+}

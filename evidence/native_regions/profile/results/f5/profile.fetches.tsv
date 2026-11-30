@@ -1,0 +1,6 @@
+owner	origin	word_role	requests
+generic_run	generic	opcode	515531
+generic_instruction	generic	extension_or_unspecified	417204
+overlay_collision	overlay	extension_or_unspecified	62729
+core_step	core	extension_or_unspecified	23334
+core_step	core	opcode	22711

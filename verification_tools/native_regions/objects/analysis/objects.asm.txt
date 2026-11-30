@@ -1,0 +1,538 @@
+PROGRAM.BIN World v3 SHA256 899cda0a02f78a2adca384162d868a86c0523e904f99f68b64bcdab308538ffe
+Disassembled with existing Capstone; data regions omitted in objects.
+Do not infer .b/.l bit-operation size from Capstone: 68000 register bit targets are long, memory targets byte.
+
+REGION 060510..060608 SHA256 db456c407220d6e3634d03a94e87a4aea69a5d68bcdb73b3d53342296705c4e7
+060510  266d0020             movea.l   $20(a5), a3
+060514  376d00040004         move.w    $4(a5), $4(a3)
+06051a  376d00080006         move.w    $8(a5), $6(a3)
+060520  4eba031a             jsr       $6083c(pc)
+060524  4e71                 nop       
+060526  4a6d0014             tst.w     $14(a5)
+06052a  6706                 beq.b     $60532
+06052c  4eba01f6             jsr       $60724(pc)
+060530  4e71                 nop       
+060532  0fed0011             bset.b    d7, $11(a5)
+060536  0c6d00240026         cmpi.w    #$24, $26(a5)
+06053c  671c                 beq.b     $6055a
+06053e  4a2d0025             tst.b     $25(a5)
+060542  6716                 beq.b     $6055a
+060544  3b6d002e0004         move.w    $2e(a5), $4(a5)
+06054a  3b6d00320008         move.w    $32(a5), $8(a5)
+060550  27470004             move.l    d7, $4(a3)
+060554  0fad0011             bclr.b    d7, $11(a5)
+060558  601c                 bra.b     $60576
+06055a  4280                 clr.l     d0
+06055c  4281                 clr.l     d1
+06055e  302d0004             move.w    $4(a5), d0
+060562  322d0008             move.w    $8(a5), d1
+060566  906b0004             sub.w     $4(a3), d0
+06056a  926b0006             sub.w     $6(a3), d1
+06056e  37400004             move.w    d0, $4(a3)
+060572  37410006             move.w    d1, $6(a3)
+060576  36ad0004             move.w    $4(a5), (a3)
+06057a  376d00080002         move.w    $8(a5), $2(a3)
+060580  224b                 movea.l   a3, a1
+060582  322d0038             move.w    $38(a5), d1
+060586  4eba0c26             jsr       $611ae(pc)
+06058a  4e71                 nop       
+06058c  0c6d00240026         cmpi.w    #$24, $26(a5)
+060592  670000ac             beq.w     $60640
+060596  41fa07fa             lea.l     $60d92(pc), a0
+06059a  4e71                 nop       
+06059c  43f900189000         lea.l     $189000.l, a1
+0605a2  0cad001941b00020     cmpi.l    #$1941b0, $20(a5)
+0605aa  661a                 bne.b     $605c6
+0605ac  d1fc00000020         adda.l    #$20, a0
+0605b2  d3fc000000c0         adda.l    #$c0, a1
+0605b8  0c6d001c0026         cmpi.w    #$1c, $26(a5)
+0605be  6606                 bne.b     $605c6
+0605c0  d1fc00000020         adda.l    #$20, a0
+0605c6  302b000c             move.w    $c(a3), d0
+0605ca  2b700000000c         move.l    (a0, d0.w), $c(a5)
+0605d0  082b0004000d         btst.b    #$4, $d(a3)
+0605d6  6608                 bne.b     $605e0
+0605d8  1b7c00000010         move.b    #$0, $10(a5)
+0605de  6006                 bra.b     $605e6
+0605e0  1b7c00200010         move.b    #$20, $10(a5)
+0605e6  7000                 moveq     #$0, d0
+0605e8  102d0024             move.b    $24(a5), d0
+0605ec  6718                 beq.b     $60606
+0605ee  41fa0018             lea.l     $60608(pc), a0
+0605f2  4e71                 nop       
+0605f4  2d7000004010         move.l    (a0, d0.w), $4010(a6)
+0605fa  2d494014             move.l    a1, $4014(a6)
+0605fe  3d474018             move.w    d7, $4018(a6)
+060602  1b470024             move.b    d7, $24(a5)
+060606  4e75                 rts       
+
+REGION 060640..060736 SHA256 d3f0b79ee2f7284a24a16365f39e376a32928afed658b35c272ad6439391f971
+060640  41fa0794             lea.l     $60dd6(pc), a0
+060644  4e71                 nop       
+060646  7000                 moveq     #$0, d0
+060648  102d0025             move.b    $25(a5), d0
+06064c  2b700000000c         move.l    (a0, d0.w), $c(a5)
+060652  122d0024             move.b    $24(a5), d1
+060656  08010007             btst.b    #$7, d1
+06065a  671c                 beq.b     $60678
+06065c  4eba0bbe             jsr       $6121c(pc)
+060660  4e71                 nop       
+060662  08010006             btst.b    #$6, d1
+060666  6710                 beq.b     $60678
+060668  1d7c00014001         move.b    #$1, $4001(a6)
+06066e  3a3c0063             move.w    #$63, d5
+060672  4eb900000110         jsr       $110.l
+060678  1b470010             move.b    d7, $10(a5)
+06067c  0c400030             cmpi.w    #$30, d0
+060680  6506                 bcs.b     $60688
+060682  1b7c00200010         move.b    #$20, $10(a5)
+060688  302d002c             move.w    $2c(a5), d0
+06068c  0240001f             andi.w    #$1f, d0
+060690  660a                 bne.b     $6069c
+060692  3a3c0024             move.w    #$24, d5
+060696  4eb900000110         jsr       $110.l
+06069c  4eba005c             jsr       $606fa(pc)
+0606a0  4e71                 nop       
+0606a2  4a2e0fd9             tst.b     $fd9(a6)
+0606a6  671e                 beq.b     $606c6
+0606a8  4a6d0038             tst.w     $38(a5)
+0606ac  6618                 bne.b     $606c6
+0606ae  2b7c000734480028     move.l    #$73448, $28(a5)
+0606b6  3b47002c             move.w    d7, $2c(a5)
+0606ba  1d470fd9             move.b    d7, $fd9(a6)
+0606be  7a06                 moveq     #$6, d5
+0606c0  4eb900000110         jsr       $110.l
+0606c6  4a2e0fd8             tst.b     $fd8(a6)
+0606ca  6602                 bne.b     $606ce
+0606cc  4e75                 rts       
+0606ce  2b7c000735800028     move.l    #$73580, $28(a5)
+0606d6  082e00070fd8         btst.b    #$7, $fd8(a6)
+0606dc  6708                 beq.b     $606e6
+0606de  2b7c0007345a0028     move.l    #$7345a, $28(a5)
+0606e6  3b47002c             move.w    d7, $2c(a5)
+0606ea  1d470fd8             move.b    d7, $fd8(a6)
+0606ee  3a3c0025             move.w    #$25, d5
+0606f2  4eb900000110         jsr       $110.l
+0606f8  4e75                 rts       
+0606fa  0f2d003f             btst.l    d7, $3f(a5)
+0606fe  6602                 bne.b     $60702
+060700  4e75                 rts       
+060702  41faff1c             lea.l     $60620(pc), a0
+060706  102e0021             move.b    $21(a6), d0
+06070a  0240001c             andi.w    #$1c, d0
+06070e  20300000             move.l    (a0, d0.w), d0
+060712  2d40401a             move.l    d0, $401a(a6)
+060716  2d7c00189000401e     move.l    #$189000, $401e(a6)
+06071e  3d474022             move.w    d7, $4022(a6)
+060722  4e75                 rts       
+060724  41fa0010             lea.l     $60736(pc), a0
+060728  4e71                 nop       
+06072a  302d0014             move.w    $14(a5), d0
+06072e  20700000             movea.l   (a0, d0.w), a0
+060732  4e90                 jsr       (a0)
+060734  4e75                 rts       
+
+REGION 06074a..060940 SHA256 383b82b650812917c7d573b8b9a010bcb62d2727ee0d006538edbff43cf8d0f6
+06074a  586d0014             addq.w    #$4, $14(a5)
+06074e  2b6d00040018         move.l    $4(a5), $18(a5)
+060754  2b6d0008001c         move.l    $8(a5), $1c(a5)
+06075a  4e75                 rts       
+06075c  4a6d0038             tst.w     $38(a5)
+060760  6606                 bne.b     $60768
+060762  586d0014             addq.w    #$4, $14(a5)
+060766  4e75                 rts       
+060768  302d0038             move.w    $38(a5), d0
+06076c  b06b000c             cmp.w     $c(a3), d0
+060770  650e                 bcs.b     $60780
+060772  596d0038             subq.w    #$4, $38(a5)
+060776  0240000f             andi.w    #$f, d0
+06077a  6604                 bne.b     $60780
+06077c  3b470038             move.w    d7, $38(a5)
+060780  4e75                 rts       
+060782  207c00194f40         movea.l   #$194f40, a0
+060788  3b6800040004         move.w    $4(a0), $4(a5)
+06078e  046d001c0004         subi.w    #$1c, $4(a5)
+060794  3b6800080008         move.w    $8(a0), $8(a5)
+06079a  066d00180008         addi.w    #$18, $8(a5)
+0607a0  302d002e             move.w    $2e(a5), d0
+0607a4  48c0                 ext.l     d0
+0607a6  e188                 lsl.l     #$8, d0
+0607a8  d1ad0018             add.l     d0, $18(a5)
+0607ac  302d0032             move.w    $32(a5), d0
+0607b0  48c0                 ext.l     d0
+0607b2  e188                 lsl.l     #$8, d0
+0607b4  d1ad001c             add.l     d0, $1c(a5)
+0607b8  3b470038             move.w    d7, $38(a5)
+0607bc  4e75                 rts       
+0607be  302d002e             move.w    $2e(a5), d0
+0607c2  48c0                 ext.l     d0
+0607c4  e188                 lsl.l     #$8, d0
+0607c6  d1ad0018             add.l     d0, $18(a5)
+0607ca  302d0032             move.w    $32(a5), d0
+0607ce  48c0                 ext.l     d0
+0607d0  e188                 lsl.l     #$8, d0
+0607d2  d1ad001c             add.l     d0, $1c(a5)
+0607d6  322d001c             move.w    $1c(a5), d1
+0607da  203c00008000         move.l    #$8000, d0
+0607e0  b26d0008             cmp.w     $8(a5), d1
+0607e4  6710                 beq.b     $607f6
+0607e6  6402                 bcc.b     $607ea
+0607e8  4480                 neg.l     d0
+0607ea  d1ad0008             add.l     d0, $8(a5)
+0607ee  026d01ff0008         andi.w    #$1ff, $8(a5)
+0607f4  6006                 bra.b     $607fc
+0607f6  08ed00000016         bset.b    #$0, $16(a5)
+0607fc  322d0018             move.w    $18(a5), d1
+060800  203c00008000         move.l    #$8000, d0
+060806  b26d0004             cmp.w     $4(a5), d1
+06080a  6710                 beq.b     $6081c
+06080c  6402                 bcc.b     $60810
+06080e  4480                 neg.l     d0
+060810  d1ad0004             add.l     d0, $4(a5)
+060814  026d01ff0004         andi.w    #$1ff, $4(a5)
+06081a  6006                 bra.b     $60822
+06081c  08ed00010016         bset.b    #$1, $16(a5)
+060822  082d00020016         btst.b    #$2, $16(a5)
+060828  6604                 bne.b     $6082e
+06082a  3b470038             move.w    d7, $38(a5)
+06082e  0c2d00070016         cmpi.b    #$7, $16(a5)
+060834  6604                 bne.b     $6083a
+060836  2b470014             move.l    d7, $14(a5)
+06083a  4e75                 rts       
+06083c  4a6d002c             tst.w     $2c(a5)
+060840  660000c8             bne.w     $6090a
+060844  206d0028             movea.l   $28(a5), a0
+060848  3b58002c             move.w    (a0)+, $2c(a5)
+06084c  6606                 bne.b     $60854
+06084e  2b500028             move.l    (a0), $28(a5)
+060852  60e8                 bra.b     $6083c
+060854  1b580039             move.b    (a0)+, $39(a5)
+060858  1018                 move.b    (a0)+, d0
+06085a  2b580024             move.l    (a0)+, $24(a5)
+06085e  3b58002e             move.w    (a0)+, $2e(a5)
+060862  3b580032             move.w    (a0)+, $32(a5)
+060866  2b480028             move.l    a0, $28(a5)
+06086a  0c6d00100014         cmpi.w    #$10, $14(a5)
+060870  660c                 bne.b     $6087e
+060872  4a6d0038             tst.w     $38(a5)
+060876  6606                 bne.b     $6087e
+060878  08ed00020016         bset.b    #$2, $16(a5)
+06087e  08ad00060026         bclr.b    #$6, $26(a5)
+060884  672a                 beq.b     $608b0
+060886  1b7c0001003f         move.b    #$1, $3f(a5)
+06088c  1d7c00011e70         move.b    #$1, $1e70(a6)
+060892  3a3c003a             move.w    #$3a, d5
+060896  4eb900000110         jsr       $110.l
+06089c  3a3c001f             move.w    #$1f, d5
+0608a0  4eb900000110         jsr       $110.l
+0608a6  700e                 moveq     #$e, d0
+0608a8  204d                 movea.l   a5, a0
+0608aa  4eba20ea             jsr       $62996(pc)
+0608ae  4e71                 nop       
+0608b0  08ad00050026         bclr.b    #$5, $26(a5)
+0608b6  6714                 beq.b     $608cc
+0608b8  3a3c003a             move.w    #$3a, d5
+0608bc  4eb900000110         jsr       $110.l
+0608c2  700f                 moveq     #$f, d0
+0608c4  204d                 movea.l   a5, a0
+0608c6  4eba20ce             jsr       $62996(pc)
+0608ca  4e71                 nop       
+0608cc  08ad00040026         bclr.b    #$4, $26(a5)
+0608d2  6714                 beq.b     $608e8
+0608d4  3a3c003a             move.w    #$3a, d5
+0608d8  4eb900000110         jsr       $110.l
+0608de  7010                 moveq     #$10, d0
+0608e0  204d                 movea.l   a5, a0
+0608e2  4eba20b2             jsr       $62996(pc)
+0608e6  4e71                 nop       
+0608e8  08ad00070026         bclr.b    #$7, $26(a5)
+0608ee  671a                 beq.b     $6090a
+0608f0  3a3c002d             move.w    #$2d, d5
+0608f4  4eb900000110         jsr       $110.l
+0608fa  3a3c0054             move.w    #$54, d5
+0608fe  4eb900000110         jsr       $110.l
+060904  4eba15e4             jsr       $61eea(pc)
+060908  4e71                 nop       
+06090a  536d002c             subq.w    #$1, $2c(a5)
+06090e  302d002e             move.w    $2e(a5), d0
+060912  48c0                 ext.l     d0
+060914  e188                 lsl.l     #$8, d0
+060916  322d0032             move.w    $32(a5), d1
+06091a  48c1                 ext.l     d1
+06091c  e189                 lsl.l     #$8, d1
+06091e  d1ad0004             add.l     d0, $4(a5)
+060922  d3ad0008             add.l     d1, $8(a5)
+060926  026d01ff0008         andi.w    #$1ff, $8(a5)
+06092c  302d0026             move.w    $26(a5), d0
+060930  0240003c             andi.w    #$3c, d0
+060934  41fa000a             lea.l     $60940(pc), a0
+060938  4e71                 nop       
+06093a  20700000             movea.l   (a0, d0.w), a0
+06093e  4ed0                 jmp       (a0)
+
+REGION 060968..060aac SHA256 0cf9490012209d6c8d6e99d7a648b5097b250114240d4982737206de3c078278
+060968  41faf0e2             lea.l     $5fa4c(pc), a0
+06096c  342d0036             move.w    $36(a5), d2
+060970  586d0036             addq.w    #$4, $36(a5)
+060974  026d01ff0036         andi.w    #$1ff, $36(a5)
+06097a  30302000             move.w    (a0, d2.w), d0
+06097e  48c0                 ext.l     d0
+060980  e988                 lsl.l     #$4, d0
+060982  d1ad0004             add.l     d0, $4(a5)
+060986  026d01ff0004         andi.w    #$1ff, $4(a5)
+06098c  32302002             move.w    $2(a0, d2.w), d1
+060990  48c1                 ext.l     d1
+060992  ef89                 lsl.l     #$7, d1
+060994  4a6b000c             tst.w     $c(a3)
+060998  6702                 beq.b     $6099c
+06099a  e289                 lsr.l     #$1, d1
+06099c  d3ad0008             add.l     d1, $8(a5)
+0609a0  026d01ff0008         andi.w    #$1ff, $8(a5)
+0609a6  4e75                 rts       
+0609a8  41faf0a2             lea.l     $5fa4c(pc), a0
+0609ac  342d0036             move.w    $36(a5), d2
+0609b0  586d0036             addq.w    #$4, $36(a5)
+0609b4  026d01ff0036         andi.w    #$1ff, $36(a5)
+0609ba  30302002             move.w    $2(a0, d2.w), d0
+0609be  48c0                 ext.l     d0
+0609c0  ef88                 lsl.l     #$7, d0
+0609c2  d1ad0004             add.l     d0, $4(a5)
+0609c6  d1ad0008             add.l     d0, $8(a5)
+0609ca  026d01ff0004         andi.w    #$1ff, $4(a5)
+0609d0  026d01ff0008         andi.w    #$1ff, $8(a5)
+0609d6  4e75                 rts       
+0609d8  41faf072             lea.l     $5fa4c(pc), a0
+0609dc  342d0036             move.w    $36(a5), d2
+0609e0  586d0036             addq.w    #$4, $36(a5)
+0609e4  026d01ff0036         andi.w    #$1ff, $36(a5)
+0609ea  30302002             move.w    $2(a0, d2.w), d0
+0609ee  48c0                 ext.l     d0
+0609f0  ef88                 lsl.l     #$7, d0
+0609f2  d1ad0004             add.l     d0, $4(a5)
+0609f6  91ad0008             sub.l     d0, $8(a5)
+0609fa  026d01ff0004         andi.w    #$1ff, $4(a5)
+060a00  026d01ff0008         andi.w    #$1ff, $8(a5)
+060a06  4e75                 rts       
+060a08  41faf042             lea.l     $5fa4c(pc), a0
+060a0c  342d0036             move.w    $36(a5), d2
+060a10  586d0036             addq.w    #$4, $36(a5)
+060a14  026d01ff0036         andi.w    #$1ff, $36(a5)
+060a1a  30302002             move.w    $2(a0, d2.w), d0
+060a1e  48c0                 ext.l     d0
+060a20  eb88                 lsl.l     #$5, d0
+060a22  d1ad0008             add.l     d0, $8(a5)
+060a26  026d01ff0008         andi.w    #$1ff, $8(a5)
+060a2c  e988                 lsl.l     #$4, d0
+060a2e  d1ad0004             add.l     d0, $4(a5)
+060a32  026d01ff0004         andi.w    #$1ff, $4(a5)
+060a38  4e75                 rts       
+060a3a  41fa0070             lea.l     $60aac(pc), a0
+060a3e  4e71                 nop       
+060a40  342d0036             move.w    $36(a5), d2
+060a44  0242003f             andi.w    #$3f, d2
+060a48  30302000             move.w    (a0, d2.w), d0
+060a4c  32302002             move.w    $2(a0, d2.w), d1
+060a50  d16d0004             add.w     d0, $4(a5)
+060a54  d36d0008             add.w     d1, $8(a5)
+060a58  026d01ff0004         andi.w    #$1ff, $4(a5)
+060a5e  026d01ff0008         andi.w    #$1ff, $8(a5)
+060a64  41faefe6             lea.l     $5fa4c(pc), a0
+060a68  342d0036             move.w    $36(a5), d2
+060a6c  586d0036             addq.w    #$4, $36(a5)
+060a70  026d03ff0036         andi.w    #$3ff, $36(a5)
+060a76  024201fc             andi.w    #$1fc, d2
+060a7a  30302002             move.w    $2(a0, d2.w), d0
+060a7e  48c0                 ext.l     d0
+060a80  e188                 lsl.l     #$8, d0
+060a82  d1ad0008             add.l     d0, $8(a5)
+060a86  026d01ff0008         andi.w    #$1ff, $8(a5)
+060a8c  082b0004000d         btst.b    #$4, $d(a3)
+060a92  6702                 beq.b     $60a96
+060a94  4480                 neg.l     d0
+060a96  082d00010036         btst.b    #$1, $36(a5)
+060a9c  6602                 bne.b     $60aa0
+060a9e  4480                 neg.l     d0
+060aa0  d1ad0004             add.l     d0, $4(a5)
+060aa4  026d01ff0004         andi.w    #$1ff, $4(a5)
+060aaa  4e75                 rts       
+
+REGION 060aec..060b88 SHA256 7c728e937e02f706f98a5cefee2dca83a8c855b74dc49e57c71994be9398d7dc
+060aec  41fa009a             lea.l     $60b88(pc), a0
+060af0  4e71                 nop       
+060af2  342d0036             move.w    $36(a5), d2
+060af6  0242001f             andi.w    #$1f, d2
+060afa  586d0036             addq.w    #$4, $36(a5)
+060afe  026d01fc0036         andi.w    #$1fc, $36(a5)
+060b04  30302000             move.w    (a0, d2.w), d0
+060b08  32302002             move.w    $2(a0, d2.w), d1
+060b0c  d16d0004             add.w     d0, $4(a5)
+060b10  d36d0008             add.w     d1, $8(a5)
+060b14  026d01ff0004         andi.w    #$1ff, $4(a5)
+060b1a  026d01ff0008         andi.w    #$1ff, $8(a5)
+060b20  302e1e40             move.w    $1e40(a6), d0
+060b24  916d0004             sub.w     d0, $4(a5)
+060b28  026d01ff0004         andi.w    #$1ff, $4(a5)
+060b2e  4e75                 rts       
+060b30  41fa0056             lea.l     $60b88(pc), a0
+060b34  4e71                 nop       
+060b36  342d0036             move.w    $36(a5), d2
+060b3a  0242001f             andi.w    #$1f, d2
+060b3e  586d0036             addq.w    #$4, $36(a5)
+060b42  026d01ff0036         andi.w    #$1ff, $36(a5)
+060b48  30302000             move.w    (a0, d2.w), d0
+060b4c  32302002             move.w    $2(a0, d2.w), d1
+060b50  d16d0004             add.w     d0, $4(a5)
+060b54  d36d0008             add.w     d1, $8(a5)
+060b58  026d01ff0004         andi.w    #$1ff, $4(a5)
+060b5e  026d01ff0008         andi.w    #$1ff, $8(a5)
+060b64  302e1e28             move.w    $1e28(a6), d0
+060b68  0240003f             andi.w    #$3f, d0
+060b6c  6618                 bne.b     $60b86
+060b6e  3a3c0027             move.w    #$27, d5
+060b72  302e1e28             move.w    $1e28(a6), d0
+060b76  0240007f             andi.w    #$7f, d0
+060b7a  6604                 bne.b     $60b80
+060b7c  3a3c0029             move.w    #$29, d5
+060b80  4eb900000110         jsr       $110.l
+060b86  4e75                 rts       
+
+REGION 060ba8..060d92 SHA256 f87233758b46fdc9819cd22d9e787b168bbee7d2f879b8cf6a66443ce52c3ee3
+060ba8  41faeea2             lea.l     $5fa4c(pc), a0
+060bac  342d0036             move.w    $36(a5), d2
+060bb0  586d0036             addq.w    #$4, $36(a5)
+060bb4  026d01ff0036         andi.w    #$1ff, $36(a5)
+060bba  720c                 moveq     #$c, d1
+060bbc  162e1e59             move.b    $1e59(a6), d3
+060bc0  9203                 sub.b     d3, d1
+060bc2  2601                 move.l    d1, d3
+060bc4  e709                 lsl.b     #$3, d1
+060bc6  30302002             move.w    $2(a0, d2.w), d0
+060bca  6a02                 bpl.b     $60bce
+060bcc  4441                 neg.w     d1
+060bce  d041                 add.w     d1, d0
+060bd0  48c0                 ext.l     d0
+060bd2  ef88                 lsl.l     #$7, d0
+060bd4  2200                 move.l    d0, d1
+060bd6  e388                 lsl.l     #$1, d0
+060bd8  91ad0004             sub.l     d0, $4(a5)
+060bdc  026d01ff0004         andi.w    #$1ff, $4(a5)
+060be2  d3ad0008             add.l     d1, $8(a5)
+060be6  026d01ff0008         andi.w    #$1ff, $8(a5)
+060bec  41faaa88             lea.l     $5b676(pc), a0
+060bf0  302e1e5c             move.w    $1e5c(a6), d0
+060bf4  4843                 swap      d3
+060bf6  e48b                 lsr.l     #$2, d3
+060bf8  22300000             move.l    (a0, d0.w), d1
+060bfc  6706                 beq.b     $60c04
+060bfe  6a02                 bpl.b     $60c02
+060c00  4483                 neg.l     d3
+060c02  d283                 add.l     d3, d1
+060c04  d3ad0008             add.l     d1, $8(a5)
+060c08  026d01ff0008         andi.w    #$1ff, $8(a5)
+060c0e  302e1e40             move.w    $1e40(a6), d0
+060c12  916d0004             sub.w     d0, $4(a5)
+060c16  026d01ff0004         andi.w    #$1ff, $4(a5)
+060c1c  4e75                 rts       
+060c1e  41faee2c             lea.l     $5fa4c(pc), a0
+060c22  342d0036             move.w    $36(a5), d2
+060c26  586d0036             addq.w    #$4, $36(a5)
+060c2a  026d01ff0036         andi.w    #$1ff, $36(a5)
+060c30  720c                 moveq     #$c, d1
+060c32  162e1e59             move.b    $1e59(a6), d3
+060c36  9203                 sub.b     d3, d1
+060c38  2601                 move.l    d1, d3
+060c3a  e709                 lsl.b     #$3, d1
+060c3c  30302002             move.w    $2(a0, d2.w), d0
+060c40  6a02                 bpl.b     $60c44
+060c42  4441                 neg.w     d1
+060c44  d041                 add.w     d1, d0
+060c46  48c0                 ext.l     d0
+060c48  ef88                 lsl.l     #$7, d0
+060c4a  2200                 move.l    d0, d1
+060c4c  e388                 lsl.l     #$1, d0
+060c4e  91ad0004             sub.l     d0, $4(a5)
+060c52  026d01ff0004         andi.w    #$1ff, $4(a5)
+060c58  d3ad0008             add.l     d1, $8(a5)
+060c5c  026d01ff0008         andi.w    #$1ff, $8(a5)
+060c62  41faaa12             lea.l     $5b676(pc), a0
+060c66  302e1e5c             move.w    $1e5c(a6), d0
+060c6a  4843                 swap      d3
+060c6c  e48b                 lsr.l     #$2, d3
+060c6e  22300000             move.l    (a0, d0.w), d1
+060c72  6706                 beq.b     $60c7a
+060c74  6a02                 bpl.b     $60c78
+060c76  4483                 neg.l     d3
+060c78  d283                 add.l     d3, d1
+060c7a  d3ad0008             add.l     d1, $8(a5)
+060c7e  026d01ff0008         andi.w    #$1ff, $8(a5)
+060c84  203c00018000         move.l    #$18000, d0
+060c8a  0c6d00900008         cmpi.w    #$90, $8(a5)
+060c90  670e                 beq.b     $60ca0
+060c92  6502                 bcs.b     $60c96
+060c94  4480                 neg.l     d0
+060c96  d1ad0008             add.l     d0, $8(a5)
+060c9a  026d01ff0008         andi.w    #$1ff, $8(a5)
+060ca0  203c00018000         move.l    #$18000, d0
+060ca6  0c6d00800004         cmpi.w    #$80, $4(a5)
+060cac  670e                 beq.b     $60cbc
+060cae  6502                 bcs.b     $60cb2
+060cb0  4480                 neg.l     d0
+060cb2  d1ad0004             add.l     d0, $4(a5)
+060cb6  026d01ff0004         andi.w    #$1ff, $4(a5)
+060cbc  4e75                 rts       
+060cbe  41faed8c             lea.l     $5fa4c(pc), a0
+060cc2  342d0036             move.w    $36(a5), d2
+060cc6  066d00400036         addi.w    #$40, $36(a5)
+060ccc  026d01ff0036         andi.w    #$1ff, $36(a5)
+060cd2  3602                 move.w    d2, d3
+060cd4  06420080             addi.w    #$80, d2
+060cd8  024201fc             andi.w    #$1fc, d2
+060cdc  30302002             move.w    $2(a0, d2.w), d0
+060ce0  48c0                 ext.l     d0
+060ce2  e188                 lsl.l     #$8, d0
+060ce4  d1ad0004             add.l     d0, $4(a5)
+060ce8  32303002             move.w    $2(a0, d3.w), d1
+060cec  48c1                 ext.l     d1
+060cee  e189                 lsl.l     #$8, d1
+060cf0  d3ad0008             add.l     d1, $8(a5)
+060cf4  082d0007003f         btst.b    #$7, $3f(a5)
+060cfa  6704                 beq.b     $60d00
+060cfc  596d0008             subq.w    #$4, $8(a5)
+060d00  026d01ff0008         andi.w    #$1ff, $8(a5)
+060d06  203c00002000         move.l    #$2000, d0
+060d0c  322d0004             move.w    $4(a5), d1
+060d10  024101e0             andi.w    #$1e0, d1
+060d14  0c410080             cmpi.w    #$80, d1
+060d18  670e                 beq.b     $60d28
+060d1a  6502                 bcs.b     $60d1e
+060d1c  4480                 neg.l     d0
+060d1e  d1ad0004             add.l     d0, $4(a5)
+060d22  026d01ff0004         andi.w    #$1ff, $4(a5)
+060d28  4a6b000a             tst.w     $a(a3)
+060d2c  6648                 bne.b     $60d76
+060d2e  41faed1c             lea.l     $5fa4c(pc), a0
+060d32  342d003a             move.w    $3a(a5), d2
+060d36  066d0001003a         addi.w    #$1, $3a(a5)
+060d3c  026d01ff003a         andi.w    #$1ff, $3a(a5)
+060d42  3602                 move.w    d2, d3
+060d44  06420080             addi.w    #$80, d2
+060d48  024201fc             andi.w    #$1fc, d2
+060d4c  024301fc             andi.w    #$1fc, d3
+060d50  30302002             move.w    $2(a0, d2.w), d0
+060d54  48c0                 ext.l     d0
+060d56  ed88                 lsl.l     #$6, d0
+060d58  d1ad0004             add.l     d0, $4(a5)
+060d5c  026d01ff0004         andi.w    #$1ff, $4(a5)
+060d62  32303002             move.w    $2(a0, d3.w), d1
+060d66  48c1                 ext.l     d1
+060d68  e989                 lsl.l     #$4, d1
+060d6a  d3ad0008             add.l     d1, $8(a5)
+060d6e  026d01ff0008         andi.w    #$1ff, $8(a5)
+060d74  4e75                 rts       
+060d76  203c00004000         move.l    #$4000, d0
+060d7c  082d0004000d         btst.b    #$4, $d(a5)
+060d82  6602                 bne.b     $60d86
+060d84  4480                 neg.l     d0
+060d86  d1ad0004             add.l     d0, $4(a5)
+060d8a  026d01ff0004         andi.w    #$1ff, $4(a5)
+060d90  4e75                 rts       

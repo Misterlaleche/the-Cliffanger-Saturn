@@ -1,0 +1,1885 @@
+{
+  "format": "cliffanger-explicit-post-profile-validation-v1",
+  "label": "final-objects-v3-actor-words-unfiltered-explicit",
+  "phase": 7,
+  "passed": true,
+  "checks": {
+    "all_states_identical": true,
+    "exit_codes_zero": true,
+    "fixed_complete_streams_match": true,
+    "fixed_measured_streams_match": true,
+    "fixed_final_erb_match": true,
+    "fixed_final_state_match": true,
+    "active_and_terminal": true,
+    "measured_window_exact": true,
+    "native_accounting_exact": true,
+    "native_pc_tables_exact": true,
+    "generic_return_accounting_exact": true,
+    "variant_activation_verified": true,
+    "pinned_control_work_counts_match": true
+  },
+  "joined_states": 640,
+  "warmup_jobs": 40,
+  "measured_jobs": 600,
+  "different_frames": 0,
+  "first_differences": [],
+  "schema": {
+    "cpu": 146,
+    "cpu_extra": 68,
+    "board": 53336,
+    "ports": 512,
+    "device": 24,
+    "map_dirty": 32,
+    "row_dirty": 16,
+    "pal_dirty": 8,
+    "pal_generation": 4,
+    "raster": 550,
+    "visible_rows": 2048,
+    "board_ram_offset": 32800
+  },
+  "frame_bytes": 56744,
+  "exit_codes": {
+    "oracle": 0,
+    "profile": 0
+  },
+  "stream_sha256": {
+    "oracle": "eafeb7316fef7196f2b53179c1f245e475ebbfa02680498aeeb523afeddc292e",
+    "profile": "eafeb7316fef7196f2b53179c1f245e475ebbfa02680498aeeb523afeddc292e"
+  },
+  "measured_stream_sha256": {
+    "oracle": "2585b1afad2c817f5e1f445f8708e9b81f99a08772ce137ebacace855e0f2eb8",
+    "profile": "2585b1afad2c817f5e1f445f8708e9b81f99a08772ce137ebacace855e0f2eb8"
+  },
+  "final_erb_sha256": {
+    "oracle": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+    "profile": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e"
+  },
+  "final_state_sha256": {
+    "oracle": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d",
+    "profile": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d"
+  },
+  "counts": {
+    "format": "cliffanger-explicit-post-profile-counts-v1",
+    "measured_jobs": 600,
+    "first_pre_step_tick": 76241,
+    "end_pre_step_tick_exclusive": 76841,
+    "outer_dispatch_calls": 280446,
+    "generic_run_calls": 80074,
+    "generic_instruction_calls": 499477,
+    "generic_instruction_object_region_calls": 25008,
+    "generic_instruction_return_0": 51030,
+    "generic_instruction_return_1": 446115,
+    "generic_instruction_return_2": 0,
+    "generic_instruction_return_3": 2332,
+    "generic_opcode_fetch_words": 504277,
+    "generic_extension_fetch_words": 357518,
+    "object_region_opcode_fetch_words": 25008,
+    "object_region_extension_fetch_words": 18507,
+    "ea_resolution_calls": 275644,
+    "ea_resolution_success": 232277,
+    "ea_resolution_decline": 43367,
+    "native_kernel_calls": 29155,
+    "native_kernel_declines": 25008,
+    "native_kernel_accepts": 4147,
+    "native_object_groups": 23182,
+    "native_data_read_requests": 56952,
+    "native_data_write_requests": 33937,
+    "native_data_read_bytes": 110130,
+    "native_data_write_bytes": 65787,
+    "native_pc_outside_region": 0
+  },
+  "native_pc_rows": [
+    {
+      "pc": "060510",
+      "calls": 1200,
+      "declines": 58,
+      "accepts": 1142,
+      "groups": 1142,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060514",
+      "calls": 58,
+      "declines": 58,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06051a",
+      "calls": 58,
+      "declines": 58,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060520",
+      "calls": 76,
+      "declines": 0,
+      "accepts": 76,
+      "groups": 1200,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060524",
+      "calls": 46,
+      "declines": 27,
+      "accepts": 19,
+      "groups": 1173,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060526",
+      "calls": 27,
+      "declines": 27,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06052a",
+      "calls": 27,
+      "declines": 27,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060532",
+      "calls": 195,
+      "declines": 144,
+      "accepts": 51,
+      "groups": 1056,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060536",
+      "calls": 144,
+      "declines": 144,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06053c",
+      "calls": 144,
+      "declines": 144,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06053e",
+      "calls": 67,
+      "declines": 67,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060542",
+      "calls": 67,
+      "declines": 67,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060544",
+      "calls": 175,
+      "declines": 105,
+      "accepts": 70,
+      "groups": 375,
+      "implemented_entry": true
+    },
+    {
+      "pc": "06054a",
+      "calls": 105,
+      "declines": 105,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060550",
+      "calls": 105,
+      "declines": 105,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060554",
+      "calls": 105,
+      "declines": 105,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060558",
+      "calls": 105,
+      "declines": 105,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06055a",
+      "calls": 185,
+      "declines": 117,
+      "accepts": 68,
+      "groups": 603,
+      "implemented_entry": true
+    },
+    {
+      "pc": "06055c",
+      "calls": 117,
+      "declines": 117,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06055e",
+      "calls": 117,
+      "declines": 117,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060562",
+      "calls": 117,
+      "declines": 117,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060566",
+      "calls": 117,
+      "declines": 117,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06056a",
+      "calls": 117,
+      "declines": 117,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06056e",
+      "calls": 117,
+      "declines": 117,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060572",
+      "calls": 117,
+      "declines": 117,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060576",
+      "calls": 381,
+      "declines": 116,
+      "accepts": 265,
+      "groups": 1084,
+      "implemented_entry": true
+    },
+    {
+      "pc": "06057a",
+      "calls": 116,
+      "declines": 116,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060580",
+      "calls": 116,
+      "declines": 116,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060582",
+      "calls": 116,
+      "declines": 116,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060586",
+      "calls": 147,
+      "declines": 0,
+      "accepts": 147,
+      "groups": 1200,
+      "implemented_entry": true
+    },
+    {
+      "pc": "06058a",
+      "calls": 1200,
+      "declines": 7,
+      "accepts": 1193,
+      "groups": 1193,
+      "implemented_entry": true
+    },
+    {
+      "pc": "06058c",
+      "calls": 7,
+      "declines": 7,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060592",
+      "calls": 7,
+      "declines": 7,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060596",
+      "calls": 21,
+      "declines": 13,
+      "accepts": 8,
+      "groups": 587,
+      "implemented_entry": true
+    },
+    {
+      "pc": "06059a",
+      "calls": 13,
+      "declines": 13,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06059c",
+      "calls": 13,
+      "declines": 13,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "0605a2",
+      "calls": 13,
+      "declines": 13,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "0605aa",
+      "calls": 13,
+      "declines": 13,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "0605ac",
+      "calls": 38,
+      "declines": 18,
+      "accepts": 20,
+      "groups": 582,
+      "implemented_entry": true
+    },
+    {
+      "pc": "0605b2",
+      "calls": 18,
+      "declines": 18,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "0605b8",
+      "calls": 18,
+      "declines": 18,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "0605be",
+      "calls": 18,
+      "declines": 18,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "0605c6",
+      "calls": 58,
+      "declines": 33,
+      "accepts": 25,
+      "groups": 567,
+      "implemented_entry": true
+    },
+    {
+      "pc": "0605ca",
+      "calls": 33,
+      "declines": 33,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "0605d0",
+      "calls": 33,
+      "declines": 33,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "0605d6",
+      "calls": 33,
+      "declines": 33,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "0605d8",
+      "calls": 35,
+      "declines": 6,
+      "accepts": 29,
+      "groups": 474,
+      "implemented_entry": true
+    },
+    {
+      "pc": "0605de",
+      "calls": 6,
+      "declines": 6,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "0605e0",
+      "calls": 13,
+      "declines": 0,
+      "accepts": 13,
+      "groups": 120,
+      "implemented_entry": true
+    },
+    {
+      "pc": "0605e6",
+      "calls": 20,
+      "declines": 6,
+      "accepts": 14,
+      "groups": 594,
+      "implemented_entry": true
+    },
+    {
+      "pc": "0605e8",
+      "calls": 6,
+      "declines": 6,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "0605ec",
+      "calls": 6,
+      "declines": 6,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060606",
+      "calls": 12,
+      "declines": 0,
+      "accepts": 12,
+      "groups": 600,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060640",
+      "calls": 600,
+      "declines": 600,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060644",
+      "calls": 600,
+      "declines": 600,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060646",
+      "calls": 600,
+      "declines": 600,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060648",
+      "calls": 600,
+      "declines": 600,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06064c",
+      "calls": 600,
+      "declines": 600,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060652",
+      "calls": 600,
+      "declines": 600,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060656",
+      "calls": 600,
+      "declines": 600,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06065a",
+      "calls": 600,
+      "declines": 600,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060678",
+      "calls": 600,
+      "declines": 600,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06067c",
+      "calls": 600,
+      "declines": 600,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060680",
+      "calls": 600,
+      "declines": 600,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060682",
+      "calls": 88,
+      "declines": 88,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060688",
+      "calls": 600,
+      "declines": 600,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06068c",
+      "calls": 600,
+      "declines": 600,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060690",
+      "calls": 600,
+      "declines": 600,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060692",
+      "calls": 21,
+      "declines": 21,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060696",
+      "calls": 21,
+      "declines": 21,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06069c",
+      "calls": 600,
+      "declines": 600,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "0606a0",
+      "calls": 600,
+      "declines": 600,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "0606a2",
+      "calls": 600,
+      "declines": 600,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "0606a6",
+      "calls": 600,
+      "declines": 600,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "0606c6",
+      "calls": 600,
+      "declines": 600,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "0606ca",
+      "calls": 600,
+      "declines": 600,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "0606cc",
+      "calls": 600,
+      "declines": 600,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "0606fa",
+      "calls": 600,
+      "declines": 600,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "0606fe",
+      "calls": 600,
+      "declines": 600,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060700",
+      "calls": 520,
+      "declines": 520,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060702",
+      "calls": 80,
+      "declines": 80,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060706",
+      "calls": 80,
+      "declines": 80,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06070a",
+      "calls": 80,
+      "declines": 80,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06070e",
+      "calls": 80,
+      "declines": 80,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060712",
+      "calls": 157,
+      "declines": 157,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060716",
+      "calls": 80,
+      "declines": 80,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06071e",
+      "calls": 80,
+      "declines": 80,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060722",
+      "calls": 80,
+      "declines": 80,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06083c",
+      "calls": 54,
+      "declines": 17,
+      "accepts": 37,
+      "groups": 1183,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060840",
+      "calls": 17,
+      "declines": 17,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060844",
+      "calls": 0,
+      "declines": 0,
+      "accepts": 0,
+      "groups": 13,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060854",
+      "calls": 4,
+      "declines": 4,
+      "accepts": 0,
+      "groups": 9,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060858",
+      "calls": 4,
+      "declines": 4,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06085a",
+      "calls": 4,
+      "declines": 4,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06085e",
+      "calls": 4,
+      "declines": 4,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060862",
+      "calls": 4,
+      "declines": 4,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060866",
+      "calls": 4,
+      "declines": 4,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06086a",
+      "calls": 6,
+      "declines": 1,
+      "accepts": 5,
+      "groups": 12,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060870",
+      "calls": 1,
+      "declines": 1,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06087e",
+      "calls": 1,
+      "declines": 0,
+      "accepts": 1,
+      "groups": 13,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060886",
+      "calls": 0,
+      "declines": 0,
+      "accepts": 0,
+      "groups": 1,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060896",
+      "calls": 1,
+      "declines": 1,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06089c",
+      "calls": 1,
+      "declines": 0,
+      "accepts": 1,
+      "groups": 1,
+      "implemented_entry": true
+    },
+    {
+      "pc": "0608a0",
+      "calls": 1,
+      "declines": 1,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "0608a6",
+      "calls": 1,
+      "declines": 0,
+      "accepts": 1,
+      "groups": 1,
+      "implemented_entry": true
+    },
+    {
+      "pc": "0608aa",
+      "calls": 1,
+      "declines": 1,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "0608ae",
+      "calls": 1,
+      "declines": 0,
+      "accepts": 1,
+      "groups": 1,
+      "implemented_entry": true
+    },
+    {
+      "pc": "0608b0",
+      "calls": 0,
+      "declines": 0,
+      "accepts": 0,
+      "groups": 13,
+      "implemented_entry": true
+    },
+    {
+      "pc": "0608b8",
+      "calls": 0,
+      "declines": 0,
+      "accepts": 0,
+      "groups": 1,
+      "implemented_entry": true
+    },
+    {
+      "pc": "0608bc",
+      "calls": 1,
+      "declines": 1,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "0608c2",
+      "calls": 1,
+      "declines": 0,
+      "accepts": 1,
+      "groups": 1,
+      "implemented_entry": true
+    },
+    {
+      "pc": "0608c6",
+      "calls": 1,
+      "declines": 1,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "0608ca",
+      "calls": 1,
+      "declines": 0,
+      "accepts": 1,
+      "groups": 1,
+      "implemented_entry": true
+    },
+    {
+      "pc": "0608cc",
+      "calls": 1,
+      "declines": 1,
+      "accepts": 0,
+      "groups": 12,
+      "implemented_entry": true
+    },
+    {
+      "pc": "0608d2",
+      "calls": 1,
+      "declines": 1,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "0608e8",
+      "calls": 1,
+      "declines": 0,
+      "accepts": 1,
+      "groups": 13,
+      "implemented_entry": true
+    },
+    {
+      "pc": "06090a",
+      "calls": 189,
+      "declines": 160,
+      "accepts": 29,
+      "groups": 1040,
+      "implemented_entry": true
+    },
+    {
+      "pc": "06090e",
+      "calls": 160,
+      "declines": 160,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060912",
+      "calls": 160,
+      "declines": 160,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060914",
+      "calls": 160,
+      "declines": 160,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060916",
+      "calls": 160,
+      "declines": 160,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06091a",
+      "calls": 160,
+      "declines": 160,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06091c",
+      "calls": 160,
+      "declines": 160,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06091e",
+      "calls": 160,
+      "declines": 160,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060922",
+      "calls": 160,
+      "declines": 160,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060926",
+      "calls": 160,
+      "declines": 160,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06092c",
+      "calls": 283,
+      "declines": 67,
+      "accepts": 216,
+      "groups": 1133,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060930",
+      "calls": 67,
+      "declines": 67,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060934",
+      "calls": 67,
+      "declines": 67,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060938",
+      "calls": 67,
+      "declines": 67,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06093a",
+      "calls": 67,
+      "declines": 67,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06093e",
+      "calls": 95,
+      "declines": 0,
+      "accepts": 95,
+      "groups": 1200,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060968",
+      "calls": 44,
+      "declines": 44,
+      "accepts": 0,
+      "groups": 436,
+      "implemented_entry": true
+    },
+    {
+      "pc": "06096c",
+      "calls": 44,
+      "declines": 44,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060970",
+      "calls": 44,
+      "declines": 44,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060974",
+      "calls": 44,
+      "declines": 44,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06097a",
+      "calls": 44,
+      "declines": 44,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06097e",
+      "calls": 44,
+      "declines": 44,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060980",
+      "calls": 44,
+      "declines": 44,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060982",
+      "calls": 44,
+      "declines": 44,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060986",
+      "calls": 44,
+      "declines": 44,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06098c",
+      "calls": 67,
+      "declines": 19,
+      "accepts": 48,
+      "groups": 461,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060990",
+      "calls": 19,
+      "declines": 19,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060992",
+      "calls": 19,
+      "declines": 19,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060994",
+      "calls": 19,
+      "declines": 19,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060998",
+      "calls": 19,
+      "declines": 19,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "06099a",
+      "calls": 0,
+      "declines": 0,
+      "accepts": 0,
+      "groups": 1,
+      "implemented_entry": true
+    },
+    {
+      "pc": "06099c",
+      "calls": 50,
+      "declines": 19,
+      "accepts": 31,
+      "groups": 461,
+      "implemented_entry": true
+    },
+    {
+      "pc": "0609a0",
+      "calls": 19,
+      "declines": 19,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "0609a6",
+      "calls": 35,
+      "declines": 0,
+      "accepts": 35,
+      "groups": 480,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060b30",
+      "calls": 40,
+      "declines": 40,
+      "accepts": 0,
+      "groups": 80,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060b34",
+      "calls": 40,
+      "declines": 40,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060b36",
+      "calls": 40,
+      "declines": 40,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060b3a",
+      "calls": 40,
+      "declines": 40,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060b3e",
+      "calls": 40,
+      "declines": 40,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060b42",
+      "calls": 40,
+      "declines": 40,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060b48",
+      "calls": 40,
+      "declines": 40,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060b4c",
+      "calls": 40,
+      "declines": 40,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060b50",
+      "calls": 40,
+      "declines": 40,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060b54",
+      "calls": 40,
+      "declines": 40,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060b58",
+      "calls": 40,
+      "declines": 40,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060b5e",
+      "calls": 40,
+      "declines": 40,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060b64",
+      "calls": 52,
+      "declines": 5,
+      "accepts": 47,
+      "groups": 115,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060b68",
+      "calls": 5,
+      "declines": 5,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060b6c",
+      "calls": 5,
+      "declines": 5,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060b6e",
+      "calls": 0,
+      "declines": 0,
+      "accepts": 0,
+      "groups": 2,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060b80",
+      "calls": 0,
+      "declines": 0,
+      "accepts": 0,
+      "groups": 2,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060b86",
+      "calls": 9,
+      "declines": 0,
+      "accepts": 9,
+      "groups": 120,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060cbe",
+      "calls": 201,
+      "declines": 199,
+      "accepts": 2,
+      "groups": 401,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060cc2",
+      "calls": 199,
+      "declines": 199,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060cc6",
+      "calls": 199,
+      "declines": 199,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060ccc",
+      "calls": 199,
+      "declines": 199,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060cd2",
+      "calls": 199,
+      "declines": 199,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060cd4",
+      "calls": 199,
+      "declines": 199,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060cd8",
+      "calls": 199,
+      "declines": 199,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060cdc",
+      "calls": 199,
+      "declines": 199,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060ce0",
+      "calls": 199,
+      "declines": 199,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060ce2",
+      "calls": 199,
+      "declines": 199,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060ce4",
+      "calls": 199,
+      "declines": 199,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060ce8",
+      "calls": 239,
+      "declines": 27,
+      "accepts": 212,
+      "groups": 573,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060cec",
+      "calls": 27,
+      "declines": 27,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060cee",
+      "calls": 27,
+      "declines": 27,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060cf0",
+      "calls": 27,
+      "declines": 27,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060cf4",
+      "calls": 27,
+      "declines": 27,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060cfa",
+      "calls": 27,
+      "declines": 27,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060d00",
+      "calls": 27,
+      "declines": 27,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060d06",
+      "calls": 52,
+      "declines": 25,
+      "accepts": 27,
+      "groups": 575,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060d0c",
+      "calls": 25,
+      "declines": 25,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060d10",
+      "calls": 25,
+      "declines": 25,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060d14",
+      "calls": 25,
+      "declines": 25,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060d18",
+      "calls": 25,
+      "declines": 25,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060d1a",
+      "calls": 9,
+      "declines": 9,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060d1c",
+      "calls": 2,
+      "declines": 2,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060d1e",
+      "calls": 9,
+      "declines": 9,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060d22",
+      "calls": 9,
+      "declines": 9,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060d28",
+      "calls": 27,
+      "declines": 2,
+      "accepts": 25,
+      "groups": 598,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060d2c",
+      "calls": 2,
+      "declines": 2,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060d2e",
+      "calls": 85,
+      "declines": 76,
+      "accepts": 9,
+      "groups": 517,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060d32",
+      "calls": 76,
+      "declines": 76,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060d36",
+      "calls": 76,
+      "declines": 76,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060d3c",
+      "calls": 76,
+      "declines": 76,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060d42",
+      "calls": 76,
+      "declines": 76,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060d44",
+      "calls": 76,
+      "declines": 76,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060d48",
+      "calls": 76,
+      "declines": 76,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060d4c",
+      "calls": 76,
+      "declines": 76,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060d50",
+      "calls": 76,
+      "declines": 76,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060d54",
+      "calls": 76,
+      "declines": 76,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060d56",
+      "calls": 76,
+      "declines": 76,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060d58",
+      "calls": 76,
+      "declines": 76,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060d5c",
+      "calls": 76,
+      "declines": 76,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060d62",
+      "calls": 127,
+      "declines": 45,
+      "accepts": 82,
+      "groups": 548,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060d66",
+      "calls": 45,
+      "declines": 45,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060d68",
+      "calls": 45,
+      "declines": 45,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060d6a",
+      "calls": 45,
+      "declines": 45,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060d6e",
+      "calls": 45,
+      "declines": 45,
+      "accepts": 0,
+      "groups": 0,
+      "implemented_entry": false
+    },
+    {
+      "pc": "060d74",
+      "calls": 78,
+      "declines": 0,
+      "accepts": 78,
+      "groups": 593,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060d76",
+      "calls": 0,
+      "declines": 0,
+      "accepts": 0,
+      "groups": 7,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060d86",
+      "calls": 0,
+      "declines": 0,
+      "accepts": 0,
+      "groups": 7,
+      "implemented_entry": true
+    },
+    {
+      "pc": "060d90",
+      "calls": 1,
+      "declines": 0,
+      "accepts": 1,
+      "groups": 7,
+      "implemented_entry": true
+    }
+  ],
+  "unsupported_entry_attempts": 23607,
+  "unsupported_entry_declines": 23607,
+  "commands": {
+    "oracle": [
+      "/tmp/cliffanger_region_8193/delivery_smoke/verification_binaries/oracles/portable_control",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/work/evidence/r03/route/76201_active.erb",
+      "76201",
+      "76841",
+      "/tmp/cliffanger_region_8193/delivery_smoke/profile_results/f7/oracle"
+    ],
+    "profile": [
+      "/tmp/cliffanger_region_8193/delivery_smoke/profile_build/profile",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/work/evidence/r03/route/76201_active.erb",
+      "76201",
+      "76841",
+      "/tmp/cliffanger_region_8193/delivery_smoke/profile_results/f7/profile"
+    ]
+  },
+  "cwd": "/workspace/scratch/5ff592c17efa/performance_recovery/work",
+  "run_info": {
+    "oracle": {
+      "overlay_active_at_end": true,
+      "terminal_tick": 76841
+    },
+    "profile": {
+      "overlay_active_at_end": true,
+      "terminal_tick": 76841
+    }
+  },
+  "build_receipt_sha256": "5763cb0ddde6664080db3cf89fe4a8d00ca3cb6342e38e9f1276c55fd47b3f18",
+  "baseline_receipt_sha256": "42f2cbba4264fcace968c7cf947f5f794f3e5600a366094d10734a15af8b5ec6",
+  "baseline_binary_sha256": "4f425560ccc6f97b98972c27e136d7dd8829d87a68fd4917b4e3faebafb375df",
+  "profile_binary_sha256": "0de1f8d183091e1d23c77aac7d0d749cc74a57ae4e01254c1cc63d7b0993798e",
+  "baseline_pins_sha256": "ef2f4be0d8ef6d15adfc6db5b81e828e0ac2c57ae887f3b76f34409da9ed8c2d",
+  "variant_manifest_sha256": "0041be056a59faa4258b6171abd1f91901ff686986d681312dfa5e20e5377aea",
+  "count_files_sha256": {
+    "profile.post_counts.json": "37d22156b7bc63cb7337025d6b18cb7f0bef288094c9b278fbafe54df9ca5593",
+    "profile.native_pcs.tsv": "696320f1f22a71262c68e850c53085a560a75b64597f02f4637ee55651c8db23"
+  },
+  "scope": "Explicit post-optimization work counts; unchanged full-state expectations. No host timing or work percentage is Saturn performance."
+}

@@ -1,0 +1,43 @@
+{
+  "files": {
+    "er_native_object_heads.inc": "2d5c7567279c03d6845d74c40f63df420860c7e3063eb9ea03ec8e2c5bd97776",
+    "er_native_object_heads.manifest.json": "8416ad3de21148a60e396000dd8ce72819bd26c735627bbb913586c0460b6758",
+    "er_native_objects_actor_words.inc": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+    "make_object_heads.py": "8d1d8d76e0364e7147ed0d9b482add9200dc6adaa5b3acc96c929a3c0b8c0c7c",
+    "heads_oracle.c": "b3105d63dce9574d7299443713995abdaf702abf1ce8eaa2e84189ffc8ac4ba2",
+    "run_heads_oracle.py": "4d05bbc4cfcbd71a800d40cbeb24077b1edfedcf918d831583874c5a23820124",
+    "README_HEADS.md": "321fb42cee3206d52c3027f7e64c7a27f7a27b28a8edb639bb6b244fb74390cf"
+  },
+  "runs": {
+    "heads_red_stub": {
+      "receipt_sha256": "628df173e8f1b076780267b796773e435ce755343b81f55976a1b7a936d82b5a",
+      "returncode": 1,
+      "expected_returncode": 1,
+      "stdout": "",
+      "stderr": "membership mismatch pc=00060510 got=0 expected=1\n"
+    },
+    "heads_green": {
+      "receipt_sha256": "770c683253c855e76680bcf9f318d8f79d494de8fe2e6c24946fd39c9e545655",
+      "returncode": 0,
+      "expected_returncode": 0,
+      "stdout": "{\"cases\":2399100,\"accepts\":85,\"safe_table_reads\":1096,\"table_bytes\":137,\"reference_heads\":78}\n",
+      "stderr": ""
+    },
+    "heads_negative_missing": {
+      "receipt_sha256": "f7cf3a4517a9802cb59298705771f622f705bc817a9d0453d659bbecc639e0bd",
+      "returncode": 1,
+      "expected_returncode": 1,
+      "stdout": "",
+      "stderr": "membership mismatch pc=0006090a got=0 expected=1\n"
+    },
+    "heads_negative_extra": {
+      "receipt_sha256": "a107ce348f7806138b244807ab96d260700f1f9334597b5e9fe375b0d17d62ba",
+      "returncode": 1,
+      "expected_returncode": 1,
+      "stdout": "",
+      "stderr": "membership mismatch pc=00060512 got=1 expected=0\n"
+    }
+  },
+  "product_source_modified": false,
+  "body_headers_modified": false
+}

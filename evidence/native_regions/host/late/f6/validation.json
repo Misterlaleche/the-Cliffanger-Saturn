@@ -1,0 +1,108 @@
+{
+  "format": "edrandy-native-regions-full-host-window-v1",
+  "phase": 6,
+  "checkpoint": "68400_sample",
+  "checkpoint_sha256": "23fc0ff35469ad005a8f1ef577049928b3aa3774a834fec8a7d3deef1f60e09b",
+  "original_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "performance_control_commit": "808d2ea8141cf960d965a2dd16e493b5a01f7258",
+  "start": 68400,
+  "end": 69040,
+  "warmup_jobs": 40,
+  "measured_jobs": 600,
+  "joined_states": 640,
+  "schema": {
+    "cpu": 146,
+    "cpu_extra": 68,
+    "board": 53336,
+    "ports": 512,
+    "device": 24,
+    "map_dirty": 32,
+    "row_dirty": 16,
+    "pal_dirty": 8,
+    "pal_generation": 4,
+    "raster": 550,
+    "visible_rows": 2048,
+    "board_ram_offset": 32800
+  },
+  "frame_bytes": 56744,
+  "different_states": 0,
+  "first_differences": [],
+  "exit_codes": {
+    "baseline": 0,
+    "candidate": 0
+  },
+  "stream_sha256": {
+    "baseline": "cb01b2d404c61ab9f7721b1211b695e173ac04854132ed809dce0cdb294f941a",
+    "candidate": "cb01b2d404c61ab9f7721b1211b695e173ac04854132ed809dce0cdb294f941a"
+  },
+  "measured_stream_sha256": {
+    "baseline": "94a3e3f16bd0b2fde0f711556266b014caf529c73c872ae0604af1affadf99f4",
+    "candidate": "94a3e3f16bd0b2fde0f711556266b014caf529c73c872ae0604af1affadf99f4"
+  },
+  "binary_sha256": {
+    "baseline": "f876cb04aef977b277231f659571b38f08b5976a632bc2d25b142ca3d15853e5",
+    "candidate": "dfc5d17579137fd2a045157506c4886e3a15c1a185deb83d9f7ac32cedaaafaa"
+  },
+  "commands": {
+    "baseline": [
+      "/workspace/scratch/5ff592c17efa/performance_recovery/generic_profile/baseline",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/evidence/r03/route/68400_sample.erb",
+      "68400",
+      "69040",
+      "/tmp/cliffanger_region_8193/host/objects_actor_words_v3_windows/f6/baseline"
+    ],
+    "candidate": [
+      "/tmp/cliffanger_region_8193/host/objects_actor_words_v3/replay",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/evidence/r03/route/68400_sample.erb",
+      "68400",
+      "69040",
+      "/tmp/cliffanger_region_8193/host/objects_actor_words_v3_windows/f6/candidate"
+    ]
+  },
+  "final_erb_sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+  "expected_erb_sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+  "run_info": {
+    "overlay_active_at_end": true,
+    "terminal_tick": 69040,
+    "native_object_groups": {
+      "394512": 1112,
+      "394528": 1200,
+      "395324": 1200,
+      "395530": 1101,
+      "395564": 1190,
+      "395582": 1200,
+      "395834": 436,
+      "395916": 517,
+      "395936": 596,
+      "395946": 600,
+      "394532": 1199,
+      "394546": 1174,
+      "394586": 582,
+      "394614": 1101,
+      "394630": 1200,
+      "394634": 1196,
+      "394646": 1062,
+      "394694": 1113,
+      "394712": 1198,
+      "394758": 1200,
+      "395624": 552,
+      "395660": 586,
+      "395676": 488,
+      "395686": 600,
+      "394668": 582,
+      "394726": 1036,
+      "395876": 456,
+      "394564": 479,
+      "395332": 4,
+      "395348": 3,
+      "395370": 4,
+      "395390": 4,
+      "395440": 3,
+      "395468": 4,
+      "395496": 4
+    }
+  },
+  "native_group_admission_passed": true,
+  "scope": "Full CPU/raw latches/Board/devices/dirty/palette/raster host states; not native timing or campaign continuity.",
+  "passed": true
+}

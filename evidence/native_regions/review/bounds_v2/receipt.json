@@ -1,0 +1,44 @@
+{
+  "command": [
+    "cc",
+    "-O2",
+    "-std=gnu99",
+    "-DER_TRANSLATE",
+    "-DER34_DISABLE_CPU",
+    "-I/workspace/scratch/8193d2d3004a/independent_review/bounds_v2",
+    "-I/workspace/scratch/8193d2d3004a/independent_review",
+    "-I/workspace/scratch/8193d2d3004a/source/project/logic",
+    "-I/workspace/scratch/8193d2d3004a/source/project/logic/core/include",
+    "/workspace/scratch/8193d2d3004a/independent_review/bounds_v2/oracle.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/m68k.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_arith.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_bit.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_control.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_logic.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_move.c",
+    "-o",
+    "/workspace/scratch/8193d2d3004a/independent_review/bounds_v2/oracle"
+  ],
+  "run": [
+    "/workspace/scratch/8193d2d3004a/independent_review/bounds_v2/oracle"
+  ],
+  "cwd": "/workspace/scratch/8193d2d3004a/source",
+  "control_source": "/workspace/scratch/5ff592c17efa/performance_recovery/work",
+  "returncode": 0,
+  "stdout": "{\"cases\":363636,\"hits\":299376,\"declines\":64260,\"original_steps\":1469828,\"groups\":76,\"group_heads\":[\"060510\",\"060520\",\"060524\",\"06052c\",\"060530\",\"060532\",\"060544\",\"06055a\",\"060576\",\"060586\",\"06058a\",\"060596\",\"0605ac\",\"0605c0\",\"0605c6\",\"0605d8\",\"0605e0\",\"0605e6\",\"0605ee\",\"060602\",\"060606\",\"06083c\",\"060844\",\"06084e\",\"060854\",\"06086a\",\"06087e\",\"060886\",\"06089c\",\"0608a6\",\"0608ae\",\"0608b0\",\"0608b8\",\"0608c2\",\"0608ca\",\"0608cc\",\"0608d4\",\"0608de\",\"0608e6\",\"0608e8\",\"0608f0\",\"0608fa\",\"060908\",\"06090a\",\"06092c\",\"06093e\",\"060968\",\"06098c\",\"06099a\",\"06099c\",\"0609a6\",\"060a3a\",\"060a64\",\"060a8c\",\"060aa0\",\"060aaa\",\"060b30\",\"060b64\",\"060b6e\",\"060b80\",\"060b86\",\"060ba8\",\"060bc6\",\"060bd4\",\"060bec\",\"060bfc\",\"060c04\",\"060c1c\",\"060cbe\",\"060d06\",\"060d28\",\"060d2e\",\"060d74\",\"060d76\",\"060d86\",\"060d90\"]}\n",
+  "stderr": "",
+  "source_unchanged": true,
+  "input_unchanged": true,
+  "inputs_manifest_sha256": "61de43d13b60b4d66cf29e2dd81354ab3c1acf8563270d6cd9224bbdee461192",
+  "inputs": {
+    "er_native_objects.inc": "94332763fac434521796622cbb336a21bf18588de401aef7f88f733593fe18cb",
+    "oracle.c": "95c3784887e7e74c5452b3ce790257194579dce9f06ee8e19675efa0ece45992",
+    "oracle_fast.inc": "5896196a9b07c7def7e3ecbf6d5722b77c0d24e14ed11b8e998cb4f9fdbaa34c",
+    "oracle_board.inc": "82cedea123b056e05eea323d7d72079b704c5b2a289ddf0836c47b83c4cd101e"
+  },
+  "decoder_sha256": "72c2c28092728e049f242e4afbcdf1065b048fa723cbb7eeaf9d1f42cf3b4ca1",
+  "rom_sha256": "899cda0a02f78a2adca384162d868a86c0523e904f99f68b64bcdab308538ffe",
+  "mutant": null,
+  "header_sha256": "94332763fac434521796622cbb336a21bf18588de401aef7f88f733593fe18cb",
+  "oracle_sha256": "95c3784887e7e74c5452b3ce790257194579dce9f06ee8e19675efa0ece45992"
+}

@@ -1,0 +1,37 @@
+{
+  "format": "cliffanger-selected-final-v3-post-profile-files-v1",
+  "files": {
+    "build_post_profile.py": {
+      "bytes": 9381,
+      "sha256": "64e25ba5720c560920306f02d1a300ff7044dc8cfd4dc88f0b65cb9d78ec4a4c"
+    },
+    "run_post_profile.py": {
+      "bytes": 11062,
+      "sha256": "eeb431402bf9f39c73aee86726a4e4151a190f58dca76aa78f8b12e94beb709b"
+    },
+    "post_counters.h": {
+      "bytes": 4789,
+      "sha256": "8cf35978a60b5f34af0e47c4528fe177741ef790fa756713e5aaf79f395ed542"
+    },
+    "variant_final.json": {
+      "bytes": 1093,
+      "sha256": "0041be056a59faa4258b6171abd1f91901ff686986d681312dfa5e20e5377aea"
+    },
+    "FINAL_COMPARISON.json": {
+      "bytes": 109877,
+      "sha256": "2f97dc110b5b63f0c29e7c40087d2311df085c9a9dd391d3e331f6b78d15b925"
+    },
+    "FINAL_RESULTS.md": {
+      "bytes": 4559,
+      "sha256": "1126cd72b70c5b66230094e5cedfebe24b25f1fbaf52eb08df0b5ae0e98c1a61"
+    },
+    "PORTABILITY.md": {
+      "bytes": 3212,
+      "sha256": "e96bbd154b81a3eff0f44445ddb4d4dc8ebf07cfa7fe8fc8cac170c6c7d7650f"
+    },
+    "PORTABILITY_RESULT.json": {
+      "bytes": 3741,
+      "sha256": "4ff2eb211738ac42ec015c9812e2d2a363aedf13835ec97b257a9b2cdbe3308e"
+    }
+  }
+}

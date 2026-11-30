@@ -1,0 +1,69 @@
+{
+  "scope": "Independent frozen V4-to-V5 delta and linked-code review; no emulator.",
+  "production_sources": {
+    "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er_native_objects.inc": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+    "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er_native_object_heads.inc": "0b2810c7b51e5a7c665988a154fa60fc908ae9fd4d686ba9aae182c21379e4f3",
+    "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er_local_fast.inc": "951d8a544fa0c704bbd10e53cc8c6784d8afafd796b279028450b95d30526e9c"
+  },
+  "reverse_only_comment_masks_and_expression_recovers_v4_header": true,
+  "masks_equal_unsigned_powers_of_two_for_all_eight_indices": true,
+  "kernel_and_run_integration_byte_identical_to_v4": true,
+  "generator_reproduction_matches": true,
+  "generator_command": [
+    "python3",
+    "/workspace/scratch/8193d2d3004a/independent_review/v5/make_object_heads_masks.py",
+    "--base",
+    "/workspace/scratch/8193d2d3004a/independent_review/v4/er_native_object_heads.inc",
+    "--output",
+    "/workspace/scratch/8193d2d3004a/independent_review/v5/generated_heads.inc"
+  ],
+  "same_membership_oracle_result": {
+    "cases": 2399100,
+    "accepts": 85,
+    "safe_table_reads": 1096,
+    "table_bytes": 137,
+    "reference_heads": 78
+  },
+  "upstream_negative_controls": {
+    "missing": {
+      "returncode": 1,
+      "stderr": "membership mismatch pc=0006090a got=0 expected=1\n"
+    },
+    "extra": {
+      "returncode": 1,
+      "stderr": "membership mismatch pc=00060512 got=1 expected=0\n"
+    }
+  },
+  "selector_has_zero_shift_helper_calls": true,
+  "selector_uses_two_byte_loads_then_tst": true,
+  "selector_assembly": "\tbf.s\t.L2645\n\tmov.l\t@(28,r15),r1\n\tmov\t#7,r2\n\tshlr2\tr3\n\tshlr\tr1\n\tand\tr2,r1\n\tmov.l\t.L3371,r2\n\tmov\tr1,r0\n\tmov.l\t.L3372,r1\n\tshlr2\tr3\n\tmov.b\t@(r0,r2),r2\n\tmov\tr3,r0\n\tmov.b\t@(r0,r1),r1\n\ttst\tr1,r2\n\tbt.s\t.L3745\n\tmov.l\t@(28,r15),r0\n",
+  "remaining_generic_shift_helpers_outside_selector_not_removed": true,
+  "assembly_sha256": "a5ee130cc1365050b6acbda1579ac73ec72fea4aeecd3ff16bff16c6ff801240",
+  "compiled_source_identity_matches": true,
+  "compiled_build_receipt_sha256": "cd3206a329988e31d7729f685676903a4d3782049fff6beef8abebe4b19180c8",
+  "elf_sha256": "c9aa003defc5ed5eb9f94bc98029b342e66457d765fc28615994498ac90839ff",
+  "selected_symbols": [
+    "   304: 060156f8 12532 FUNC    LOCAL  DEFAULT    2 _er_native_objects",
+    "   311: 06067968   137 OBJECT  LOCAL  DEFAULT    3 _er_native_object_head_bits",
+    "   578: 060607e8     8 OBJECT  GLOBAL HIDDEN     3 _er_native_object_head_masks.lto_priv.313",
+    "   580: 0601a1d0  6830 FUNC    GLOBAL HIDDEN     2 _er09_run.lto_priv.309"
+  ],
+  "memory_admission": {
+    "program_end": "0x60dda00",
+    "engine_work_start": "0x60e0000",
+    "engine_work_end": "0x60ef9a8",
+    "middle_bytes": 9728,
+    "auxiliary_bytes": 49744,
+    "trace_allocation_bytes": 0,
+    "snapshot_allocation_bytes": 27300,
+    "diagnostic_phase1_trace_disabled": true,
+    "legacy_phase1_trace_omitted": true,
+    "passed": true,
+    "remaining_middle_auxiliary": [
+      9728,
+      22444
+    ],
+    "scope": "Linked WRAM admission; actual allocation is checked separately in native F5 observations."
+  },
+  "review_result": "No semantic or identity blocker found. V5 removes the selector shift-helper call as intended. Native performance remains a separate gate."
+}

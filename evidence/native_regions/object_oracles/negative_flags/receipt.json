@@ -1,0 +1,41 @@
+{
+  "command": [
+    "cc",
+    "-O2",
+    "-std=gnu99",
+    "-DER_TRANSLATE",
+    "-DER34_DISABLE_CPU",
+    "-I/workspace/scratch/8193d2d3004a/object_native/negative_flags",
+    "-I/workspace/scratch/8193d2d3004a/object_native",
+    "-I/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic",
+    "-I/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/include",
+    "/workspace/scratch/8193d2d3004a/object_native/negative_flags/oracle.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/m68k.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/ops_arith.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/ops_bit.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/ops_control.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/ops_logic.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/ops_move.c",
+    "-o",
+    "/workspace/scratch/8193d2d3004a/object_native/negative_flags/oracle"
+  ],
+  "run": [
+    "/workspace/scratch/8193d2d3004a/object_native/negative_flags/oracle",
+    "smoke"
+  ],
+  "cwd": "/workspace/scratch/5ff592c17efa/performance_recovery/work",
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "mismatch start=06090a variant=1 ccr=31 budget=145 end=06092c/06092c debt=-19/-19 sr=2700/2710 events=14/14\n",
+  "source_unchanged": true,
+  "input_unchanged": true,
+  "inputs": {
+    "er_native_objects.inc": "55347830c0f9118db0881f3f8bca06268fd1907c431371ee34ccd94a26ced056",
+    "oracle.c": "bf721e0407b56d2b16a07a5232bfe5be18a4b9f2d9a9fe474a81f2f3da8de3cf",
+    "oracle_fast.inc": "5896196a9b07c7def7e3ecbf6d5722b77c0d24e14ed11b8e998cb4f9fdbaa34c",
+    "oracle_board.inc": "0dc1817d398b427403a747d1dbaf0836671e6a35612d45373494578416b7b16e"
+  },
+  "mutant": "flags",
+  "header_sha256": "55347830c0f9118db0881f3f8bca06268fd1907c431371ee34ccd94a26ced056",
+  "oracle_sha256": "bf721e0407b56d2b16a07a5232bfe5be18a4b9f2d9a9fe474a81f2f3da8de3cf"
+}

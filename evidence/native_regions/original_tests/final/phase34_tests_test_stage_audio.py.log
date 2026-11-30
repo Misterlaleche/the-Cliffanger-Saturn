@@ -1,0 +1,16 @@
+test_changed_oki_rom_with_original_huc_rom_rejected (test_stage_audio.AudioRebuildIntegrityTests.test_changed_oki_rom_with_original_huc_rom_rejected) ... ok
+test_input_directories_and_symlink_alias_are_rejected_before_output_creation (test_stage_audio.AudioRebuildIntegrityTests.test_input_directories_and_symlink_alias_are_rejected_before_output_creation) ... ok
+test_late_generation_error_keeps_old_output_whole (test_stage_audio.AudioRebuildIntegrityTests.test_late_generation_error_keeps_old_output_whole) ... ok
+test_modified_capture_receipt_rejected_even_when_it_is_valid_json (test_stage_audio.AudioRebuildIntegrityTests.test_modified_capture_receipt_rejected_even_when_it_is_valid_json) ... ok
+test_valid_bank_and_wav_with_changed_payload_are_rejected (test_stage_audio.AudioRebuildIntegrityTests.test_valid_bank_and_wav_with_changed_payload_are_rejected) ... ok
+test_valid_foreign_capture_and_wrong_emulator_version_are_rejected (test_stage_audio.AudioRebuildIntegrityTests.test_valid_foreign_capture_and_wrong_emulator_version_are_rejected) ... ok
+test_command_api_preserves_raw_bytes_and_distinguishes_music_and_effects (test_stage_audio.StageAudioTests.test_command_api_preserves_raw_bytes_and_distinguishes_music_and_effects) ... ok
+test_malformed_bank_is_rejected (test_stage_audio.StageAudioTests.test_malformed_bank_is_rejected) ... ok
+test_new_track_is_sector_aligned_dual_mono_from_original_device (test_stage_audio.StageAudioTests.test_new_track_is_sector_aligned_dual_mono_from_original_device) ... ok
+test_resident_effects_are_complete_for_the_route_and_fit_scsp (test_stage_audio.StageAudioTests.test_resident_effects_are_complete_for_the_route_and_fit_scsp) ... ok
+test_streamed_full_install_and_tail_safe_retry_with_actual_banks (test_stage_audio.StageAudioTests.test_streamed_full_install_and_tail_safe_retry_with_actual_banks) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 2.333s
+
+OK

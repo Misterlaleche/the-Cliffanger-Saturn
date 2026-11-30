@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "receipt": "/tmp/cliffanger_region_8193/original_contract_object_01/receipt.json",
+  "receipt_sha256": "f9d1d009f21f5b29fe0ad38c131495ccac8b6af90a87dc3a2982d82653b66247",
+  "source_inputs_unchanged": true,
+  "original_fixture_expectations_unchanged": true,
+  "configurations": [
+    {
+      "name": "probe_default",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "binary_sha256": "af75eff97ac3cd8c812650e918fabdf6b46104663b9f987fb04746a52e7f32cc"
+    },
+    {
+      "name": "probe_trusted",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "binary_sha256": "e2494f93a6f5d571d05310a3f021b0c5fbd0970e57c7f3905feb2f1526bc28ff"
+    },
+    {
+      "name": "probe_disabled",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "binary_sha256": "e2993b797a3131404b1fca0d3ba4789f1b75b99ef3321beda1234dffd0d6b5cb"
+    },
+    {
+      "name": "gateway_default",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "binary_sha256": "035331ef495dbd62609cc568836a4079f90adc2ab4fa0555aedd217301375c37"
+    },
+    {
+      "name": "gateway_trusted",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "binary_sha256": "f2db66d93dde551690211ec1caca0317c24b0096ef58f99f684ba20f13c2ef18"
+    },
+    {
+      "name": "actor_gateway_default",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "binary_sha256": "09bcfa481f8c1e2c962fb4d4bdb6bd9228b76f50ba9037667b1c9e8e4c8c11d2"
+    },
+    {
+      "name": "actor_gateway_trusted",
+      "compile_exit": 0,
+      "run_exit": 0,
+      "binary_sha256": "0b10f7144c5a261b32a30d78e4a3ead1d5a088f171d527f5c24ce57f45fedb63"
+    }
+  ]
+}

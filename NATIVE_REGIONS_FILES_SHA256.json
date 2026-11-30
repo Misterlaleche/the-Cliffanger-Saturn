@@ -1,0 +1,16 @@
+{
+  "format": "edrandy-r07-native-objects-selected-files-v1",
+  "performance_control_commit": "808d2ea8141cf960d965a2dd16e493b5a01f7258",
+  "semantic_reference_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "selected_variant": "objects_actor_words_v3_without_exact_head_filter",
+  "files": {
+    "phase567/cpu/er_local_fast.inc": {
+      "bytes": 29980,
+      "sha256": "28eb8d8972d288370e2e34a9a394a1696c2919dfeb618a58442f33cb68139ba4"
+    },
+    "phase567/cpu/er_native_objects.inc": {
+      "bytes": 21162,
+      "sha256": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852"
+    }
+  }
+}

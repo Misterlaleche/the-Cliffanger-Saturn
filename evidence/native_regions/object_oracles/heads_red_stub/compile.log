@@ -1,0 +1,3 @@
+/workspace/scratch/8193d2d3004a/object_native/heads_red_stub/heads_oracle.c:34:17: warning: ‘checked_byte’ defined but not used [-Wunused-function]
+   34 | static unsigned checked_byte(unsigned index)
+      |                 ^~~~~~~~~~~~

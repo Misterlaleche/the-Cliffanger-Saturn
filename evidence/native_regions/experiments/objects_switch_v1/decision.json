@@ -1,0 +1,8 @@
+{
+  "status": "rejected",
+  "reason": "Native F7 logic regressed 1.1122756009330992 percent; presentation regressed 1.098297638660084 percent",
+  "semantics": "Native terminal ERB exact; 11720 full host states,1920 disabled,193 original tests and callback contracts pass",
+  "performance_control_commit": "808d2ea8141cf960d965a2dd16e493b5a01f7258",
+  "kernel_sha256": "463848f703e69cb1689aab3b7071c6d9c4746929851b5844dfba7ee7a5ee6ded",
+  "next_hypothesis": "Reduce per-group switch selection using direct edges within the same bounded native object region; retain identical state/access oracle."
+}

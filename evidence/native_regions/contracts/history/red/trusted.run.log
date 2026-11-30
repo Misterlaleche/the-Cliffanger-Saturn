@@ -1,0 +1,2 @@
+object admission contract: publication=1 groups=0 expected=1
+trusted: /tmp/cliffanger_region_8193/object_contract_red_01/object_contract_probe.c:119: object_publication_case: Assertion `0' failed.

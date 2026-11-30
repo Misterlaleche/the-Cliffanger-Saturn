@@ -1,0 +1,45 @@
+{
+  "command": [
+    "cc",
+    "-O2",
+    "-std=gnu99",
+    "-DER_TRANSLATE",
+    "-DER34_DISABLE_CPU",
+    "-I/workspace/scratch/8193d2d3004a/object_native/direct_negative_flags",
+    "-I/workspace/scratch/8193d2d3004a/object_native",
+    "-I/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic",
+    "-I/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/include",
+    "/workspace/scratch/8193d2d3004a/object_native/direct_negative_flags/oracle.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/m68k.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/ops_arith.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/ops_bit.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/ops_control.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/ops_logic.c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/src/m68k/ops_move.c",
+    "-o",
+    "/workspace/scratch/8193d2d3004a/object_native/direct_negative_flags/oracle"
+  ],
+  "run": [
+    "/workspace/scratch/8193d2d3004a/object_native/direct_negative_flags/oracle",
+    "smoke"
+  ],
+  "cwd": "/workspace/scratch/5ff592c17efa/performance_recovery/work",
+  "control_source": "/workspace/scratch/5ff592c17efa/performance_recovery/work",
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "mismatch start=06090a variant=1 ccr=31 budget=145 scenario=0 end=06092c/06092c ppc=060926/060926 ir=026d/026d debt=-19/-19 sr=2700/2710 events=14/14\n",
+  "source_unchanged": true,
+  "input_unchanged": true,
+  "inputs_manifest_sha256": "40d65e3420937a667cd6d357a10444a45da3067941a17af328833e9b8a3b00f3",
+  "inputs": {
+    "er_native_objects.inc": "2c0a29033e11867ff638138542f4cfd91126b792216c5e401bb84db004c66601",
+    "oracle.c": "2c02bd591281ff27bf3d1115a5133ee7cdead1810ce386792f3544691a7e7759",
+    "oracle_fast.inc": "5896196a9b07c7def7e3ecbf6d5722b77c0d24e14ed11b8e998cb4f9fdbaa34c",
+    "oracle_board.inc": "d3cf4ebc423ad5a5c42714e79f034720a2c2218f437244e88d3517dadae9aba8"
+  },
+  "decoder_sha256": "72c2c28092728e049f242e4afbcdf1065b048fa723cbb7eeaf9d1f42cf3b4ca1",
+  "rom_sha256": "899cda0a02f78a2adca384162d868a86c0523e904f99f68b64bcdab308538ffe",
+  "mutant": "flags",
+  "header_sha256": "2c0a29033e11867ff638138542f4cfd91126b792216c5e401bb84db004c66601",
+  "oracle_sha256": "2c02bd591281ff27bf3d1115a5133ee7cdead1810ce386792f3544691a7e7759"
+}

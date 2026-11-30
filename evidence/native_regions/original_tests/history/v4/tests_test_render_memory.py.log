@@ -1,0 +1,13 @@
+test_region_guard_accepts_middle_and_auxiliary_exact_fits (test_render_memory.InternalMemoryBudgetTests.test_region_guard_accepts_middle_and_auxiliary_exact_fits) ... ok
+test_region_guard_rejects_crossing_engine_principal_stack_and_bad_bounds (test_render_memory.InternalMemoryBudgetTests.test_region_guard_rejects_crossing_engine_principal_stack_and_bad_bounds) ... ok
+test_snapshot_and_trace_fit_after_the_next_engine_work_relocation (test_render_memory.InternalMemoryBudgetTests.test_snapshot_and_trace_fit_after_the_next_engine_work_relocation) ... ok
+test_trace_initializes_in_its_exact_payload_without_overwriting_guards (test_render_memory.InternalMemoryBudgetTests.test_trace_initializes_in_its_exact_payload_without_overwriting_guards) ... ok
+test_capture_keeps_pending_view_palettes_until_their_own_reuse (test_render_memory.PaletteCompactionTests.test_capture_keeps_pending_view_palettes_until_their_own_reuse) ... ok
+test_dirty_block_boundaries_full_reset_and_free_view_reuse_match_old_capture (test_render_memory.PaletteCompactionTests.test_dirty_block_boundaries_full_reset_and_free_view_reuse_match_old_capture) ... ok
+test_unchanged_or_unused_raw_bits_do_not_dirty_corrected_colors (test_render_memory.PaletteCompactionTests.test_unchanged_or_unused_raw_bits_do_not_dirty_corrected_colors) ... ok
+test_unmarked_palette_words_are_not_consumed (test_render_memory.PaletteCompactionTests.test_unmarked_palette_words_are_not_consumed) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.436s
+
+OK

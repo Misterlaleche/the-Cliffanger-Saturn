@@ -1,0 +1,66 @@
+{
+  "scope": "Read-only static inspection of the linked SH-2 ELF; no emulation, no performance timing claim.",
+  "version": "v2",
+  "elf": "/tmp/cliffanger_region_8193/builds/objects_direct_v2_f7/game.elf",
+  "elf_sha256": "147a7cc8a1ffd8ba74d0e33eb5896f179cca70a1509b3be83ab45103fdabcb4f",
+  "kernel": {
+    "address": 100751096,
+    "size": 18412,
+    "section": 2,
+    "type": 2
+  },
+  "kernel_code_sha256": "d994898837f1356e270c599de131ab15eead512a5c69efedee83eb9eb05420b1",
+  "core_symbols": {
+    "_cpu": {
+      "address": 101189888,
+      "size": 320,
+      "section": 6,
+      "type": 1
+    },
+    "_er09_run.lto_priv.309": {
+      "address": 100774720,
+      "size": 6758,
+      "section": 2,
+      "type": 2
+    },
+    "_er_scale_trusted_executor.lto_priv.338": {
+      "address": 101300088,
+      "size": 4,
+      "section": 6,
+      "type": 1
+    },
+    "_er13_overlay_executor": {
+      "address": 101192820,
+      "size": 4,
+      "section": 6,
+      "type": 1
+    }
+  },
+  "stack_local_reservation_bytes": 248,
+  "saved_registers": [
+    "r8",
+    "r9",
+    "r10",
+    "r11",
+    "r12",
+    "r13",
+    "r14",
+    "PR"
+  ],
+  "total_stack_frame_bytes": 280,
+  "assembly_path": "independent_review/sh2_v2/ccSxpZuB.ltrans2.ltrans.s",
+  "assembly_sha256": "f9df163ea7fe98258b3a77735fb71fec5a669d64223e41a790d52f26a2718fa6",
+  "assembly_external_literal_references": {
+    "_cpu": 10,
+    "_board+32800": 8,
+    "_board": 7,
+    "_board+40510": 2,
+    "___ashlsi3_r0": 2,
+    "_fr2.lto_priv.159": 13,
+    "_fr1.lto_priv.158": 2,
+    "_board+40542": 3,
+    "_board+40574": 1,
+    "_cpu+64": 1
+  },
+  "assembly_jsr_sites": 31
+}

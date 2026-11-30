@@ -1,0 +1,38 @@
+{
+  "files": {
+    "er_native_object_heads_masks.inc": "0b2810c7b51e5a7c665988a154fa60fc908ae9fd4d686ba9aae182c21379e4f3",
+    "er_native_object_heads_masks.manifest.json": "518d69d174e7b2355223d0dca58300953facdb2fc493ca390af17f1befffd9e0",
+    "make_object_heads_masks.py": "d49607347caed6677055ffd20aa2a68ceaa1ac3a0da7486dfd329ee02d414e9b",
+    "er_native_object_heads.inc": "2d5c7567279c03d6845d74c40f63df420860c7e3063eb9ea03ec8e2c5bd97776",
+    "er_native_objects_actor_words.inc": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+    "heads_oracle.c": "b3105d63dce9574d7299443713995abdaf702abf1ce8eaa2e84189ffc8ac4ba2",
+    "run_heads_oracle.py": "4d05bbc4cfcbd71a800d40cbeb24077b1edfedcf918d831583874c5a23820124",
+    "README_HEADS_MASKS.md": "23f756d99b0593cfbe278c644cc3322a4c03099cdcc0de920074886fa748e093"
+  },
+  "runs": {
+    "heads_masks_green": {
+      "receipt_sha256": "f88e2bab380e62e16790b1a1202f1353a813816642dfafd32d7a7fb4258919a3",
+      "returncode": 0,
+      "expected_returncode": 0,
+      "stdout": "{\"cases\":2399100,\"accepts\":85,\"safe_table_reads\":1096,\"table_bytes\":137,\"reference_heads\":78}\n",
+      "stderr": ""
+    },
+    "heads_masks_negative_missing": {
+      "receipt_sha256": "a927b2a343c56e4ffa280f5ebc4cffca68a782818c69e506eebd9fb44f51b57d",
+      "returncode": 1,
+      "expected_returncode": 1,
+      "stdout": "",
+      "stderr": "membership mismatch pc=0006090a got=0 expected=1\n"
+    },
+    "heads_masks_negative_extra": {
+      "receipt_sha256": "0b759dc58056e0fa366b7b9aa0c8c900215e22e6c40e2983665a93f860f074d1",
+      "returncode": 1,
+      "expected_returncode": 1,
+      "stdout": "",
+      "stderr": "membership mismatch pc=00060512 got=1 expected=0\n"
+    }
+  },
+  "no_product_edits_by_this_task": true,
+  "V4_and_V3_unchanged": true,
+  "native_status": "pending parent gate193, target assembly review and timing; no adoption claim"
+}

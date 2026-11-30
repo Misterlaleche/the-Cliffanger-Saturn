@@ -1,0 +1,6 @@
+owner	origin	word_role	requests
+generic_run	generic	opcode	652980
+generic_instruction	generic	extension_or_unspecified	504460
+overlay_collision	overlay	extension_or_unspecified	19610
+core_step	core	extension_or_unspecified	19318
+core_step	core	opcode	15149

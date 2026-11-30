@@ -1,0 +1,62 @@
+{
+  "format": "cliffanger-profile-portability-negatives-v1",
+  "passed": true,
+  "cases": [
+    {
+      "case": "disabled",
+      "passed": true,
+      "returncode": 1,
+      "expected_error": "Baseline must preserve trusted publication",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/tmp/cliffanger_profile_relocation_8193/tools/run_profile.py",
+        "--profile",
+        "/tmp/cliffanger_portable_profile_8193/profile",
+        "--baseline-replay",
+        "/tmp/cliffanger_portable_external_control_8193/replay",
+        "--baseline-receipt",
+        "/tmp/cliffanger_profile_relocation_8193/disabled.json",
+        "--output",
+        "/tmp/cliffanger_profile_relocation_8193/disabled_output"
+      ],
+      "stderr": "Traceback (most recent call last):\n  File \"/tmp/cliffanger_profile_relocation_8193/tools/run_profile.py\", line 171, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"/tmp/cliffanger_profile_relocation_8193/tools/run_profile.py\", line 91, in main\n    baseline=check_control(control,control_receipt,pins)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/cliffanger_profile_relocation_8193/tools/run_profile.py\", line 34, in check_control\n    require(receipt.get('trusted_install') is True and receipt.get('disabled') is False,\n  File \"/tmp/cliffanger_profile_relocation_8193/tools/run_profile.py\", line 18, in require\n    if not condition:raise ValueError(message)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Baseline must preserve trusted publication with stage567 CPU enabled\n"
+    },
+    {
+      "case": "wrong_source",
+      "passed": true,
+      "returncode": 1,
+      "expected_error": "Baseline source identity differs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/tmp/cliffanger_profile_relocation_8193/tools/run_profile.py",
+        "--profile",
+        "/tmp/cliffanger_portable_profile_8193/profile",
+        "--baseline-replay",
+        "/tmp/cliffanger_portable_external_control_8193/replay",
+        "--baseline-receipt",
+        "/tmp/cliffanger_profile_relocation_8193/wrong_source.json",
+        "--output",
+        "/tmp/cliffanger_profile_relocation_8193/wrong_source_output"
+      ],
+      "stderr": "Traceback (most recent call last):\n  File \"/tmp/cliffanger_profile_relocation_8193/tools/run_profile.py\", line 171, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"/tmp/cliffanger_profile_relocation_8193/tools/run_profile.py\", line 91, in main\n    baseline=check_control(control,control_receipt,pins)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/cliffanger_profile_relocation_8193/tools/run_profile.py\", line 48, in check_control\n    require(recorded.get(rel)==value,'Baseline source identity differs: '+rel)\n  File \"/tmp/cliffanger_profile_relocation_8193/tools/run_profile.py\", line 18, in require\n    if not condition:raise ValueError(message)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Baseline source identity differs: phase567/cpu/er567_board.c\n"
+    },
+    {
+      "case": "modified_source_pin",
+      "passed": true,
+      "returncode": 1,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/tmp/cliffanger_profile_relocation_8193/tools/build_profile.py",
+        "--source",
+        "/tmp/cliffanger_profile_relocation_8193/inputs",
+        "--output",
+        "/tmp/cliffanger_profile_relocation_8193/wrong_pin_output"
+      ],
+      "stderr": "Traceback (most recent call last):\n  File \"/tmp/cliffanger_profile_relocation_8193/tools/build_profile.py\", line 254, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"/tmp/cliffanger_profile_relocation_8193/tools/build_profile.py\", line 74, in main\n    if changed:raise ValueError('Pinned checkpoint source/fixture mismatch: '+', '.join(changed))\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Pinned checkpoint source/fixture mismatch: /tmp/cliffanger_profile_relocation_8193/inputs/phase567/cpu/er567_board.c\n"
+    }
+  ],
+  "source_restored": true
+}

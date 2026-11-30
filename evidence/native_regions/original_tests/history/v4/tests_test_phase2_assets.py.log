@@ -1,0 +1,18 @@
+test_all_5120_sprite_groups_preserve_compressed_bytes_and_rom_pixels (test_phase2_assets.PhaseTwoAssetTests.test_all_5120_sprite_groups_preserve_compressed_bytes_and_rom_pixels) ... ok
+test_background_source_and_mapped_pixels_match_original_rom (test_phase2_assets.PhaseTwoAssetTests.test_background_source_and_mapped_pixels_match_original_rom) ... ok
+test_complete_fallback_includes_formerly_resident_only_sprites (test_phase2_assets.PhaseTwoAssetTests.test_complete_fallback_includes_formerly_resident_only_sprites) ... ok
+test_corrupt_source_fails_before_creating_outputs (test_phase2_assets.PhaseTwoAssetTests.test_corrupt_source_fails_before_creating_outputs) ... ok
+test_generation_is_deterministic_and_does_not_modify_phase_one (test_phase2_assets.PhaseTwoAssetTests.test_generation_is_deterministic_and_does_not_modify_phase_one) ... ok
+test_independent_mame_capture_is_covered (test_phase2_assets.PhaseTwoAssetTests.test_independent_mame_capture_is_covered) ... ok
+test_measured_groups_are_resident_within_unchanged_memory_limits (test_phase2_assets.PhaseTwoAssetTests.test_measured_groups_are_resident_within_unchanged_memory_limits) ... ok
+test_native_credit_route_sprite_188_is_resident (test_phase2_assets.PhaseTwoAssetTests.test_native_credit_route_sprite_188_is_resident) ... ok
+test_background_union_cannot_overwrite_vdp2_capacity (test_phase2_assets.PhaseTwoFailureTests.test_background_union_cannot_overwrite_vdp2_capacity) ... ok
+test_decoder_rejects_corrupt_lz4 (test_phase2_assets.PhaseTwoFailureTests.test_decoder_rejects_corrupt_lz4) ... ok
+test_invalid_usage_and_background_overflow_fail_before_writes (test_phase2_assets.PhaseTwoFailureTests.test_invalid_usage_and_background_overflow_fail_before_writes) ... ok
+test_overflow_sprites_keep_complete_valid_disc_fallback (test_phase2_assets.PhaseTwoFailureTests.test_overflow_sprites_keep_complete_valid_disc_fallback) ... ok
+test_record_rejects_unaligned_truncated_zero_and_oversized_records (test_phase2_assets.PhaseTwoFailureTests.test_record_rejects_unaligned_truncated_zero_and_oversized_records) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 3.488s
+
+OK

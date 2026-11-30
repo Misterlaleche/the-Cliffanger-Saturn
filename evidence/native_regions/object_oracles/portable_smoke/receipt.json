@@ -1,0 +1,45 @@
+{
+  "command": [
+    "cc",
+    "-O2",
+    "-std=gnu99",
+    "-DER_TRANSLATE",
+    "-DER34_DISABLE_CPU",
+    "-I/workspace/scratch/8193d2d3004a/object_native/portable_smoke",
+    "-I/workspace/scratch/8193d2d3004a/object_native",
+    "-I/workspace/scratch/8193d2d3004a/source/project/logic",
+    "-I/workspace/scratch/8193d2d3004a/source/project/logic/core/include",
+    "/workspace/scratch/8193d2d3004a/object_native/portable_smoke/oracle.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/m68k.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_arith.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_bit.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_control.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_logic.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_move.c",
+    "-o",
+    "/workspace/scratch/8193d2d3004a/object_native/portable_smoke/oracle"
+  ],
+  "run": [
+    "/workspace/scratch/8193d2d3004a/object_native/portable_smoke/oracle",
+    "smoke"
+  ],
+  "cwd": "/workspace/scratch/8193d2d3004a/source",
+  "control_source": "/workspace/scratch/5ff592c17efa/performance_recovery/work",
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "",
+  "source_unchanged": true,
+  "input_unchanged": true,
+  "inputs_manifest_sha256": "5f552f4e5244029b867820d22d3b72266404df4a36fc30bfa044e4d8f4765c28",
+  "inputs": {
+    "er_native_objects.inc": "94332763fac434521796622cbb336a21bf18588de401aef7f88f733593fe18cb",
+    "oracle.c": "2c02bd591281ff27bf3d1115a5133ee7cdead1810ce386792f3544691a7e7759",
+    "oracle_fast.inc": "5896196a9b07c7def7e3ecbf6d5722b77c0d24e14ed11b8e998cb4f9fdbaa34c",
+    "oracle_board.inc": "a430edb1dd6b5d27b685b3314331ba90bb224fe7fefb633a4b2013f764f36a84"
+  },
+  "decoder_sha256": "72c2c28092728e049f242e4afbcdf1065b048fa723cbb7eeaf9d1f42cf3b4ca1",
+  "rom_sha256": "899cda0a02f78a2adca384162d868a86c0523e904f99f68b64bcdab308538ffe",
+  "mutant": null,
+  "header_sha256": "94332763fac434521796622cbb336a21bf18588de401aef7f88f733593fe18cb",
+  "oracle_sha256": "2c02bd591281ff27bf3d1115a5133ee7cdead1810ce386792f3544691a7e7759"
+}
