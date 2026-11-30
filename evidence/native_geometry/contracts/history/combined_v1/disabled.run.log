@@ -1,0 +1,3 @@
+{"cases":23,"custom_callback_contract":true}
+{"object_cases":8,"object_admissions":0,"object_group_id":0,"object_fallbacks":8,"callback_priority_cases":21,"pending_cases":16,"raw_cpu_board_reference":true,"original_contract_expectations_unchanged":true}
+{"native_regions_contract":true,"object_front_cases":8,"geometry_front_cases":8,"object_front_admissions":0,"geometry_front_admissions":0,"object_front_fallbacks":8,"geometry_front_fallbacks":8,"readiness_priority_cases":28,"actual_core_hook_cases":2,"callback_priority_cases":21,"pending_priority_cases":16,"raw_cpu_board_reference":true,"unauthorized_admissions":0,"original_and_r07_expectations_unchanged":true}

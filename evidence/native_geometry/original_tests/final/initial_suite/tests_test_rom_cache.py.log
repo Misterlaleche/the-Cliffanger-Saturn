@@ -1,0 +1,10 @@
+test_all_original_bytes_survive_eviction_in_both_phases (test_rom_cache.RomCacheTests.test_all_original_bytes_survive_eviction_in_both_phases) ... ok
+test_failed_phase_load_does_not_leave_an_extended_allocation (test_rom_cache.RomCacheTests.test_failed_phase_load_does_not_leave_an_extended_allocation) ... ok
+test_phase2_holds_working_set_without_repeated_unpacking (test_rom_cache.RomCacheTests.test_phase2_holds_working_set_without_repeated_unpacking) ... ok
+test_release_invalidates_extended_page_pointers_before_free (test_rom_cache.RomCacheTests.test_release_invalidates_extended_page_pointers_before_free) ... ok
+test_unavailable_extra_memory_keeps_the_base_cache_working (test_rom_cache.RomCacheTests.test_unavailable_extra_memory_keeps_the_base_cache_working) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.482s
+
+OK

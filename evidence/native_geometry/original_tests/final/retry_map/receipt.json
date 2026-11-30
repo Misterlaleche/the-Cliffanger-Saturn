@@ -1,0 +1,36 @@
+{
+  "format": "cliffanger-preserved-original-module-resource-retry-v1",
+  "timestamp_utc": "2026-11-30T13:11:32.329885+00:00",
+  "passed": true,
+  "reason": "Original compile terminated cc1 with Killed signal before the probe executed; no test expectation changed. OOM cause not independently confirmed.",
+  "original_suite_summary_sha256": "598bc6daa6f17b0fb617a0fb699ab2381f5b1b56910a84d827f5084f7e569f7f",
+  "original_failure_log_sha256": "9c1c8b8da4e2b4830f022f6dee9710a2049d00bba21fcb4d19e66e7177698530",
+  "module": {
+    "path": "tests/test_stage567_map_cpu.py",
+    "expected_tests": 2,
+    "sha256": "b48fb8f9bf4f9d27fe4bfcd5cb472fa41f48bc791b7e6e97690fffffcfe11c04"
+  },
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_stage567_map_cpu.py",
+    "-v"
+  ],
+  "source": "/workspace/scratch/8193d2d3004a/source",
+  "exit_code": 0,
+  "tests": 2,
+  "source_unchanged": true,
+  "source_identity_equal_to_original_suite": true,
+  "source_before_sha256": "821ee87ba71fddf74fe7c9242caad130c4bf3369416ca7b41c8c8adea2167234",
+  "log": "tests_test_stage567_map_cpu.py.log",
+  "log_sha256": "afee6d01680bf63b7b2c769737f9ee638a5ae15a4ae9e1df47783960a90c00d4",
+  "resource_child_maxrss": 316376,
+  "mem_available_before": "MemAvailable:    1955508 kB",
+  "mem_available_after": "MemAvailable:    2099452 kB"
+}

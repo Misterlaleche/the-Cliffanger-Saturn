@@ -1,0 +1,9 @@
+test_phase2_original_capture_preserves_all_row_groups (test_scene.SceneTest.test_phase2_original_capture_preserves_all_row_groups) ... ok
+test_plane_assignment_keeps_both_row_scroll_layers_on_nbg0_nbg1 (test_scene.SceneTest.test_plane_assignment_keeps_both_row_scroll_layers_on_nbg0_nbg1) ... ok
+test_tile_palette_bit_is_flip_only_when_control_enables_it (test_scene.SceneTest.test_tile_palette_bit_is_flip_only_when_control_enables_it) ... ok
+test_transition_requires_clear_and_finishes_second_phase (test_scene.SceneTest.test_transition_requires_clear_and_finishes_second_phase) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.034s
+
+OK

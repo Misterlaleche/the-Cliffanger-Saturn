@@ -1,0 +1,21 @@
+{
+  "reason": "Original memory, disc resource and CDDA readbacks passed; retain all five hashed executable/disc artifacts and native inputs.",
+  "removed": [
+    {
+      "path": "/dev/shm/cliffanger_r08_8193/builds/combined_v1_f7/cd",
+      "logical_bytes": 35144432
+    },
+    {
+      "path": "/dev/shm/cliffanger_r08_8193/builds/combined_v1_f7/tracks",
+      "logical_bytes": 239991552
+    },
+    {
+      "path": "/dev/shm/cliffanger_r08_8193/builds/combined_v1_f7/tmp",
+      "logical_bytes": 4034049
+    },
+    {
+      "path": "/dev/shm/cliffanger_r08_8193/builds/combined_v1_f7/game.iso",
+      "logical_bytes": 35549184
+    }
+  ]
+}

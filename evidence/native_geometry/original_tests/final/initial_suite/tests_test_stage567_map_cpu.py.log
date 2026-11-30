@@ -1,0 +1,22 @@
+test_map_loop_original_cpu_bus_and_budgets (test_stage567_map_cpu.Stage567MapCPU.test_map_loop_original_cpu_bus_and_budgets) ... cc: fatal error: Killed signal terminated program cc1
+compilation terminated.
+ERROR
+test_original_map_loop_metadata (test_stage567_map_cpu.Stage567MapCPU.test_original_map_loop_metadata) ... ok
+
+======================================================================
+ERROR: test_map_loop_original_cpu_bus_and_budgets (test_stage567_map_cpu.Stage567MapCPU.test_map_loop_original_cpu_bus_and_budgets)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/8193d2d3004a/source/tests/test_stage567_map_cpu.py", line 22, in test_map_loop_original_cpu_bus_and_budgets
+    binary=compile_probe(ROOT/'tools/phase567_perf/map_differential.c',Path(temporary)/'map')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/8193d2d3004a/source/tools/phase567_perf/host_build.py", line 18, in compile_probe
+    subprocess.run([*common, source, ROOT/'phase567/cpu/er567_overlay.c', frozen,
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['cc', '-O2', '-std=gnu99', '-DER_TRANSLATE', '-DER13_OVERLAY_HOST_TEST', '-DER567_TEST_TRACE', '-I/workspace/scratch/8193d2d3004a/source/project/logic', '-I/workspace/scratch/8193d2d3004a/source/project/logic/core/include', PosixPath('/workspace/scratch/8193d2d3004a/source/tools/phase567_perf/map_differential.c'), PosixPath('/workspace/scratch/8193d2d3004a/source/phase567/cpu/er567_overlay.c'), PosixPath('/tmp/tmpea_6ynxj/map.frozen.o'), PosixPath('/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/m68k.c'), PosixPath('/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_arith.c'), PosixPath('/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_bit.c'), PosixPath('/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_control.c'), PosixPath('/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_logic.c'), PosixPath('/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_move.c'), '-o', PosixPath('/tmp/tmpea_6ynxj/map')]' returned non-zero exit status 1.
+
+----------------------------------------------------------------------
+Ran 2 tests in 12.864s
+
+FAILED (errors=1)

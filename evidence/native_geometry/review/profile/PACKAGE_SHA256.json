@@ -1,0 +1,220 @@
+{
+  "format": "r08-independent-profile-review-text-sha256-v1",
+  "entrypoint": "REVIEW.md",
+  "file_count": 46,
+  "total_bytes": 1674083,
+  "files": {
+    "REVIEW.md": {
+      "bytes": 8800,
+      "sha256": "957340b7f0429b176da3e6a449f03892e8e01da9688ec233b2c70f48a6cbe774"
+    },
+    "archived_receipt.json": {
+      "bytes": 19045,
+      "sha256": "830a7fe4cf7074d9385b2816fe0b70efde83620414a700a8a6de343ba8ad86b6"
+    },
+    "audit_archived_profile.py": {
+      "bytes": 12726,
+      "sha256": "14c2e73fa76f4184840ce597d786eff8186d2df823ff27e1678b19c68596b615"
+    },
+    "cli_0.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "cli_0.stdout.log": {
+      "bytes": 152,
+      "sha256": "8aa42cae6cce5a4abd1e39217c10c10b5033bf14f0e129732ed0591a410a4255"
+    },
+    "cli_1.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "cli_1.stdout.log": {
+      "bytes": 333,
+      "sha256": "666aa1b0c0c554826e2bff0c41fbbbb620db62eca04065899ed20379da8f444b"
+    },
+    "portable_build/build_receipt.json": {
+      "bytes": 27120,
+      "sha256": "7b03833ad13efcd6a0124498dde5f554dbd431004d25d94f97b40e4b3a08473e"
+    },
+    "portable_build/compile_0.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "portable_build/compile_1.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "portable_build/compile_2.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "portable_build/instrumentation.patch": {
+      "bytes": 5906,
+      "sha256": "4c11e2dbdcf0df23e2d0631c43b7ecc682da69693defab6474222316d17d8f44"
+    },
+    "portable_build/replay.c": {
+      "bytes": 3887,
+      "sha256": "432528ca092dd43cde4bf48af68fcd54fc10804df285f345a11d8f69f2c3a472"
+    },
+    "portable_build/source/phase567/cpu/INTEGRACION_R04.md": {
+      "bytes": 9981,
+      "sha256": "04672085165b4be024ec5215e7c6bb91e8f319031313d63661a835ac5111bd75"
+    },
+    "portable_build/source/phase567/cpu/er567_actor_full.inc": {
+      "bytes": 6292,
+      "sha256": "fe902f64d96eb5649979f20af7e2713a44f8bf75cba84889bcf8b3a8dcb77b8f"
+    },
+    "portable_build/source/phase567/cpu/er567_actor_full_data.inc": {
+      "bytes": 930,
+      "sha256": "f470cf8b12ac13994bc135dedb67414ac7f4de9ab92eccadaf9ba3b7a5b2928f"
+    },
+    "portable_build/source/phase567/cpu/er567_actor_prefix.inc": {
+      "bytes": 1173,
+      "sha256": "7d079f1f8f3214288d4ca3217dc676e6f8a322d8c231307ab218247625902ea8"
+    },
+    "portable_build/source/phase567/cpu/er567_board.c": {
+      "bytes": 1693,
+      "sha256": "3d44fe0b314a4ccf9daea38021718f07893abdce58540d25305d66e2ef24fc62"
+    },
+    "portable_build/source/phase567/cpu/er567_collision.inc": {
+      "bytes": 10819,
+      "sha256": "9286e401e9762c84a66b64a17b553fe6654b135171f81c6bc7524e45d605cae3"
+    },
+    "portable_build/source/phase567/cpu/er567_collision_compact.inc": {
+      "bytes": 6724,
+      "sha256": "faeb38854cc453136b1f5447d6fea3e7785e3d857d56430184d1faa02aac1108"
+    },
+    "portable_build/source/phase567/cpu/er567_collision_dispatch.inc": {
+      "bytes": 4300,
+      "sha256": "27f04568870b945899c78e794bea2f9cab6aa8c6f5a30624c9ebbdc0170cd688"
+    },
+    "portable_build/source/phase567/cpu/er567_collision_words.inc": {
+      "bytes": 8948,
+      "sha256": "44189d9f81d16112c1f78d433fff7d649a558eb7e8e488c983badbb1e9b4c0a4"
+    },
+    "portable_build/source/phase567/cpu/er567_map_continuation.inc": {
+      "bytes": 2020,
+      "sha256": "4e6f4c2639e8c4b8494898a25723bc7cba1bd815455db59c34ae81b4d2a51fa6"
+    },
+    "portable_build/source/phase567/cpu/er567_overlay.c": {
+      "bytes": 2796,
+      "sha256": "f3dd16c2df9a1ed526dad3a21effc44480736a6f9bc28e233f2f2487e7d42185"
+    },
+    "portable_build/source/phase567/cpu/er567_scroll.inc": {
+      "bytes": 5724,
+      "sha256": "939bf4ab4e467da21aac5f8d0b06478c30ff2eab0eb8a60ef82cb62d7822760d"
+    },
+    "portable_build/source/phase567/cpu/er567_scroll_bulk.c": {
+      "bytes": 4926,
+      "sha256": "9dc302bba48e1c4d2d29eaffe10df9bc2a6abe9d251374e6555cb4bc27902820"
+    },
+    "portable_build/source/phase567/cpu/er_exact_legacy_membership.inc": {
+      "bytes": 136036,
+      "sha256": "ae451f00b34c96e279faec8f460f077b5306c6574752457a4a3137befa1bc78e"
+    },
+    "portable_build/source/phase567/cpu/er_local_fast.inc": {
+      "bytes": 31335,
+      "sha256": "f2448d812c021369ce05755d7cb6429f26a8a5ddfeb8064690ab5451a2f34321"
+    },
+    "portable_build/source/phase567/cpu/er_local_forms.inc": {
+      "bytes": 202,
+      "sha256": "9de87e8716123b96435d1d5fce4d4b1a2721d5ea50b1eff9530f16daa7e06eb0"
+    },
+    "portable_build/source/phase567/cpu/er_native_board.inc": {
+      "bytes": 16048,
+      "sha256": "dc5e3a3a8d73e9aa3a4555a85f96697a34a9affd76032aa258ad359903663504"
+    },
+    "portable_build/source/phase567/cpu/er_native_geometry.inc": {
+      "bytes": 12065,
+      "sha256": "8cdb8bf6996f7f10b416e2257d3b4051662e681bf13409c370f46991969a5034"
+    },
+    "portable_build/source/phase567/cpu/er_native_objects.inc": {
+      "bytes": 21462,
+      "sha256": "763dbf6dae16bb9fdab1ea60cfb784e112e3a57932d9a66ec08fd0716ee10d86"
+    },
+    "portable_build/source/phase567/cpu/er_native_pages.inc": {
+      "bytes": 1112203,
+      "sha256": "3f2000f5c90f225f6d41371a7465914cfed273913bcbedde08fa686e8a5953be"
+    },
+    "portable_build/source/phase567/cpu/er_scale_actor.inc": {
+      "bytes": 8748,
+      "sha256": "a0e50def81bc185cc0a3eaffcbe1370019e99efb5533c5d1bad68e3ac717e1f8"
+    },
+    "portable_build/source/phase567/cpu/er_scale_overlay_context.inc": {
+      "bytes": 2328,
+      "sha256": "ed72d0dc1e517475187f37cc187aa62d25ff6a39d637cb1eb98fa8596b1cec25"
+    },
+    "portable_cli_receipt.json": {
+      "bytes": 33431,
+      "sha256": "af513cbc3a5e00093abd7d9e22a0ea403c8884baf4e2cc1ff70265f909e07b16"
+    },
+    "portable_results/f7/oracle.info.json": {
+      "bytes": 53,
+      "sha256": "aa27e681cd8b400b55f1f087b4b2078d9c93a56f7a5c8759a3ca984549a5a16c"
+    },
+    "portable_results/f7/oracle.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "portable_results/f7/profile.geometry_pcs.tsv": {
+      "bytes": 8657,
+      "sha256": "bc9bc86e19a2a9ecb727fc2585f1a5496540735d09bef31cb8da565685ab985d"
+    },
+    "portable_results/f7/profile.info.json": {
+      "bytes": 53,
+      "sha256": "aa27e681cd8b400b55f1f087b4b2078d9c93a56f7a5c8759a3ca984549a5a16c"
+    },
+    "portable_results/f7/profile.native_pcs.tsv": {
+      "bytes": 3914,
+      "sha256": "696320f1f22a71262c68e850c53085a560a75b64597f02f4637ee55651c8db23"
+    },
+    "portable_results/f7/profile.post_counts.json": {
+      "bytes": 1654,
+      "sha256": "11705c375c966be6764842ddd850acfb0eb7ca553a802a7ca1a0e298c49a4958"
+    },
+    "portable_results/f7/profile.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "portable_results/f7/validation.json": {
+      "bytes": 136319,
+      "sha256": "e7272c0e26c436aadc8ea0065fc7fdbcadf2339708636e703dec519ed8970395"
+    },
+    "portable_results/summary.json": {
+      "bytes": 605,
+      "sha256": "11dd12bd1dbe76d5bd11b7b2c2dbc9b46a0c4c7c8850664faad5659ede2b3929"
+    },
+    "run_portable_cli.py": {
+      "bytes": 4675,
+      "sha256": "97da1bf21530e47f190b3d7bdc4e0af2018a55b9d72b4c31713ddce28de5c08b"
+    }
+  },
+  "excluded_binary_artifacts": {
+    "portable_build/frozen.o": {
+      "bytes": 16216,
+      "sha256": "7a4d7463325890660de3b358739bc238af483941a1d684edfdfb71815fe475dd"
+    },
+    "portable_build/profile": {
+      "bytes": 641712,
+      "sha256": "acd5969794af1106750994643ce8a4c635728d499be35dde620ad655e240b720"
+    },
+    "portable_results/f7/oracle.final.erb": {
+      "bytes": 53902,
+      "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e"
+    },
+    "portable_results/f7/oracle.final.state": {
+      "bytes": 56744,
+      "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d"
+    },
+    "portable_results/f7/profile.final.erb": {
+      "bytes": 53902,
+      "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e"
+    },
+    "portable_results/f7/profile.final.state": {
+      "bytes": 56744,
+      "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d"
+    }
+  },
+  "symlinks_excluded": true,
+  "manifest_self_excluded": true
+}

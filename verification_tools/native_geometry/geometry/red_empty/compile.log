@@ -1,0 +1,4 @@
+/dev/shm/cliffanger_r08_8193/geometry/red_empty/oracle.c: In function ‘setup’:
+/dev/shm/cliffanger_r08_8193/geometry/red_empty/oracle.c:140:22: error: assignment to ‘M68kWaitBusCallback’ {aka ‘int (*)(struct M68kCpu *, unsigned int,  M68kSize,  _Bool)’} from ‘int’ makes pointer from integer without a cast [-Wint-conversion]
+  140 |  case 38:cpu.wait_bus=1;break;
+      |                      ^

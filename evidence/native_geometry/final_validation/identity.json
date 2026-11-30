@@ -1,0 +1,10 @@
+{
+  "source": "/workspace/scratch/8193d2d3004a/source",
+  "variant": "geometry-only-v1-with-r07-objects",
+  "captured_utc": "2026-11-30T13:04:13.026891+00:00",
+  "source_changes": {
+    "phase567/cpu/er_local_fast.inc": "69425d32fb5bf48a7e4b716eac365b5f2104abf354dbb98d774415146a03f3e1",
+    "phase567/cpu/er_native_objects.inc": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+    "phase567/cpu/er_native_geometry.inc": "24924bfc390a50deb86096340d386028573e8e389af2c1b94110ff88489b406e"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "format": "edrandy-native-regions-full-host-window-v1",
+  "phase": 5,
+  "checkpoint": "54382_active",
+  "checkpoint_sha256": "0fc280d24e35de47e7a5c59203ff6a54c771269e8cd194a413c8c8ce4d8d3bec",
+  "original_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "performance_control_commit": "808d2ea8141cf960d965a2dd16e493b5a01f7258",
+  "start": 54382,
+  "end": 55022,
+  "warmup_jobs": 40,
+  "measured_jobs": 600,
+  "joined_states": 640,
+  "schema": {
+    "cpu": 146,
+    "cpu_extra": 68,
+    "board": 53336,
+    "ports": 512,
+    "device": 24,
+    "map_dirty": 32,
+    "row_dirty": 16,
+    "pal_dirty": 8,
+    "pal_generation": 4,
+    "raster": 550,
+    "visible_rows": 2048,
+    "board_ram_offset": 32800
+  },
+  "frame_bytes": 56744,
+  "different_states": 0,
+  "first_differences": [],
+  "exit_codes": {
+    "baseline": 0,
+    "candidate": 0
+  },
+  "stream_sha256": {
+    "baseline": "cfe336391936c79ed2eaf51416c7763e790e165b0541204a6bf06b1ff2037736",
+    "candidate": "cfe336391936c79ed2eaf51416c7763e790e165b0541204a6bf06b1ff2037736"
+  },
+  "measured_stream_sha256": {
+    "baseline": "c7f367518910c6e5fb782fa1c8ad8d30ae0f3ee7919bc6d47338f45e8f633b5f",
+    "candidate": "c7f367518910c6e5fb782fa1c8ad8d30ae0f3ee7919bc6d47338f45e8f633b5f"
+  },
+  "binary_sha256": {
+    "baseline": "f876cb04aef977b277231f659571b38f08b5976a632bc2d25b142ca3d15853e5",
+    "candidate": "3ef20e0f3cbb40289fad980680cbb645660b2e0f542a4d87a13dbdbdb0e27b3d"
+  },
+  "commands": {
+    "baseline": [
+      "/workspace/scratch/5ff592c17efa/performance_recovery/generic_profile/baseline",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/evidence/r03/route/54382_active.erb",
+      "54382",
+      "55022",
+      "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_windows/f5/baseline"
+    ],
+    "candidate": [
+      "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_build/replay",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/evidence/r03/route/54382_active.erb",
+      "54382",
+      "55022",
+      "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_windows/f5/candidate"
+    ]
+  },
+  "final_erb_sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+  "expected_erb_sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+  "run_info": {
+    "overlay_active_at_end": true,
+    "terminal_tick": 55022,
+    "native_object_groups": {},
+    "native_geometry_groups": {}
+  },
+  "native_group_admission_passed": true,
+  "scope": "Full CPU/raw latches/Board/devices/dirty/palette/raster host states; not native timing or campaign continuity.",
+  "passed": true
+}

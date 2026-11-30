@@ -1,0 +1,81 @@
+{
+  "format": "cliffanger-r08-profile-r07-calibration-v1",
+  "passed": true,
+  "source_root": "/dev/shm/cliffanger_r08_8193/r07_source",
+  "newly_executed": true,
+  "phases": [
+    {
+      "phase": 5,
+      "states": 640,
+      "passed": true,
+      "all_historic_work_counts_equal": true,
+      "object_pc_table_byte_equal": true,
+      "geometry_region_generic_calls": 0,
+      "geometry_opcode_words": 0,
+      "geometry_extension_words": 0,
+      "geometry_outer_calls": 0,
+      "native_geometry_groups": 0,
+      "native_geometry_attempts": 0,
+      "entry_2902": null,
+      "entry_2994": null,
+      "validation_sha256": "3727072cf203ee4f46b934bd4bff3b2a7aea449087d078f1c5ce33a3f8f6af42"
+    },
+    {
+      "phase": 6,
+      "states": 640,
+      "passed": true,
+      "all_historic_work_counts_equal": true,
+      "object_pc_table_byte_equal": true,
+      "geometry_region_generic_calls": 81854,
+      "geometry_opcode_words": 81854,
+      "geometry_extension_words": 47477,
+      "geometry_outer_calls": 1562,
+      "native_geometry_groups": 0,
+      "native_geometry_attempts": 0,
+      "entry_2902": null,
+      "entry_2994": {
+        "pc": "002994",
+        "outer_calls": 553,
+        "generic_run_calls": 553,
+        "generic_instructions": 553,
+        "opcode_fetch_words": 553,
+        "extension_fetch_words": 1106,
+        "native_calls": 0,
+        "native_declines": 0,
+        "native_accepts": 0,
+        "native_groups": 0,
+        "implemented_entry": false
+      },
+      "validation_sha256": "1d43c92b4bc4a679d8e50054fc565f83bcb3642c97646675a6ef97ecbf58a306"
+    },
+    {
+      "phase": 7,
+      "states": 640,
+      "passed": true,
+      "all_historic_work_counts_equal": true,
+      "object_pc_table_byte_equal": true,
+      "geometry_region_generic_calls": 92298,
+      "geometry_opcode_words": 92298,
+      "geometry_extension_words": 54594,
+      "geometry_outer_calls": 1731,
+      "native_geometry_groups": 0,
+      "native_geometry_attempts": 0,
+      "entry_2902": {
+        "pc": "002902",
+        "outer_calls": 595,
+        "generic_run_calls": 595,
+        "generic_instructions": 595,
+        "opcode_fetch_words": 595,
+        "extension_fetch_words": 1190,
+        "native_calls": 0,
+        "native_declines": 0,
+        "native_accepts": 0,
+        "native_groups": 0,
+        "implemented_entry": false
+      },
+      "entry_2994": null,
+      "validation_sha256": "488a63d34baadfae779452571292f8d954da3aaeddb94b81981fa0f0f02122e2"
+    }
+  ],
+  "historical_post_tools_unchanged": true
+}

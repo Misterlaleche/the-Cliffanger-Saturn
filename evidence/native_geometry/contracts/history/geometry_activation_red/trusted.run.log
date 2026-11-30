@@ -1,0 +1,2 @@
+geometry admission contract: publication=1 groups=0 expected=1
+trusted: /dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/native_regions_contract_probe.c:79: regions_publication_case: Assertion `0' failed.

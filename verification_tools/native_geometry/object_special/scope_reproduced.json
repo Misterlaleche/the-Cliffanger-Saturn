@@ -1,0 +1,297 @@
+{
+  "inputs": {
+    "/dev/shm/cliffanger_r08_8193/r07_source/phase567/cpu/er_exact_legacy_membership.inc": "ae451f00b34c96e279faec8f460f077b5306c6574752457a4a3137befa1bc78e",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_regions/post_profile/final/results/f5/profile.native_pcs.tsv": "14352fe91d76b702580c64e15be12630333b541e7f862a87a469cc88836e0a72",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_regions/post_profile/final/results/f6/profile.native_pcs.tsv": "e0e64646175eb4fd15a878e6dd3fa6a92b43a347e1b31d6354ce4687e89a9506",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_regions/post_profile/final/results/f7/profile.native_pcs.tsv": "696320f1f22a71262c68e850c53085a560a75b64597f02f4637ee55651c8db23"
+  },
+  "special_legacy_buckets": {
+    "060640": 0,
+    "060650": 0,
+    "060660": 0,
+    "060670": 0,
+    "060680": 0,
+    "060690": 0,
+    "0606a0": 0,
+    "0606b0": 0,
+    "0606c0": 0,
+    "0606d0": 0,
+    "0606e0": 0,
+    "0606f0": 0,
+    "060700": 0,
+    "060710": 0,
+    "060720": 0
+  },
+  "external_destinations": {
+    "000110": {
+      "bucket": 129,
+      "exact": true
+    },
+    "06121c": {
+      "bucket": 0,
+      "exact": false
+    },
+    "00c4ee": {
+      "bucket": 172,
+      "exact": true
+    },
+    "06058a": {
+      "bucket": 0,
+      "exact": false
+    }
+  },
+  "profile_rows": {
+    "f5": [],
+    "f6": [],
+    "f7": [
+      {
+        "pc": "060640",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060644",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060646",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060648",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "06064c",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060652",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060656",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "06065a",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060678",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "06067c",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060680",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060682",
+        "calls": "88",
+        "declines": "88",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060688",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "06068c",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060690",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060692",
+        "calls": "21",
+        "declines": "21",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060696",
+        "calls": "21",
+        "declines": "21",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "06069c",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "0606a0",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "0606a2",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "0606a6",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "0606c6",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "0606ca",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "0606cc",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "0606fa",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "0606fe",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060700",
+        "calls": "520",
+        "declines": "520",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060702",
+        "calls": "80",
+        "declines": "80",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060706",
+        "calls": "80",
+        "declines": "80",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "06070a",
+        "calls": "80",
+        "declines": "80",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "06070e",
+        "calls": "80",
+        "declines": "80",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060712",
+        "calls": "157",
+        "declines": "157",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060716",
+        "calls": "80",
+        "declines": "80",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "06071e",
+        "calls": "80",
+        "declines": "80",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060722",
+        "calls": "80",
+        "declines": "80",
+        "accepts": "0",
+        "groups": "0"
+      }
+    ]
+  },
+  "f7_attempts": 15167,
+  "f7_mmio_attempts": 317,
+  "note": "Historical R07 attempts are opportunity counts, not measured R08 work removal or SH-2 time."
+}

@@ -1,0 +1,15 @@
+test_changed_boundaries_are_rejected_before_existing_output_is_replaced (test_stage567_collision_compact.Stage567CollisionCompact.test_changed_boundaries_are_rejected_before_existing_output_is_replaced)
+A substituted extension, missing head or reordered fixture cannot publish data. ... ok
+test_changed_rom_is_rejected_before_existing_output_is_replaced (test_stage567_collision_compact.Stage567CollisionCompact.test_changed_rom_is_rejected_before_existing_output_is_replaced)
+ROM changes inside or outside collision code cannot publish new tables. ... ok
+test_compiled_metadata_preserves_every_word_and_fits_actor_budget (test_stage567_collision_compact.Stage567CollisionCompact.test_compiled_metadata_preserves_every_word_and_fits_actor_budget)
+Wrong handler/extension data or excess storage blocks the larger actor image. ... ok
+test_full_pinned_corpus_uses_144_pairs_and_deterministic_tokens (test_stage567_collision_compact.Stage567CollisionCompact.test_full_pinned_corpus_uses_144_pairs_and_deterministic_tokens)
+Missing extension slots or destination-dependent output must fail. ... ok
+test_pair_key_preserves_declined_duplicate_words (test_stage567_collision_compact.Stage567CollisionCompact.test_pair_key_preserves_declined_duplicate_words)
+A word-only dictionary must not admit an opcode appearing as extension data. ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.269s
+
+OK

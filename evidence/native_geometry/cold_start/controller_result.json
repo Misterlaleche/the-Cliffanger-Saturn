@@ -1,0 +1,379 @@
+{
+  "backend_exit_code": 0,
+  "bounded": true,
+  "cadence_by_phase": {
+    "1": {
+      "emulated_seconds": 3.476743111111111,
+      "intervals": 6,
+      "logic_ticks": 204,
+      "logic_ticks_per_emulated_second": 58.675603425530305,
+      "presented_states": 202,
+      "presented_states_per_emulated_second": 58.10035241155452,
+      "vblanks": 208
+    }
+  },
+  "checkpoint_count": 63,
+  "continuation": null,
+  "controller": "all-stages-ordinary-v1",
+  "cpu_cache_mode_active": "Full",
+  "diagnostic_initialization": false,
+  "emulated_memory_writes": false,
+  "failure": null,
+  "host_seconds": 32.31138840099811,
+  "input_sha256": {
+    "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_ordinary/game.bin": "d6c04a7e5a2e698df7fab969e56259abdcde81f06f7148920025427d4d3fb925",
+    "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_ordinary/game.cue": "ac3eaafeeb313c9707baf0490ee9762300c2ec0a5429e2038d2fb300554104bb",
+    "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_ordinary/game.elf": "c37a8d16c8eb597d8f2fe71feee7585fd3e71a9a84aa789dd285146c17ba2fa7",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/runtime/AppDir/bin/mednafen": "b943527d09894d9e41da18d5d8b37ed4bdc1379ea1cb7f745853106aa61a3d25",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/runtime/AppDir/shared/bin/mednafen": "2a2df36c3a4231b0f9d61c8ebf2ea9fe339fe326ab20a67477170fa4ed8b3242",
+    "/workspace/scratch/8193d2d3004a/project_sources/04-mpr-17933.bin": "96e106f740ab448cf89f0dd49dfbac7fe5391cb6bd6e14ad5e3061c13330266f"
+  },
+  "inputs_unchanged": true,
+  "passed": true,
+  "physical_saturn_tested": false,
+  "protocol": {
+    "attack_edges": 0,
+    "bounded_terminal": {
+      "__jo_cd_play_end_fad": 0,
+      "__jo_cd_play_next_fad": 0,
+      "__jo_cd_stream_owner": 0,
+      "active_track": 2,
+      "age": 183,
+      "application_state_valid": true,
+      "asset_phase": 1,
+      "bank_hidden": 0,
+      "board_pad": 65359,
+      "board_system": 65527,
+      "board_ticks": 334,
+      "capture_key_id": 123,
+      "cdb": {
+        "CDDABuf_Count": 19,
+        "CurPlayEnd": 611,
+        "CurPlayRepeat": 15,
+        "CurPlayStart": 513,
+        "CurPosInfo.fad": 17999,
+        "CurPosInfo.is_cdrom": 0,
+        "CurPosInfo.rel_fad": 218,
+        "CurPosInfo.repcount": 0,
+        "CurPosInfo.status": 3,
+        "CurPosInfo.tno": 2,
+        "CurSector": 17999,
+        "DT.Active": 0,
+        "DrivePhase": 1,
+        "PauseCounter": 4294967295,
+        "PlayCmdRepCnt": 15,
+        "PlayEndIRQType": 16,
+        "PlayRepeatCounter": 0,
+        "status_name": "play"
+      },
+      "checkpoint_retained": false,
+      "code_loaded": true,
+      "completed_scene": {
+        "mode": 8,
+        "ordinal4": 0,
+        "phase_key": 0,
+        "script": 0,
+        "selector": 8
+      },
+      "confirmed_clear": 0,
+      "cursor": 0,
+      "demo": 0,
+      "diagnostic_panel": 0,
+      "displayed_tick": 331,
+      "extra_credits_a": 0,
+      "extra_credits_b": 0,
+      "file": null,
+      "game_phase": 1,
+      "host_seconds": 31.571357124001224,
+      "incomplete_bank": 0,
+      "jo_audio_cd_words": [
+        0,
+        0,
+        2,
+        2,
+        251658240
+      ],
+      "logic_clock_valid": 1,
+      "logic_elapsed_frt": 12934,
+      "logic_field_span": 1,
+      "logic_timer_invalid": 0,
+      "logic_timer_wraps": 0,
+      "losing": 0,
+      "misses": 0,
+      "omitted_states": 0,
+      "original_scene": {
+        "ending_scene": 0,
+        "f5_key": 0,
+        "f67_key": 0,
+        "mode": 8,
+        "ordinal4": 0,
+        "script": 0,
+        "selector": 8
+      },
+      "paused": 0,
+      "perf": {
+        "base_logic": 329,
+        "base_presented": 172,
+        "base_vblank": 967,
+        "cache_drops": 0,
+        "cd": {
+          "count": 0,
+          "last_ms": 0,
+          "max_ms": 0,
+          "total_ms": 0
+        },
+        "cd_last_id": 0,
+        "cd_last_kind": 0,
+        "cd_last_tick": 0,
+        "cd_peak_id": 0,
+        "cd_peak_kind": 0,
+        "cd_peak_tick": 0,
+        "last_ms": 17084,
+        "logic": {
+          "count": 179,
+          "last_ms": 16,
+          "max_ms": 18,
+          "total_ms": 2639
+        },
+        "logic_tenths": 589,
+        "maps": {
+          "count": 183,
+          "last_ms": 0,
+          "max_ms": 34,
+          "total_ms": 43
+        },
+        "max_gap_ms": 44,
+        "presented_tenths": 589,
+        "slave": {
+          "count": 183,
+          "last_ms": 1,
+          "max_ms": 2,
+          "total_ms": 151
+        },
+        "sound": {
+          "count": 361,
+          "last_ms": 0,
+          "max_ms": 1,
+          "total_ms": 4
+        },
+        "sprites": {
+          "count": 183,
+          "last_ms": 1,
+          "max_ms": 13,
+          "total_ms": 265
+        },
+        "vram": {
+          "count": 2,
+          "last_ms": 1,
+          "max_ms": 1,
+          "total_ms": 1
+        }
+      },
+      "player_x": 116,
+      "player_y": 170,
+      "presented_states": 177,
+      "resident_phase": 0,
+      "resident_section": 0,
+      "resources": 1,
+      "rom_cache_slots": 16,
+      "rom_extra": 0,
+      "screen": 4,
+      "screen_name": "play",
+      "setup_time": 70,
+      "sha256": "55e89dd91f0c6c1d403205eb6b2a4e600c083acc70e4857689032b787ece7306",
+      "timing": 4570,
+      "track_started": 1,
+      "victim_slot": 7,
+      "video_clock": 972,
+      "working_logic": 0
+    },
+    "coin_pulses": 1,
+    "diagnostic_initialization": false,
+    "events": [
+      {
+        "id": 100000,
+        "reason": "START after observed advancing fresh title",
+        "scan": 40,
+        "trigger_board_ticks": 0,
+        "trigger_f5_file": null,
+        "trigger_f5_sha256": "6a2e448646502508dc6afb4e1d400cd4c16da77069f038c882aae6e2f6dcb371",
+        "trigger_game_phase": 1,
+        "trigger_screen": 0,
+        "trigger_video_clock": 41,
+        "type": 768
+      },
+      {
+        "id": 100001,
+        "reason": "Release START after observed selection menu",
+        "scan": 40,
+        "trigger_board_ticks": 0,
+        "trigger_f5_file": "/dev/shm/cliffanger_r08_8193/native/geometry_v1_only_cold/native/checkpoints/026_0014.046.mc0",
+        "trigger_f5_sha256": "6fd6786f280031e43b8b5d5ca11f7825a51eedb787453a75669ddd0b8093efeb",
+        "trigger_game_phase": 1,
+        "trigger_screen": 1,
+        "trigger_video_clock": 67,
+        "type": 769
+      },
+      {
+        "id": 100002,
+        "reason": "Second START after observed released selection frames",
+        "scan": 40,
+        "trigger_board_ticks": 0,
+        "trigger_f5_file": null,
+        "trigger_f5_sha256": "c31121350b263e2339392a075db14f22445120ccc8987a4d6a7fb39590a245f6",
+        "trigger_game_phase": 1,
+        "trigger_screen": 1,
+        "trigger_video_clock": 121,
+        "type": 768
+      },
+      {
+        "id": 100003,
+        "reason": "Ordinary attack and jump during native startup",
+        "scan": 89,
+        "trigger_board_ticks": 0,
+        "trigger_f5_file": "/dev/shm/cliffanger_r08_8193/native/geometry_v1_only_cold/native/checkpoints/029_0015.423.mc0",
+        "trigger_f5_sha256": "e0c83f2160060fc666e3fe0f2be5d1c071944304007e549f6fab01d9fc553a3c",
+        "trigger_game_phase": 1,
+        "trigger_screen": 3,
+        "trigger_video_clock": 149,
+        "type": 768
+      },
+      {
+        "id": 100004,
+        "reason": "Ordinary attack and jump during native startup",
+        "scan": 90,
+        "trigger_board_ticks": 0,
+        "trigger_f5_file": "/dev/shm/cliffanger_r08_8193/native/geometry_v1_only_cold/native/checkpoints/029_0015.423.mc0",
+        "trigger_f5_sha256": "e0c83f2160060fc666e3fe0f2be5d1c071944304007e549f6fab01d9fc553a3c",
+        "trigger_game_phase": 1,
+        "trigger_screen": 3,
+        "trigger_video_clock": 149,
+        "type": 768
+      },
+      {
+        "id": 100005,
+        "reason": "Hold ordinary TAB fast-forward; cadence remains measured in emulated clocks",
+        "scan": 43,
+        "trigger_board_ticks": 155,
+        "trigger_f5_file": "/dev/shm/cliffanger_r08_8193/native/geometry_v1_only_cold/native/checkpoints/056_0029.187.mc0",
+        "trigger_f5_sha256": "59e863b7e3f05462d956afb1c8a60b9586b9a9efc19a63ad9630b31ad41ce1bf",
+        "trigger_game_phase": 1,
+        "trigger_screen": 4,
+        "trigger_video_clock": 790,
+        "type": 768
+      },
+      {
+        "id": 100006,
+        "reason": "Ordinary gameplay edges from observed attack, jump and credit intervals",
+        "scan": 93,
+        "trigger_board_ticks": 228,
+        "trigger_f5_file": null,
+        "trigger_f5_sha256": "47187bf141bdd2ba13f6f8d185c3732a18a8cb575ee0ce4062413e2433503fc1",
+        "trigger_game_phase": 1,
+        "trigger_screen": 4,
+        "trigger_video_clock": 864,
+        "type": 768
+      },
+      {
+        "id": 100007,
+        "reason": "Ordinary gameplay edges from observed attack, jump and credit intervals",
+        "scan": 93,
+        "trigger_board_ticks": 290,
+        "trigger_f5_file": null,
+        "trigger_f5_sha256": "36319f72bd838126d45ce0053eace4e01847eb22b28e9e9149297960c76cabd6",
+        "trigger_game_phase": 1,
+        "trigger_screen": 4,
+        "trigger_video_clock": 927,
+        "type": 769
+      },
+      {
+        "id": 100008,
+        "reason": "Release ordinary keys at requested phase/tick capture boundary; no completion claim",
+        "scan": 40,
+        "trigger_board_ticks": 334,
+        "trigger_f5_file": null,
+        "trigger_f5_sha256": "55e89dd91f0c6c1d403205eb6b2a4e600c083acc70e4857689032b787ece7306",
+        "trigger_game_phase": 1,
+        "trigger_screen": 4,
+        "trigger_video_clock": 972,
+        "type": 769
+      },
+      {
+        "id": 100009,
+        "reason": "Release ordinary keys at requested phase/tick capture boundary; no completion claim",
+        "scan": 43,
+        "trigger_board_ticks": 334,
+        "trigger_f5_file": null,
+        "trigger_f5_sha256": "55e89dd91f0c6c1d403205eb6b2a4e600c083acc70e4857689032b787ece7306",
+        "trigger_game_phase": 1,
+        "trigger_screen": 4,
+        "trigger_video_clock": 972,
+        "type": 769
+      },
+      {
+        "id": 100010,
+        "reason": "Release ordinary keys at requested phase/tick capture boundary; no completion claim",
+        "scan": 89,
+        "trigger_board_ticks": 334,
+        "trigger_f5_file": null,
+        "trigger_f5_sha256": "55e89dd91f0c6c1d403205eb6b2a4e600c083acc70e4857689032b787ece7306",
+        "trigger_game_phase": 1,
+        "trigger_screen": 4,
+        "trigger_video_clock": 972,
+        "type": 769
+      },
+      {
+        "id": 100011,
+        "reason": "Release ordinary keys at requested phase/tick capture boundary; no completion claim",
+        "scan": 90,
+        "trigger_board_ticks": 334,
+        "trigger_f5_file": null,
+        "trigger_f5_sha256": "55e89dd91f0c6c1d403205eb6b2a4e600c083acc70e4857689032b787ece7306",
+        "trigger_game_phase": 1,
+        "trigger_screen": 4,
+        "trigger_video_clock": 972,
+        "type": 769
+      }
+    ],
+    "first_terminal": null,
+    "held": [],
+    "jump_edges": 0,
+    "observed_stages": [
+      1
+    ],
+    "pending": [],
+    "phase": "CAPTURED",
+    "progression": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "restart_terminal": null,
+    "restart_verified": false,
+    "stop_phase": null,
+    "stop_tick": 300,
+    "terminal_ready": true
+  },
+  "quit_acknowledged": true,
+  "retained_checkpoints": 8,
+  "scope": "Cold boot from the release disc",
+  "state_bytes_modified": false,
+  "state_loads": false
+}

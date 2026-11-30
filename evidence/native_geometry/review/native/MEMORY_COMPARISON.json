@@ -1,0 +1,53 @@
+{
+  "scope": "Map/ELF facts and exact original memory gate. Actual native allocation is a separate observation.",
+  "rows": {
+    "r07_ordinary": {
+      "program_end": "0x60de1c0",
+      "jo_work_start": "0x60e0000",
+      "jo_work_end": "0x60ef9a8",
+      "jo_work_bytes": 63912,
+      "physical_middle_bytes": 7744,
+      "auxiliary_aligned_start": "0x60ef9b0",
+      "auxiliary_bytes": 49744,
+      "snapshot_allocation_including_header": 27300,
+      "auxiliary_after_snapshot": 22444,
+      "original_gate_admitted_middle": 7744,
+      "growth_vs_r07_program_end": 0,
+      "jo_work_shift_vs_r07": 0,
+      "snapshot_payload_bytes": 27292,
+      "first_aux_allocation_payload_pointer_if_no_prior_aux_allocation": "0x60ef9b8"
+    },
+    "combined_v1_ordinary": {
+      "program_end": "0x60e0100",
+      "jo_work_start": "0x60e4000",
+      "jo_work_end": "0x60f39a8",
+      "jo_work_bytes": 63912,
+      "physical_middle_bytes": 16128,
+      "auxiliary_aligned_start": "0x60f39b0",
+      "auxiliary_bytes": 33360,
+      "snapshot_allocation_including_header": 27300,
+      "auxiliary_after_snapshot": 6060,
+      "original_gate_admitted_middle": 16128,
+      "growth_vs_r07_program_end": 8000,
+      "jo_work_shift_vs_r07": 16384,
+      "snapshot_payload_bytes": 27292,
+      "first_aux_allocation_payload_pointer_if_no_prior_aux_allocation": "0x60f39b8"
+    },
+    "geometry_v1_only_ordinary": {
+      "program_end": "0x60df940",
+      "jo_work_start": "0x60e0000",
+      "jo_work_end": "0x60ef9a8",
+      "jo_work_bytes": 63912,
+      "physical_middle_bytes": 1728,
+      "auxiliary_aligned_start": "0x60ef9b0",
+      "auxiliary_bytes": 49744,
+      "snapshot_allocation_including_header": 27300,
+      "auxiliary_after_snapshot": 22444,
+      "original_gate_admitted_middle": 0,
+      "growth_vs_r07_program_end": 6016,
+      "jo_work_shift_vs_r07": 0,
+      "snapshot_payload_bytes": 27292,
+      "first_aux_allocation_payload_pointer_if_no_prior_aux_allocation": "0x60ef9b8"
+    }
+  }
+}

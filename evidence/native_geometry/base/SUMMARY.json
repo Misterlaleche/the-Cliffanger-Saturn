@@ -1,0 +1,247 @@
+{
+  "format": "cliffanger-r08-base-audit-summary-v1",
+  "timestamp_utc": "2026-11-30T12:38:38.376288+00:00",
+  "audited_r07_commit": "d15d754d6fb802a9703c6a3c571736f228ae7560",
+  "control808d_commit": "808d2ea8141cf960d965a2dd16e493b5a01f7258",
+  "r06_semantic_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "source": "/workspace/scratch/8193d2d3004a/source",
+  "native_delta_count": 2,
+  "changes_count": 45,
+  "sdk_pin_count": 322,
+  "sdk_overrides_count": 3,
+  "runtime_pin_count": 18,
+  "sdk_passed": true,
+  "runtime_passed": true,
+  "build_native_passed": true,
+  "new_joengine_attachment_status": "unavailable; not used",
+  "new_product_test_or_emulation": false,
+  "deletion_performed": false,
+  "controls_reusable_by_verified_identity": [
+    {
+      "phase": 5,
+      "build": "/tmp/cliffanger_region_8193/builds/objects_final_f5",
+      "native_run": "/tmp/cliffanger_region_8193/native/objects_final_f5",
+      "passed": true,
+      "mean_logic_ms": 41.52,
+      "compiled_files": 112,
+      "artifacts": 5,
+      "native_inputs": 13,
+      "observer_files": 8,
+      "final_payloads": 3,
+      "cache_mode": "full",
+      "ffspeed": "10",
+      "memory": {
+        "program_end": "0x60dd940",
+        "engine_work_start": "0x60e0000",
+        "engine_work_end": "0x60ef9a8",
+        "middle_bytes": 9920,
+        "auxiliary_bytes": 49744,
+        "trace_allocation_bytes": 0,
+        "snapshot_allocation_bytes": 27300,
+        "diagnostic_phase1_trace_disabled": true,
+        "legacy_phase1_trace_omitted": true,
+        "passed": true,
+        "remaining_middle_auxiliary": [
+          9920,
+          22444
+        ],
+        "scope": "Linked WRAM admission; actual allocation is checked separately in native F5 observations."
+      }
+    },
+    {
+      "phase": 6,
+      "build": "/tmp/cliffanger_region_8193/builds/objects_final_f6",
+      "native_run": "/tmp/cliffanger_region_8193/native/objects_final_f6",
+      "passed": true,
+      "mean_logic_ms": 39.413333333333334,
+      "compiled_files": 112,
+      "artifacts": 5,
+      "native_inputs": 13,
+      "observer_files": 8,
+      "final_payloads": 3,
+      "cache_mode": "full",
+      "ffspeed": "10",
+      "memory": {
+        "program_end": "0x60dd980",
+        "engine_work_start": "0x60e0000",
+        "engine_work_end": "0x60ef9a8",
+        "middle_bytes": 9856,
+        "auxiliary_bytes": 49744,
+        "trace_allocation_bytes": 0,
+        "snapshot_allocation_bytes": 27300,
+        "diagnostic_phase1_trace_disabled": true,
+        "legacy_phase1_trace_omitted": true,
+        "passed": true,
+        "remaining_middle_auxiliary": [
+          9856,
+          22444
+        ],
+        "scope": "Linked WRAM admission; actual allocation is checked separately in native F5 observations."
+      }
+    },
+    {
+      "phase": 7,
+      "build": "/tmp/cliffanger_region_8193/builds/objects_actor_words_v3_f7",
+      "native_run": "/tmp/cliffanger_region_8193/native/objects_actor_words_v3_f7",
+      "passed": true,
+      "mean_logic_ms": 48.06666666666667,
+      "compiled_files": 112,
+      "artifacts": 5,
+      "native_inputs": 13,
+      "observer_files": 8,
+      "final_payloads": 3,
+      "cache_mode": "full",
+      "ffspeed": "10",
+      "memory": {
+        "program_end": "0x60dd940",
+        "engine_work_start": "0x60e0000",
+        "engine_work_end": "0x60ef9a8",
+        "middle_bytes": 9920,
+        "auxiliary_bytes": 49744,
+        "trace_allocation_bytes": 0,
+        "snapshot_allocation_bytes": 27300,
+        "diagnostic_phase1_trace_disabled": true,
+        "legacy_phase1_trace_omitted": true,
+        "passed": true,
+        "remaining_middle_auxiliary": [
+          9920,
+          22444
+        ],
+        "scope": "Linked WRAM admission; actual allocation is checked separately in native F5 observations."
+      }
+    },
+    {
+      "phase": 5,
+      "build": "/tmp/cliffanger_region_8193/builds/control_f5",
+      "native_run": "/tmp/cliffanger_region_8193/native/control_f5",
+      "passed": true,
+      "mean_logic_ms": 43.74,
+      "compiled_files": 111,
+      "artifacts": 5,
+      "native_inputs": 13,
+      "observer_files": 8,
+      "final_payloads": 3,
+      "cache_mode": "full",
+      "ffspeed": "10",
+      "memory": {
+        "program_end": "0x60da880",
+        "engine_work_start": "0x60dc000",
+        "engine_work_end": "0x60eb9a8",
+        "middle_bytes": 6016,
+        "auxiliary_bytes": 66128,
+        "trace_allocation_bytes": 0,
+        "snapshot_allocation_bytes": 27300,
+        "diagnostic_phase1_trace_disabled": true,
+        "legacy_phase1_trace_omitted": true,
+        "passed": true,
+        "remaining_middle_auxiliary": [
+          6016,
+          38828
+        ],
+        "scope": "Linked WRAM admission; actual allocation is checked separately in native F5 observations."
+      }
+    },
+    {
+      "phase": 6,
+      "build": "/tmp/cliffanger_region_8193/builds/control_f6",
+      "native_run": "/tmp/cliffanger_region_8193/native/control_f6",
+      "passed": true,
+      "mean_logic_ms": 41.276666666666664,
+      "compiled_files": 111,
+      "artifacts": 5,
+      "native_inputs": 13,
+      "observer_files": 8,
+      "final_payloads": 3,
+      "cache_mode": "full",
+      "ffspeed": "10",
+      "memory": {
+        "program_end": "0x60da8c0",
+        "engine_work_start": "0x60dc000",
+        "engine_work_end": "0x60eb9a8",
+        "middle_bytes": 5952,
+        "auxiliary_bytes": 66128,
+        "trace_allocation_bytes": 0,
+        "snapshot_allocation_bytes": 27300,
+        "diagnostic_phase1_trace_disabled": true,
+        "legacy_phase1_trace_omitted": true,
+        "passed": true,
+        "remaining_middle_auxiliary": [
+          5952,
+          38828
+        ],
+        "scope": "Linked WRAM admission; actual allocation is checked separately in native F5 observations."
+      }
+    },
+    {
+      "phase": 7,
+      "build": "/tmp/cliffanger_region_8193/builds/control_f7",
+      "native_run": "/tmp/cliffanger_region_8193/native/control_f7",
+      "passed": true,
+      "mean_logic_ms": 49.29833333333333,
+      "compiled_files": 111,
+      "artifacts": 5,
+      "native_inputs": 13,
+      "observer_files": 8,
+      "final_payloads": 3,
+      "cache_mode": "full",
+      "ffspeed": "10",
+      "memory": {
+        "program_end": "0x60da880",
+        "engine_work_start": "0x60dc000",
+        "engine_work_end": "0x60eb9a8",
+        "middle_bytes": 6016,
+        "auxiliary_bytes": 66128,
+        "trace_allocation_bytes": 0,
+        "snapshot_allocation_bytes": 27300,
+        "diagnostic_phase1_trace_disabled": true,
+        "legacy_phase1_trace_omitted": true,
+        "passed": true,
+        "remaining_middle_auxiliary": [
+          6016,
+          38828
+        ],
+        "scope": "Linked WRAM admission; actual allocation is checked separately in native F5 observations."
+      }
+    }
+  ],
+  "ordinary_memory": {
+    "program_end": "0x60de1c0",
+    "engine_work_start": "0x60e0000",
+    "engine_work_end": "0x60ef9a8",
+    "middle_bytes": 7744,
+    "auxiliary_bytes": 49744,
+    "trace_allocation_bytes": 0,
+    "snapshot_allocation_bytes": 27300,
+    "diagnostic_phase1_trace_disabled": false,
+    "legacy_phase1_trace_omitted": true,
+    "passed": true,
+    "remaining_middle_auxiliary": [
+      7744,
+      22444
+    ],
+    "scope": "Linked WRAM admission; actual allocation is checked separately in native F5 observations."
+  },
+  "host_memory": {
+    "MemTotal": "10206472 kB",
+    "MemFree": "2684676 kB",
+    "MemAvailable": "4698136 kB",
+    "SwapTotal": "0 kB",
+    "SwapFree": "0 kB"
+  },
+  "candidate_staging_reclaimable_bytes": 318783488,
+  "saved_zip_reclaimable_bytes": 0,
+  "evidence_sha256": {
+    "BUILD_NATIVE_AUDIT.json": "795102ad7ebe48c89148b4af83ae8adfba8f89cbe36652e22a6a1d265e2ed750",
+    "CHANGES_SHA256_AUDIT.json": "6b6808f0f6a50e287a015c624d4ea2e7465b05b5050841d638a5358b984029ff",
+    "ENGINE_SCALE_FILES_SHA256_AUDIT.json": "2a588c80c818972d4d1c17edb51914bd6f2a370ebae057781178656efbcde979",
+    "NATIVE_REGIONS_FILES_SHA256_AUDIT.json": "429cf630769aa2bfe9d11c5a73582adc7a5cee69bdf1fec2b363021df384cca1",
+    "SDK_RUNTIME_AUDIT.json": "2c7522661d38e0c37d606b99041381d3c0232dda28df99eff4be8fd19d501c88",
+    "SPACE_AUDIT.json": "af741299901ff00eea8b19c19aed7e41aacb65758f50342654bc3d1c967c31c6"
+  },
+  "new_r08_requirements": [
+    "Explicit candidate source identity and new linked memory admission including ordinary build.",
+    "New host semantic and trust/revocation tests for changed code; preserve fixed control pins.",
+    "New native F5/F6/F7 measurements with identical checkpoints, warmup/jobs, observer, runtime, BIOS, full cache, and default fast-forward string10.",
+    "Use preserved R07 results as historical measurements; do not relabel as new R08 runs."
+  ]
+}

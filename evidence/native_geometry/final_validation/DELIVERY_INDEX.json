@@ -1,0 +1,1352 @@
+{
+  "format": "cliffanger-r08-final-host-portable-delivery-index-v1",
+  "selected_variant": "geometry-only-v1-with-r07-objects",
+  "entries": [
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/run_native_regions_contract.py",
+      "repository_relative": "verification_tools/native_geometry/contract/run_native_regions_contract.py",
+      "bytes": 10159,
+      "sha256": "9e35e63edfa2ce0ff80bb1e6cdd32b8040f86a3deeee7cefbe4d280a614f1dde",
+      "kind": "new_contract_tool"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/native_regions_contract_probe.c",
+      "repository_relative": "verification_tools/native_geometry/contract/native_regions_contract_probe.c",
+      "bytes": 9089,
+      "sha256": "3e36ccdf64722ced4067f6370a359c9a901a52abae3ee4366085972bf4e6076b",
+      "kind": "new_contract_tool"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/README.md",
+      "repository_relative": "verification_tools/native_geometry/contract/README.md",
+      "bytes": 6374,
+      "sha256": "d9c3a738f6052627c9d8792f13f9288e0c01f3548b872915e3cad8f377bd1526",
+      "kind": "new_contract_tool"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/RED_SOURCE_IDENTITY.json",
+      "repository_relative": "verification_tools/native_geometry/contract/RED_SOURCE_IDENTITY.json",
+      "bytes": 350,
+      "sha256": "02f85592eaad2410a9b008459ea11c3d59f8654f4b9e92800f48c9447ff8972b",
+      "kind": "new_contract_tool"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/FILES_SHA256.json",
+      "repository_relative": "verification_tools/native_geometry/contract/FILES_SHA256.json",
+      "bytes": 393,
+      "sha256": "e17af03b4b57c69edfc5cd11016f67c5eb4aa8203ddcec05444c904e5c779363",
+      "kind": "new_contract_tool"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/geometry_red_source/phase567/cpu/er_native_geometry.inc",
+      "repository_relative": "verification_tools/native_geometry/contract/negative/er_native_geometry_stub.inc",
+      "bytes": 218,
+      "sha256": "9f03a05e2538ad0c70dbd0aba9f028b1103add1e37731e1d4860f5a12a9aeff6",
+      "kind": "explicit_nonproduct_negative_stub"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/FINAL_VALIDATION.json",
+      "repository_relative": "evidence/native_geometry/final_validation/FINAL_VALIDATION.json",
+      "bytes": 8460,
+      "sha256": "5a40917b9d452b04dc2dc515c24ab7d17e77251b0f22217f75cee043a12c06f3",
+      "kind": "final_validation"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/RECONCILED_ORIGINAL_TESTS.json",
+      "repository_relative": "evidence/native_geometry/final_validation/RECONCILED_ORIGINAL_TESTS.json",
+      "bytes": 19891,
+      "sha256": "85791801d0411ad7a2de08a2c03779e38abe6dfa8f0571116635b115b90fbbe2",
+      "kind": "final_validation"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/identity.json",
+      "repository_relative": "evidence/native_geometry/final_validation/identity.json",
+      "bytes": 514,
+      "sha256": "001c2ab757b4ffed948006dfad579423e8157b740eca3b129749540384f440e2",
+      "kind": "final_validation"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/README.md",
+      "repository_relative": "evidence/native_geometry/final_validation/README.md",
+      "bytes": 8142,
+      "sha256": "90852056876d3422e8aa3319bd0c01012bce725c88f62691b82897185d1cdacf",
+      "kind": "final_validation"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/phase34_tests_test_module.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/phase34_tests_test_module.py.log",
+      "bytes": 388,
+      "sha256": "e579c94383969a958756e729dd31f2ca59638bfd105352652049bf6214af5472",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/phase34_tests_test_route.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/phase34_tests_test_route.py.log",
+      "bytes": 609,
+      "sha256": "55889861c5c611652c4d4a70c58b9d356b4bf8c2dfc484585b4c45c0e6e220c6",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/phase34_tests_test_stage_assets.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/phase34_tests_test_stage_assets.py.log",
+      "bytes": 1129,
+      "sha256": "43d3c9a1369ff4f445f6d7c13787f3f4b285f66926c55328e20f19835fe4f7ec",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/phase34_tests_test_stage_audio.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/phase34_tests_test_stage_audio.py.log",
+      "bytes": 1959,
+      "sha256": "93acda65e7bf7acab36457c1ed91056d10180e9bd0f5291456d4a8658e8e1b99",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/phase567_reference_test_reference.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/phase567_reference_test_reference.py.log",
+      "bytes": 670,
+      "sha256": "d414fee07e0792b5bb221a18de90d18ecd54761f8e324516cf8f9d32a6d4263f",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/phase567_tests_test_audio_backend.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/phase567_tests_test_audio_backend.py.log",
+      "bytes": 2296,
+      "sha256": "d384e1c70290c44e0350e8721370e557328db165d0025fb8683b9ede37fae3ae",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/phase567_tests_test_stage_audio.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/phase567_tests_test_stage_audio.py.log",
+      "bytes": 1872,
+      "sha256": "bad87c8c654e8299382a72cc93543782fa06b16d04f21781e0e9cf9bcbb2e335",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/source_before.json",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/source_before.json",
+      "bytes": 32760,
+      "sha256": "821ee87ba71fddf74fe7c9242caad130c4bf3369416ca7b41c8c8adea2167234",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/summary.json",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/summary.json",
+      "bytes": 26260,
+      "sha256": "598bc6daa6f17b0fb617a0fb699ab2381f5b1b56910a84d827f5084f7e569f7f",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_audio_bank.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_audio_bank.py.log",
+      "bytes": 362,
+      "sha256": "d076594c5f5a754be967c98fd2bd626009e228c392628e740419e06056dc6d4f",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_logic_clock.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_logic_clock.py.log",
+      "bytes": 880,
+      "sha256": "8ecbe10a61ceaeeecd0553c4c2bbcb5cf1f02399b64cd30b01319c2fbce84f48",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_phase2_assets.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_phase2_assets.py.log",
+      "bytes": 2180,
+      "sha256": "88e023ed777e7baabcddfd220920020a61a97305a5ef5e8f76ed44203456d259",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_phase34_audio_backend.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_phase34_audio_backend.py.log",
+      "bytes": 732,
+      "sha256": "4eece389de31f77553780cfa7a83fba5db3abcdf784122d68e9b87ccf8a753c7",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_phase34_build_gates.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_phase34_build_gates.py.log",
+      "bytes": 362,
+      "sha256": "9fab5d19a2a5cb0e9e444f92abb37073e061d7b9ad3583eada2bae84f2c3cc16",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_phase34_cpu.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_phase34_cpu.py.log",
+      "bytes": 344,
+      "sha256": "34348f8564e2c843b9870958232a6b450039e4ebc0cd013d92ffe20fdf33f9e1",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_phase34_cpu_color.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_phase34_cpu_color.py.log",
+      "bytes": 212,
+      "sha256": "3b9094980adade300cb63b6000f8b924517c5c64a24eb61506eb02b297e5ecff",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_phase34_graphics.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_phase34_graphics.py.log",
+      "bytes": 634,
+      "sha256": "a84ed40a8bdedf1bd598dc295d1b45203a5af65ce1d2ed94032dca8c55ba6790",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_phase34_main_adapter.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_phase34_main_adapter.py.log",
+      "bytes": 248,
+      "sha256": "e299f03421fc7bf7957213957814d8c7128be3dec3b86beb69266d70083ed0ef",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_phase34_native_controller.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_phase34_native_controller.py.log",
+      "bytes": 1298,
+      "sha256": "d072eb3115d965713227083f9a2bca12728b0a902f1cbff2d9ed1b7911bb9709",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_phase34_runner.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_phase34_runner.py.log",
+      "bytes": 257,
+      "sha256": "f8aae8826483e759cba5c606ce3f0eb199d02873cbbb621d31b885afa219de4d",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_raster_lines.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_raster_lines.py.log",
+      "bytes": 597,
+      "sha256": "482b2d8ce9b1e86da7ca107420aed39dfa01f72a727cb9051515f11b3e086ce1",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_render_memory.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_render_memory.py.log",
+      "bytes": 1552,
+      "sha256": "aea19124e4a4ecbfc897f25ae52db0f7f1b46f060625133592d1edbfd52684ac",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_rom_cache.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_rom_cache.py.log",
+      "bytes": 874,
+      "sha256": "f3b56df46b2204bffcd360a7ebae3a5b88d226b1a898cfe68c7c179080ecd384",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_scene.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_scene.py.log",
+      "bytes": 686,
+      "sha256": "7bc11c7b66690ca21276ed60d124af4c1e4885d6ebb2cc5f4f18a760b974836d",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_sprite_cache.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_sprite_cache.py.log",
+      "bytes": 958,
+      "sha256": "cf0d13fcd4d044dea84a233e9e4941ccd275df51bf66f686b1f08af512a1bda5",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_stage567_actor_full.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_actor_full.py.log",
+      "bytes": 409,
+      "sha256": "640f908df8a1ee603f45765a04303b1684af40dd27fe971644f11e680f54364a",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_stage567_actor_prefix.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_actor_prefix.py.log",
+      "bytes": 557,
+      "sha256": "ad8f253fb429dd36dee5d170e60dd0009b0bf05be8e2c866149d33f9a2d64f9f",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_stage567_collision_compact.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_collision_compact.py.log",
+      "bytes": 1432,
+      "sha256": "de5b26d8f83ca089190c5f8f1920dddc37fd9d65080ecf1b1447f869524f47ab",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_stage567_collision_cpu.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_collision_cpu.py.log",
+      "bytes": 443,
+      "sha256": "fd4a0c10fa3ab441a004052d9c0f48550407522dcc8dc1f879e31cf6bd830830",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_stage567_collision_dispatch.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_collision_dispatch.py.log",
+      "bytes": 1549,
+      "sha256": "08be78b0997c2cdba26979c9aa9261e88fec28aa21ac69ed323eb16473b11a0b",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_stage567_cpu.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_cpu.py.log",
+      "bytes": 319,
+      "sha256": "c097e723b4a5be5c91453ea577a07da0d425a8d39780cd1256a91e6db655be82",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_stage567_diagnostic.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_diagnostic.py.log",
+      "bytes": 470,
+      "sha256": "ce1073a97aed48551df1800d09c741346438aacb727172f56368bdd9c22ba427",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_stage567_disc.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_disc.py.log",
+      "bytes": 278,
+      "sha256": "d397317e57a41797206bb9f29a48cf4b187f79089273d5010e363ec7ce272bce",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_stage567_gateway.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_gateway.py.log",
+      "bytes": 218,
+      "sha256": "4ac77bcb61d86f88b901655167759b942a754ef8c49e6544be3717e65c004dfc",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_stage567_graphics.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_graphics.py.log",
+      "bytes": 2430,
+      "sha256": "f49578e8286f0919b1a530dcaccc403c5a765d2bec2ed39bcbb826272df4bb14",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_stage567_map_cpu.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_map_cpu.py.log",
+      "bytes": 2541,
+      "sha256": "9c1c8b8da4e2b4830f022f6dee9710a2049d00bba21fcb4d19e66e7177698530",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_stage567_native_controller.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_native_controller.py.log",
+      "bytes": 668,
+      "sha256": "61c15ab48a4a933030f4333f20afb24c310836236d3510d0972094b207a7a5a3",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_stage567_overlay_build.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_overlay_build.py.log",
+      "bytes": 277,
+      "sha256": "070c4a09befd91090dd63fcb444104513a1df70c362cefb29e13cd90986176d1",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_stage567_pack.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_pack.py.log",
+      "bytes": 1028,
+      "sha256": "56cd29efdc7c272beba29bec54c9bbacc6f0dbd1d3404f91c60ffc3a5adff16a",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_stage567_perf_benchmark.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_perf_benchmark.py.log",
+      "bytes": 3221,
+      "sha256": "631992e67bddf8cbe386df4813a031dbc1976884dd4c05f012c6e1aa944cafab",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_stage567_resources.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_resources.py.log",
+      "bytes": 300,
+      "sha256": "5f435e8341b1da232d0d84eca22c0ca87e9cbdf1f935a55e781c606b503343d6",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_stage567_scroll_fusion.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_scroll_fusion.py.log",
+      "bytes": 427,
+      "sha256": "cfa5a2cf53e04266bc7490bc3e14ea97fb90caf2af089712b48db94fc6231c54",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_stage567_sequence.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_sequence.py.log",
+      "bytes": 363,
+      "sha256": "ddea1366c25f136cea895352c8ea6f3836b839f19fd8ec2bc428264df5f4102a",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests/tests_test_viewport.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/initial_suite/tests_test_viewport.py.log",
+      "bytes": 714,
+      "sha256": "bbb3e5be27207de08cae45b77056e4bd51015deef45fb0e2d15ed27927dc6f53",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests_retry_map/receipt.json",
+      "repository_relative": "evidence/native_geometry/original_tests/final/retry_map/receipt.json",
+      "bytes": 1447,
+      "sha256": "6d46224182234b02a132c86fddd47af42e1ddfb8a5589d8d3be94b1c02144324",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests_retry_map/source_before.json",
+      "repository_relative": "evidence/native_geometry/original_tests/final/retry_map/source_before.json",
+      "bytes": 32760,
+      "sha256": "821ee87ba71fddf74fe7c9242caad130c4bf3369416ca7b41c8c8adea2167234",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_tests_retry_map/tests_test_stage567_map_cpu.py.log",
+      "repository_relative": "evidence/native_geometry/original_tests/final/retry_map/tests_test_stage567_map_cpu.py.log",
+      "bytes": 341,
+      "sha256": "afee6d01680bf63b7b2c769737f9ee638a5ae15a4ae9e1df47783960a90c00d4",
+      "kind": "original_tests_and_retry"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_contract/actor_gateway_default.compile.log",
+      "repository_relative": "evidence/native_geometry/contracts/final/original/actor_gateway_default.compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_contract/actor_gateway_default.run.log",
+      "repository_relative": "evidence/native_geometry/contracts/final/original/actor_gateway_default.run.log",
+      "bytes": 162,
+      "sha256": "d3170e41ca2a88dcc95d1886869ba2126a0a09a339448e155bbce849483dc2f9",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_contract/actor_gateway_trusted.compile.log",
+      "repository_relative": "evidence/native_geometry/contracts/final/original/actor_gateway_trusted.compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_contract/actor_gateway_trusted.run.log",
+      "repository_relative": "evidence/native_geometry/contracts/final/original/actor_gateway_trusted.run.log",
+      "bytes": 162,
+      "sha256": "d3170e41ca2a88dcc95d1886869ba2126a0a09a339448e155bbce849483dc2f9",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_contract/gateway.c",
+      "repository_relative": "evidence/native_geometry/contracts/final/original/gateway.c",
+      "bytes": 3158,
+      "sha256": "76406edb07a45d662f62466d4df9fd5c298ae56820cdf70628e6bfceed344345",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_contract/gateway_default.compile.log",
+      "repository_relative": "evidence/native_geometry/contracts/final/original/gateway_default.compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_contract/gateway_default.run.log",
+      "repository_relative": "evidence/native_geometry/contracts/final/original/gateway_default.run.log",
+      "bytes": 126,
+      "sha256": "44d0c019946b3b68e3fbb9e609cad49a730d2b72741a4206ae215536bfa884a5",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_contract/gateway_trusted.compile.log",
+      "repository_relative": "evidence/native_geometry/contracts/final/original/gateway_trusted.compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_contract/gateway_trusted.run.log",
+      "repository_relative": "evidence/native_geometry/contracts/final/original/gateway_trusted.run.log",
+      "bytes": 126,
+      "sha256": "44d0c019946b3b68e3fbb9e609cad49a730d2b72741a4206ae215536bfa884a5",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_contract/probe_default.compile.log",
+      "repository_relative": "evidence/native_geometry/contracts/final/original/probe_default.compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_contract/probe_default.run.log",
+      "repository_relative": "evidence/native_geometry/contracts/final/original/probe_default.run.log",
+      "bytes": 45,
+      "sha256": "7f7ee21e6c568019a1e7824cd6748e6f0cf334d32a27d95dc619c6c0f34ac139",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_contract/probe_disabled.compile.log",
+      "repository_relative": "evidence/native_geometry/contracts/final/original/probe_disabled.compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_contract/probe_disabled.run.log",
+      "repository_relative": "evidence/native_geometry/contracts/final/original/probe_disabled.run.log",
+      "bytes": 45,
+      "sha256": "d305587f6d6df9a2a4183b2841d2dca78188546052fdd8558aac3f41b694032f",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_contract/probe_trusted.compile.log",
+      "repository_relative": "evidence/native_geometry/contracts/final/original/probe_trusted.compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_contract/probe_trusted.run.log",
+      "repository_relative": "evidence/native_geometry/contracts/final/original/probe_trusted.run.log",
+      "bytes": 45,
+      "sha256": "d305587f6d6df9a2a4183b2841d2dca78188546052fdd8558aac3f41b694032f",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_contract/receipt.json",
+      "repository_relative": "evidence/native_geometry/contracts/final/original/receipt.json",
+      "bytes": 17332,
+      "sha256": "b8e03c3c41530238f712cb16fe64f65741e588dcfe15fa0a8a369897b2067cb7",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/r07_object_contract/default.compile.log",
+      "repository_relative": "evidence/native_geometry/contracts/final/r07_objects/default.compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/r07_object_contract/default.run.log",
+      "repository_relative": "evidence/native_geometry/contracts/final/r07_objects/default.run.log",
+      "bytes": 254,
+      "sha256": "cabf1d1ac158938f957c9f5f224a9cec0e881c30cedabf21de7549f845eb9543",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/r07_object_contract/disabled.compile.log",
+      "repository_relative": "evidence/native_geometry/contracts/final/r07_objects/disabled.compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/r07_object_contract/disabled.run.log",
+      "repository_relative": "evidence/native_geometry/contracts/final/r07_objects/disabled.run.log",
+      "bytes": 254,
+      "sha256": "67422cebd300631db93edacf81ca765748e33fc158863987dcf7eaa0600d6c6b",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/r07_object_contract/object_contract_probe.c",
+      "repository_relative": "evidence/native_geometry/contracts/final/r07_objects/object_contract_probe.c",
+      "bytes": 7999,
+      "sha256": "017dabcd71d42872e84b28b55f91524bc76828d08fa764aa6823b5b7226cbaf9",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/r07_object_contract/original_contract_probe.c",
+      "repository_relative": "evidence/native_geometry/contracts/final/r07_objects/original_contract_probe.c",
+      "bytes": 3633,
+      "sha256": "c26b9f6c55ca591a6a9027c5cc456cc2bc0be48db76d376bb8fe70293774050f",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/r07_object_contract/receipt.json",
+      "repository_relative": "evidence/native_geometry/contracts/final/r07_objects/receipt.json",
+      "bytes": 12897,
+      "sha256": "a0914bedd99bbbf588c2a09ab58d9da67c0793ad6dd2fe534f0a3a627cb225d4",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/r07_object_contract/trusted.compile.log",
+      "repository_relative": "evidence/native_geometry/contracts/final/r07_objects/trusted.compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/r07_object_contract/trusted.run.log",
+      "repository_relative": "evidence/native_geometry/contracts/final/r07_objects/trusted.run.log",
+      "bytes": 259,
+      "sha256": "d8313689be6673bdce67b4b98c6faec7dfa28355f322e49b1ce4feb1a390534f",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/native_regions_contract/default.compile.log",
+      "repository_relative": "evidence/native_geometry/contracts/final/native_regions/default.compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/native_regions_contract/default.run.log",
+      "repository_relative": "evidence/native_geometry/contracts/final/native_regions/default.run.log",
+      "bytes": 669,
+      "sha256": "896b63598bccfbeeb191df0713b9b123a21f5898de28cc8f05360acb011ae95c",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/native_regions_contract/disabled.compile.log",
+      "repository_relative": "evidence/native_geometry/contracts/final/native_regions/disabled.compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/native_regions_contract/disabled.run.log",
+      "repository_relative": "evidence/native_geometry/contracts/final/native_regions/disabled.run.log",
+      "bytes": 669,
+      "sha256": "b0c0adb63cc0744462886933e3083d4fed471958ee3b3a4ad4b6d2ec0b9df8db",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/native_regions_contract/native_regions_contract_probe.c",
+      "repository_relative": "evidence/native_geometry/contracts/final/native_regions/native_regions_contract_probe.c",
+      "bytes": 9089,
+      "sha256": "3e36ccdf64722ced4067f6370a359c9a901a52abae3ee4366085972bf4e6076b",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/native_regions_contract/original_contract_probe.c",
+      "repository_relative": "evidence/native_geometry/contracts/final/native_regions/original_contract_probe.c",
+      "bytes": 3633,
+      "sha256": "c26b9f6c55ca591a6a9027c5cc456cc2bc0be48db76d376bb8fe70293774050f",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/native_regions_contract/r07_object_contract_entry.inc",
+      "repository_relative": "evidence/native_geometry/contracts/final/native_regions/r07_object_contract_entry.inc",
+      "bytes": 8022,
+      "sha256": "e44c8a44bd3c7816e81ebb057b6db53585830021df4785253d84bee3f17aacf9",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/native_regions_contract/r07_object_contract_probe.c",
+      "repository_relative": "evidence/native_geometry/contracts/final/native_regions/r07_object_contract_probe.c",
+      "bytes": 7999,
+      "sha256": "017dabcd71d42872e84b28b55f91524bc76828d08fa764aa6823b5b7226cbaf9",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/native_regions_contract/receipt.json",
+      "repository_relative": "evidence/native_geometry/contracts/final/native_regions/receipt.json",
+      "bytes": 22513,
+      "sha256": "62cf644e9803884987598a49ada68624a57a9c26a7d26b42292ed1175d7a4457",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/native_regions_contract/trusted.compile.log",
+      "repository_relative": "evidence/native_geometry/contracts/final/native_regions/trusted.compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/native_regions_contract/trusted.run.log",
+      "repository_relative": "evidence/native_geometry/contracts/final/native_regions/trusted.run.log",
+      "bytes": 674,
+      "sha256": "b9eef4fb50eb96eeeb5605512bdab80af6dd714900f688049302f6e180a361f0",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/combined_v1_green/default.compile.log",
+      "repository_relative": "evidence/native_geometry/contracts/history/combined_v1_initial_harness_budget/default.compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/combined_v1_green/default.run.log",
+      "repository_relative": "evidence/native_geometry/contracts/history/combined_v1_initial_harness_budget/default.run.log",
+      "bytes": 224,
+      "sha256": "76a54d7fb0bb2996f46607df3ed8d606bc1211bf41fba9b16aeb2fbb0b5f5904",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/combined_v1_green/disabled.compile.log",
+      "repository_relative": "evidence/native_geometry/contracts/history/combined_v1_initial_harness_budget/disabled.compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/combined_v1_green/disabled.run.log",
+      "repository_relative": "evidence/native_geometry/contracts/history/combined_v1_initial_harness_budget/disabled.run.log",
+      "bytes": 225,
+      "sha256": "eae4481fe8c1a180660a4d28ab5e3dfb83f4e768885a00c25c52b0cd8b56b9d7",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/combined_v1_green/native_regions_contract_probe.c",
+      "repository_relative": "evidence/native_geometry/contracts/history/combined_v1_initial_harness_budget/native_regions_contract_probe.c",
+      "bytes": 9064,
+      "sha256": "a2f876209b592b12a5d8ff0c777d67c79762ec216351b44bf088a6a29725cd9d",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/combined_v1_green/original_contract_probe.c",
+      "repository_relative": "evidence/native_geometry/contracts/history/combined_v1_initial_harness_budget/original_contract_probe.c",
+      "bytes": 3633,
+      "sha256": "c26b9f6c55ca591a6a9027c5cc456cc2bc0be48db76d376bb8fe70293774050f",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/combined_v1_green/r07_object_contract_entry.inc",
+      "repository_relative": "evidence/native_geometry/contracts/history/combined_v1_initial_harness_budget/r07_object_contract_entry.inc",
+      "bytes": 8022,
+      "sha256": "e44c8a44bd3c7816e81ebb057b6db53585830021df4785253d84bee3f17aacf9",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/combined_v1_green/r07_object_contract_probe.c",
+      "repository_relative": "evidence/native_geometry/contracts/history/combined_v1_initial_harness_budget/r07_object_contract_probe.c",
+      "bytes": 7999,
+      "sha256": "017dabcd71d42872e84b28b55f91524bc76828d08fa764aa6823b5b7226cbaf9",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/combined_v1_green/receipt.json",
+      "repository_relative": "evidence/native_geometry/contracts/history/combined_v1_initial_harness_budget/receipt.json",
+      "bytes": 17988,
+      "sha256": "f1a9f6223c08967c7cdb75802626ebd6c25a2463d64b92cff55bb360a0a1ad8f",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/combined_v1_green/trusted.compile.log",
+      "repository_relative": "evidence/native_geometry/contracts/history/combined_v1_initial_harness_budget/trusted.compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/combined_v1_green/trusted.run.log",
+      "repository_relative": "evidence/native_geometry/contracts/history/combined_v1_initial_harness_budget/trusted.run.log",
+      "bytes": 224,
+      "sha256": "b5288b62e0f785be162e715a230c8157db9a319888d54ca3a11aa04a30862cd1",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/combined_v1_green_02/default.compile.log",
+      "repository_relative": "evidence/native_geometry/contracts/history/combined_v1/default.compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/combined_v1_green_02/default.run.log",
+      "repository_relative": "evidence/native_geometry/contracts/history/combined_v1/default.run.log",
+      "bytes": 669,
+      "sha256": "896b63598bccfbeeb191df0713b9b123a21f5898de28cc8f05360acb011ae95c",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/combined_v1_green_02/disabled.compile.log",
+      "repository_relative": "evidence/native_geometry/contracts/history/combined_v1/disabled.compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/combined_v1_green_02/disabled.run.log",
+      "repository_relative": "evidence/native_geometry/contracts/history/combined_v1/disabled.run.log",
+      "bytes": 669,
+      "sha256": "b0c0adb63cc0744462886933e3083d4fed471958ee3b3a4ad4b6d2ec0b9df8db",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/combined_v1_green_02/native_regions_contract_probe.c",
+      "repository_relative": "evidence/native_geometry/contracts/history/combined_v1/native_regions_contract_probe.c",
+      "bytes": 9089,
+      "sha256": "3e36ccdf64722ced4067f6370a359c9a901a52abae3ee4366085972bf4e6076b",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/combined_v1_green_02/original_contract_probe.c",
+      "repository_relative": "evidence/native_geometry/contracts/history/combined_v1/original_contract_probe.c",
+      "bytes": 3633,
+      "sha256": "c26b9f6c55ca591a6a9027c5cc456cc2bc0be48db76d376bb8fe70293774050f",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/combined_v1_green_02/r07_object_contract_entry.inc",
+      "repository_relative": "evidence/native_geometry/contracts/history/combined_v1/r07_object_contract_entry.inc",
+      "bytes": 8022,
+      "sha256": "e44c8a44bd3c7816e81ebb057b6db53585830021df4785253d84bee3f17aacf9",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/combined_v1_green_02/r07_object_contract_probe.c",
+      "repository_relative": "evidence/native_geometry/contracts/history/combined_v1/r07_object_contract_probe.c",
+      "bytes": 7999,
+      "sha256": "017dabcd71d42872e84b28b55f91524bc76828d08fa764aa6823b5b7226cbaf9",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/combined_v1_green_02/receipt.json",
+      "repository_relative": "evidence/native_geometry/contracts/history/combined_v1/receipt.json",
+      "bytes": 22583,
+      "sha256": "d128184bf83ee802409d5d5c245ea00704db1ab4bd41c1c1bf50a1485fc4ecc6",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/combined_v1_green_02/trusted.compile.log",
+      "repository_relative": "evidence/native_geometry/contracts/history/combined_v1/trusted.compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/combined_v1_green_02/trusted.run.log",
+      "repository_relative": "evidence/native_geometry/contracts/history/combined_v1/trusted.run.log",
+      "bytes": 674,
+      "sha256": "b9eef4fb50eb96eeeb5605512bdab80af6dd714900f688049302f6e180a361f0",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/default.compile.log",
+      "repository_relative": "evidence/native_geometry/contracts/history/geometry_activation_red/default.compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/default.run.log",
+      "repository_relative": "evidence/native_geometry/contracts/history/geometry_activation_red/default.run.log",
+      "bytes": 669,
+      "sha256": "896b63598bccfbeeb191df0713b9b123a21f5898de28cc8f05360acb011ae95c",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/disabled.compile.log",
+      "repository_relative": "evidence/native_geometry/contracts/history/geometry_activation_red/disabled.compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/disabled.run.log",
+      "repository_relative": "evidence/native_geometry/contracts/history/geometry_activation_red/disabled.run.log",
+      "bytes": 669,
+      "sha256": "b0c0adb63cc0744462886933e3083d4fed471958ee3b3a4ad4b6d2ec0b9df8db",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/native_regions_contract_probe.c",
+      "repository_relative": "evidence/native_geometry/contracts/history/geometry_activation_red/native_regions_contract_probe.c",
+      "bytes": 9089,
+      "sha256": "3e36ccdf64722ced4067f6370a359c9a901a52abae3ee4366085972bf4e6076b",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/original_contract_probe.c",
+      "repository_relative": "evidence/native_geometry/contracts/history/geometry_activation_red/original_contract_probe.c",
+      "bytes": 3633,
+      "sha256": "c26b9f6c55ca591a6a9027c5cc456cc2bc0be48db76d376bb8fe70293774050f",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/r07_object_contract_entry.inc",
+      "repository_relative": "evidence/native_geometry/contracts/history/geometry_activation_red/r07_object_contract_entry.inc",
+      "bytes": 8022,
+      "sha256": "e44c8a44bd3c7816e81ebb057b6db53585830021df4785253d84bee3f17aacf9",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/r07_object_contract_probe.c",
+      "repository_relative": "evidence/native_geometry/contracts/history/geometry_activation_red/r07_object_contract_probe.c",
+      "bytes": 7999,
+      "sha256": "017dabcd71d42872e84b28b55f91524bc76828d08fa764aa6823b5b7226cbaf9",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/receipt.json",
+      "repository_relative": "evidence/native_geometry/contracts/history/geometry_activation_red/receipt.json",
+      "bytes": 21139,
+      "sha256": "c0e25e8fa04b4cee86bfb4a327018cf9c8f54a0e7261fab869826526bca80fef",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/trusted.compile.log",
+      "repository_relative": "evidence/native_geometry/contracts/history/geometry_activation_red/trusted.compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/trusted.run.log",
+      "repository_relative": "evidence/native_geometry/contracts/history/geometry_activation_red/trusted.run.log",
+      "bytes": 218,
+      "sha256": "147afcb78e8807996c12078fe80f46f3d15b81e8d3d99c41b4c972b7015a01cd",
+      "kind": "contract_receipt_log_or_probe"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_build/build_receipt.json",
+      "repository_relative": "evidence/native_geometry/disabled_host/final/build/build_receipt.json",
+      "bytes": 16183,
+      "sha256": "dfbd51e87027c629647e71575e7a2c9833f65bc0aaa420e38076ebe89ef23aab",
+      "kind": "disabled_build"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_build/compile_0.log",
+      "repository_relative": "evidence/native_geometry/disabled_host/final/build/compile_0.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "disabled_build"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_build/compile_1.log",
+      "repository_relative": "evidence/native_geometry/disabled_host/final/build/compile_1.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "disabled_build"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_build/compile_2.log",
+      "repository_relative": "evidence/native_geometry/disabled_host/final/build/compile_2.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "disabled_build"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_build/replay.c",
+      "repository_relative": "evidence/native_geometry/disabled_host/final/build/replay.c",
+      "bytes": 5167,
+      "sha256": "72439b49f7d7e29da346c92f0d188c62d4f93fb7bfc2b96367aeb3befa9b9af0",
+      "kind": "disabled_build"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_windows/f5/baseline.stderr",
+      "repository_relative": "evidence/native_geometry/disabled_host/final/windows/f5/baseline.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "disabled_windows"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_windows/f5/candidate.info.json",
+      "repository_relative": "evidence/native_geometry/disabled_host/final/windows/f5/candidate.info.json",
+      "bytes": 107,
+      "sha256": "275ab642f6ab04470afc2772a9d81de843205b4cb07e3f0fd52e09a8270ddb1a",
+      "kind": "disabled_windows"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_windows/f5/candidate.stderr",
+      "repository_relative": "evidence/native_geometry/disabled_host/final/windows/f5/candidate.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "disabled_windows"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_windows/f5/validation.json",
+      "repository_relative": "evidence/native_geometry/disabled_host/final/windows/f5/validation.json",
+      "bytes": 2663,
+      "sha256": "07f27328052f40b11720e0415f76faebff5cc31da698f8b26f727fb7a6a8ae79",
+      "kind": "disabled_windows"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_windows/f6/baseline.stderr",
+      "repository_relative": "evidence/native_geometry/disabled_host/final/windows/f6/baseline.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "disabled_windows"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_windows/f6/candidate.info.json",
+      "repository_relative": "evidence/native_geometry/disabled_host/final/windows/f6/candidate.info.json",
+      "bytes": 107,
+      "sha256": "ac2467eae94186a4c24789eba43cfab31c3cb2a397b6c80b2750120a1154c664",
+      "kind": "disabled_windows"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_windows/f6/candidate.stderr",
+      "repository_relative": "evidence/native_geometry/disabled_host/final/windows/f6/candidate.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "disabled_windows"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_windows/f6/validation.json",
+      "repository_relative": "evidence/native_geometry/disabled_host/final/windows/f6/validation.json",
+      "bytes": 2663,
+      "sha256": "55d8dd22728b81dbbb6cf44a852e1452b9ffed6a8476ae3b52d35ba6a2d18033",
+      "kind": "disabled_windows"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_windows/f7/baseline.stderr",
+      "repository_relative": "evidence/native_geometry/disabled_host/final/windows/f7/baseline.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "disabled_windows"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_windows/f7/candidate.info.json",
+      "repository_relative": "evidence/native_geometry/disabled_host/final/windows/f7/candidate.info.json",
+      "bytes": 107,
+      "sha256": "a5caa66e4991e9992ad71e0bc1f7bb184d8a4d1333511a4127149d8fcba6c83b",
+      "kind": "disabled_windows"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_windows/f7/candidate.stderr",
+      "repository_relative": "evidence/native_geometry/disabled_host/final/windows/f7/candidate.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "disabled_windows"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_windows/f7/validation.json",
+      "repository_relative": "evidence/native_geometry/disabled_host/final/windows/f7/validation.json",
+      "bytes": 2663,
+      "sha256": "d4d26b816481b67e961e39d425a7825279f58893f658a6e4fd6d13477e555421",
+      "kind": "disabled_windows"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_windows/geometry_observer_validation.json",
+      "repository_relative": "evidence/native_geometry/disabled_host/final/windows/geometry_observer_validation.json",
+      "bytes": 1096,
+      "sha256": "73bf9d02d9ebee76b26931ab3c29b9c83af0516f5ff39d282a61a748024d29e4",
+      "kind": "disabled_windows"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_windows/summary.json",
+      "repository_relative": "evidence/native_geometry/disabled_host/final/windows/summary.json",
+      "bytes": 766,
+      "sha256": "b289bef2441d8a92d4d9a292d177211d3f19b8806c281473375cfeec038ee9ef",
+      "kind": "disabled_windows"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/base_audit/BASE_AUDIT.md",
+      "repository_relative": "evidence/native_geometry/base_audit/BASE_AUDIT.md",
+      "bytes": 6323,
+      "sha256": "90132dd626b0c6ffb71efd871a7cb1e5cde488782ca0783c42bbfd6ceb68f762",
+      "kind": "preintegration_r07_identity_audit"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/base_audit/BUILD_NATIVE_AUDIT.json",
+      "repository_relative": "evidence/native_geometry/base_audit/BUILD_NATIVE_AUDIT.json",
+      "bytes": 339531,
+      "sha256": "795102ad7ebe48c89148b4af83ae8adfba8f89cbe36652e22a6a1d265e2ed750",
+      "kind": "preintegration_r07_identity_audit"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/base_audit/CHANGES_SHA256_AUDIT.json",
+      "repository_relative": "evidence/native_geometry/base_audit/CHANGES_SHA256_AUDIT.json",
+      "bytes": 17905,
+      "sha256": "6b6808f0f6a50e287a015c624d4ea2e7465b05b5050841d638a5358b984029ff",
+      "kind": "preintegration_r07_identity_audit"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/base_audit/ENGINE_SCALE_FILES_SHA256_AUDIT.json",
+      "repository_relative": "evidence/native_geometry/base_audit/ENGINE_SCALE_FILES_SHA256_AUDIT.json",
+      "bytes": 4092,
+      "sha256": "2a588c80c818972d4d1c17edb51914bd6f2a370ebae057781178656efbcde979",
+      "kind": "preintegration_r07_identity_audit"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/base_audit/NATIVE_REGIONS_FILES_SHA256_AUDIT.json",
+      "repository_relative": "evidence/native_geometry/base_audit/NATIVE_REGIONS_FILES_SHA256_AUDIT.json",
+      "bytes": 1002,
+      "sha256": "429cf630769aa2bfe9d11c5a73582adc7a5cee69bdf1fec2b363021df384cca1",
+      "kind": "preintegration_r07_identity_audit"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/base_audit/SDK_RUNTIME_AUDIT.json",
+      "repository_relative": "evidence/native_geometry/base_audit/SDK_RUNTIME_AUDIT.json",
+      "bytes": 115157,
+      "sha256": "2c7522661d38e0c37d606b99041381d3c0232dda28df99eff4be8fd19d501c88",
+      "kind": "preintegration_r07_identity_audit"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/base_audit/SPACE_AUDIT.json",
+      "repository_relative": "evidence/native_geometry/base_audit/SPACE_AUDIT.json",
+      "bytes": 3609,
+      "sha256": "af741299901ff00eea8b19c19aed7e41aacb65758f50342654bc3d1c967c31c6",
+      "kind": "preintegration_r07_identity_audit"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/base_audit/SUMMARY.json",
+      "repository_relative": "evidence/native_geometry/base_audit/SUMMARY.json",
+      "bytes": 8776,
+      "sha256": "e76f759b6a25a31b0af389b9ed48b4f1fe07676ea2e552517d7007ac3b203e4d",
+      "kind": "preintegration_r07_identity_audit"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/base_audit/geometry_preserved_counts.json",
+      "repository_relative": "evidence/native_geometry/base_audit/geometry_preserved_counts.json",
+      "bytes": 760349,
+      "sha256": "3686309a8d50913d215ae436a20644470ddf841210b81c1ab9007809de03dc90",
+      "kind": "preintegration_r07_identity_audit"
+    }
+  ],
+  "binary_artifacts": [
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_contract/probe_default",
+      "archive_relative": "verification_binaries/native_geometry/contracts/final/original/probe_default",
+      "bytes": 568264,
+      "sha256": "af75eff97ac3cd8c812650e918fabdf6b46104663b9f987fb04746a52e7f32cc",
+      "kind": "contract_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_contract/probe_trusted",
+      "archive_relative": "verification_binaries/native_geometry/contracts/final/original/probe_trusted",
+      "bytes": 593280,
+      "sha256": "4016dd29c39ec0d73751b1510fcb815b04d9475563ca546689f1384bc3f17b17",
+      "kind": "contract_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_contract/probe_disabled",
+      "archive_relative": "verification_binaries/native_geometry/contracts/final/original/probe_disabled",
+      "bytes": 572544,
+      "sha256": "e2993b797a3131404b1fca0d3ba4789f1b75b99ef3321beda1234dffd0d6b5cb",
+      "kind": "contract_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_contract/gateway_default",
+      "archive_relative": "verification_binaries/native_geometry/contracts/final/original/gateway_default",
+      "bytes": 568128,
+      "sha256": "3cf753a35329106f9f3648f1d162e912c9f4c845064515d2d9407d7652522908",
+      "kind": "contract_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_contract/gateway_trusted",
+      "archive_relative": "verification_binaries/native_geometry/contracts/final/original/gateway_trusted",
+      "bytes": 588960,
+      "sha256": "d47a40a5638237b54ea80a4ee51c2fbab1cf7c2156a7b8078637381962c16eea",
+      "kind": "contract_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_contract/actor_gateway_default",
+      "archive_relative": "verification_binaries/native_geometry/contracts/final/original/actor_gateway_default",
+      "bytes": 568136,
+      "sha256": "09bcfa481f8c1e2c962fb4d4bdb6bd9228b76f50ba9037667b1c9e8e4c8c11d2",
+      "kind": "contract_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_contract/actor_gateway_trusted",
+      "archive_relative": "verification_binaries/native_geometry/contracts/final/original/actor_gateway_trusted",
+      "bytes": 588976,
+      "sha256": "71b83a014e1123371391b4aa8f6789cf2b35622466ea50d136f16ed3421c82d8",
+      "kind": "contract_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/r07_object_contract/default",
+      "archive_relative": "verification_binaries/native_geometry/contracts/final/r07_objects/default",
+      "bytes": 585424,
+      "sha256": "6f862a026022173ccf655c4dcfaa548e7e96f8f1f6718e6389b3e7a4927a8f2a",
+      "kind": "contract_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/r07_object_contract/trusted",
+      "archive_relative": "verification_binaries/native_geometry/contracts/final/r07_objects/trusted",
+      "bytes": 610536,
+      "sha256": "db01d085078ae5d3d7dff153095aa5e616dbeac516b60ca0e8da8ba4fdb9e5cb",
+      "kind": "contract_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/r07_object_contract/disabled",
+      "archive_relative": "verification_binaries/native_geometry/contracts/final/r07_objects/disabled",
+      "bytes": 585576,
+      "sha256": "399553b2793a2769f550b1698f824ccaab59dc12deed108de6185c97fa9fce3f",
+      "kind": "contract_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/native_regions_contract/default",
+      "archive_relative": "verification_binaries/native_geometry/contracts/final/native_regions/default",
+      "bytes": 602960,
+      "sha256": "cfdedf8b57cd9f1a96194134f11a1587fc49653a77ec019b2141fe69bf20cd07",
+      "kind": "contract_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/native_regions_contract/trusted",
+      "archive_relative": "verification_binaries/native_geometry/contracts/final/native_regions/trusted",
+      "bytes": 628152,
+      "sha256": "9f979f3e09a2808cfd1a02f2d1e5c6a32b3bf382d9f256c91e42010d9e9f5225",
+      "kind": "contract_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/native_regions_contract/disabled",
+      "archive_relative": "verification_binaries/native_geometry/contracts/final/native_regions/disabled",
+      "bytes": 603104,
+      "sha256": "fe867a310288b3d881180421bee3e698b96e98e8ee4650d09785dbf686dd4704",
+      "kind": "contract_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/combined_v1_green/default",
+      "archive_relative": "verification_binaries/native_geometry/contracts/history/combined_v1_initial_harness_budget/default",
+      "bytes": 602960,
+      "sha256": "9a6edb6b62ee6cb8a6f2150645d4dc4f54edb4909c38892e37e59ab425d55ecf",
+      "kind": "contract_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/combined_v1_green/trusted",
+      "archive_relative": "verification_binaries/native_geometry/contracts/history/combined_v1_initial_harness_budget/trusted",
+      "bytes": 628152,
+      "sha256": "603ccb1a9f330d3049dae941550b583c83b59de04be715594a6ed91f58e9cee6",
+      "kind": "contract_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/combined_v1_green/disabled",
+      "archive_relative": "verification_binaries/native_geometry/contracts/history/combined_v1_initial_harness_budget/disabled",
+      "bytes": 603104,
+      "sha256": "12d8c8fed7c2d8e01da508f56a0aa57d7da4e683792cad2ac8d85f2dde662bb4",
+      "kind": "contract_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/combined_v1_green_02/default",
+      "archive_relative": "verification_binaries/native_geometry/contracts/history/combined_v1/default",
+      "bytes": 602960,
+      "sha256": "e2560434935b119483dfd18bd77198ebd356707130185afda859e3ba9466feea",
+      "kind": "contract_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/combined_v1_green_02/trusted",
+      "archive_relative": "verification_binaries/native_geometry/contracts/history/combined_v1/trusted",
+      "bytes": 628152,
+      "sha256": "f0dd124306b7b86d14bcb9770a54f23ef1c1f01bc4ea281e95ae7f4c1e81048d",
+      "kind": "contract_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/combined_v1_green_02/disabled",
+      "archive_relative": "verification_binaries/native_geometry/contracts/history/combined_v1/disabled",
+      "bytes": 603104,
+      "sha256": "ad401674df1e12641fcba39d5dcaa46c72002f3bd7e0d942f0aae28f85051120",
+      "kind": "contract_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/default",
+      "archive_relative": "verification_binaries/native_geometry/contracts/history/geometry_activation_red/default",
+      "bytes": 602960,
+      "sha256": "5c86774cb63bf259407e9b5b9473e0f64aa248a50f421d068c9de2211c77a22b",
+      "kind": "contract_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/trusted",
+      "archive_relative": "verification_binaries/native_geometry/contracts/history/geometry_activation_red/trusted",
+      "bytes": 623976,
+      "sha256": "02b6320970a79bb088773c8ea091d9f94134a03992ad2c61f4d576f06912b4cb",
+      "kind": "contract_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/disabled",
+      "archive_relative": "verification_binaries/native_geometry/contracts/history/geometry_activation_red/disabled",
+      "bytes": 603104,
+      "sha256": "91f14c05d5efb2a4dd045a3e9e0cbd08f01cd00430c19230504dcc296fdc1445",
+      "kind": "contract_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_build/frozen.o",
+      "archive_relative": "verification_binaries/native_geometry/disabled_host/final/build/frozen.o",
+      "bytes": 16216,
+      "sha256": "7a4d7463325890660de3b358739bc238af483941a1d684edfdfb71815fe475dd",
+      "kind": "host_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_build/replay",
+      "archive_relative": "verification_binaries/native_geometry/disabled_host/final/build/replay",
+      "bytes": 597888,
+      "sha256": "3ef20e0f3cbb40289fad980680cbb645660b2e0f542a4d87a13dbdbdb0e27b3d",
+      "kind": "host_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_windows/f5/baseline.final.state",
+      "archive_relative": "verification_binaries/native_geometry/disabled_host/final/windows/f5/baseline.final.state",
+      "bytes": 56744,
+      "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_windows/f5/candidate.final.erb",
+      "archive_relative": "verification_binaries/native_geometry/disabled_host/final/windows/f5/candidate.final.erb",
+      "bytes": 53902,
+      "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_windows/f5/candidate.final.state",
+      "archive_relative": "verification_binaries/native_geometry/disabled_host/final/windows/f5/candidate.final.state",
+      "bytes": 56744,
+      "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_windows/f6/baseline.final.state",
+      "archive_relative": "verification_binaries/native_geometry/disabled_host/final/windows/f6/baseline.final.state",
+      "bytes": 56744,
+      "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_windows/f6/candidate.final.erb",
+      "archive_relative": "verification_binaries/native_geometry/disabled_host/final/windows/f6/candidate.final.erb",
+      "bytes": 53902,
+      "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_windows/f6/candidate.final.state",
+      "archive_relative": "verification_binaries/native_geometry/disabled_host/final/windows/f6/candidate.final.state",
+      "bytes": 56744,
+      "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_windows/f7/baseline.final.state",
+      "archive_relative": "verification_binaries/native_geometry/disabled_host/final/windows/f7/baseline.final.state",
+      "bytes": 56744,
+      "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_windows/f7/candidate.final.erb",
+      "archive_relative": "verification_binaries/native_geometry/disabled_host/final/windows/f7/candidate.final.erb",
+      "bytes": 53902,
+      "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_windows/f7/candidate.final.state",
+      "archive_relative": "verification_binaries/native_geometry/disabled_host/final/windows/f7/candidate.final.state",
+      "bytes": 56744,
+      "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/tmp/cliffanger_portable_profile_8193/baseline",
+      "archive_relative": "verification_binaries/oracles/portable_control",
+      "bytes": 606456,
+      "sha256": "4f425560ccc6f97b98972c27e136d7dd8829d87a68fd4917b4e3faebafb375df",
+      "kind": "required_pinned_oracle"
+    },
+    {
+      "source": "/workspace/scratch/5ff592c17efa/performance_recovery/generic_profile/baseline",
+      "archive_relative": "verification_binaries/oracles/r06_original",
+      "bytes": 647976,
+      "sha256": "f876cb04aef977b277231f659571b38f08b5976a632bc2d25b142ca3d15853e5",
+      "kind": "required_pinned_oracle"
+    }
+  ],
+  "excluded": "CPU/core snapshots and unrelated outputs are not repository payloads. Each explicit negative stub is labelled nonproduct.",
+  "post_profile_index": {
+    "path": "/dev/shm/cliffanger_r08_8193/post_profile/DELIVERY_INDEX.json",
+    "sha256": "337ee125d5b15188afeab99736f74b452fef7ebf3dfb891f61ce07e35a0126a9",
+    "repository_target": "evidence/native_geometry/post_profile/DELIVERY_INDEX.json",
+    "text_entries": 147,
+    "binary_entries": 56
+  },
+  "additional_index_files": {
+    "this_index_repository_target": "evidence/native_geometry/final_validation/DELIVERY_INDEX.json",
+    "files_manifest_repository_target": "evidence/native_geometry/final_validation/FILES_SHA256.json",
+    "profile_files_manifest_source": "/dev/shm/cliffanger_r08_8193/post_profile/FILES_SHA256.json",
+    "profile_files_manifest_target": "evidence/native_geometry/post_profile/FILES_SHA256.json"
+  },
+  "text_entries_count": 154,
+  "text_bytes": 1736087,
+  "binary_entries_count": 35,
+  "binary_bytes": 15533218,
+  "final_validation_sha256": "5a40917b9d452b04dc2dc515c24ab7d17e77251b0f22217f75cee043a12c06f3",
+  "original_42_logs_included": true,
+  "retry_log_included": true
+}

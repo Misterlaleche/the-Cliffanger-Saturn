@@ -1,0 +1,50 @@
+{
+  "command": [
+    "cc",
+    "-O2",
+    "-std=gnu99",
+    "-DER_TRANSLATE",
+    "-DER34_DISABLE_CPU",
+    "-DER_SCALE_RESIDENT_KERNELS",
+    "-I/dev/shm/cliffanger_r08_8193/object_special/red_r07",
+    "-I/dev/shm/cliffanger_r08_8193/object_special",
+    "-I/workspace/scratch/8193d2d3004a/source/project/logic",
+    "-I/workspace/scratch/8193d2d3004a/source/project/logic/core/include",
+    "/dev/shm/cliffanger_r08_8193/object_special/red_r07/oracle.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/m68k.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_arith.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_bit.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_control.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_logic.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_move.c",
+    "-o",
+    "/dev/shm/cliffanger_r08_8193/object_special/red_r07/oracle"
+  ],
+  "run": [
+    "/dev/shm/cliffanger_r08_8193/object_special/red_r07/oracle",
+    "smoke"
+  ],
+  "cwd": "/workspace/scratch/8193d2d3004a/source",
+  "control_source": "/workspace/scratch/5ff592c17efa/performance_recovery/work",
+  "gate_source": "/workspace/scratch/8193d2d3004a/source",
+  "compile_returncode": 1,
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "In file included from /dev/shm/cliffanger_r08_8193/object_special/red_r07/oracle.c:38:\n/dev/shm/cliffanger_r08_8193/object_special/red_r07/oracle_context.inc:4:10: fatal error: /workspace/scratch/8193d2d3004a/source/phase567/cpu/overlay_api.h: No such file or directory\n    4 | #include \"/workspace/scratch/8193d2d3004a/source/phase567/cpu/overlay_api.h\"\n      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\ncompilation terminated.\n",
+  "source_unchanged": true,
+  "input_unchanged": true,
+  "inputs_manifest_sha256": "b26144be751cc368a876a0c5603b321657aca935541cf16586eb85a5dfe5e638",
+  "inputs": {
+    "er_native_objects.inc": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+    "oracle.c": "12a23340b9efee83681c30078015d5a5b68eab6177a21f442702f96c6e63e517",
+    "oracle_fast.inc": "5896196a9b07c7def7e3ecbf6d5722b77c0d24e14ed11b8e998cb4f9fdbaa34c",
+    "oracle_board.inc": "213ecd0130d6c93fa17a0b2e63671acb19902ff4e35162664b19b4f126faaa59",
+    "oracle_context.inc": "e06bb203f3e6a26b443b116bd725cc323453b0f569bec73c65ae42801a0f04d9",
+    "oracle_run.inc": "5b535b48697f3d5a5f73ccaba73931fbbc9607d6a3d468ba7f8f9bc9ae283f7c"
+  },
+  "decoder_sha256": "72c2c28092728e049f242e4afbcdf1065b048fa723cbb7eeaf9d1f42cf3b4ca1",
+  "rom_sha256": "899cda0a02f78a2adca384162d868a86c0523e904f99f68b64bcdab308538ffe",
+  "mutant": null,
+  "header_sha256": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+  "oracle_sha256": "12a23340b9efee83681c30078015d5a5b68eab6177a21f442702f96c6e63e517"
+}

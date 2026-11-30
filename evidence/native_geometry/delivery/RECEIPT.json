@@ -1,0 +1,22 @@
+{
+  "format": "cliffanger-r07-binary-delivery-receipt-v1",
+  "spec_sha256": "89484274541a14a4177d0f063c71fa5fd5fb5033cf23a067dfd031eb394851bb",
+  "archives": [
+    {
+      "filename": "Cliffanger_R08_geometry_disc.zip",
+      "bytes": 204130130,
+      "sha256": "27dd3ecd3c52a00199f6565afcc716a78a0fa54e00788fec73a4537e1454f0ce",
+      "members": 6,
+      "crc_verified": true,
+      "payload_sha256_verified_after_compression": true
+    },
+    {
+      "filename": "Cliffanger_R08_geometry_verification.zip",
+      "bytes": 31152807,
+      "sha256": "8cdc5a2a1eea36b3457d5b09ccc048cc73566984daf449543a09cf1954b80143",
+      "members": 218,
+      "crc_verified": true,
+      "payload_sha256_verified_after_compression": true
+    }
+  ]
+}

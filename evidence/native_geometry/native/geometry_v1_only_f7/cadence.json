@@ -1,0 +1,20 @@
+{
+  "1": {
+    "emulated_seconds": 5.1816844444444445,
+    "intervals": 8,
+    "logic_ticks": 0,
+    "logic_ticks_per_emulated_second": 0.0,
+    "presented_states": 0,
+    "presented_states_per_emulated_second": 0.0,
+    "vblanks": 310
+  },
+  "7": {
+    "emulated_seconds": 31.859001777777777,
+    "intervals": 32,
+    "logic_ticks": 639,
+    "logic_ticks_per_emulated_second": 20.057125595369843,
+    "presented_states": 639,
+    "presented_states_per_emulated_second": 20.057125595369843,
+    "vblanks": 1906
+  }
+}

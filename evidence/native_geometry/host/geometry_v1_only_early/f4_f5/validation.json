@@ -1,0 +1,198 @@
+{
+  "format": "r06-early-complete-state-window-v1",
+  "name": "f4_f5",
+  "start": 49200,
+  "end": 49840,
+  "joined_frames": 640,
+  "required_active_phases": [
+    4,
+    5
+  ],
+  "observed_active_phase_jobs": {
+    "4": 177,
+    "0": 242,
+    "5": 221
+  },
+  "required_phases_observed": true,
+  "fixture": "phase34/evidence/route/49200_sample.erb",
+  "fixture_sha256": "ed069f527b8004c29c54821b1e193702cfed4aefeacf73cb4c888cdc2e20c64d",
+  "original_fixture_scene": {
+    "tick": "49200",
+    "phase": "4",
+    "ordinal4": "12",
+    "selector": "20",
+    "pc": "00b1c4",
+    "ram0": "0100",
+    "state": "8000",
+    "script_5e28": "0100",
+    "flag_5eae": "01",
+    "flag_5eaf": "01",
+    "mode": "0008"
+  },
+  "controls": "Original periodic route recipe after tick500",
+  "controls_verified_against_original_input_rows": 417,
+  "schema": {
+    "cpu": 146,
+    "cpu_extra": 68,
+    "board": 53336,
+    "ports": 512,
+    "device": 24,
+    "map_dirty": 32,
+    "row_dirty": 16,
+    "pal_dirty": 8,
+    "pal_generation": 4,
+    "raster": 550,
+    "visible_rows": 2048,
+    "board_ram_offset": 32800
+  },
+  "frame_bytes": 56744,
+  "different_frames": 0,
+  "first_differences": [],
+  "stream_sha256": {
+    "baseline": "49f0ab75230bd9691ac09c798bba667802e769de66c6423384ba5fe521da71a4",
+    "candidate": "49f0ab75230bd9691ac09c798bba667802e769de66c6423384ba5fe521da71a4"
+  },
+  "final_state_sha256": {
+    "baseline": "b36deb2fdf3f2357f704a23260bcc6b2a22a9ed3b25b90d8c7a7387f48fb98b8",
+    "candidate": "b36deb2fdf3f2357f704a23260bcc6b2a22a9ed3b25b90d8c7a7387f48fb98b8"
+  },
+  "scene_changes": [
+    {
+      "tick": 49201,
+      "mode": 8,
+      "selector": 20,
+      "ordinal4": 12,
+      "script": 256,
+      "ending_scene": null,
+      "active_phase": 4
+    },
+    {
+      "tick": 49378,
+      "mode": 20,
+      "selector": 20,
+      "ordinal4": 16,
+      "script": 256,
+      "ending_scene": null,
+      "active_phase": 0
+    },
+    {
+      "tick": 49617,
+      "mode": 4,
+      "selector": 0,
+      "ordinal4": 16,
+      "script": 256,
+      "ending_scene": null,
+      "active_phase": 0
+    },
+    {
+      "tick": 49618,
+      "mode": 4,
+      "selector": 0,
+      "ordinal4": 16,
+      "script": 0,
+      "ending_scene": null,
+      "active_phase": 0
+    },
+    {
+      "tick": 49620,
+      "mode": 8,
+      "selector": 0,
+      "ordinal4": 16,
+      "script": 0,
+      "ending_scene": null,
+      "active_phase": 5
+    }
+  ],
+  "first_scene": {
+    "mode": 8,
+    "selector": 20,
+    "ordinal4": 12,
+    "script": 256,
+    "ending_scene": null,
+    "active_phase": 4
+  },
+  "final_scene": {
+    "mode": 8,
+    "selector": 0,
+    "ordinal4": 16,
+    "script": 0,
+    "ending_scene": null,
+    "active_phase": 5
+  },
+  "exit_codes": {
+    "baseline": 0,
+    "candidate": 0
+  },
+  "commands": {
+    "baseline": [
+      "/workspace/scratch/5ff592c17efa/performance_recovery/generic_profile/baseline",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/phase34/evidence/route/49200_sample.erb",
+      "49200",
+      "49840",
+      "/dev/shm/cliffanger_r08_8193/host/geometry_v1_only_early/f4_f5/baseline"
+    ],
+    "candidate": [
+      "/dev/shm/cliffanger_r08_8193/host/geometry_v1_only/replay",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/phase34/evidence/route/49200_sample.erb",
+      "49200",
+      "49840",
+      "/dev/shm/cliffanger_r08_8193/host/geometry_v1_only_early/f4_f5/candidate"
+    ]
+  },
+  "cwd": "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base",
+  "binary_sha256": {
+    "baseline": "f876cb04aef977b277231f659571b38f08b5976a632bc2d25b142ca3d15853e5",
+    "candidate": "ed067ae03027c8f6d8f0aa99fee3451d03f6ac91c839015196a5d21b3944aab1"
+  },
+  "binaries_unchanged": true,
+  "candidate_run_info": {
+    "overlay_active_at_end": true,
+    "terminal_tick": 49840,
+    "native_object_groups": {
+      "394512": 406,
+      "394528": 440,
+      "395324": 426,
+      "395332": 2,
+      "395348": 2,
+      "395370": 2,
+      "395390": 2,
+      "395440": 2,
+      "395468": 2,
+      "395496": 2,
+      "395530": 395,
+      "395564": 430,
+      "395582": 440,
+      "396200": 203,
+      "396230": 211,
+      "396244": 199,
+      "396268": 168,
+      "396284": 206,
+      "396292": 184,
+      "396316": 220,
+      "394532": 435,
+      "394586": 210,
+      "394614": 405,
+      "394630": 440,
+      "394634": 428,
+      "394646": 429,
+      "394694": 427,
+      "394712": 427,
+      "394726": 426,
+      "394734": 2,
+      "394754": 2,
+      "394758": 440,
+      "395624": 207,
+      "395660": 211,
+      "395676": 216,
+      "395686": 220,
+      "394546": 409,
+      "394564": 152,
+      "394668": 215
+    },
+    "native_geometry_groups": {}
+  },
+  "candidate_final_erb_sha256": "7172769e42ac187506399c5b33e29a31fa4a2377406fc710f373e210c8899494",
+  "host_observer_elapsed_seconds": 0.08069591299863532,
+  "scope": "Complete CPU/raw fault/Board/device/dirty/raster host-state comparison. Independent checkpoint window; not a continuous campaign, resident menu, rendering/audio proof, or Saturn performance measurement.",
+  "passed": true
+}

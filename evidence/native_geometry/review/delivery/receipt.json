@@ -1,0 +1,70 @@
+{
+  "format": "r08-independent-final-delivery-review-v1",
+  "passed": true,
+  "selected_variant": "geometry_v1_only",
+  "special_objects_extension_selected": false,
+  "input_sha256": {
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/adoption.json": "cddd7946afc20d594eba7c1c9e9120be3fdba8678d39a3bc7c625d70dfacf7f1",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/delivery/BINARY_SPEC.json": "89484274541a14a4177d0f063c71fa5fd5fb5033cf23a067dfd031eb394851bb",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/delivery/RECEIPT.json": "c9168f3ba326535c6bb81f065ea2fdf0c396208c5b010c68ce7b4b47caecfa63"
+  },
+  "adoption_evidence_references_verified": {
+    "final_validation/FINAL_VALIDATION.json": "5a40917b9d452b04dc2dc515c24ab7d17e77251b0f22217f75cee043a12c06f3",
+    "final_validation/RECONCILED_ORIGINAL_TESTS.json": "85791801d0411ad7a2de08a2c03779e38abe6dfa8f0571116635b115b90fbbe2",
+    "native_windows.json": "fb3a0ad1062307fc8a1bd4722c6bfd53d84ae182787b62cf8fa16d73d3f73186",
+    "experiments.json": "3e3016f632b911749dafaea1b615fe3fd41a6d346a644cd969a889ea98e3fe17",
+    "review/geometry/REVIEW.md": "71a955f927c0a94d5c3633d521d0c0c346d19b2bcec0bca09c96eae85f3c27c0",
+    "review/objects/REVIEW.md": "6ee20acf7ef6fa921af633e9436ccdd5d7f777bb208f10b57e66f5568ef21ad1",
+    "review/profile/REVIEW.md": "957340b7f0429b176da3e6a449f03892e8e01da9688ec233b2c70f48a6cbe774",
+    "review/native/REPORT.md": "5a211052254b8f0806dc547f3e5f82742af2b155a4e68cd77e338917ff3d838e",
+    "review/native/NATIVE_AUDIT.json": "0ff805fecb91b416ce26aa6a2e7d50bb59cae17eecc278d7eb199aefb4d64efe",
+    "cold_start/controller_result.json": "f0f8800460eb770b77cb9bb938e0c9b3486578a4aed10adefa3b26d0ab27d385"
+  },
+  "selected_code_sha256": {
+    "phase567/cpu/er_local_fast.inc": "69425d32fb5bf48a7e4b716eac365b5f2104abf354dbb98d774415146a03f3e1",
+    "phase567/cpu/er_native_objects.inc": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+    "phase567/cpu/er_native_geometry.inc": "24924bfc390a50deb86096340d386028573e8e389af2c1b94110ff88489b406e"
+  },
+  "archives": [
+    {
+      "filename": "Cliffanger_R08_geometry_disc.zip",
+      "bytes": 204130130,
+      "sha256": "27dd3ecd3c52a00199f6565afcc716a78a0fa54e00788fec73a4537e1454f0ce",
+      "members": 6,
+      "payload_files": 4,
+      "internal_manifest_matches_spec": true,
+      "member_names_and_sizes_match": true,
+      "packager_crc_and_payload_validation_recorded": true
+    },
+    {
+      "filename": "Cliffanger_R08_geometry_verification.zip",
+      "bytes": 31152807,
+      "sha256": "8cdc5a2a1eea36b3457d5b09ccc048cc73566984daf449543a09cf1954b80143",
+      "members": 218,
+      "payload_files": 216,
+      "internal_manifest_matches_spec": true,
+      "member_names_and_sizes_match": true,
+      "packager_crc_and_payload_validation_recorded": true
+    }
+  ],
+  "linked_delivery_indexes": [
+    {
+      "path": "post_profile/DELIVERY_INDEX.json",
+      "sha256": "337ee125d5b15188afeab99736f74b452fef7ebf3dfb891f61ce07e35a0126a9",
+      "binary_artifacts_matched": 56
+    },
+    {
+      "path": "final_validation/DELIVERY_INDEX.json",
+      "sha256": "f09207c1533fcd52064cd194331d8b89d28a620a645a65f29f05dc43013e2d74",
+      "binary_artifacts_matched": 35
+    }
+  ],
+  "disc_matches_selected_ordinary_build": true,
+  "host_selected_replay_matches_geometry_only_receipt": true,
+  "inputs_unchanged": true,
+  "full_payload_decompression_repeated": false,
+  "new_compilations_or_replays": false,
+  "receipt_schema_note": "The unchanged R07 packager emits its existing cliffanger-r07-binary-delivery-receipt-v1 schema; archive identity and code manifest explicitly select R08.",
+  "scope": "Fresh outer ZIP SHA/size and central-directory checks; only README and CONTENTS metadata decompressed. CRC and every payload digest were already verified by the recorded packager.",
+  "findings": []
+}

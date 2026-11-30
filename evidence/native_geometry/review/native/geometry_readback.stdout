@@ -1,0 +1,2 @@
+{"build": "geometry_v1_only_ordinary", "passed": true, "resources": 60, "virtual_members": 39, "cdda_tracks": 12, "iso_records": 62, "remaining_middle_auxiliary": [0, 22444]}
+{"passed": true, "report": "/dev/shm/cliffanger_r08_8193/final_review/geometry_readback/AUDIT.json"}

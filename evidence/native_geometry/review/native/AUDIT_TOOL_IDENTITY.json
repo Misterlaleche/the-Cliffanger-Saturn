@@ -1,0 +1,57 @@
+{
+  "tools/check_iso_capacity17.py": {
+    "copy_sha256": "9fc7da462650bceb65364084244d17adc72d6e79e40a4e19fc500f520500c810",
+    "r07_sha256": "9fc7da462650bceb65364084244d17adc72d6e79e40a4e19fc500f520500c810",
+    "control808d_sha256": "9fc7da462650bceb65364084244d17adc72d6e79e40a4e19fc500f520500c810"
+  },
+  "tools/verify_cdda_all_stages.py": {
+    "copy_sha256": "4396d8dd8118ecb44044f5c7661ea46b3022474a18ab33b7c7d90cda064af109",
+    "r07_sha256": "4396d8dd8118ecb44044f5c7661ea46b3022474a18ab33b7c7d90cda064af109",
+    "control808d_sha256": "4396d8dd8118ecb44044f5c7661ea46b3022474a18ab33b7c7d90cda064af109"
+  },
+  "tools/disc_resources.py": {
+    "copy_sha256": "06617cf47c56e0a3c65b4af621711598f3fe02723d709a3f8648f4e6c55ad7d1",
+    "r07_sha256": "06617cf47c56e0a3c65b4af621711598f3fe02723d709a3f8648f4e6c55ad7d1",
+    "control808d_sha256": "06617cf47c56e0a3c65b4af621711598f3fe02723d709a3f8648f4e6c55ad7d1"
+  },
+  "linker/jo.linker": {
+    "copy_sha256": "17756bbd217d4d21a1148e092f99f0b0a78834d54d7ba75c2ef64d6edd0efd90",
+    "r07_sha256": "17756bbd217d4d21a1148e092f99f0b0a78834d54d7ba75c2ef64d6edd0efd90",
+    "control808d_sha256": "17756bbd217d4d21a1148e092f99f0b0a78834d54d7ba75c2ef64d6edd0efd90"
+  },
+  "sdk/jo_engine/malloc.c": {
+    "copy_sha256": "8abbdb79a1631e720a3eed7480526a7e6e0db794ea5985a86cbb3f6a4188f1fa",
+    "r07_sha256": "8abbdb79a1631e720a3eed7480526a7e6e0db794ea5985a86cbb3f6a4188f1fa",
+    "control808d_sha256": "8abbdb79a1631e720a3eed7480526a7e6e0db794ea5985a86cbb3f6a4188f1fa"
+  },
+  "project/render.c": {
+    "copy_sha256": "a5545375e932a5421bfceed424d220690008e46297f12f3a7499ca0c471094ab",
+    "r07_sha256": "a5545375e932a5421bfceed424d220690008e46297f12f3a7499ca0c471094ab",
+    "control808d_sha256": "a5545375e932a5421bfceed424d220690008e46297f12f3a7499ca0c471094ab"
+  },
+  "project/logic/board.h": {
+    "copy_sha256": "cfbd0bdcaaabdfae5be90e77d34390f68cef53ac7639c2ede3a4d3890ba0cb4f",
+    "r07_sha256": "cfbd0bdcaaabdfae5be90e77d34390f68cef53ac7639c2ede3a4d3890ba0cb4f",
+    "control808d_sha256": "cfbd0bdcaaabdfae5be90e77d34390f68cef53ac7639c2ede3a4d3890ba0cb4f"
+  },
+  "build_late_perf.py": {
+    "copy_sha256": "63b2af73e002c76db5fa3bea9144aa446fe608c3173d9a717b6efd21d314f272",
+    "r07_sha256": "63b2af73e002c76db5fa3bea9144aa446fe608c3173d9a717b6efd21d314f272",
+    "control808d_sha256": "63b2af73e002c76db5fa3bea9144aa446fe608c3173d9a717b6efd21d314f272"
+  },
+  "rebuild17.py": {
+    "copy_sha256": "93a2ef72809672c44ad679888c8783d1c5895019787cf77a8bcc729ec0290e72",
+    "r07_sha256": "93a2ef72809672c44ad679888c8783d1c5895019787cf77a8bcc729ec0290e72",
+    "control808d_sha256": "93a2ef72809672c44ad679888c8783d1c5895019787cf77a8bcc729ec0290e72"
+  },
+  "sdk/jo_engine/core.c": {
+    "copy_sha256": "07f9706a3795a67c2aed6955904dbbe4eb4e608722cf1f15f1570d2bb5825bed",
+    "r07_sha256": "07f9706a3795a67c2aed6955904dbbe4eb4e608722cf1f15f1570d2bb5825bed",
+    "control808d_sha256": "07f9706a3795a67c2aed6955904dbbe4eb4e608722cf1f15f1570d2bb5825bed"
+  },
+  "sdk/jo_engine/jo/sega_saturn.h": {
+    "copy_sha256": "80e5f0cb0f6aa0230939c75bccc055ef38ca04d6c4cada98927685c9c026a7d2",
+    "r07_sha256": "80e5f0cb0f6aa0230939c75bccc055ef38ca04d6c4cada98927685c9c026a7d2",
+    "control808d_sha256": "80e5f0cb0f6aa0230939c75bccc055ef38ca04d6c4cada98927685c9c026a7d2"
+  }
+}

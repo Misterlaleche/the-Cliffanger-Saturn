@@ -1,0 +1,88 @@
+{
+  "manifest": "/workspace/scratch/8193d2d3004a/repository/ENGINE_SCALE_FILES_SHA256.json",
+  "manifest_sha256": "2016878546b292310eeaa53080b1a0a8f22e417c8191ddbf7178c95f5adfd8dd",
+  "verified": [
+    {
+      "path": "build_late_perf.py",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/build_late_perf.py",
+      "expected": "63b2af73e002c76db5fa3bea9144aa446fe608c3173d9a717b6efd21d314f272",
+      "actual": "63b2af73e002c76db5fa3bea9144aa446fe608c3173d9a717b6efd21d314f272",
+      "expected_bytes": 17930,
+      "actual_bytes": 17930
+    },
+    {
+      "path": "phase567/cpu/er567_board.c",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er567_board.c",
+      "expected": "8cf1a97f3afddf08a5d12421017b6062247c862d0b4147ce0725f3182b6c021c",
+      "actual": "8cf1a97f3afddf08a5d12421017b6062247c862d0b4147ce0725f3182b6c021c",
+      "expected_bytes": 1464,
+      "actual_bytes": 1464
+    },
+    {
+      "path": "phase567/cpu/er567_scroll_bulk.c",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er567_scroll_bulk.c",
+      "expected": "9dc302bba48e1c4d2d29eaffe10df9bc2a6abe9d251374e6555cb4bc27902820",
+      "actual": "9dc302bba48e1c4d2d29eaffe10df9bc2a6abe9d251374e6555cb4bc27902820",
+      "expected_bytes": 4926,
+      "actual_bytes": 4926
+    },
+    {
+      "path": "phase567/cpu/er_exact_legacy_membership.inc",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er_exact_legacy_membership.inc",
+      "expected": "ae451f00b34c96e279faec8f460f077b5306c6574752457a4a3137befa1bc78e",
+      "actual": "ae451f00b34c96e279faec8f460f077b5306c6574752457a4a3137befa1bc78e",
+      "expected_bytes": 136036,
+      "actual_bytes": 136036
+    },
+    {
+      "path": "phase567/cpu/er_local_forms.inc",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er_local_forms.inc",
+      "expected": "9de87e8716123b96435d1d5fce4d4b1a2721d5ea50b1eff9530f16daa7e06eb0",
+      "actual": "9de87e8716123b96435d1d5fce4d4b1a2721d5ea50b1eff9530f16daa7e06eb0",
+      "expected_bytes": 202,
+      "actual_bytes": 202
+    },
+    {
+      "path": "phase567/cpu/er_native_board.inc",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er_native_board.inc",
+      "expected": "dc5e3a3a8d73e9aa3a4555a85f96697a34a9affd76032aa258ad359903663504",
+      "actual": "dc5e3a3a8d73e9aa3a4555a85f96697a34a9affd76032aa258ad359903663504",
+      "expected_bytes": 16048,
+      "actual_bytes": 16048
+    },
+    {
+      "path": "phase567/cpu/er_native_pages.inc",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er_native_pages.inc",
+      "expected": "3f2000f5c90f225f6d41371a7465914cfed273913bcbedde08fa686e8a5953be",
+      "actual": "3f2000f5c90f225f6d41371a7465914cfed273913bcbedde08fa686e8a5953be",
+      "expected_bytes": 1112203,
+      "actual_bytes": 1112203
+    },
+    {
+      "path": "phase567/cpu/er_scale_actor.inc",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er_scale_actor.inc",
+      "expected": "a0e50def81bc185cc0a3eaffcbe1370019e99efb5533c5d1bad68e3ac717e1f8",
+      "actual": "a0e50def81bc185cc0a3eaffcbe1370019e99efb5533c5d1bad68e3ac717e1f8",
+      "expected_bytes": 8748,
+      "actual_bytes": 8748
+    },
+    {
+      "path": "phase567/cpu/er_scale_overlay_context.inc",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er_scale_overlay_context.inc",
+      "expected": "ed72d0dc1e517475187f37cc187aa62d25ff6a39d637cb1eb98fa8596b1cec25",
+      "actual": "ed72d0dc1e517475187f37cc187aa62d25ff6a39d637cb1eb98fa8596b1cec25",
+      "expected_bytes": 2328,
+      "actual_bytes": 2328
+    }
+  ],
+  "differences": [
+    {
+      "path": "phase567/cpu/er_local_fast.inc",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er_local_fast.inc",
+      "expected": "9d42686109db83e4fbb3f60816a2896d82785296dcf265134c7ddefba2af579f",
+      "actual": "28eb8d8972d288370e2e34a9a394a1696c2919dfeb618a58442f33cb68139ba4",
+      "expected_bytes": 29446,
+      "actual_bytes": 29980
+    }
+  ]
+}

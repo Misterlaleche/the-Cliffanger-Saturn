@@ -1,0 +1,80 @@
+{
+  "pass": true,
+  "verified_receipts": [
+    {
+      "name": "red_r07_scope",
+      "returncode": 1,
+      "receipt_sha256": "e4ef29b9f37c1a061ffc05519a6f6a2f93bf208514cc60ccf925125ab406b5fe",
+      "verified_inputs": 6
+    },
+    {
+      "name": "red_stub",
+      "returncode": 1,
+      "receipt_sha256": "2be5f2ab27c28662f64bd6a976f5946ae9c8bf2408cfb71df44bd8e2bd54586c",
+      "verified_inputs": 6
+    },
+    {
+      "name": "green_smoke_v1",
+      "returncode": 0,
+      "receipt_sha256": "d2ddb78b3d843c9e42b07ff8627f02f6018e5f8910e82910e935e11041ee8f73",
+      "verified_inputs": 6
+    },
+    {
+      "name": "green_directed_v1",
+      "returncode": 0,
+      "receipt_sha256": "c8ec7d3a555a8a63f4a9eaf45dcce54a068fcf0bad756b3ec6586e9fc2d91414",
+      "verified_inputs": 6
+    },
+    {
+      "name": "green_full_v1",
+      "returncode": 0,
+      "receipt_sha256": "4b37d5c81ea63d7db8f58d5ea3e94592eff655e0801f04a4b2b14eebc6d4a9a1",
+      "verified_inputs": 6
+    },
+    {
+      "name": "green_boundaries_v1",
+      "returncode": 0,
+      "receipt_sha256": "ae412c04f41eb2a38a8e5357ee2e652df0b578328898fa6c0f5acd0ac32fc845",
+      "verified_inputs": 6
+    },
+    {
+      "name": "green_run_v1",
+      "returncode": 0,
+      "receipt_sha256": "673fd212056757db1ec1d0363377c4a8461fd1c8ce0ef3d929a29a113fdd7986",
+      "verified_inputs": 6
+    },
+    {
+      "name": "negative_flags_v1",
+      "returncode": 1,
+      "receipt_sha256": "763b2866b2a2647cfbeb34530fcd5fd64899d39c58f394d75ef5c0baa889762d",
+      "verified_inputs": 6
+    },
+    {
+      "name": "negative_debt_v1",
+      "returncode": 1,
+      "receipt_sha256": "48b9a9a5432bd02c91712b90d472467bd216a2045128b1a4140f4becd2e69d9e",
+      "verified_inputs": 6
+    },
+    {
+      "name": "negative_order_v1",
+      "returncode": 1,
+      "receipt_sha256": "7e1e04d9804c700e6060d6b08b8f6a32a7e5a2e03dae85ff1a9e032c6131f355",
+      "verified_inputs": 6
+    },
+    {
+      "name": "negative_fault_v1",
+      "returncode": 1,
+      "receipt_sha256": "d0261c9d17cb0b0e65292659a0aa241689a913df9777da5dd824d7b2985eb6fa",
+      "verified_inputs": 6
+    },
+    {
+      "name": "negative_admission_v1",
+      "returncode": 1,
+      "receipt_sha256": "4e72b3bc43d973148d8ed239d8250ed0f0b0c70abe44b4bcb16cc4afac390f8c",
+      "verified_inputs": 6
+    }
+  ],
+  "candidate_sha256": "9423c3ac3e1090091da6002c9ae40b621c9f5ba102fca4d6257fac548e6e4b58",
+  "oracle_sha256": "35ec9b85b449765985fe9c7813f5bfe4f26ec1054813505436b7293521d17671",
+  "dependency_note": "Original core/ROM dependency pins are retained in inputs.json, not delivered as full trees. Original-path current equality is not reasserted after parent integration."
+}

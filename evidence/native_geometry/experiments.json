@@ -1,0 +1,115 @@
+{
+  "format": "cliffanger-r08-native-geometry-experiments-v1",
+  "performance_control_commit": "808d2ea8141cf960d965a2dd16e493b5a01f7258",
+  "incremental_control_commit": "d15d754d6fb802a9703c6a3c571736f228ae7560",
+  "semantic_reference_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "experiments": [
+    {
+      "variant": "special_objects_v1",
+      "decision": "prototype_not_selected",
+      "reason": "Complete special body verified; isolated F7 improves, but the combined image loses F5 and is slower than geometry alone inF6. No isolated F5/F6 speed is claimed.",
+      "measurements": [
+        {
+          "phase": 7,
+          "candidate_logic_ms": 47.306666666666665,
+          "candidate_presented_per_second": 20.74893830756597,
+          "logic_reduction_percent": 1.5811373092926573,
+          "presentation_increase_percent": 1.5606936416185047,
+          "final_erb_sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+          "passed": true,
+          "comparison": "native/special_objects_v1_f7_vs_r07.json"
+        }
+      ]
+    },
+    {
+      "variant": "geometry_v1_only",
+      "decision": "selected",
+      "reason": "Native F5 has no material regression against R07; F6/F7 improve, and ordinary memory keeps the previous JO_WORK alignment.",
+      "measurements": [
+        {
+          "phase": 5,
+          "candidate_logic_ms": 41.485,
+          "candidate_presented_per_second": 23.6155679421639,
+          "logic_reduction_percent": 0.08429672447014536,
+          "presentation_increase_percent": 0.06578947368420796,
+          "final_erb_sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+          "passed": true,
+          "comparison": "native/geometry_v1_only_f5_vs_r07.json"
+        },
+        {
+          "phase": 6,
+          "candidate_logic_ms": 36.86333333333334,
+          "candidate_presented_per_second": 26.452220539490884,
+          "logic_reduction_percent": 6.469891745602164,
+          "presentation_increase_percent": 6.779661016949157,
+          "final_erb_sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+          "passed": true,
+          "comparison": "native/geometry_v1_only_f6_repeat_vs_r07.json"
+        },
+        {
+          "phase": 7,
+          "candidate_logic_ms": 45.513333333333335,
+          "candidate_presented_per_second": 21.55895692017365,
+          "logic_reduction_percent": 5.3120665742025,
+          "presentation_increase_percent": 5.525525525525521,
+          "final_erb_sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+          "passed": true,
+          "comparison": "native/geometry_v1_only_f7_vs_r07.json"
+        }
+      ]
+    },
+    {
+      "variant": "combined_v1",
+      "decision": "not_selected",
+      "reason": "F5 regresses1.136% relative toR07. Compared with geometry alone it gains only0.191667ms inF7, loses0.34ms inF6 and0.506667ms inF5, and relocates ordinary JO_WORK.",
+      "measurements": [
+        {
+          "phase": 5,
+          "candidate_logic_ms": 41.99166666666667,
+          "candidate_presented_per_second": 23.33918288172245,
+          "logic_reduction_percent": -1.13599871547847,
+          "presentation_increase_percent": -1.1053315994798418,
+          "final_erb_sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+          "passed": true,
+          "comparison": "native/combined_v1_f5_vs_r07.json"
+        },
+        {
+          "phase": 6,
+          "candidate_logic_ms": 37.20333333333333,
+          "candidate_presented_per_second": 26.22035301102201,
+          "logic_reduction_percent": 5.607239512855211,
+          "presentation_increase_percent": 5.843681519357213,
+          "final_erb_sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+          "passed": true,
+          "comparison": "native/combined_v1_f6_vs_r07.json"
+        },
+        {
+          "phase": 7,
+          "candidate_logic_ms": 45.321666666666665,
+          "candidate_presented_per_second": 21.636927831277355,
+          "logic_reduction_percent": 5.710818307905696,
+          "presentation_increase_percent": 5.907172995780607,
+          "final_erb_sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+          "passed": true,
+          "comparison": "native/combined_v1_f7_vs_r07.json"
+        }
+      ]
+    }
+  ],
+  "invalid_attempts": [
+    {
+      "path": "native/geometry_v1_only_f6_capture_failure",
+      "reason": "Partial gzip capture in original observer; no timing accepted, unchanged binary/config/observer repeated.",
+      "replacement": "native/geometry_v1_only_f6_repeat"
+    }
+  ],
+  "r07_repeat": "controls/r07_repeat_comparison.json",
+  "non_additivity": "Structural removed-decode counts add; native execution times do not.",
+  "closed_experiments_not_reopened": [
+    "cache_policy",
+    "cpu_internal_ram",
+    "global_specialization_chain",
+    "blanket_inlining",
+    "resident_overlay_copy"
+  ]
+}

@@ -1,0 +1,29 @@
+0022a0 660e             bne.b      $22b0
+0022a2 06460010         addi.w     #$10, d6
+0022a6 5847             addq.w     #$4, d7
+0022a8 4846             swap       d6
+0022aa 51ceffbc         dbra       d6, $2268
+0022ae 6012             bra.b      $22c2
+0022b0 162e0188         move.b     $188(a6), d3
+0022b4 02430007         andi.w     #$7, d3
+0022b8 1b460021         move.b     d6, $21(a5)
+0022bc 7400             moveq      #$0, d2
+0022be 9403             sub.b      d3, d2
+0022c0 1202             move.b     d2, d1
+0022c2 4cdf0040         movem.l    (a7)+, d6
+0022c6 7e00             moveq      #$0, d7
+0022c8 4e75             rts        
+0022ca 41f822da         lea.l      $22da.w, a0
+0022ce 4e71             nop        
+0022d0 342e0106         move.w     $106(a6), d2
+0022d4 20702000         movea.l    (a0, d2.w), a0
+0022d8 4ed0             jmp        (a0)
+
+Raw pointer table 22da..22f5 (not disassembled as code):
+0022da 000022f6
+0022de 00002994
+0022e2 00002f1a
+0022e6 00004442
+0022ea 00002f1a
+0022ee 0000478a
+0022f2 00002902

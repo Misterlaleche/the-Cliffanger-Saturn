@@ -1,0 +1,30 @@
+{
+  "backend_library_sha256": "35fd187ba5aa45bfe1f41aa3a910c62758ed29766924703fb1248f27ad5e86c2",
+  "cache_mode": "full",
+  "continuation": null,
+  "controller": "all-stages-ordinary-v1",
+  "diagnostic_initialization": false,
+  "emulated_memory_writes": false,
+  "input_sha256": {
+    "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_ordinary/game.bin": "d6c04a7e5a2e698df7fab969e56259abdcde81f06f7148920025427d4d3fb925",
+    "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_ordinary/game.cue": "ac3eaafeeb313c9707baf0490ee9762300c2ec0a5429e2038d2fb300554104bb",
+    "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_ordinary/game.elf": "c37a8d16c8eb597d8f2fe71feee7585fd3e71a9a84aa789dd285146c17ba2fa7",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/runtime/AppDir/bin/mednafen": "b943527d09894d9e41da18d5d8b37ed4bdc1379ea1cb7f745853106aa61a3d25",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/runtime/AppDir/shared/bin/mednafen": "2a2df36c3a4231b0f9d61c8ebf2ea9fe339fe326ab20a67477170fa4ed8b3242",
+    "/workspace/scratch/8193d2d3004a/project_sources/04-mpr-17933.bin": "96e106f740ab448cf89f0dd49dfbac7fe5391cb6bd6e14ad5e3061c13330266f"
+  },
+  "maximum_host_seconds": 300.0,
+  "source_sha256": {
+    "controller.py": "c278896065c249dce5efc19fff5ba6ce167d2f63e1a1487f5ac234b96c6ac564",
+    "native_reader.py": "0bfe17953ea06dfdbbbcdc45d2c9b57a5a76cd09759bdec0c1a6096c740f6569",
+    "originals/host_keys.c": "a02cdeeec5d916cb0e6f583621718320fabe870d3d0806e604ae6cb9fdb5c53e",
+    "originals/inspect_edrandy_state.py": "88668c2dbc7732d3a6b2921f453a417fafcb366fbfce71eb3caff6f81b7013ee",
+    "run_route.py": "7d38d1425ff24a152ae2ebab278b33ea6772fed6c9e7e990d1be9399b7ac9720",
+    "transport.py": "0e3e1e31c749819175e794948a1efaf26099db3ada4cd3b031ab90497f9012f9"
+  },
+  "state_bytes_modified": false,
+  "state_loads": false,
+  "stop_after_phase": null,
+  "stop_after_tick": 300,
+  "verify_restart": false
+}

@@ -1,0 +1,357 @@
+{
+  "format": "cliffanger-r08-native-regions-contract-v1",
+  "passed": false,
+  "source": "/dev/shm/cliffanger_r08_8193/contract/geometry_red_source",
+  "snapshot": "/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/source",
+  "source_inputs_sha256": {
+    "phase567/cpu/er567_actor_full.inc": "fe902f64d96eb5649979f20af7e2713a44f8bf75cba84889bcf8b3a8dcb77b8f",
+    "phase567/cpu/er567_actor_full_data.inc": "f470cf8b12ac13994bc135dedb67414ac7f4de9ab92eccadaf9ba3b7a5b2928f",
+    "phase567/cpu/er567_actor_prefix.inc": "7d079f1f8f3214288d4ca3217dc676e6f8a322d8c231307ab218247625902ea8",
+    "phase567/cpu/er567_board.c": "8cf1a97f3afddf08a5d12421017b6062247c862d0b4147ce0725f3182b6c021c",
+    "phase567/cpu/er567_collision.inc": "9286e401e9762c84a66b64a17b553fe6654b135171f81c6bc7524e45d605cae3",
+    "phase567/cpu/er567_collision_compact.inc": "faeb38854cc453136b1f5447d6fea3e7785e3d857d56430184d1faa02aac1108",
+    "phase567/cpu/er567_collision_dispatch.inc": "27f04568870b945899c78e794bea2f9cab6aa8c6f5a30624c9ebbdc0170cd688",
+    "phase567/cpu/er567_collision_words.inc": "44189d9f81d16112c1f78d433fff7d649a558eb7e8e488c983badbb1e9b4c0a4",
+    "phase567/cpu/er567_map_continuation.inc": "4e6f4c2639e8c4b8494898a25723bc7cba1bd815455db59c34ae81b4d2a51fa6",
+    "phase567/cpu/er567_overlay.c": "f3dd16c2df9a1ed526dad3a21effc44480736a6f9bc28e233f2f2487e7d42185",
+    "phase567/cpu/er567_scroll.inc": "939bf4ab4e467da21aac5f8d0b06478c30ff2eab0eb8a60ef82cb62d7822760d",
+    "phase567/cpu/er567_scroll_bulk.c": "9dc302bba48e1c4d2d29eaffe10df9bc2a6abe9d251374e6555cb4bc27902820",
+    "phase567/cpu/er_exact_legacy_membership.inc": "ae451f00b34c96e279faec8f460f077b5306c6574752457a4a3137befa1bc78e",
+    "phase567/cpu/er_local_fast.inc": "69425d32fb5bf48a7e4b716eac365b5f2104abf354dbb98d774415146a03f3e1",
+    "phase567/cpu/er_local_forms.inc": "9de87e8716123b96435d1d5fce4d4b1a2721d5ea50b1eff9530f16daa7e06eb0",
+    "phase567/cpu/er_native_board.inc": "dc5e3a3a8d73e9aa3a4555a85f96697a34a9affd76032aa258ad359903663504",
+    "phase567/cpu/er_native_geometry.inc": "9f03a05e2538ad0c70dbd0aba9f028b1103add1e37731e1d4860f5a12a9aeff6",
+    "phase567/cpu/er_native_objects.inc": "9423c3ac3e1090091da6002c9ae40b621c9f5ba102fca4d6257fac548e6e4b58",
+    "phase567/cpu/er_native_pages.inc": "3f2000f5c90f225f6d41371a7465914cfed273913bcbedde08fa686e8a5953be",
+    "phase567/cpu/er_scale_actor.inc": "a0e50def81bc185cc0a3eaffcbe1370019e99efb5533c5d1bad68e3ac717e1f8",
+    "phase567/cpu/er_scale_overlay_context.inc": "ed72d0dc1e517475187f37cc187aa62d25ff6a39d637cb1eb98fa8596b1cec25",
+    "project/cd/PROGRAM.BIN": "899cda0a02f78a2adca384162d868a86c0523e904f99f68b64bcdab308538ffe",
+    "project/logic/board.c": "f86468822b7035cb5c4dc1475b0819a7f745b49332f3b536ea78e770183ff466",
+    "project/logic/board.h": "cfbd0bdcaaabdfae5be90e77d34390f68cef53ac7639c2ede3a4d3890ba0cb4f",
+    "project/logic/core/include/m68k.h": "d999c0fb0572185c5689b970d91da719181c40e6852626e545a42b3ef30ccfb9",
+    "project/logic/core/src/m68k/m68k.c": "f6e0f82a46557a3e76198fef51d9a9313cf830ba418780c184e46e992c70378b",
+    "project/logic/core/src/m68k/m68k_internal.h": "90be1b52d99224cbbfd16d33645696758198d3fe0c45e3bc6dba1b1365f5ffd8",
+    "project/logic/core/src/m68k/ops_arith.c": "0a331a6e6fc3778be6ad689f822c0d54420663c693989d37afa3d5cb3404e99e",
+    "project/logic/core/src/m68k/ops_bit.c": "7a0cf826822a9f51727ec4c4660b4f68189c5fbe57c0a7a635896eb3103b33ee",
+    "project/logic/core/src/m68k/ops_control.c": "dfc5efb985ef22d0ef07a645660ee9e4518f84e18eb71df7cf89d384379cbff2",
+    "project/logic/core/src/m68k/ops_logic.c": "1912091e26208ae7fd2151dc24934093f8f2af79fc534a09fd3905aafdecc0bd",
+    "project/logic/core/src/m68k/ops_move.c": "e36c29f4051de06154103dc36c4b1b8b07cad060b3a53d8de4c13b38a7be73f0",
+    "project/logic/deco_table.inc": "021deafba994bfb722983b49344aea82dafb2d6fa90478c143e65ae9907d6c03",
+    "project/logic/fast_cpu.inc": "ab418ab892402c73ddccc90231efb0981e5da1e5bd8634c3340a0fd43e82ef1c",
+    "project/logic/fast_fault.inc": "ddb3f41d5f4ef3b04858b18d6501f8509ff736e5644e9d4ea12549d59f640cd8",
+    "project/logic/legacy_membership.inc": "8916733fd547c46e2dbca99905eea122598568de62f90a68acf8c3c024902a03",
+    "project/logic/overlay_api.h": "934026ca3fd3e8326a88d3229bfa8b0b343b116e30403cfffa4e015b596800ae",
+    "project/logic/overlay_assets.inc": "e7ed869f977a61a3458f6cbb618739730fd269801aa43c62b64cd7e3431a07c2",
+    "project/logic/overlay_cpu.inc": "59a4ee6a0dd228fe8eadde18ca0fe0a63ce31655ce0d6bfdd086a7549b01af48",
+    "project/logic/overlay_loader.h": "4924b39dcf84f76dab330290575183649b3d128e43b75ec647b0a06bb165e119",
+    "project/logic/overlay_loader.inc": "245438207413f477f3f35731af96f510bdabfe33192db10a8743d8aaa82784d0",
+    "project/logic/overlay_src/flags12.inc": "d6711d30b7e303e786f7cb8b0281c6c52a9f09751a728436970e5fbf8e2f0d92",
+    "project/logic/overlay_src/overlay_api.h": "934026ca3fd3e8326a88d3229bfa8b0b343b116e30403cfffa4e015b596800ae",
+    "project/logic/overlay_src/overlay_cpu.c": "53c41078405eb363dfc9bb99081ac58a1eabd78050f17d34d74a7719296ea28f",
+    "project/logic/overlay_src/partial_fast.inc": "b32ba4365d9f4e3986f6fec0f99963130a195eca9174241e8fb504625362e95b",
+    "project/logic/palette.inc": "7849d4ae4d1a30e840c6e3da6964b378da76fce9b4ce2e7bac19a05583ad71b5",
+    "project/logic/phase2_cpu.inc": "b0cdf9361ad85d48c567f4e134690588aa61fec01f55476ea716394f2a6b7d99",
+    "project/logic/phase34_cpu.inc": "61197c3fa981956ab9d250363b9bd2fe10656835274240db3730e06b54a73efc",
+    "project/logic/phase34_gateway.inc": "36bdb811d6b4ad9d527f7c9ddf5810ca25823bd8bb1a3fe2f7b5867204b8073e",
+    "project/logic/phase34_overlay.c": "db9dfa037d2d7635e5a3f6c497633096b85906d99945b9943bba6a2266e87468",
+    "project/logic/raster.h": "7d3856236ed9a55bf4975154994a0d3fa9428747d7ca59f3040a23b93f6a3b38",
+    "project/logic/raster_cpu.inc": "efab60dd443f761c03b360831db5eb0026e62e053e2023e5c384d69218294410",
+    "project/logic/rom.h": "ffba22d4476e07f5d81fb8f6d1cd4d70f584f6584fc43c723f3caf93d59ac6b5",
+    "project/logic/sprite_chain.inc": "4faf3a07daae208ff93f55cb483e9dc2aa549b220c2ee86370981bbe082e62b3",
+    "project/logic/transfer.inc": "cf3ef18b17e7d7ea9982f9e1e13def7ef9e972fa956efebcf0871c4265a4acdb",
+    "project/logic/translated.inc": "4d3e95cb1a1c4e35a66b8f76f9a677a7942d2609d3f3c342cca3382329527f4c",
+    "project/logic/translated_base.inc": "aba42528a7408bffe7746543b58d6f67fd9e73f381181d1e5abd1d902cc57bf1"
+  },
+  "external_input_sha256": {
+    "/workspace/scratch/8193d2d3004a/repository/verification_tools/engine_scale/kernel_contract/contract_probe.c": "c26b9f6c55ca591a6a9027c5cc456cc2bc0be48db76d376bb8fe70293774050f",
+    "/workspace/scratch/8193d2d3004a/repository/verification_tools/native_regions/contract/object_contract_probe.c": "017dabcd71d42872e84b28b55f91524bc76828d08fa764aa6823b5b7226cbaf9",
+    "/dev/shm/cliffanger_r08_8193/contract/native_regions_contract_probe.c": "3e36ccdf64722ced4067f6370a359c9a901a52abae3ee4366085972bf4e6076b",
+    "/dev/shm/cliffanger_r08_8193/contract/run_native_regions_contract.py": "9e35e63edfa2ce0ff80bb1e6cdd32b8040f86a3deeee7cefbe4d280a614f1dde"
+  },
+  "source_inputs_unchanged": true,
+  "original_probe_sha256": "c26b9f6c55ca591a6a9027c5cc456cc2bc0be48db76d376bb8fe70293774050f",
+  "r07_object_probe_sha256": "017dabcd71d42872e84b28b55f91524bc76828d08fa764aa6823b5b7226cbaf9",
+  "original_and_r07_expectations_unchanged": true,
+  "generated_entry_sha256": "e44c8a44bd3c7816e81ebb057b6db53585830021df4785253d84bee3f17aacf9",
+  "generated_entry_only_main_identifier_renamed": true,
+  "new_probe_sha256": "3e36ccdf64722ced4067f6370a359c9a901a52abae3ee4366085972bf4e6076b",
+  "fixture_pins": {
+    "object": [
+      395530,
+      395564,
+      "db652127d91e74e93ecaee407c8e29f657d832b5e689647799889365d96ec820"
+    ],
+    "geometry": [
+      10780,
+      10796,
+      "22c81a405270954a5d3fb8cf7305ac131f8e278bf3ae029a868bc77ed1e860ef"
+    ]
+  },
+  "expected_red_geometry_requested": true,
+  "expected_red_only_trusted_geometry_activation_verified": true,
+  "records": [
+    {
+      "name": "default",
+      "compile_command": [
+        "cc",
+        "-O1",
+        "-DER_TRANSLATE",
+        "-DER13_OVERLAY_HOST_TEST",
+        "-I/dev/shm/cliffanger_r08_8193/contract/geometry_red_source/project/logic",
+        "-I/dev/shm/cliffanger_r08_8193/contract/geometry_red_source/project/logic/core/include",
+        "-I/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/source/phase567/cpu",
+        "-DER_OBJECT_ORIGINAL_PROBE=\"/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/original_contract_probe.c\"",
+        "-DER_R07_OBJECT_PROBE_ENTRY=\"/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/r07_object_contract_entry.inc\"",
+        "/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/native_regions_contract_probe.c",
+        "/dev/shm/cliffanger_r08_8193/contract/geometry_red_source/project/logic/core/src/m68k/m68k.c",
+        "/dev/shm/cliffanger_r08_8193/contract/geometry_red_source/project/logic/core/src/m68k/ops_arith.c",
+        "/dev/shm/cliffanger_r08_8193/contract/geometry_red_source/project/logic/core/src/m68k/ops_bit.c",
+        "/dev/shm/cliffanger_r08_8193/contract/geometry_red_source/project/logic/core/src/m68k/ops_control.c",
+        "/dev/shm/cliffanger_r08_8193/contract/geometry_red_source/project/logic/core/src/m68k/ops_logic.c",
+        "/dev/shm/cliffanger_r08_8193/contract/geometry_red_source/project/logic/core/src/m68k/ops_move.c",
+        "-o",
+        "/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/default"
+      ],
+      "compile_exit": 0,
+      "expected_stdout_records": [
+        {
+          "cases": 12,
+          "custom_callback_contract": true
+        },
+        {
+          "object_cases": 5,
+          "object_admissions": 0,
+          "object_group_id": 0,
+          "object_fallbacks": 5,
+          "callback_priority_cases": 21,
+          "pending_cases": 10,
+          "raw_cpu_board_reference": true,
+          "original_contract_expectations_unchanged": true
+        },
+        {
+          "native_regions_contract": true,
+          "object_front_cases": 5,
+          "geometry_front_cases": 5,
+          "object_front_admissions": 0,
+          "geometry_front_admissions": 0,
+          "object_front_fallbacks": 5,
+          "geometry_front_fallbacks": 5,
+          "readiness_priority_cases": 28,
+          "actual_core_hook_cases": 2,
+          "callback_priority_cases": 21,
+          "pending_priority_cases": 10,
+          "raw_cpu_board_reference": true,
+          "unauthorized_admissions": 0,
+          "original_and_r07_expectations_unchanged": true
+        }
+      ],
+      "run_command": [
+        "/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/default"
+      ],
+      "run_exit": 0,
+      "stdout": "{\"cases\":12,\"custom_callback_contract\":true}\n{\"object_cases\":5,\"object_admissions\":0,\"object_group_id\":0,\"object_fallbacks\":5,\"callback_priority_cases\":21,\"pending_cases\":10,\"raw_cpu_board_reference\":true,\"original_contract_expectations_unchanged\":true}\n{\"native_regions_contract\":true,\"object_front_cases\":5,\"geometry_front_cases\":5,\"object_front_admissions\":0,\"geometry_front_admissions\":0,\"object_front_fallbacks\":5,\"geometry_front_fallbacks\":5,\"readiness_priority_cases\":28,\"actual_core_hook_cases\":2,\"callback_priority_cases\":21,\"pending_priority_cases\":10,\"raw_cpu_board_reference\":true,\"unauthorized_admissions\":0,\"original_and_r07_expectations_unchanged\":true}\n",
+      "stderr": "",
+      "observed_stdout_records": [
+        {
+          "cases": 12,
+          "custom_callback_contract": true
+        },
+        {
+          "object_cases": 5,
+          "object_admissions": 0,
+          "object_group_id": 0,
+          "object_fallbacks": 5,
+          "callback_priority_cases": 21,
+          "pending_cases": 10,
+          "raw_cpu_board_reference": true,
+          "original_contract_expectations_unchanged": true
+        },
+        {
+          "native_regions_contract": true,
+          "object_front_cases": 5,
+          "geometry_front_cases": 5,
+          "object_front_admissions": 0,
+          "geometry_front_admissions": 0,
+          "object_front_fallbacks": 5,
+          "geometry_front_fallbacks": 5,
+          "readiness_priority_cases": 28,
+          "actual_core_hook_cases": 2,
+          "callback_priority_cases": 21,
+          "pending_priority_cases": 10,
+          "raw_cpu_board_reference": true,
+          "unauthorized_admissions": 0,
+          "original_and_r07_expectations_unchanged": true
+        }
+      ],
+      "pinned_stdout_records_match": true,
+      "binary_sha256": "5c86774cb63bf259407e9b5b9473e0f64aa248a50f421d068c9de2211c77a22b"
+    },
+    {
+      "name": "trusted",
+      "compile_command": [
+        "cc",
+        "-O1",
+        "-DER_TRANSLATE",
+        "-DER13_OVERLAY_HOST_TEST",
+        "-I/dev/shm/cliffanger_r08_8193/contract/geometry_red_source/project/logic",
+        "-I/dev/shm/cliffanger_r08_8193/contract/geometry_red_source/project/logic/core/include",
+        "-I/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/source/phase567/cpu",
+        "-DER_OBJECT_ORIGINAL_PROBE=\"/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/original_contract_probe.c\"",
+        "-DER_R07_OBJECT_PROBE_ENTRY=\"/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/r07_object_contract_entry.inc\"",
+        "-DER_SCALE_RESIDENT_KERNELS",
+        "-DER_TEST_TRUSTED_API",
+        "/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/native_regions_contract_probe.c",
+        "/dev/shm/cliffanger_r08_8193/contract/geometry_red_source/project/logic/core/src/m68k/m68k.c",
+        "/dev/shm/cliffanger_r08_8193/contract/geometry_red_source/project/logic/core/src/m68k/ops_arith.c",
+        "/dev/shm/cliffanger_r08_8193/contract/geometry_red_source/project/logic/core/src/m68k/ops_bit.c",
+        "/dev/shm/cliffanger_r08_8193/contract/geometry_red_source/project/logic/core/src/m68k/ops_control.c",
+        "/dev/shm/cliffanger_r08_8193/contract/geometry_red_source/project/logic/core/src/m68k/ops_logic.c",
+        "/dev/shm/cliffanger_r08_8193/contract/geometry_red_source/project/logic/core/src/m68k/ops_move.c",
+        "-o",
+        "/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/trusted"
+      ],
+      "compile_exit": 0,
+      "expected_stdout_records": [
+        {
+          "cases": 23,
+          "custom_callback_contract": true
+        },
+        {
+          "object_cases": 8,
+          "object_admissions": 2,
+          "object_group_id": 395530,
+          "object_fallbacks": 6,
+          "callback_priority_cases": 21,
+          "pending_cases": 16,
+          "raw_cpu_board_reference": true,
+          "original_contract_expectations_unchanged": true
+        },
+        {
+          "native_regions_contract": true,
+          "object_front_cases": 8,
+          "geometry_front_cases": 8,
+          "object_front_admissions": 2,
+          "geometry_front_admissions": 2,
+          "object_front_fallbacks": 6,
+          "geometry_front_fallbacks": 6,
+          "readiness_priority_cases": 28,
+          "actual_core_hook_cases": 2,
+          "callback_priority_cases": 21,
+          "pending_priority_cases": 16,
+          "raw_cpu_board_reference": true,
+          "unauthorized_admissions": 0,
+          "original_and_r07_expectations_unchanged": true
+        }
+      ],
+      "run_command": [
+        "/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/trusted"
+      ],
+      "run_exit": -6,
+      "stdout": "",
+      "stderr": "geometry admission contract: publication=1 groups=0 expected=1\ntrusted: /dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/native_regions_contract_probe.c:79: regions_publication_case: Assertion `0' failed.\n",
+      "observed_stdout_records": [],
+      "pinned_stdout_records_match": false,
+      "binary_sha256": "02b6320970a79bb088773c8ea091d9f94134a03992ad2c61f4d576f06912b4cb"
+    },
+    {
+      "name": "disabled",
+      "compile_command": [
+        "cc",
+        "-O1",
+        "-DER_TRANSLATE",
+        "-DER13_OVERLAY_HOST_TEST",
+        "-I/dev/shm/cliffanger_r08_8193/contract/geometry_red_source/project/logic",
+        "-I/dev/shm/cliffanger_r08_8193/contract/geometry_red_source/project/logic/core/include",
+        "-I/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/source/phase567/cpu",
+        "-DER_OBJECT_ORIGINAL_PROBE=\"/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/original_contract_probe.c\"",
+        "-DER_R07_OBJECT_PROBE_ENTRY=\"/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/r07_object_contract_entry.inc\"",
+        "-DER_SCALE_RESIDENT_KERNELS",
+        "-DER_TEST_TRUSTED_API",
+        "-DER567_DISABLE_CPU",
+        "/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/native_regions_contract_probe.c",
+        "/dev/shm/cliffanger_r08_8193/contract/geometry_red_source/project/logic/core/src/m68k/m68k.c",
+        "/dev/shm/cliffanger_r08_8193/contract/geometry_red_source/project/logic/core/src/m68k/ops_arith.c",
+        "/dev/shm/cliffanger_r08_8193/contract/geometry_red_source/project/logic/core/src/m68k/ops_bit.c",
+        "/dev/shm/cliffanger_r08_8193/contract/geometry_red_source/project/logic/core/src/m68k/ops_control.c",
+        "/dev/shm/cliffanger_r08_8193/contract/geometry_red_source/project/logic/core/src/m68k/ops_logic.c",
+        "/dev/shm/cliffanger_r08_8193/contract/geometry_red_source/project/logic/core/src/m68k/ops_move.c",
+        "-o",
+        "/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/disabled"
+      ],
+      "compile_exit": 0,
+      "expected_stdout_records": [
+        {
+          "cases": 23,
+          "custom_callback_contract": true
+        },
+        {
+          "object_cases": 8,
+          "object_admissions": 0,
+          "object_group_id": 0,
+          "object_fallbacks": 8,
+          "callback_priority_cases": 21,
+          "pending_cases": 16,
+          "raw_cpu_board_reference": true,
+          "original_contract_expectations_unchanged": true
+        },
+        {
+          "native_regions_contract": true,
+          "object_front_cases": 8,
+          "geometry_front_cases": 8,
+          "object_front_admissions": 0,
+          "geometry_front_admissions": 0,
+          "object_front_fallbacks": 8,
+          "geometry_front_fallbacks": 8,
+          "readiness_priority_cases": 28,
+          "actual_core_hook_cases": 2,
+          "callback_priority_cases": 21,
+          "pending_priority_cases": 16,
+          "raw_cpu_board_reference": true,
+          "unauthorized_admissions": 0,
+          "original_and_r07_expectations_unchanged": true
+        }
+      ],
+      "run_command": [
+        "/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/disabled"
+      ],
+      "run_exit": 0,
+      "stdout": "{\"cases\":23,\"custom_callback_contract\":true}\n{\"object_cases\":8,\"object_admissions\":0,\"object_group_id\":0,\"object_fallbacks\":8,\"callback_priority_cases\":21,\"pending_cases\":16,\"raw_cpu_board_reference\":true,\"original_contract_expectations_unchanged\":true}\n{\"native_regions_contract\":true,\"object_front_cases\":8,\"geometry_front_cases\":8,\"object_front_admissions\":0,\"geometry_front_admissions\":0,\"object_front_fallbacks\":8,\"geometry_front_fallbacks\":8,\"readiness_priority_cases\":28,\"actual_core_hook_cases\":2,\"callback_priority_cases\":21,\"pending_priority_cases\":16,\"raw_cpu_board_reference\":true,\"unauthorized_admissions\":0,\"original_and_r07_expectations_unchanged\":true}\n",
+      "stderr": "",
+      "observed_stdout_records": [
+        {
+          "cases": 23,
+          "custom_callback_contract": true
+        },
+        {
+          "object_cases": 8,
+          "object_admissions": 0,
+          "object_group_id": 0,
+          "object_fallbacks": 8,
+          "callback_priority_cases": 21,
+          "pending_cases": 16,
+          "raw_cpu_board_reference": true,
+          "original_contract_expectations_unchanged": true
+        },
+        {
+          "native_regions_contract": true,
+          "object_front_cases": 8,
+          "geometry_front_cases": 8,
+          "object_front_admissions": 0,
+          "geometry_front_admissions": 0,
+          "object_front_fallbacks": 8,
+          "geometry_front_fallbacks": 8,
+          "readiness_priority_cases": 28,
+          "actual_core_hook_cases": 2,
+          "callback_priority_cases": 21,
+          "pending_priority_cases": 16,
+          "raw_cpu_board_reference": true,
+          "unauthorized_admissions": 0,
+          "original_and_r07_expectations_unchanged": true
+        }
+      ],
+      "pinned_stdout_records_match": true,
+      "binary_sha256": "91f14c05d5efb2a4dd045a3e9e0cbd08f01cd00430c19230504dcc296fdc1445"
+    }
+  ],
+  "scope": "Both real helpers through er_fast/er567_frozen_fast/er34_overlay_run/er09_run. Private/public publication, callback and stream priority, readiness IRQ/hooks, actual core instruction hook, and raw CPU/Board reference. No native timing or final adoption claim."
+}

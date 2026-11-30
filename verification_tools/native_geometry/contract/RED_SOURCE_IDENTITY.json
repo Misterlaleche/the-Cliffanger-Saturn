@@ -1,0 +1,7 @@
+{
+  "source": "/dev/shm/cliffanger_r08_8193/contract/geometry_red_source",
+  "product_source_modified": false,
+  "only_delta": "phase567/cpu/er_native_geometry.inc",
+  "original_geometry_sha256": "24924bfc390a50deb86096340d386028573e8e389af2c1b94110ff88489b406e",
+  "stub_sha256": "9f03a05e2538ad0c70dbd0aba9f028b1103add1e37731e1d4860f5a12a9aeff6"
+}

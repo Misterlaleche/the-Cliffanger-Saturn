@@ -1,0 +1,2 @@
+mismatch start=002994 variant=0 ccr=31 budget=213 scenario=0 end=0029da/0029da ppc=0029d6/0029d6 ir=3d43/3d43 debt=1/1 sr=2700/2700 fault=a55a1202,0/a55a1202,0 events=18/18
+event4 got 1/2/195264/00000000 want 1/2/195262/00000000

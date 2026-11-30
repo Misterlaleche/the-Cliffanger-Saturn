@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "files": 100,
+  "bytes": 842073,
+  "header_sha256": "24924bfc390a50deb86096340d386028573e8e389af2c1b94110ff88489b406e",
+  "heads": 84,
+  "cases_cumulative": 571575,
+  "original_steps": 4209437,
+  "negative_controls": 5,
+  "scope": "Archived text identity/result verification only; no tests or emulator executed."
+}

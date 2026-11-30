@@ -1,0 +1,9 @@
+{
+  "reason": "Original memory/resource/ISO/CDDA build gates passed; BIN/CUE/ELF/raw/map retained.",
+  "removed": [
+    "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_ordinary/cd",
+    "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_ordinary/tracks",
+    "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_ordinary/tmp",
+    "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_ordinary/game.iso"
+  ]
+}

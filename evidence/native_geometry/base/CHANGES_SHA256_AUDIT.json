@@ -1,0 +1,367 @@
+{
+  "manifest": "/workspace/scratch/8193d2d3004a/repository/CHANGES_SHA256.json",
+  "manifest_sha256": "977355dfae05a551e9529b72a085a8ea8d7c8d5cc51ec333bb15605381eda7d5",
+  "verified": [
+    {
+      "path": "README_ENGINE_SCALE.md",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/README_ENGINE_SCALE.md",
+      "expected": "dac64b399e3f64bcfea2da62826351b027dbd742a47f2ab188f9ebdc3b1b6db4",
+      "actual": "dac64b399e3f64bcfea2da62826351b027dbd742a47f2ab188f9ebdc3b1b6db4",
+      "expected_bytes": 966,
+      "actual_bytes": 966
+    },
+    {
+      "path": "README_NATIVE_REGIONS.md",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/README_NATIVE_REGIONS.md",
+      "expected": "f2af8b512bad88b641a249b8bb52222a4af1d2c2daf4999c6a0843f6ea8e2ba1",
+      "actual": "f2af8b512bad88b641a249b8bb52222a4af1d2c2daf4999c6a0843f6ea8e2ba1",
+      "expected_bytes": 1060,
+      "actual_bytes": 1060
+    },
+    {
+      "path": "README_R05.md",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/README_R05.md",
+      "expected": "25753e92eb82733fdd35d6bf4c644a0bdca498797fbd1601034d1606ad6128fc",
+      "actual": "25753e92eb82733fdd35d6bf4c644a0bdca498797fbd1601034d1606ad6128fc",
+      "expected_bytes": 12883,
+      "actual_bytes": 12883
+    },
+    {
+      "path": "README_R06.md",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/README_R06.md",
+      "expected": "8b700cde3ceebed21344427efd66411ce50b89f5942005c4316270c8ae3ea6e0",
+      "actual": "8b700cde3ceebed21344427efd66411ce50b89f5942005c4316270c8ae3ea6e0",
+      "expected_bytes": 13926,
+      "actual_bytes": 13926
+    },
+    {
+      "path": "build_late_perf.py",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/build_late_perf.py",
+      "expected": "63b2af73e002c76db5fa3bea9144aa446fe608c3173d9a717b6efd21d314f272",
+      "actual": "63b2af73e002c76db5fa3bea9144aa446fe608c3173d9a717b6efd21d314f272",
+      "expected_bytes": 17930,
+      "actual_bytes": 17930
+    },
+    {
+      "path": "docs/r05_actor_prefix.md",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/docs/r05_actor_prefix.md",
+      "expected": "8533963c6badff843e2fff6015c5d03545dd461e97de78df7d08b978bbe7a801",
+      "actual": "8533963c6badff843e2fff6015c5d03545dd461e97de78df7d08b978bbe7a801",
+      "expected_bytes": 6247,
+      "actual_bytes": 6247
+    },
+    {
+      "path": "docs/r05_collision_dispatch.md",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/docs/r05_collision_dispatch.md",
+      "expected": "cfa4ba65d6bda42ef8728ba467bc1e6a93c2a00c6c1c1c16bf8b54581f8b9f66",
+      "actual": "cfa4ba65d6bda42ef8728ba467bc1e6a93c2a00c6c1c1c16bf8b54581f8b9f66",
+      "expected_bytes": 4029,
+      "actual_bytes": 4029
+    },
+    {
+      "path": "docs/r05_scroll_fusion.md",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/docs/r05_scroll_fusion.md",
+      "expected": "fbaf27688fdeca64d1e1f0e4bf92ce8b456670301710e372bbc4e3bef7a72cc5",
+      "actual": "fbaf27688fdeca64d1e1f0e4bf92ce8b456670301710e372bbc4e3bef7a72cc5",
+      "expected_bytes": 4215,
+      "actual_bytes": 4215
+    },
+    {
+      "path": "docs/r06_collision_compact.md",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/docs/r06_collision_compact.md",
+      "expected": "d5048234cc6a031926d57e501e46d8691b106f4bb6808746a8426f79f5378968",
+      "actual": "d5048234cc6a031926d57e501e46d8691b106f4bb6808746a8426f79f5378968",
+      "expected_bytes": 3785,
+      "actual_bytes": 3785
+    },
+    {
+      "path": "phase567/cpu/er567_actor_full.inc",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er567_actor_full.inc",
+      "expected": "fe902f64d96eb5649979f20af7e2713a44f8bf75cba84889bcf8b3a8dcb77b8f",
+      "actual": "fe902f64d96eb5649979f20af7e2713a44f8bf75cba84889bcf8b3a8dcb77b8f",
+      "expected_bytes": 6292,
+      "actual_bytes": 6292
+    },
+    {
+      "path": "phase567/cpu/er567_actor_full_data.inc",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er567_actor_full_data.inc",
+      "expected": "f470cf8b12ac13994bc135dedb67414ac7f4de9ab92eccadaf9ba3b7a5b2928f",
+      "actual": "f470cf8b12ac13994bc135dedb67414ac7f4de9ab92eccadaf9ba3b7a5b2928f",
+      "expected_bytes": 930,
+      "actual_bytes": 930
+    },
+    {
+      "path": "phase567/cpu/er567_actor_prefix.inc",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er567_actor_prefix.inc",
+      "expected": "7d079f1f8f3214288d4ca3217dc676e6f8a322d8c231307ab218247625902ea8",
+      "actual": "7d079f1f8f3214288d4ca3217dc676e6f8a322d8c231307ab218247625902ea8",
+      "expected_bytes": 1173,
+      "actual_bytes": 1173
+    },
+    {
+      "path": "phase567/cpu/er567_board.c",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er567_board.c",
+      "expected": "8cf1a97f3afddf08a5d12421017b6062247c862d0b4147ce0725f3182b6c021c",
+      "actual": "8cf1a97f3afddf08a5d12421017b6062247c862d0b4147ce0725f3182b6c021c",
+      "expected_bytes": 1464,
+      "actual_bytes": 1464
+    },
+    {
+      "path": "phase567/cpu/er567_collision.inc",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er567_collision.inc",
+      "expected": "9286e401e9762c84a66b64a17b553fe6654b135171f81c6bc7524e45d605cae3",
+      "actual": "9286e401e9762c84a66b64a17b553fe6654b135171f81c6bc7524e45d605cae3",
+      "expected_bytes": 10819,
+      "actual_bytes": 10819
+    },
+    {
+      "path": "phase567/cpu/er567_collision_compact.inc",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er567_collision_compact.inc",
+      "expected": "faeb38854cc453136b1f5447d6fea3e7785e3d857d56430184d1faa02aac1108",
+      "actual": "faeb38854cc453136b1f5447d6fea3e7785e3d857d56430184d1faa02aac1108",
+      "expected_bytes": 6724,
+      "actual_bytes": 6724
+    },
+    {
+      "path": "phase567/cpu/er567_collision_dispatch.inc",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er567_collision_dispatch.inc",
+      "expected": "27f04568870b945899c78e794bea2f9cab6aa8c6f5a30624c9ebbdc0170cd688",
+      "actual": "27f04568870b945899c78e794bea2f9cab6aa8c6f5a30624c9ebbdc0170cd688",
+      "expected_bytes": 4300,
+      "actual_bytes": 4300
+    },
+    {
+      "path": "phase567/cpu/er567_overlay.c",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er567_overlay.c",
+      "expected": "f3dd16c2df9a1ed526dad3a21effc44480736a6f9bc28e233f2f2487e7d42185",
+      "actual": "f3dd16c2df9a1ed526dad3a21effc44480736a6f9bc28e233f2f2487e7d42185",
+      "expected_bytes": 2796,
+      "actual_bytes": 2796
+    },
+    {
+      "path": "phase567/cpu/er567_scroll.inc",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er567_scroll.inc",
+      "expected": "939bf4ab4e467da21aac5f8d0b06478c30ff2eab0eb8a60ef82cb62d7822760d",
+      "actual": "939bf4ab4e467da21aac5f8d0b06478c30ff2eab0eb8a60ef82cb62d7822760d",
+      "expected_bytes": 5724,
+      "actual_bytes": 5724
+    },
+    {
+      "path": "phase567/cpu/er567_scroll_bulk.c",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er567_scroll_bulk.c",
+      "expected": "9dc302bba48e1c4d2d29eaffe10df9bc2a6abe9d251374e6555cb4bc27902820",
+      "actual": "9dc302bba48e1c4d2d29eaffe10df9bc2a6abe9d251374e6555cb4bc27902820",
+      "expected_bytes": 4926,
+      "actual_bytes": 4926
+    },
+    {
+      "path": "phase567/cpu/er_exact_legacy_membership.inc",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er_exact_legacy_membership.inc",
+      "expected": "ae451f00b34c96e279faec8f460f077b5306c6574752457a4a3137befa1bc78e",
+      "actual": "ae451f00b34c96e279faec8f460f077b5306c6574752457a4a3137befa1bc78e",
+      "expected_bytes": 136036,
+      "actual_bytes": 136036
+    },
+    {
+      "path": "phase567/cpu/er_local_fast.inc",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er_local_fast.inc",
+      "expected": "28eb8d8972d288370e2e34a9a394a1696c2919dfeb618a58442f33cb68139ba4",
+      "actual": "28eb8d8972d288370e2e34a9a394a1696c2919dfeb618a58442f33cb68139ba4",
+      "expected_bytes": 29980,
+      "actual_bytes": 29980
+    },
+    {
+      "path": "phase567/cpu/er_local_forms.inc",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er_local_forms.inc",
+      "expected": "9de87e8716123b96435d1d5fce4d4b1a2721d5ea50b1eff9530f16daa7e06eb0",
+      "actual": "9de87e8716123b96435d1d5fce4d4b1a2721d5ea50b1eff9530f16daa7e06eb0",
+      "expected_bytes": 202,
+      "actual_bytes": 202
+    },
+    {
+      "path": "phase567/cpu/er_native_board.inc",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er_native_board.inc",
+      "expected": "dc5e3a3a8d73e9aa3a4555a85f96697a34a9affd76032aa258ad359903663504",
+      "actual": "dc5e3a3a8d73e9aa3a4555a85f96697a34a9affd76032aa258ad359903663504",
+      "expected_bytes": 16048,
+      "actual_bytes": 16048
+    },
+    {
+      "path": "phase567/cpu/er_native_objects.inc",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er_native_objects.inc",
+      "expected": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+      "actual": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+      "expected_bytes": 21162,
+      "actual_bytes": 21162
+    },
+    {
+      "path": "phase567/cpu/er_native_pages.inc",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er_native_pages.inc",
+      "expected": "3f2000f5c90f225f6d41371a7465914cfed273913bcbedde08fa686e8a5953be",
+      "actual": "3f2000f5c90f225f6d41371a7465914cfed273913bcbedde08fa686e8a5953be",
+      "expected_bytes": 1112203,
+      "actual_bytes": 1112203
+    },
+    {
+      "path": "phase567/cpu/er_scale_actor.inc",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er_scale_actor.inc",
+      "expected": "a0e50def81bc185cc0a3eaffcbe1370019e99efb5533c5d1bad68e3ac717e1f8",
+      "actual": "a0e50def81bc185cc0a3eaffcbe1370019e99efb5533c5d1bad68e3ac717e1f8",
+      "expected_bytes": 8748,
+      "actual_bytes": 8748
+    },
+    {
+      "path": "phase567/cpu/er_scale_overlay_context.inc",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er_scale_overlay_context.inc",
+      "expected": "ed72d0dc1e517475187f37cc187aa62d25ff6a39d637cb1eb98fa8596b1cec25",
+      "actual": "ed72d0dc1e517475187f37cc187aa62d25ff6a39d637cb1eb98fa8596b1cec25",
+      "expected_bytes": 2328,
+      "actual_bytes": 2328
+    },
+    {
+      "path": "tests/test_stage567_actor_full.py",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/tests/test_stage567_actor_full.py",
+      "expected": "2262e83c28c969d77831e57bdd5eefab16fdce98e41fb6987121f4a64e3a1391",
+      "actual": "2262e83c28c969d77831e57bdd5eefab16fdce98e41fb6987121f4a64e3a1391",
+      "expected_bytes": 3277,
+      "actual_bytes": 3277
+    },
+    {
+      "path": "tests/test_stage567_actor_prefix.py",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/tests/test_stage567_actor_prefix.py",
+      "expected": "47226657fc0535a5843bbbef33b3ca2edc17c657d56a28db776db9fb820c937b",
+      "actual": "47226657fc0535a5843bbbef33b3ca2edc17c657d56a28db776db9fb820c937b",
+      "expected_bytes": 4632,
+      "actual_bytes": 4632
+    },
+    {
+      "path": "tests/test_stage567_collision_compact.py",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/tests/test_stage567_collision_compact.py",
+      "expected": "75ba91f298eb8902e3de39e54320992086bb5ecaf8275de1fe66f965ed4ad946",
+      "actual": "75ba91f298eb8902e3de39e54320992086bb5ecaf8275de1fe66f965ed4ad946",
+      "expected_bytes": 9308,
+      "actual_bytes": 9308
+    },
+    {
+      "path": "tests/test_stage567_collision_dispatch.py",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/tests/test_stage567_collision_dispatch.py",
+      "expected": "52cd97f91dc21fd7b7d65b65ed63472a431904a9429ea4c36c0663763ddcefea",
+      "actual": "52cd97f91dc21fd7b7d65b65ed63472a431904a9429ea4c36c0663763ddcefea",
+      "expected_bytes": 5384,
+      "actual_bytes": 5384
+    },
+    {
+      "path": "tests/test_stage567_scroll_fusion.py",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/tests/test_stage567_scroll_fusion.py",
+      "expected": "32b47fc9513274bf1025de94746d0193d1d328e3c3519bddd76ff32bfc3127ee",
+      "actual": "32b47fc9513274bf1025de94746d0193d1d328e3c3519bddd76ff32bfc3127ee",
+      "expected_bytes": 3144,
+      "actual_bytes": 3144
+    },
+    {
+      "path": "tools/phase567_perf/actor_full_design.md",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/tools/phase567_perf/actor_full_design.md",
+      "expected": "090aa7b92666ee9ee5cff030804e3950aee772d8ce0dff2df4e715b4315032d1",
+      "actual": "090aa7b92666ee9ee5cff030804e3950aee772d8ce0dff2df4e715b4315032d1",
+      "expected_bytes": 6287,
+      "actual_bytes": 6287
+    },
+    {
+      "path": "tools/phase567_perf/actor_full_differential.c",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/tools/phase567_perf/actor_full_differential.c",
+      "expected": "d38997cef6e627b3b363628ed45fd044191386fc68fb504b5496a679a28114d1",
+      "actual": "d38997cef6e627b3b363628ed45fd044191386fc68fb504b5496a679a28114d1",
+      "expected_bytes": 13081,
+      "actual_bytes": 13081
+    },
+    {
+      "path": "tools/phase567_perf/actor_full_original_pcs.inc",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/tools/phase567_perf/actor_full_original_pcs.inc",
+      "expected": "f56e13f86444834e69281ac9f34e288031523a3db29825d22ccac3ad03558558",
+      "actual": "f56e13f86444834e69281ac9f34e288031523a3db29825d22ccac3ad03558558",
+      "expected_bytes": 931,
+      "actual_bytes": 931
+    },
+    {
+      "path": "tools/phase567_perf/actor_prefix_differential.c",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/tools/phase567_perf/actor_prefix_differential.c",
+      "expected": "efd64f4e6bc673c3873d504831fdf20d4005e28fc7aced4754879c7d9eb3c505",
+      "actual": "efd64f4e6bc673c3873d504831fdf20d4005e28fc7aced4754879c7d9eb3c505",
+      "expected_bytes": 7462,
+      "actual_bytes": 7462
+    },
+    {
+      "path": "tools/phase567_perf/actor_prefix_gateway.c",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/tools/phase567_perf/actor_prefix_gateway.c",
+      "expected": "96d7be7f031135c53898724c904b3115ed121527ffd831742ec0bafe81e41768",
+      "actual": "96d7be7f031135c53898724c904b3115ed121527ffd831742ec0bafe81e41768",
+      "expected_bytes": 3332,
+      "actual_bytes": 3332
+    },
+    {
+      "path": "tools/phase567_perf/fixtures/actor_full_world_v3.json",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/tools/phase567_perf/fixtures/actor_full_world_v3.json",
+      "expected": "eeea3db719c6a9a720dd31e9c5228a8204796c30e429070ae72f1acfa7d0a514",
+      "actual": "eeea3db719c6a9a720dd31e9c5228a8204796c30e429070ae72f1acfa7d0a514",
+      "expected_bytes": 1828,
+      "actual_bytes": 1828
+    },
+    {
+      "path": "tools/phase567_perf/fixtures/actor_prefix_world_v3.json",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/tools/phase567_perf/fixtures/actor_prefix_world_v3.json",
+      "expected": "011267ed963eaa946b39786cd8cba7b5e809098bc81c8cfec1d4953f160fe911",
+      "actual": "011267ed963eaa946b39786cd8cba7b5e809098bc81c8cfec1d4953f160fe911",
+      "expected_bytes": 720,
+      "actual_bytes": 720
+    },
+    {
+      "path": "tools/phase567_perf/fixtures/er567_scroll_r04.inc",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/tools/phase567_perf/fixtures/er567_scroll_r04.inc",
+      "expected": "68f8688338b47d2eaa4f1868ddc4646b7743b92ac3e3e197e126096cadbc0d19",
+      "actual": "68f8688338b47d2eaa4f1868ddc4646b7743b92ac3e3e197e126096cadbc0d19",
+      "expected_bytes": 4990,
+      "actual_bytes": 4990
+    },
+    {
+      "path": "tools/phase567_perf/fixtures/er567_scroll_r04.json",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/tools/phase567_perf/fixtures/er567_scroll_r04.json",
+      "expected": "3e889d92e865addb9103b568f48f4e83d4430ca34e6a38557a4289a515fbb8b6",
+      "actual": "3e889d92e865addb9103b568f48f4e83d4430ca34e6a38557a4289a515fbb8b6",
+      "expected_bytes": 339,
+      "actual_bytes": 339
+    },
+    {
+      "path": "tools/phase567_perf/gen_collision_compact.py",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/tools/phase567_perf/gen_collision_compact.py",
+      "expected": "c0230b1bc1ea460a8943d79d5c0003d5f2288c16a1f884582f047e7d53b58375",
+      "actual": "c0230b1bc1ea460a8943d79d5c0003d5f2288c16a1f884582f047e7d53b58375",
+      "expected_bytes": 4144,
+      "actual_bytes": 4144
+    },
+    {
+      "path": "tools/phase567_perf/gen_collision_dispatch.py",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/tools/phase567_perf/gen_collision_dispatch.py",
+      "expected": "c71743a2c67a26ec7cc35315625641d52adf841cc7b89a5947ae6dbe6b196da5",
+      "actual": "c71743a2c67a26ec7cc35315625641d52adf841cc7b89a5947ae6dbe6b196da5",
+      "expected_bytes": 6147,
+      "actual_bytes": 6147
+    },
+    {
+      "path": "tools/phase567_perf/scroll_fusion_differential.c",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/tools/phase567_perf/scroll_fusion_differential.c",
+      "expected": "d35fe705450bf9867db8a87326f5d602bb19f959f9b603e6d89458cea5373337",
+      "actual": "d35fe705450bf9867db8a87326f5d602bb19f959f9b603e6d89458cea5373337",
+      "expected_bytes": 8612,
+      "actual_bytes": 8612
+    },
+    {
+      "path": "tools/phase567_perf/scroll_fusion_r04.c",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/tools/phase567_perf/scroll_fusion_r04.c",
+      "expected": "66e23b4c5b2817a02459167f4c2e2adb8c6922fbab4515c09edffa847b71e1ad",
+      "actual": "66e23b4c5b2817a02459167f4c2e2adb8c6922fbab4515c09edffa847b71e1ad",
+      "expected_bytes": 321,
+      "actual_bytes": 321
+    }
+  ],
+  "differences": []
+}

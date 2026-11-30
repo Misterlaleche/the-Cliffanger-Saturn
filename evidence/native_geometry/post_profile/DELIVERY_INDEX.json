@@ -1,0 +1,1443 @@
+{
+  "format": "cliffanger-r08-post-profile-portable-delivery-index-v1",
+  "frozen_scope": "Four variants only; contract is independent and may continue.",
+  "entries": [
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/build_post_profile.py",
+      "repository_relative": "verification_tools/native_geometry/post_profile/build_post_profile.py",
+      "bytes": 11594,
+      "sha256": "df40045b9850ece6c101df44be0f0adc9357e3e7893a51306b3f8909357e5822",
+      "kind": "tool_or_variant"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/run_post_profile.py",
+      "repository_relative": "verification_tools/native_geometry/post_profile/run_post_profile.py",
+      "bytes": 15888,
+      "sha256": "4a250f46d2c17c37039006b72d4945dcb183ff8c4f0f61038030e541e29637df",
+      "kind": "tool_or_variant"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/post_counters.h",
+      "repository_relative": "verification_tools/native_geometry/post_profile/post_counters.h",
+      "bytes": 10243,
+      "sha256": "78b9c6849f7032b91bbb3a99ce34d831ac1e913adbccce63368c68d549df63c8",
+      "kind": "tool_or_variant"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/README.md",
+      "repository_relative": "verification_tools/native_geometry/post_profile/README.md",
+      "bytes": 7423,
+      "sha256": "c2facaab419866344c38b3d9836082d2e75946aaf5c572554fbc8c15b90ff88c",
+      "kind": "tool_or_variant"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/R07_TOOL_ORIGIN.json",
+      "repository_relative": "verification_tools/native_geometry/post_profile/R07_TOOL_ORIGIN.json",
+      "bytes": 408,
+      "sha256": "628bb16a96545a45ee9bebb214e2a4bf9f68b29efaae91b9567dc9fa6b107f32",
+      "kind": "tool_or_variant"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/variant_r07_calibration.json",
+      "repository_relative": "verification_tools/native_geometry/post_profile/variant_r07_calibration.json",
+      "bytes": 6076,
+      "sha256": "933bfd33140509a54cd59b810b4eff9a039497d046a5da578c72808af9da477b",
+      "kind": "tool_or_variant"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/variant_special_objects_v1.json",
+      "repository_relative": "verification_tools/native_geometry/post_profile/variant_special_objects_v1.json",
+      "bytes": 1313,
+      "sha256": "66e44319fbba5e778b2afe331190cc644b5fb85887dc86cf0a1987e21e42074d",
+      "kind": "tool_or_variant"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/variant_geometry_only_v1.json",
+      "repository_relative": "verification_tools/native_geometry/post_profile/variant_geometry_only_v1.json",
+      "bytes": 2738,
+      "sha256": "de08f820ce487495232e17920b8308f8127fe9070b0e49d0d963d4de7e280f4c",
+      "kind": "tool_or_variant"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/variant_combined_v1.json",
+      "repository_relative": "verification_tools/native_geometry/post_profile/variant_combined_v1.json",
+      "bytes": 2735,
+      "sha256": "2869ad86a88af473fe03a2baa118d70b964771ed4a414713292b884a34044b0f",
+      "kind": "tool_or_variant"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/variant_sources/combined_v1/phase567/cpu/er_local_fast.inc",
+      "repository_relative": "verification_tools/native_geometry/post_profile/variant_sources/combined_v1/phase567/cpu/er_local_fast.inc",
+      "bytes": 30185,
+      "sha256": "69425d32fb5bf48a7e4b716eac365b5f2104abf354dbb98d774415146a03f3e1",
+      "kind": "explicit_cpu_delta_only"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/variant_sources/combined_v1/phase567/cpu/er_native_geometry.inc",
+      "repository_relative": "verification_tools/native_geometry/post_profile/variant_sources/combined_v1/phase567/cpu/er_native_geometry.inc",
+      "bytes": 11758,
+      "sha256": "24924bfc390a50deb86096340d386028573e8e389af2c1b94110ff88489b406e",
+      "kind": "explicit_cpu_delta_only"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/variant_sources/combined_v1/phase567/cpu/er_native_objects.inc",
+      "repository_relative": "verification_tools/native_geometry/post_profile/variant_sources/combined_v1/phase567/cpu/er_native_objects.inc",
+      "bytes": 24509,
+      "sha256": "9423c3ac3e1090091da6002c9ae40b621c9f5ba102fca4d6257fac548e6e4b58",
+      "kind": "explicit_cpu_delta_only"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/variant_sources/geometry_only_v1/phase567/cpu/er_local_fast.inc",
+      "repository_relative": "verification_tools/native_geometry/post_profile/variant_sources/geometry_only_v1/phase567/cpu/er_local_fast.inc",
+      "bytes": 30185,
+      "sha256": "69425d32fb5bf48a7e4b716eac365b5f2104abf354dbb98d774415146a03f3e1",
+      "kind": "explicit_cpu_delta_only"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/variant_sources/geometry_only_v1/phase567/cpu/er_native_geometry.inc",
+      "repository_relative": "verification_tools/native_geometry/post_profile/variant_sources/geometry_only_v1/phase567/cpu/er_native_geometry.inc",
+      "bytes": 11758,
+      "sha256": "24924bfc390a50deb86096340d386028573e8e389af2c1b94110ff88489b406e",
+      "kind": "explicit_cpu_delta_only"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/variant_sources/geometry_only_v1/phase567/cpu/er_native_objects.inc",
+      "repository_relative": "verification_tools/native_geometry/post_profile/variant_sources/geometry_only_v1/phase567/cpu/er_native_objects.inc",
+      "bytes": 21162,
+      "sha256": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+      "kind": "explicit_cpu_delta_only"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/variant_sources/r07/phase567/cpu/er_local_fast.inc",
+      "repository_relative": "verification_tools/native_geometry/post_profile/variant_sources/r07/phase567/cpu/er_local_fast.inc",
+      "bytes": 29980,
+      "sha256": "28eb8d8972d288370e2e34a9a394a1696c2919dfeb618a58442f33cb68139ba4",
+      "kind": "explicit_cpu_delta_only"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/variant_sources/r07/phase567/cpu/er_native_objects.inc",
+      "repository_relative": "verification_tools/native_geometry/post_profile/variant_sources/r07/phase567/cpu/er_native_objects.inc",
+      "bytes": 21162,
+      "sha256": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+      "kind": "explicit_cpu_delta_only"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/variant_sources/special_objects_v1/phase567/cpu/er_local_fast.inc",
+      "repository_relative": "verification_tools/native_geometry/post_profile/variant_sources/special_objects_v1/phase567/cpu/er_local_fast.inc",
+      "bytes": 29980,
+      "sha256": "28eb8d8972d288370e2e34a9a394a1696c2919dfeb618a58442f33cb68139ba4",
+      "kind": "explicit_cpu_delta_only"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/variant_sources/special_objects_v1/phase567/cpu/er_native_objects.inc",
+      "repository_relative": "verification_tools/native_geometry/post_profile/variant_sources/special_objects_v1/phase567/cpu/er_native_objects.inc",
+      "bytes": 24509,
+      "sha256": "9423c3ac3e1090091da6002c9ae40b621c9f5ba102fca4d6257fac548e6e4b58",
+      "kind": "explicit_cpu_delta_only"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/CALIBRATION.json",
+      "repository_relative": "evidence/native_geometry/post_profile/CALIBRATION.json",
+      "bytes": 2535,
+      "sha256": "c9b935037c39b7bcf9496a6237b996cc659759b0abea456f68b1c9eda0cdab13",
+      "kind": "summary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/SPECIAL_OBJECTS_V1_COMPARISON.json",
+      "repository_relative": "evidence/native_geometry/post_profile/SPECIAL_OBJECTS_V1_COMPARISON.json",
+      "bytes": 3951,
+      "sha256": "599c869b24ed46888b5ea336cca22986a3d95a0b0e2072e67bdee4ed45a1955f",
+      "kind": "summary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/GEOMETRY_ONLY_V1_COMPARISON.json",
+      "repository_relative": "evidence/native_geometry/post_profile/GEOMETRY_ONLY_V1_COMPARISON.json",
+      "bytes": 6946,
+      "sha256": "116bc0eeb38b1b902066381511c1d376c257c1da62fff876a41097dd44d42064",
+      "kind": "summary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/COMBINED_V1_COMPARISON.json",
+      "repository_relative": "evidence/native_geometry/post_profile/COMBINED_V1_COMPARISON.json",
+      "bytes": 8848,
+      "sha256": "35a5337ca7f90cd9f7ce1ff33b94e5d10ac5a26e4978614f9380e67947f02369",
+      "kind": "summary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_build_02/build_receipt.json",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/build/build_receipt.json",
+      "bytes": 28320,
+      "sha256": "3207f3edda012b54f3c606b3eff3ce1595e50402f3ce90e52ac64e79e598d67e",
+      "kind": "build_receipt_or_log"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_build_02/compile_0.log",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/build/compile_0.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "build_receipt_or_log"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_build_02/compile_1.log",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/build/compile_1.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "build_receipt_or_log"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_build_02/compile_2.log",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/build/compile_2.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "build_receipt_or_log"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_build_02/instrumentation.patch",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/build/instrumentation.patch",
+      "bytes": 4981,
+      "sha256": "edd04fdf58c120692d96ad6d727e600bf1882530c31d42fe04b2e8a02041b684",
+      "kind": "build_receipt_or_log"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_build_02/replay.c",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/build/replay.c",
+      "bytes": 3891,
+      "sha256": "01811e5aa7002647dbcea727f01348bad053d0c0f90db593b88cc3badf9343d0",
+      "kind": "build_receipt_or_log"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f5/oracle.info.json",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/results/f5/oracle.info.json",
+      "bytes": 53,
+      "sha256": "5f61fd599903fe9f33959604f710acd0ce210963512b6ff7e9382b6e8ebed111",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f5/oracle.stderr",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/results/f5/oracle.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f5/profile.geometry_pcs.tsv",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/results/f5/profile.geometry_pcs.tsv",
+      "bytes": 153,
+      "sha256": "c72d1d6a39e3fbc5902c8574b894b5321c5d4d7707f57c2eae475ad8eb87df3f",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f5/profile.info.json",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/results/f5/profile.info.json",
+      "bytes": 53,
+      "sha256": "5f61fd599903fe9f33959604f710acd0ce210963512b6ff7e9382b6e8ebed111",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f5/profile.native_pcs.tsv",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/results/f5/profile.native_pcs.tsv",
+      "bytes": 2435,
+      "sha256": "14352fe91d76b702580c64e15be12630333b541e7f862a87a469cc88836e0a72",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f5/profile.post_counts.json",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/results/f5/profile.post_counts.json",
+      "bytes": 1602,
+      "sha256": "1fad5edb2a03dd3f341d18b8901db184eefaf004c97b7262c72bafc0b674a8f4",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f5/profile.stderr",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/results/f5/profile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f5/validation.json",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/results/f5/validation.json",
+      "bytes": 26168,
+      "sha256": "3727072cf203ee4f46b934bd4bff3b2a7aea449087d078f1c5ce33a3f8f6af42",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f6/oracle.info.json",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/results/f6/oracle.info.json",
+      "bytes": 53,
+      "sha256": "d87d393c3c92a855a75cee28f9802c1e93a0981e7379125b28ad86722791196f",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f6/oracle.stderr",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/results/f6/oracle.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f6/profile.geometry_pcs.tsv",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/results/f6/profile.geometry_pcs.tsv",
+      "bytes": 7560,
+      "sha256": "67cb3c608063152e2ffc14162c7817892103f9325ee2b22447e24495e2e2f8c8",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f6/profile.info.json",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/results/f6/profile.info.json",
+      "bytes": 53,
+      "sha256": "d87d393c3c92a855a75cee28f9802c1e93a0981e7379125b28ad86722791196f",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f6/profile.native_pcs.tsv",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/results/f6/profile.native_pcs.tsv",
+      "bytes": 2328,
+      "sha256": "e0e64646175eb4fd15a878e6dd3fa6a92b43a347e1b31d6354ce4687e89a9506",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f6/profile.post_counts.json",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/results/f6/profile.post_counts.json",
+      "bytes": 1620,
+      "sha256": "52ab9c2109c6bf0f1948ae53495155f63fba45c43486f74d7229cca262980182",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f6/profile.stderr",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/results/f6/profile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f6/validation.json",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/results/f6/validation.json",
+      "bytes": 108989,
+      "sha256": "1d43c92b4bc4a679d8e50054fc565f83bcb3642c97646675a6ef97ecbf58a306",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f7/oracle.info.json",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/results/f7/oracle.info.json",
+      "bytes": 53,
+      "sha256": "aa27e681cd8b400b55f1f087b4b2078d9c93a56f7a5c8759a3ca984549a5a16c",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f7/oracle.stderr",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/results/f7/oracle.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f7/profile.geometry_pcs.tsv",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/results/f7/profile.geometry_pcs.tsv",
+      "bytes": 8967,
+      "sha256": "e7d04f4e8e5c4d0f7f4dbacbd15f92395bbc3f3c7df3d3d8310660c8eb7aefd9",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f7/profile.info.json",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/results/f7/profile.info.json",
+      "bytes": 53,
+      "sha256": "aa27e681cd8b400b55f1f087b4b2078d9c93a56f7a5c8759a3ca984549a5a16c",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f7/profile.native_pcs.tsv",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/results/f7/profile.native_pcs.tsv",
+      "bytes": 3914,
+      "sha256": "696320f1f22a71262c68e850c53085a560a75b64597f02f4637ee55651c8db23",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f7/profile.post_counts.json",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/results/f7/profile.post_counts.json",
+      "bytes": 1624,
+      "sha256": "c3fa9f25728fb9d8cb3252c99d1132f296debe91e14732b905d3d4e2ad2ffe22",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f7/profile.stderr",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/results/f7/profile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f7/validation.json",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/results/f7/validation.json",
+      "bytes": 138469,
+      "sha256": "488a63d34baadfae779452571292f8d954da3aaeddb94b81981fa0f0f02122e2",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/summary.json",
+      "repository_relative": "evidence/native_geometry/post_profile/r07/results/summary.json",
+      "bytes": 776,
+      "sha256": "2c4f63de0cfa1bab46fa1d1228a04e939499c6951bd4c278ef39e5d3976ad4be",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_build/build_receipt.json",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/build/build_receipt.json",
+      "bytes": 23897,
+      "sha256": "c8639e7e96bcc71142d9aaac03b5cd6dc98f5323e3a121d529fc76f9dcab81ba",
+      "kind": "build_receipt_or_log"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_build/compile_0.log",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/build/compile_0.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "build_receipt_or_log"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_build/compile_1.log",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/build/compile_1.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "build_receipt_or_log"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_build/compile_2.log",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/build/compile_2.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "build_receipt_or_log"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_build/instrumentation.patch",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/build/instrumentation.patch",
+      "bytes": 4981,
+      "sha256": "cc90cf3ecf36424d2305a906017868e897255d1421f6a901890db7caa3f15583",
+      "kind": "build_receipt_or_log"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_build/replay.c",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/build/replay.c",
+      "bytes": 3895,
+      "sha256": "eda7291a0e6ae3116f5b8768f51a07ed5223088970065d451640f0c8bd1b43be",
+      "kind": "build_receipt_or_log"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f5/oracle.info.json",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/results/f5/oracle.info.json",
+      "bytes": 53,
+      "sha256": "5f61fd599903fe9f33959604f710acd0ce210963512b6ff7e9382b6e8ebed111",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f5/oracle.stderr",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/results/f5/oracle.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f5/profile.geometry_pcs.tsv",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/results/f5/profile.geometry_pcs.tsv",
+      "bytes": 153,
+      "sha256": "c72d1d6a39e3fbc5902c8574b894b5321c5d4d7707f57c2eae475ad8eb87df3f",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f5/profile.info.json",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/results/f5/profile.info.json",
+      "bytes": 53,
+      "sha256": "5f61fd599903fe9f33959604f710acd0ce210963512b6ff7e9382b6e8ebed111",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f5/profile.native_pcs.tsv",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/results/f5/profile.native_pcs.tsv",
+      "bytes": 2435,
+      "sha256": "14352fe91d76b702580c64e15be12630333b541e7f862a87a469cc88836e0a72",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f5/profile.post_counts.json",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/results/f5/profile.post_counts.json",
+      "bytes": 1602,
+      "sha256": "1fad5edb2a03dd3f341d18b8901db184eefaf004c97b7262c72bafc0b674a8f4",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f5/profile.stderr",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/results/f5/profile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f5/validation.json",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/results/f5/validation.json",
+      "bytes": 26177,
+      "sha256": "9fffa5df527e300752723b55e0bf61109890548fe98da8daecc2f560f095dfd7",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f6/oracle.info.json",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/results/f6/oracle.info.json",
+      "bytes": 53,
+      "sha256": "d87d393c3c92a855a75cee28f9802c1e93a0981e7379125b28ad86722791196f",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f6/oracle.stderr",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/results/f6/oracle.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f6/profile.geometry_pcs.tsv",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/results/f6/profile.geometry_pcs.tsv",
+      "bytes": 7560,
+      "sha256": "67cb3c608063152e2ffc14162c7817892103f9325ee2b22447e24495e2e2f8c8",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f6/profile.info.json",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/results/f6/profile.info.json",
+      "bytes": 53,
+      "sha256": "d87d393c3c92a855a75cee28f9802c1e93a0981e7379125b28ad86722791196f",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f6/profile.native_pcs.tsv",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/results/f6/profile.native_pcs.tsv",
+      "bytes": 2328,
+      "sha256": "e0e64646175eb4fd15a878e6dd3fa6a92b43a347e1b31d6354ce4687e89a9506",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f6/profile.post_counts.json",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/results/f6/profile.post_counts.json",
+      "bytes": 1620,
+      "sha256": "52ab9c2109c6bf0f1948ae53495155f63fba45c43486f74d7229cca262980182",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f6/profile.stderr",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/results/f6/profile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f6/validation.json",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/results/f6/validation.json",
+      "bytes": 108998,
+      "sha256": "05e85e3b7140536e4175f8bf2c81ff7360c45e114c4f767d28a9bc8d12fac322",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f7/oracle.info.json",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/results/f7/oracle.info.json",
+      "bytes": 53,
+      "sha256": "aa27e681cd8b400b55f1f087b4b2078d9c93a56f7a5c8759a3ca984549a5a16c",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f7/oracle.stderr",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/results/f7/oracle.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f7/profile.geometry_pcs.tsv",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/results/f7/profile.geometry_pcs.tsv",
+      "bytes": 8967,
+      "sha256": "e7d04f4e8e5c4d0f7f4dbacbd15f92395bbc3f3c7df3d3d8310660c8eb7aefd9",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f7/profile.info.json",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/results/f7/profile.info.json",
+      "bytes": 53,
+      "sha256": "aa27e681cd8b400b55f1f087b4b2078d9c93a56f7a5c8759a3ca984549a5a16c",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f7/profile.native_pcs.tsv",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/results/f7/profile.native_pcs.tsv",
+      "bytes": 3859,
+      "sha256": "1577aa06b766f9798f076a4aa7feee82b70c9f9763e61dc564711f1aae7f2d08",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f7/profile.post_counts.json",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/results/f7/profile.post_counts.json",
+      "bytes": 1623,
+      "sha256": "ffaff80e469c2205ceb07dd4b9a82a94f2abaa0904c8bcc57a8397549a270c51",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f7/profile.stderr",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/results/f7/profile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f7/validation.json",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/results/f7/validation.json",
+      "bytes": 138406,
+      "sha256": "7d06f7b4529ca7d66f81ac8a0c00183781077ff3d7d399031ea9fd851050cd7f",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/summary.json",
+      "repository_relative": "evidence/native_geometry/post_profile/special_objects_v1/results/summary.json",
+      "bytes": 767,
+      "sha256": "ffc682739c464f1bdd9fe294a4a9e185f4c4e7332e1e45938f2609aed36365b4",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_build/build_receipt.json",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/build/build_receipt.json",
+      "bytes": 26666,
+      "sha256": "aaa798249f167c15b156ccbb6d09f964304baf1ead985e9d160869f889a57f6f",
+      "kind": "build_receipt_or_log"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_build/compile_0.log",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/build/compile_0.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "build_receipt_or_log"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_build/compile_1.log",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/build/compile_1.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "build_receipt_or_log"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_build/compile_2.log",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/build/compile_2.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "build_receipt_or_log"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_build/instrumentation.patch",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/build/instrumentation.patch",
+      "bytes": 5857,
+      "sha256": "a30b3aea6b7fddc95f484aa6ade530fbaad511fb1b72e03e2d24a67362a9e89b",
+      "kind": "build_receipt_or_log"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_build/replay.c",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/build/replay.c",
+      "bytes": 3893,
+      "sha256": "a5ab0f703da9291e0a103766cd2ef8ab49feb369e965240dfdb804c935b9afc4",
+      "kind": "build_receipt_or_log"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f5/oracle.info.json",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/results/f5/oracle.info.json",
+      "bytes": 53,
+      "sha256": "5f61fd599903fe9f33959604f710acd0ce210963512b6ff7e9382b6e8ebed111",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f5/oracle.stderr",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/results/f5/oracle.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f5/profile.geometry_pcs.tsv",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/results/f5/profile.geometry_pcs.tsv",
+      "bytes": 153,
+      "sha256": "c72d1d6a39e3fbc5902c8574b894b5321c5d4d7707f57c2eae475ad8eb87df3f",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f5/profile.info.json",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/results/f5/profile.info.json",
+      "bytes": 53,
+      "sha256": "5f61fd599903fe9f33959604f710acd0ce210963512b6ff7e9382b6e8ebed111",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f5/profile.native_pcs.tsv",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/results/f5/profile.native_pcs.tsv",
+      "bytes": 2435,
+      "sha256": "14352fe91d76b702580c64e15be12630333b541e7f862a87a469cc88836e0a72",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f5/profile.post_counts.json",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/results/f5/profile.post_counts.json",
+      "bytes": 1602,
+      "sha256": "1fad5edb2a03dd3f341d18b8901db184eefaf004c97b7262c72bafc0b674a8f4",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f5/profile.stderr",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/results/f5/profile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f5/validation.json",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/results/f5/validation.json",
+      "bytes": 26169,
+      "sha256": "2d0bd7fb8c252a4b3d71a83e6e0dca4a120a291f2d64501d5a376b4b5af1af6d",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f6/oracle.info.json",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/results/f6/oracle.info.json",
+      "bytes": 53,
+      "sha256": "d87d393c3c92a855a75cee28f9802c1e93a0981e7379125b28ad86722791196f",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f6/oracle.stderr",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/results/f6/oracle.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f6/profile.geometry_pcs.tsv",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/results/f6/profile.geometry_pcs.tsv",
+      "bytes": 7291,
+      "sha256": "ea6a1713260259d37835ea756a62cdbc26722d86a33e68fc52dc5657e22f448a",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f6/profile.info.json",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/results/f6/profile.info.json",
+      "bytes": 53,
+      "sha256": "d87d393c3c92a855a75cee28f9802c1e93a0981e7379125b28ad86722791196f",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f6/profile.native_pcs.tsv",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/results/f6/profile.native_pcs.tsv",
+      "bytes": 2328,
+      "sha256": "e0e64646175eb4fd15a878e6dd3fa6a92b43a347e1b31d6354ce4687e89a9506",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f6/profile.post_counts.json",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/results/f6/profile.post_counts.json",
+      "bytes": 1649,
+      "sha256": "155f1e93297b72f8d69d9707fdb4f57f9c14779f59aa4bb12e38a158e064ab08",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f6/profile.stderr",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/results/f6/profile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f6/validation.json",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/results/f6/validation.json",
+      "bytes": 106305,
+      "sha256": "b21f19c014e139dab0bc3819a264e9e42a2b3248a53d5882eaeac073df71ede1",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f7/oracle.info.json",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/results/f7/oracle.info.json",
+      "bytes": 53,
+      "sha256": "aa27e681cd8b400b55f1f087b4b2078d9c93a56f7a5c8759a3ca984549a5a16c",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f7/oracle.stderr",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/results/f7/oracle.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f7/profile.geometry_pcs.tsv",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/results/f7/profile.geometry_pcs.tsv",
+      "bytes": 8657,
+      "sha256": "bc9bc86e19a2a9ecb727fc2585f1a5496540735d09bef31cb8da565685ab985d",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f7/profile.info.json",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/results/f7/profile.info.json",
+      "bytes": 53,
+      "sha256": "aa27e681cd8b400b55f1f087b4b2078d9c93a56f7a5c8759a3ca984549a5a16c",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f7/profile.native_pcs.tsv",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/results/f7/profile.native_pcs.tsv",
+      "bytes": 3914,
+      "sha256": "696320f1f22a71262c68e850c53085a560a75b64597f02f4637ee55651c8db23",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f7/profile.post_counts.json",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/results/f7/profile.post_counts.json",
+      "bytes": 1654,
+      "sha256": "11705c375c966be6764842ddd850acfb0eb7ca553a802a7ca1a0e298c49a4958",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f7/profile.stderr",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/results/f7/profile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f7/validation.json",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/results/f7/validation.json",
+      "bytes": 136337,
+      "sha256": "e82fdcc9bbf99ec37f7ae39bcdb1d425d081fb34ddbd7096cb3316333b51b7fe",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/summary.json",
+      "repository_relative": "evidence/native_geometry/post_profile/geometry_only_v1/results/summary.json",
+      "bytes": 765,
+      "sha256": "a19b441e6d6a3e278e8856d5beaa28902d90b8ea14a40fa5d4745fd10be63d91",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_build/build_receipt.json",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/build/build_receipt.json",
+      "bytes": 26917,
+      "sha256": "f448de87d2ee9675c9938b6f76edb097747e5fb4421b1b307ab38aae3dc0181f",
+      "kind": "build_receipt_or_log"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_build/compile_0.log",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/build/compile_0.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "build_receipt_or_log"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_build/compile_1.log",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/build/compile_1.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "build_receipt_or_log"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_build/compile_2.log",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/build/compile_2.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "build_receipt_or_log"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_build/instrumentation.patch",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/build/instrumentation.patch",
+      "bytes": 5857,
+      "sha256": "e8c2a9309c66bb990b68215f2ee66b13d170f6f6fc7a3f29983525d9b86fbbc9",
+      "kind": "build_receipt_or_log"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_build/replay.c",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/build/replay.c",
+      "bytes": 3888,
+      "sha256": "378572694292819b5e50a171c9f983fba0d57d31623f40bf6b7f414fed3230e4",
+      "kind": "build_receipt_or_log"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f5/oracle.info.json",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/results/f5/oracle.info.json",
+      "bytes": 53,
+      "sha256": "5f61fd599903fe9f33959604f710acd0ce210963512b6ff7e9382b6e8ebed111",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f5/oracle.stderr",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/results/f5/oracle.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f5/profile.geometry_pcs.tsv",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/results/f5/profile.geometry_pcs.tsv",
+      "bytes": 153,
+      "sha256": "c72d1d6a39e3fbc5902c8574b894b5321c5d4d7707f57c2eae475ad8eb87df3f",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f5/profile.info.json",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/results/f5/profile.info.json",
+      "bytes": 53,
+      "sha256": "5f61fd599903fe9f33959604f710acd0ce210963512b6ff7e9382b6e8ebed111",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f5/profile.native_pcs.tsv",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/results/f5/profile.native_pcs.tsv",
+      "bytes": 2435,
+      "sha256": "14352fe91d76b702580c64e15be12630333b541e7f862a87a469cc88836e0a72",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f5/profile.post_counts.json",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/results/f5/profile.post_counts.json",
+      "bytes": 1602,
+      "sha256": "1fad5edb2a03dd3f341d18b8901db184eefaf004c97b7262c72bafc0b674a8f4",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f5/profile.stderr",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/results/f5/profile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f5/validation.json",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/results/f5/validation.json",
+      "bytes": 26166,
+      "sha256": "7c5f0922286dcba9e3f64c27577a82a2218010c710ee3e6d52daebdf66a14299",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f6/oracle.info.json",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/results/f6/oracle.info.json",
+      "bytes": 53,
+      "sha256": "d87d393c3c92a855a75cee28f9802c1e93a0981e7379125b28ad86722791196f",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f6/oracle.stderr",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/results/f6/oracle.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f6/profile.geometry_pcs.tsv",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/results/f6/profile.geometry_pcs.tsv",
+      "bytes": 7291,
+      "sha256": "ea6a1713260259d37835ea756a62cdbc26722d86a33e68fc52dc5657e22f448a",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f6/profile.info.json",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/results/f6/profile.info.json",
+      "bytes": 53,
+      "sha256": "d87d393c3c92a855a75cee28f9802c1e93a0981e7379125b28ad86722791196f",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f6/profile.native_pcs.tsv",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/results/f6/profile.native_pcs.tsv",
+      "bytes": 2328,
+      "sha256": "e0e64646175eb4fd15a878e6dd3fa6a92b43a347e1b31d6354ce4687e89a9506",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f6/profile.post_counts.json",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/results/f6/profile.post_counts.json",
+      "bytes": 1649,
+      "sha256": "155f1e93297b72f8d69d9707fdb4f57f9c14779f59aa4bb12e38a158e064ab08",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f6/profile.stderr",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/results/f6/profile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f6/validation.json",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/results/f6/validation.json",
+      "bytes": 106302,
+      "sha256": "a2fc06eb29c88f87e5b6d26337767f92a600f8f4d648667e76a14eb578d9a823",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f7/oracle.info.json",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/results/f7/oracle.info.json",
+      "bytes": 53,
+      "sha256": "aa27e681cd8b400b55f1f087b4b2078d9c93a56f7a5c8759a3ca984549a5a16c",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f7/oracle.stderr",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/results/f7/oracle.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f7/profile.geometry_pcs.tsv",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/results/f7/profile.geometry_pcs.tsv",
+      "bytes": 8657,
+      "sha256": "bc9bc86e19a2a9ecb727fc2585f1a5496540735d09bef31cb8da565685ab985d",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f7/profile.info.json",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/results/f7/profile.info.json",
+      "bytes": 53,
+      "sha256": "aa27e681cd8b400b55f1f087b4b2078d9c93a56f7a5c8759a3ca984549a5a16c",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f7/profile.native_pcs.tsv",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/results/f7/profile.native_pcs.tsv",
+      "bytes": 3859,
+      "sha256": "1577aa06b766f9798f076a4aa7feee82b70c9f9763e61dc564711f1aae7f2d08",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f7/profile.post_counts.json",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/results/f7/profile.post_counts.json",
+      "bytes": 1653,
+      "sha256": "34a022243e456569e1efd0c5fed3b79eebb3a530b1ca5f530ebe16fe0224dfab",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f7/profile.stderr",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/results/f7/profile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f7/validation.json",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/results/f7/validation.json",
+      "bytes": 136262,
+      "sha256": "8d1d1b666cf509b7e1b4cfb9aa74c6d0eb41163d159991567a475a1501b31c87",
+      "kind": "profile_evidence"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/summary.json",
+      "repository_relative": "evidence/native_geometry/post_profile/combined_v1/results/summary.json",
+      "bytes": 777,
+      "sha256": "d4d6b57d233ee8215d3e770320e3b7eead040cf3b317e903f5fa6be67dfe593b",
+      "kind": "profile_evidence"
+    }
+  ],
+  "binary_artifacts": [
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_build_02/profile",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/r07/build/profile",
+      "bytes": 632736,
+      "sha256": "de463e924514d753e76cb3b7e1626b92292b8593d649ef3fda9c70618b5ec683",
+      "kind": "host_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_build_02/frozen.o",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/r07/build/frozen.o",
+      "bytes": 16216,
+      "sha256": "7a4d7463325890660de3b358739bc238af483941a1d684edfdfb71815fe475dd",
+      "kind": "host_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f5/oracle.final.erb",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/r07/results/f5/oracle.final.erb",
+      "bytes": 53902,
+      "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f5/oracle.final.state",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/r07/results/f5/oracle.final.state",
+      "bytes": 56744,
+      "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f5/profile.final.erb",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/r07/results/f5/profile.final.erb",
+      "bytes": 53902,
+      "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f5/profile.final.state",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/r07/results/f5/profile.final.state",
+      "bytes": 56744,
+      "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f6/oracle.final.erb",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/r07/results/f6/oracle.final.erb",
+      "bytes": 53902,
+      "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f6/oracle.final.state",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/r07/results/f6/oracle.final.state",
+      "bytes": 56744,
+      "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f6/profile.final.erb",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/r07/results/f6/profile.final.erb",
+      "bytes": 53902,
+      "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f6/profile.final.state",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/r07/results/f6/profile.final.state",
+      "bytes": 56744,
+      "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f7/oracle.final.erb",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/r07/results/f7/oracle.final.erb",
+      "bytes": 53902,
+      "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f7/oracle.final.state",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/r07/results/f7/oracle.final.state",
+      "bytes": 56744,
+      "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f7/profile.final.erb",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/r07/results/f7/profile.final.erb",
+      "bytes": 53902,
+      "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/calibration_results/f7/profile.final.state",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/r07/results/f7/profile.final.state",
+      "bytes": 56744,
+      "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_build/profile",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/special_objects_v1/build/profile",
+      "bytes": 636832,
+      "sha256": "f2cce99ed24f843ca44817d696019b8bdbe873cd5b2bf5b6384b4c470ca3c3a2",
+      "kind": "host_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_build/frozen.o",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/special_objects_v1/build/frozen.o",
+      "bytes": 16216,
+      "sha256": "7a4d7463325890660de3b358739bc238af483941a1d684edfdfb71815fe475dd",
+      "kind": "host_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f5/oracle.final.erb",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/special_objects_v1/results/f5/oracle.final.erb",
+      "bytes": 53902,
+      "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f5/oracle.final.state",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/special_objects_v1/results/f5/oracle.final.state",
+      "bytes": 56744,
+      "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f5/profile.final.erb",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/special_objects_v1/results/f5/profile.final.erb",
+      "bytes": 53902,
+      "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f5/profile.final.state",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/special_objects_v1/results/f5/profile.final.state",
+      "bytes": 56744,
+      "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f6/oracle.final.erb",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/special_objects_v1/results/f6/oracle.final.erb",
+      "bytes": 53902,
+      "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f6/oracle.final.state",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/special_objects_v1/results/f6/oracle.final.state",
+      "bytes": 56744,
+      "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f6/profile.final.erb",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/special_objects_v1/results/f6/profile.final.erb",
+      "bytes": 53902,
+      "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f6/profile.final.state",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/special_objects_v1/results/f6/profile.final.state",
+      "bytes": 56744,
+      "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f7/oracle.final.erb",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/special_objects_v1/results/f7/oracle.final.erb",
+      "bytes": 53902,
+      "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f7/oracle.final.state",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/special_objects_v1/results/f7/oracle.final.state",
+      "bytes": 56744,
+      "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f7/profile.final.erb",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/special_objects_v1/results/f7/profile.final.erb",
+      "bytes": 53902,
+      "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/special_objects_v1_results/f7/profile.final.state",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/special_objects_v1/results/f7/profile.final.state",
+      "bytes": 56744,
+      "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_build/profile",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/geometry_only_v1/build/profile",
+      "bytes": 641712,
+      "sha256": "acd5969794af1106750994643ce8a4c635728d499be35dde620ad655e240b720",
+      "kind": "host_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_build/frozen.o",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/geometry_only_v1/build/frozen.o",
+      "bytes": 16216,
+      "sha256": "7a4d7463325890660de3b358739bc238af483941a1d684edfdfb71815fe475dd",
+      "kind": "host_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f5/oracle.final.erb",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/geometry_only_v1/results/f5/oracle.final.erb",
+      "bytes": 53902,
+      "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f5/oracle.final.state",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/geometry_only_v1/results/f5/oracle.final.state",
+      "bytes": 56744,
+      "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f5/profile.final.erb",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/geometry_only_v1/results/f5/profile.final.erb",
+      "bytes": 53902,
+      "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f5/profile.final.state",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/geometry_only_v1/results/f5/profile.final.state",
+      "bytes": 56744,
+      "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f6/oracle.final.erb",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/geometry_only_v1/results/f6/oracle.final.erb",
+      "bytes": 53902,
+      "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f6/oracle.final.state",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/geometry_only_v1/results/f6/oracle.final.state",
+      "bytes": 56744,
+      "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f6/profile.final.erb",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/geometry_only_v1/results/f6/profile.final.erb",
+      "bytes": 53902,
+      "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f6/profile.final.state",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/geometry_only_v1/results/f6/profile.final.state",
+      "bytes": 56744,
+      "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f7/oracle.final.erb",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/geometry_only_v1/results/f7/oracle.final.erb",
+      "bytes": 53902,
+      "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f7/oracle.final.state",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/geometry_only_v1/results/f7/oracle.final.state",
+      "bytes": 56744,
+      "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f7/profile.final.erb",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/geometry_only_v1/results/f7/profile.final.erb",
+      "bytes": 53902,
+      "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/f7/profile.final.state",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/geometry_only_v1/results/f7/profile.final.state",
+      "bytes": 56744,
+      "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_build/profile",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/combined_v1/build/profile",
+      "bytes": 645808,
+      "sha256": "fa3834569427063778a694314664e429b6cd520cdb7b7da9a7d23f55ccc6fc95",
+      "kind": "host_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_build/frozen.o",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/combined_v1/build/frozen.o",
+      "bytes": 16216,
+      "sha256": "7a4d7463325890660de3b358739bc238af483941a1d684edfdfb71815fe475dd",
+      "kind": "host_binary"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f5/oracle.final.erb",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/combined_v1/results/f5/oracle.final.erb",
+      "bytes": 53902,
+      "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f5/oracle.final.state",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/combined_v1/results/f5/oracle.final.state",
+      "bytes": 56744,
+      "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f5/profile.final.erb",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/combined_v1/results/f5/profile.final.erb",
+      "bytes": 53902,
+      "sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f5/profile.final.state",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/combined_v1/results/f5/profile.final.state",
+      "bytes": 56744,
+      "sha256": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f6/oracle.final.erb",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/combined_v1/results/f6/oracle.final.erb",
+      "bytes": 53902,
+      "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f6/oracle.final.state",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/combined_v1/results/f6/oracle.final.state",
+      "bytes": 56744,
+      "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f6/profile.final.erb",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/combined_v1/results/f6/profile.final.erb",
+      "bytes": 53902,
+      "sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f6/profile.final.state",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/combined_v1/results/f6/profile.final.state",
+      "bytes": 56744,
+      "sha256": "4a9523e819243e3bb6ffd20e4e5abdd4268e357d8ea6bf97a78c74f6ccbeb499",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f7/oracle.final.erb",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/combined_v1/results/f7/oracle.final.erb",
+      "bytes": 53902,
+      "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f7/oracle.final.state",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/combined_v1/results/f7/oracle.final.state",
+      "bytes": 56744,
+      "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f7/profile.final.erb",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/combined_v1/results/f7/profile.final.erb",
+      "bytes": 53902,
+      "sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+      "kind": "state_or_erb"
+    },
+    {
+      "source": "/dev/shm/cliffanger_r08_8193/post_profile/combined_v1_results/f7/profile.final.state",
+      "archive_relative": "verification_binaries/native_geometry/post_profile/combined_v1/results/f7/profile.final.state",
+      "bytes": 56744,
+      "sha256": "66e607a3aa9d811d7b7136b2592ddfeffb0a057f313e28a818c914d1e597cb3d",
+      "kind": "state_or_erb"
+    }
+  ],
+  "source_core_snapshots_excluded": true,
+  "unmodified_baseline_required": "Complete compact808d source satisfying original pins.",
+  "historical_reference_tools": "repository/verification_tools/native_regions/profile",
+  "portable_oracle_sha256": "4f425560ccc6f97b98972c27e136d7dd8829d87a68fd4917b4e3faebafb375df",
+  "calibration_remap": "verification_tools/native_geometry/post_profile/variant_sources/r07",
+  "variant_remaps": {
+    "special_objects_v1": "verification_tools/native_geometry/post_profile/variant_sources/special_objects_v1",
+    "geometry_only_v1": "verification_tools/native_geometry/post_profile/variant_sources/geometry_only_v1",
+    "combined_v1": "verification_tools/native_geometry/post_profile/variant_sources/combined_v1"
+  },
+  "text_entries_count": 147,
+  "text_bytes": 1667694,
+  "binary_entries_count": 56,
+  "binary_bytes": 5277456
+}

@@ -1,0 +1,22 @@
+{
+  "format": "edrandy-r08-native-geometry-selected-files-v1",
+  "performance_control_commit": "808d2ea8141cf960d965a2dd16e493b5a01f7258",
+  "incremental_control_commit": "d15d754d6fb802a9703c6a3c571736f228ae7560",
+  "semantic_reference_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "selected_variant": "geometry_v1_only",
+  "files": {
+    "phase567/cpu/er_local_fast.inc": {
+      "bytes": 30185,
+      "sha256": "69425d32fb5bf48a7e4b716eac365b5f2104abf354dbb98d774415146a03f3e1"
+    },
+    "phase567/cpu/er_native_geometry.inc": {
+      "bytes": 11758,
+      "sha256": "24924bfc390a50deb86096340d386028573e8e389af2c1b94110ff88489b406e"
+    }
+  },
+  "retained_r07_object_kernel": {
+    "path": "phase567/cpu/er_native_objects.inc",
+    "sha256": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852"
+  },
+  "special_object_extension_selected": false
+}

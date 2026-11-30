@@ -1,0 +1,71 @@
+{
+  "original_run_passed": false,
+  "original_error": "error: Error -3 while decompressing data: invalid stored block lengths",
+  "checks": [
+    {
+      "name": "000_0002.177.mc0",
+      "bytes": 804193,
+      "sha256": "148c55ed3cc27dd2622c1544662244184b50556ac756cf9a0a8677b704c95f83",
+      "gzip_passed": true,
+      "uncompressed_bytes": 5001500
+    },
+    {
+      "name": "012_0010.904.mc0",
+      "bytes": 857868,
+      "sha256": "3abc513f0a6758cee0b25e5537d8143e5080edbb7c541b37e256d83bb1768bba",
+      "gzip_passed": true,
+      "uncompressed_bytes": 5001500
+    },
+    {
+      "name": "013_0011.589.mc0",
+      "bytes": 869067,
+      "sha256": "aba40000e5fe058aec38e8100a5ee3f6fa8cc65a915dacb11b1013bbf5ac2327",
+      "gzip_passed": true,
+      "uncompressed_bytes": 5001500
+    },
+    {
+      "name": "016_0013.664.mc0",
+      "bytes": 835140,
+      "sha256": "d9fb3252977846a521896d36560570d9597812874e87c7326ac4409b476295f1",
+      "gzip_passed": true,
+      "uncompressed_bytes": 5001500
+    },
+    {
+      "name": "032_0026.079.mc0",
+      "bytes": 2236604,
+      "sha256": "8c38d89255d5f836db7a305c37016b6fa35df10517b47b8309b9c51a3897461b",
+      "gzip_passed": true,
+      "uncompressed_bytes": 5001500
+    },
+    {
+      "name": "041_0033.627.mc0",
+      "bytes": 2178809,
+      "sha256": "263485043d3388fc6ce59267f76cd4ad0013f8c89243621aa02b549dbf6c8baa",
+      "gzip_passed": true,
+      "uncompressed_bytes": 5001500
+    },
+    {
+      "name": "042_0035.106.mc0",
+      "bytes": 2209680,
+      "sha256": "48c2b686c02e63317697bf4ea168902dad0f2af4652d24dc2ada662ea38f7f9b",
+      "gzip_passed": true,
+      "uncompressed_bytes": 5001500
+    },
+    {
+      "name": "capture.pending",
+      "bytes": 155648,
+      "sha256": "74c391e0a95ef12cc6461bfe64ccace282f3b4a8bdc2b9e7e757616cf0f34f45",
+      "gzip_passed": false,
+      "error": "Error -3 while decompressing data: invalid stored block lengths"
+    },
+    {
+      "name": "latest_verified.mc0",
+      "bytes": 2165020,
+      "sha256": "5f6dd8cc3d34ba014b81872720554b4d8568e205e2453f81036ad0cd2c4b70bc",
+      "gzip_passed": true,
+      "uncompressed_bytes": 5001500
+    }
+  ],
+  "interpretation": "Observer captured a partial gzip in capture.pending; complete retained saves decode. This is consistent with a capture/write race, not a validated native result. Original failed receipts remain unchanged. Repeat exactly the same binary/config/observer into a new directory.",
+  "performance_claim": false
+}

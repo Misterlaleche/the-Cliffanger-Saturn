@@ -1,0 +1,63 @@
+{
+  "failure": "error: Error -3 while decompressing data: invalid stored block lengths",
+  "measurement": {
+    "additional_bss_bytes": 44,
+    "admission": {
+      "board_ticks": 69040,
+      "displayed_tick": 69040,
+      "first_tick": 68440,
+      "flags": 0,
+      "input_hash": 881512453,
+      "last_tick": 69040,
+      "logic_count": 600,
+      "logic_timer_invalid": 0,
+      "status": 3,
+      "working_logic": 0
+    },
+    "checkpoint_startup_unchanged": true,
+    "checkpoint_tick": 68400,
+    "diagnostic_menu_omitted": true,
+    "end_tick": 69040,
+    "expected_measured_input_fnv1a32": 881512453,
+    "external_emulated_memory_writes": false,
+    "flags": {
+      "1": "job order",
+      "2": "phase/mode/ordinal changed",
+      "4": "invalid FRT"
+    },
+    "gameplay_surgery_verified": true,
+    "input_mode": "generic_lockstep",
+    "input_tick": "absolute board.ticks+1 at queue submission",
+    "input_trace_file": "inputs.tsv",
+    "input_trace_qualification": "Expected active-phase oracle trace. A phase/mode/ordinal change invalidates the run and stops early.",
+    "input_trace_sha256": "0f453621affa06b6aa59e9a930f18f0628f61621045a943814865ddeb293872b",
+    "jobs": 600,
+    "measured_input_sha256": "63e9cbe9ab4c90da6318fba686eaf75ab39d91524e10128c74b34a8841a5bd79",
+    "measurement": "perf reset immediately before first measured queue submission; freeze after final state display",
+    "native_run_performed": false,
+    "no_cross_phase_average": true,
+    "observation_symbol": "er567_benchmark",
+    "observation_words": [
+      "status",
+      "first_tick",
+      "last_tick",
+      "first_vblank",
+      "logic_vblank",
+      "present_vblank",
+      "first_presented",
+      "last_presented",
+      "input_hash",
+      "flags"
+    ],
+    "original_generator_sha256": "fd54b8669cd5556744e69140561d8de1f07a7edf3539d8981c1b18757531164d",
+    "production_source_modified": false,
+    "rules_source": "phase567/reference/generic_lockstep.c",
+    "rules_source_sha256": "5c2ccb056dcfbb0a15fb5665cad2f9ecfc91909977fbcc610ccb8f6d359f8913",
+    "start_tick": 68440,
+    "stop": "exact joined tick, then final displayed source tick",
+    "terminal_hold": "exact renderer committed tick; interrupt-enabled spin without returning to SDK frame loop",
+    "warmup_jobs": 40
+  },
+  "passed": false,
+  "scope": "Separate deterministic native diagnostic; not release continuity or physical Saturn"
+}

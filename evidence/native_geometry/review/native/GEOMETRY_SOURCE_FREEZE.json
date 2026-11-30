@@ -1,0 +1,21 @@
+{
+  "scope": "Geometry-only selection; R07 objects are unchanged.",
+  "build": "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_ordinary",
+  "build_receipt_sha256": "3a4f6704af42ddd20aa65f7959094da419ee243f449d6f534fa8c776a1302af2",
+  "compiled_inputs": 113,
+  "current_mismatches": [],
+  "files": {
+    "phase567/cpu/er_native_objects.inc": {
+      "sha256": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+      "copied_path": "/dev/shm/cliffanger_r08_8193/final_review/selected_geometry_sources/phase567/cpu/er_native_objects.inc"
+    },
+    "phase567/cpu/er_native_geometry.inc": {
+      "sha256": "24924bfc390a50deb86096340d386028573e8e389af2c1b94110ff88489b406e",
+      "copied_path": "/dev/shm/cliffanger_r08_8193/final_review/selected_geometry_sources/phase567/cpu/er_native_geometry.inc"
+    },
+    "phase567/cpu/er_local_fast.inc": {
+      "sha256": "69425d32fb5bf48a7e4b716eac365b5f2104abf354dbb98d774415146a03f3e1",
+      "copied_path": "/dev/shm/cliffanger_r08_8193/final_review/selected_geometry_sources/phase567/cpu/er_local_fast.inc"
+    }
+  }
+}

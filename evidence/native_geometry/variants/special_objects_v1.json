@@ -1,0 +1,11 @@
+{
+  "variant": "special_objects_v1",
+  "parent": "d15d754d6fb802a9703c6a3c571736f228ae7560",
+  "global_control": "808d2ea8141cf960d965a2dd16e493b5a01f7258",
+  "active_source_root": "/workspace/scratch/8193d2d3004a/source",
+  "files": {
+    "phase567/cpu/er_native_objects.inc": "9423c3ac3e1090091da6002c9ae40b621c9f5ba102fca4d6257fac548e6e4b58",
+    "phase567/cpu/er_local_fast.inc": "28eb8d8972d288370e2e34a9a394a1696c2919dfeb618a58442f33cb68139ba4"
+  },
+  "geometry_enabled": false
+}

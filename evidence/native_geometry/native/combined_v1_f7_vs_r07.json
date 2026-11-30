@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "phase": 7,
+  "completed_jobs": 600,
+  "warmup_jobs": 40,
+  "control_logic_ms": 48.06666666666667,
+  "candidate_logic_ms": 45.321666666666665,
+  "logic_reduction_percent": 5.710818307905696,
+  "control_presented_per_second": 20.430087235110488,
+  "candidate_presented_per_second": 21.636927831277355,
+  "presentation_increase_percent": 5.907172995780607,
+  "final_erb_sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+  "exact_final_cpu_board_inputs_match": true,
+  "same_diagnostic_sources": true,
+  "same_runtime_and_bios": true,
+  "same_native_observer_and_configuration": true,
+  "physical_saturn_tested": false,
+  "control": "/tmp/cliffanger_region_8193/native/objects_actor_words_v3_f7",
+  "candidate": "/dev/shm/cliffanger_r08_8193/native/combined_v1_f7",
+  "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
+}

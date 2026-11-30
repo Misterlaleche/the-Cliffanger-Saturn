@@ -1,0 +1,30 @@
+{
+  "format": "cliffanger-r08-disabled-separate-observer-check-v1",
+  "passed": true,
+  "rows": [
+    {
+      "phase": 5,
+      "info": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_windows/f5/candidate.info.json",
+      "sha256": "275ab642f6ab04470afc2772a9d81de843205b4cb07e3f0fd52e09a8270ddb1a",
+      "object_groups": {},
+      "geometry_groups": {},
+      "both_group_maps_present_and_empty": true
+    },
+    {
+      "phase": 6,
+      "info": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_windows/f6/candidate.info.json",
+      "sha256": "ac2467eae94186a4c24789eba43cfab31c3cb2a397b6c80b2750120a1154c664",
+      "object_groups": {},
+      "geometry_groups": {},
+      "both_group_maps_present_and_empty": true
+    },
+    {
+      "phase": 7,
+      "info": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/disabled_windows/f7/candidate.info.json",
+      "sha256": "a5caa66e4991e9992ad71e0bc1f7bb184d8a4d1333511a4127149d8fcba6c83b",
+      "object_groups": {},
+      "geometry_groups": {},
+      "both_group_maps_present_and_empty": true
+    }
+  ]
+}

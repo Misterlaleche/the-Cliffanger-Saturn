@@ -1,0 +1,106 @@
+{
+  "format": "cliffanger-r08-space-readonly-v1",
+  "snapshots": {
+    "/workspace": {
+      "total": 20957446144,
+      "available": 228229120
+    },
+    "/tmp": {
+      "total": 5225713664,
+      "available": 493686784
+    },
+    "/dev/shm": {
+      "total": 5225713664,
+      "available": 5194149888
+    }
+  },
+  "saved_r07_archives": [
+    {
+      "path": "/workspace/scratch/8193d2d3004a/deliverables/The_Cliffanger_R07_Disco_Ordinario.zip",
+      "expected_sha256": "0bb6cb93913d255e74538e4bde3dd4d0dff455a1fa51aabd27dba4b149a5aa1d",
+      "expected_bytes": 203902148,
+      "currently_exists": false,
+      "actual_sha256": null,
+      "persisted_success_receipt_present": true,
+      "reclaimable_bytes_now": 0,
+      "deletion_performed": false
+    },
+    {
+      "path": "/workspace/scratch/8193d2d3004a/deliverables/The_Cliffanger_R07_Verificacion_Nativa.zip",
+      "expected_sha256": "5dfd84ee793a1ae1420bba1ebbf13bd73eef76df2ab25daf1f4c5b997cc963cd",
+      "expected_bytes": 19460713,
+      "currently_exists": false,
+      "actual_sha256": null,
+      "persisted_success_receipt_present": true,
+      "reclaimable_bytes_now": 0,
+      "deletion_performed": false
+    }
+  ],
+  "staging_candidates": [
+    {
+      "path": "/tmp/cliffanger_region_8193/builds/objects_final_production/cd",
+      "exists": true,
+      "files": 60,
+      "logical_bytes": 35084930,
+      "reclaimable_bytes_if_only_this_path_removed": 35168256,
+      "kind": "build staging only",
+      "deletion_performed": false
+    },
+    {
+      "path": "/tmp/cliffanger_region_8193/builds/objects_final_production/tracks",
+      "exists": true,
+      "files": 12,
+      "logical_bytes": 239991552,
+      "reclaimable_bytes_if_only_this_path_removed": 240017408,
+      "kind": "build staging only",
+      "deletion_performed": false
+    },
+    {
+      "path": "/tmp/cliffanger_region_8193/builds/objects_final_production/game.iso",
+      "exists": true,
+      "files": 1,
+      "logical_bytes": 35487744,
+      "reclaimable_bytes_if_only_this_path_removed": 35487744,
+      "kind": "build staging only",
+      "deletion_performed": false
+    },
+    {
+      "path": "/tmp/cliffanger_region_8193/builds/objects_final_production/tmp",
+      "exists": true,
+      "files": 41,
+      "logical_bytes": 4007382,
+      "reclaimable_bytes_if_only_this_path_removed": 4108288,
+      "kind": "build staging only",
+      "deletion_performed": false
+    },
+    {
+      "path": "/tmp/cliffanger_region_8193/builds/objects_final_production/app_objects",
+      "exists": true,
+      "files": 32,
+      "logical_bytes": 3503496,
+      "reclaimable_bytes_if_only_this_path_removed": 3575808,
+      "kind": "build staging only",
+      "deletion_performed": false
+    },
+    {
+      "path": "/tmp/cliffanger_region_8193/builds/objects_final_production/phase34_objects",
+      "exists": true,
+      "files": 18,
+      "logical_bytes": 133876,
+      "reclaimable_bytes_if_only_this_path_removed": 184320,
+      "kind": "build staging only",
+      "deletion_performed": false
+    },
+    {
+      "path": "/tmp/cliffanger_region_8193/builds/objects_final_production/sdk_objects",
+      "exists": true,
+      "files": 4,
+      "logical_bytes": 232556,
+      "reclaimable_bytes_if_only_this_path_removed": 241664,
+      "kind": "build staging only",
+      "deletion_performed": false
+    }
+  ],
+  "recommendation": "Do not delete native control BIN/CUE/ELF/raw/map, run snapshots, receipts, SDK, source, or 808d/R06 controls. Only listed staging paths and already-saved R07 ZIPs are candidates, subject to parent action.",
+  "deletion_performed": false
+}

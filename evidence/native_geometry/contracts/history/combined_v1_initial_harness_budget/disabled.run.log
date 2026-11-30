@@ -1,0 +1,1 @@
+disabled: /dev/shm/cliffanger_r08_8193/contract/combined_v1_green/native_regions_contract_probe.c:147: regions_core_hook_case: Assertion `region_hook_calls==1&&!object_groups&&!geometry_groups&&!geometry_data_events' failed.

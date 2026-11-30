@@ -1,0 +1,1 @@
+{"label": "r08-geometry-only-v1-r07-objects-explicit", "phase": 7, "passed": true, "generic_calls": 416480, "native_attempts": 29155, "native_declines": 25008, "native_groups": 23182, "geometry_generic_calls": 9301, "geometry_attempts": 10901, "geometry_accepts": 1600, "geometry_groups": 13819, "unsupported_entry_attempts": 23607}

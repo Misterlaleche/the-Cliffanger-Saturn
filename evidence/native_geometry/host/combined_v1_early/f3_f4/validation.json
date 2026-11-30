@@ -1,0 +1,158 @@
+{
+  "format": "r06-early-complete-state-window-v1",
+  "name": "f3_f4",
+  "start": 35700,
+  "end": 36340,
+  "joined_frames": 640,
+  "required_active_phases": [
+    3,
+    4
+  ],
+  "observed_active_phase_jobs": {
+    "3": 382,
+    "0": 242,
+    "4": 16
+  },
+  "required_phases_observed": true,
+  "fixture": "phase34/evidence/route/35700_sample.erb",
+  "fixture_sha256": "b85eb2bb4cf5543e0cd32b5e6a4361e9d0b9820c5b34b8a877594b505294668c",
+  "original_fixture_scene": {
+    "tick": "35700",
+    "phase": "3",
+    "ordinal4": "8",
+    "selector": "16",
+    "pc": "00b1c4",
+    "ram0": "0100",
+    "state": "8000",
+    "script_5e28": "0301",
+    "flag_5eae": "00",
+    "flag_5eaf": "00",
+    "mode": "0008"
+  },
+  "controls": "Original periodic route recipe after tick500",
+  "controls_verified_against_original_input_rows": 640,
+  "schema": {
+    "cpu": 146,
+    "cpu_extra": 68,
+    "board": 53336,
+    "ports": 512,
+    "device": 24,
+    "map_dirty": 32,
+    "row_dirty": 16,
+    "pal_dirty": 8,
+    "pal_generation": 4,
+    "raster": 550,
+    "visible_rows": 2048,
+    "board_ram_offset": 32800
+  },
+  "frame_bytes": 56744,
+  "different_frames": 0,
+  "first_differences": [],
+  "stream_sha256": {
+    "baseline": "39356e80f771cdfd7c2b170281d369fa537cc091bbaf58ad85e5696b06c2b9da",
+    "candidate": "39356e80f771cdfd7c2b170281d369fa537cc091bbaf58ad85e5696b06c2b9da"
+  },
+  "final_state_sha256": {
+    "baseline": "9ca5d247419567b7ecac38611ec1adaae6229c5c69380fd28e14c29c6fcc1e48",
+    "candidate": "9ca5d247419567b7ecac38611ec1adaae6229c5c69380fd28e14c29c6fcc1e48"
+  },
+  "scene_changes": [
+    {
+      "tick": 35701,
+      "mode": 8,
+      "selector": 16,
+      "ordinal4": 8,
+      "script": 769,
+      "ending_scene": null,
+      "active_phase": 3
+    },
+    {
+      "tick": 36083,
+      "mode": 20,
+      "selector": 16,
+      "ordinal4": 12,
+      "script": 1025,
+      "ending_scene": null,
+      "active_phase": 0
+    },
+    {
+      "tick": 36322,
+      "mode": 4,
+      "selector": 20,
+      "ordinal4": 12,
+      "script": 1025,
+      "ending_scene": null,
+      "active_phase": 0
+    },
+    {
+      "tick": 36323,
+      "mode": 4,
+      "selector": 20,
+      "ordinal4": 12,
+      "script": 0,
+      "ending_scene": null,
+      "active_phase": 0
+    },
+    {
+      "tick": 36325,
+      "mode": 8,
+      "selector": 20,
+      "ordinal4": 12,
+      "script": 0,
+      "ending_scene": null,
+      "active_phase": 4
+    }
+  ],
+  "first_scene": {
+    "mode": 8,
+    "selector": 16,
+    "ordinal4": 8,
+    "script": 769,
+    "ending_scene": null,
+    "active_phase": 3
+  },
+  "final_scene": {
+    "mode": 8,
+    "selector": 20,
+    "ordinal4": 12,
+    "script": 0,
+    "ending_scene": null,
+    "active_phase": 4
+  },
+  "exit_codes": {
+    "baseline": 0,
+    "candidate": 0
+  },
+  "commands": {
+    "baseline": [
+      "/workspace/scratch/5ff592c17efa/performance_recovery/generic_profile/baseline",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/phase34/evidence/route/35700_sample.erb",
+      "35700",
+      "36340",
+      "/dev/shm/cliffanger_r08_8193/host/combined_v1_early/f3_f4/baseline"
+    ],
+    "candidate": [
+      "/dev/shm/cliffanger_r08_8193/host/combined_v1/replay",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/phase34/evidence/route/35700_sample.erb",
+      "35700",
+      "36340",
+      "/dev/shm/cliffanger_r08_8193/host/combined_v1_early/f3_f4/candidate"
+    ]
+  },
+  "cwd": "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base",
+  "binary_sha256": {
+    "baseline": "f876cb04aef977b277231f659571b38f08b5976a632bc2d25b142ca3d15853e5",
+    "candidate": "a3be2ed31a0be123036630cf239508f058e107f84f942b91e94650a9c6a8efd2"
+  },
+  "binaries_unchanged": true,
+  "candidate_run_info": {
+    "overlay_active_at_end": true,
+    "terminal_tick": 36340,
+    "native_object_groups": {},
+    "native_geometry_groups": {}
+  },
+  "candidate_final_erb_sha256": "0e0152ca240dffd8776f3fab5b86ff370dfa47e8da62c959ee160f0fa9f41b59",
+  "host_observer_elapsed_seconds": 0.08591509899997618,
+  "scope": "Complete CPU/raw fault/Board/device/dirty/raster host-state comparison. Independent checkpoint window; not a continuous campaign, resident menu, rendering/audio proof, or Saturn performance measurement.",
+  "passed": true
+}

@@ -1,0 +1,13 @@
+test_all_four_stages_and_menu_restart (test_phase34_native_controller.NativeRoute.test_all_four_stages_and_menu_restart) ... ok
+test_bounded_capture_has_phase_and_tick_guard (test_phase34_native_controller.NativeRoute.test_bounded_capture_has_phase_and_tick_guard) ... ok
+test_cadence_uses_emulated_clocks_in_same_phase (test_phase34_native_controller.NativeRoute.test_cadence_uses_emulated_clocks_in_same_phase) ... ok
+test_continuation_requires_verified_tick_and_stage_before_keys (test_phase34_native_controller.NativeRoute.test_continuation_requires_verified_tick_and_stage_before_keys) ... ok
+test_diagnostic_initialization_can_begin_in_phase4 (test_phase34_native_controller.NativeRoute.test_diagnostic_initialization_can_begin_in_phase4) ... ok
+test_diagnostic_start_waits_for_visible_initialized_phase (test_phase34_native_controller.NativeRoute.test_diagnostic_start_waits_for_visible_initialized_phase) ... ok
+test_skip_or_premature_terminal_rejected (test_phase34_native_controller.NativeRoute.test_skip_or_premature_terminal_rejected) ... ok
+test_smoke_waits_for_usable_graphics_and_audio (test_phase34_native_controller.NativeRoute.test_smoke_waits_for_usable_graphics_and_audio) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.012s
+
+OK

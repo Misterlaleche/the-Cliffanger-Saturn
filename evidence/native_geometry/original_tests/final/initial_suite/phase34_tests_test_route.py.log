@@ -1,0 +1,8 @@
+test_each_observed_stage_has_original_graphics_and_sound_evidence (test_route.OriginalRouteTests.test_each_observed_stage_has_original_graphics_and_sound_evidence) ... ok
+test_original_phase_three_entry_is_byte_identical_to_preserved_r17 (test_route.OriginalRouteTests.test_original_phase_three_entry_is_byte_identical_to_preserved_r17) ... ok
+test_original_route_reaches_both_clear_sequences_and_phase_five (test_route.OriginalRouteTests.test_original_route_reaches_both_clear_sequences_and_phase_five) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.008s
+
+OK

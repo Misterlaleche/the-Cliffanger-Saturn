@@ -1,0 +1,8 @@
+test_each_control_write_starts_after_its_arcade_scanline (test_raster_lines.RasterLineTests.test_each_control_write_starts_after_its_arcade_scanline) ... ok
+test_invalid_or_overflowed_trace_uses_bounded_final_controls (test_raster_lines.RasterLineTests.test_invalid_or_overflowed_trace_uses_bounded_final_controls) ... ok
+test_screen_flip_reverses_raster_rows_and_mapped_pixel_coordinates (test_raster_lines.RasterLineTests.test_screen_flip_reverses_raster_rows_and_mapped_pixel_coordinates) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.039s
+
+OK

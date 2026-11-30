@@ -1,0 +1,123 @@
+{
+  "format": "r06-early-complete-state-window-v1",
+  "name": "credits_terminal",
+  "start": 93000,
+  "end": 93840,
+  "joined_frames": 840,
+  "required_active_phases": [],
+  "observed_active_phase_jobs": {
+    "0": 840
+  },
+  "required_phases_observed": true,
+  "fixture": "evidence/r03/route/93000_sample.erb",
+  "fixture_sha256": "9a5a37475783782752d686fb64994ef289a939695d1625a228e131b42a9f6551",
+  "original_fixture_scene": null,
+  "controls": "Neutral after original ending entry, matching frozen phase567 replay",
+  "controls_verified_against_original_input_rows": 0,
+  "schema": {
+    "cpu": 146,
+    "cpu_extra": 68,
+    "board": 53336,
+    "ports": 512,
+    "device": 24,
+    "map_dirty": 32,
+    "row_dirty": 16,
+    "pal_dirty": 8,
+    "pal_generation": 4,
+    "raster": 550,
+    "visible_rows": 2048,
+    "board_ram_offset": 32800
+  },
+  "frame_bytes": 56744,
+  "different_frames": 0,
+  "first_differences": [],
+  "stream_sha256": {
+    "baseline": "1f762c1542d38269a4039481c19b38c1a1d80ee2b164c07b089dec60a2118eb5",
+    "candidate": "1f762c1542d38269a4039481c19b38c1a1d80ee2b164c07b089dec60a2118eb5"
+  },
+  "final_state_sha256": {
+    "baseline": "7eb59cb29742691c9f137d61bdf89efb39546377b6873987737f8603195ac018",
+    "candidate": "7eb59cb29742691c9f137d61bdf89efb39546377b6873987737f8603195ac018"
+  },
+  "scene_changes": [
+    {
+      "tick": 93001,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 4562,
+      "ending_scene": 120,
+      "active_phase": 0
+    },
+    {
+      "tick": 93776,
+      "mode": 0,
+      "selector": 0,
+      "ordinal4": 0,
+      "script": 0,
+      "ending_scene": null,
+      "active_phase": 0
+    },
+    {
+      "tick": 93777,
+      "mode": 28,
+      "selector": 0,
+      "ordinal4": 0,
+      "script": 0,
+      "ending_scene": null,
+      "active_phase": 0
+    }
+  ],
+  "first_scene": {
+    "mode": 20,
+    "selector": 24,
+    "ordinal4": 28,
+    "script": 4562,
+    "ending_scene": 120,
+    "active_phase": 0
+  },
+  "final_scene": {
+    "mode": 28,
+    "selector": 0,
+    "ordinal4": 0,
+    "script": 0,
+    "ending_scene": null,
+    "active_phase": 0
+  },
+  "exit_codes": {
+    "baseline": 0,
+    "candidate": 0
+  },
+  "commands": {
+    "baseline": [
+      "/workspace/scratch/5ff592c17efa/performance_recovery/generic_profile/baseline",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/evidence/r03/route/93000_sample.erb",
+      "93000",
+      "93840",
+      "/dev/shm/cliffanger_r08_8193/host/geometry_v1_only_early/credits_terminal/baseline"
+    ],
+    "candidate": [
+      "/dev/shm/cliffanger_r08_8193/host/geometry_v1_only/replay",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/evidence/r03/route/93000_sample.erb",
+      "93000",
+      "93840",
+      "/dev/shm/cliffanger_r08_8193/host/geometry_v1_only_early/credits_terminal/candidate"
+    ]
+  },
+  "cwd": "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base",
+  "binary_sha256": {
+    "baseline": "f876cb04aef977b277231f659571b38f08b5976a632bc2d25b142ca3d15853e5",
+    "candidate": "ed067ae03027c8f6d8f0aa99fee3451d03f6ac91c839015196a5d21b3944aab1"
+  },
+  "binaries_unchanged": true,
+  "candidate_run_info": {
+    "overlay_active_at_end": true,
+    "terminal_tick": 93840,
+    "native_object_groups": {},
+    "native_geometry_groups": {}
+  },
+  "candidate_final_erb_sha256": "701b7cdc59001ec6f161b04f98617bf89c106114d3ad153ebf2117ebc5e40968",
+  "host_observer_elapsed_seconds": 0.09723329199914588,
+  "scope": "Complete CPU/raw fault/Board/device/dirty/raster host-state comparison. Independent checkpoint window; not a continuous campaign, resident menu, rendering/audio proof, or Saturn performance measurement.",
+  "passed": true
+}

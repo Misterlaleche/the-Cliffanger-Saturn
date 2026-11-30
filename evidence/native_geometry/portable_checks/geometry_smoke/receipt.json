@@ -1,0 +1,50 @@
+{
+  "format": "r08-geometry-pinned-host-oracle-v1",
+  "compile_command": [
+    "cc",
+    "-O2",
+    "-std=gnu99",
+    "-DER_TRANSLATE",
+    "-DER34_DISABLE_CPU",
+    "-DER13_OVERLAY_HOST_TEST",
+    "-DER_SCALE_RESIDENT_KERNELS",
+    "-I/dev/shm/cliffanger_r08_8193/portable_checks/geometry_smoke",
+    "-I/dev/shm/cliffanger_r08_8193/r07_source/project/logic",
+    "-I/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/include",
+    "/dev/shm/cliffanger_r08_8193/portable_checks/geometry_smoke/oracle.c",
+    "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/m68k.c",
+    "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/ops_arith.c",
+    "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/ops_bit.c",
+    "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/ops_control.c",
+    "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/ops_logic.c",
+    "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/ops_move.c",
+    "-o",
+    "/dev/shm/cliffanger_r08_8193/portable_checks/geometry_smoke/oracle"
+  ],
+  "run": [
+    "/dev/shm/cliffanger_r08_8193/portable_checks/geometry_smoke/oracle",
+    "smoke"
+  ],
+  "cwd": "/dev/shm/cliffanger_r08_8193/r07_source",
+  "control_source": "/workspace/scratch/5ff592c17efa/performance_recovery/work",
+  "returncode": 0,
+  "stdout": "{\"cases\":8,\"hits\":5,\"declines\":3,\"original_steps\":33,\"groups\":49,\"group_heads\":[\"002994\",\"0029da\",\"0029ea\",\"0029f8\",\"002a1c\",\"002a2c\",\"002a36\",\"002a62\",\"002a68\",\"002a74\",\"002a8a\",\"002ae8\",\"002af8\",\"002b02\",\"002b2e\",\"002b34\",\"002b40\",\"002b56\",\"002bb4\",\"002bc4\",\"002bce\",\"002bfa\",\"002c00\",\"002c0c\",\"002c26\",\"002c8c\",\"002c9c\",\"002ca6\",\"002cd2\",\"002cd8\",\"002ce4\",\"002cfe\",\"002d64\",\"002d74\",\"002d7e\",\"002daa\",\"002db0\",\"002dbc\",\"002dd6\",\"002e3c\",\"002e4c\",\"002e56\",\"002e82\",\"002e88\",\"002e94\",\"002eae\",\"002ec0\",\"002f04\",\"002f16\"]}\n",
+  "stderr": "",
+  "source_unchanged": true,
+  "copied_inputs_unchanged": true,
+  "inputs_manifest_sha256": "e3312d000ac5d2867b869be55e769bd5a8bda2e5f9996498de0e9e8cc33b9183",
+  "inputs": {
+    "er_native_geometry.inc": "24924bfc390a50deb86096340d386028573e8e389af2c1b94110ff88489b406e",
+    "oracle.c": "dab176e299c355385d3ee1e5d8b6ef93a2c2a655a107d8da1dfbfaf562e2cd12",
+    "oracle_fast.inc": "5896196a9b07c7def7e3ecbf6d5722b77c0d24e14ed11b8e998cb4f9fdbaa34c",
+    "oracle_board.inc": "a50d8300c6c401ad216e59694c70d7e6349665f2eb822b0e190897a5f701de76",
+    "integrated_run.inc": "a1f497432a72bacc12f6fc5e5fb600139763708ace00ee4659157ff6b4309292"
+  },
+  "decoder_sha256": "72c2c28092728e049f242e4afbcdf1065b048fa723cbb7eeaf9d1f42cf3b4ca1",
+  "rom_sha256": "899cda0a02f78a2adca384162d868a86c0523e904f99f68b64bcdab308538ffe",
+  "mutant": null,
+  "header_sha256": "24924bfc390a50deb86096340d386028573e8e389af2c1b94110ff88489b406e",
+  "oracle_sha256": "dab176e299c355385d3ee1e5d8b6ef93a2c2a655a107d8da1dfbfaf562e2cd12",
+  "runner_sha256": "509c316ba7b59eb4a8f5c0c9b0a49916788957b653934008b5171e3a274dae4a",
+  "native_timing_claim": false
+}

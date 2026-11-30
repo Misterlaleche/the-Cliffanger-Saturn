@@ -1,0 +1,631 @@
+{
+  "format": "cliffanger-r08-native-receipt-audit-v1",
+  "new_emulation": false,
+  "physical_saturn_tested": false,
+  "script_sha256": "90d50672a8062db328773e743e2f8bf241b85c3ef11abff1fa725fb7dad95e40",
+  "windows": {
+    "5": {
+      "path": "/dev/shm/cliffanger_r08_8193/native/geometry_v1_only_f5",
+      "authenticated": {
+        "input_sha256": {
+          "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f5/diagnostic/BENCH.BIN": "0fc280d24e35de47e7a5c59203ff6a54c771269e8cd194a413c8c8ce4d8d3bec",
+          "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f5/diagnostic/inputs.tsv": "dfb2f888b1864bd7a5b9694a947105018cd3ef33654c81772130e6bce9476e27",
+          "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f5/diagnostic/main_diagnostic.c": "93be2047284405c468fbc1397b594a1a9fcbd820a4ddfdcb8f1e23a7e366be6d",
+          "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f5/diagnostic/manifest.json": "2d7c4a29a7fc4ab3a79091acb9fe671f6e0b3aec0db6660746bfacecc12fd80b",
+          "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f5/diagnostic/render_diagnostic.c": "254b2095cdf3ce833089e895a8d448c32c0e5798f4c73058517f98f5ff2b5a6f",
+          "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f5/game.bin": "9dab94f5a805b94e7de04c798750be407296957480b1df74ae2697498adede81",
+          "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f5/game.cue": "c5ad8aa3ae11bcdb233e34d129a1998f9edc63c19d2d61478377afb8497360c9",
+          "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f5/game.elf": "266d8348eee98afb3b29370faeb1806871a8831f6d3d5ba217e1da4590d62d00",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/runtime/AppDir/bin/mednafen": "b943527d09894d9e41da18d5d8b37ed4bdc1379ea1cb7f745853106aa61a3d25",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/runtime/AppDir/shared/bin/mednafen": "2a2df36c3a4231b0f9d61c8ebf2ea9fe339fe326ab20a67477170fa4ed8b3242",
+          "/workspace/scratch/8193d2d3004a/project_sources/04-mpr-17933.bin": "96e106f740ab448cf89f0dd49dfbac7fe5391cb6bd6e14ad5e3061c13330266f",
+          "/workspace/scratch/8193d2d3004a/source/tools/phase567_perf/benchmark.py": "49e3825d1b9bda19e2202bc07b717913e4dd2f7f3cee0ab5a07ba2335a9effcb",
+          "/workspace/scratch/8193d2d3004a/source/tools/phase567_perf/run_benchmark.py": "3c78d9650ccb183f2d092077741a0cf3f5d4951ee6625ce7500cf521c9b91426"
+        },
+        "observer_sha256": {
+          "controller.py": "c278896065c249dce5efc19fff5ba6ce167d2f63e1a1487f5ac234b96c6ac564",
+          "native_reader.py": "0bfe17953ea06dfdbbbcdc45d2c9b57a5a76cd09759bdec0c1a6096c740f6569",
+          "originals/host_keys.c": "a02cdeeec5d916cb0e6f583621718320fabe870d3d0806e604ae6cb9fdb5c53e",
+          "originals/inspect_edrandy_state.py": "88668c2dbc7732d3a6b2921f453a417fafcb366fbfce71eb3caff6f81b7013ee",
+          "phase567_perf/benchmark.py": "49e3825d1b9bda19e2202bc07b717913e4dd2f7f3cee0ab5a07ba2335a9effcb",
+          "phase567_perf/run_benchmark.py": "3c78d9650ccb183f2d092077741a0cf3f5d4951ee6625ce7500cf521c9b91426",
+          "run_route.py": "7d38d1425ff24a152ae2ebab278b33ea6772fed6c9e7e990d1be9399b7ac9720",
+          "transport.py": "0e3e1e31c749819175e794948a1efaf26099db3ada4cd3b031ab90497f9012f9"
+        },
+        "plan_sha256": "245d48043f033aeb8b94e1305ce3d0d917d07c587c9554310753b737e20d7099",
+        "controller_result_sha256": "6a510991d8ddf83bf66b88358506de5f232eb0d21cf25d66dc6eda45d6940a81"
+      },
+      "benchmark_summary_sha256": "909962f264b304240b8814abe083b32e5b7fe0ffeee388f5f946a1cfc3c8f72e",
+      "build_receipt_sha256": "d45e30973be4a5482dfa2780dd8bffa192fbd0b411a9b76bc6f7a42196df1720",
+      "compiled_cpu_pins": {
+        "phase567/cpu/er_native_objects.inc": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+        "phase567/cpu/er_native_geometry.inc": "24924bfc390a50deb86096340d386028573e8e389af2c1b94110ff88489b406e",
+        "phase567/cpu/er_local_fast.inc": "69425d32fb5bf48a7e4b716eac365b5f2104abf354dbb98d774415146a03f3e1"
+      },
+      "timing": {
+        "emulated_seconds": 25.40696888888889,
+        "logic_frt_invalid": 0,
+        "logic_frt_total_ms": 24891,
+        "logic_frt_wraps": 0,
+        "logic_mean_ms": 41.485,
+        "mean_present_interval_ms": 42.344948148148156,
+        "note": "Concurrent worker and master timings are not additive; CD and VRAM are nested graphics measurements.",
+        "presented_states": 600,
+        "presented_states_per_emulated_second": 23.6155679421639,
+        "stage_ms_per_job": {
+          "cd": 0.0,
+          "logic": 41.485,
+          "maps": 0.18833333333333332,
+          "slave": 0.39166666666666666,
+          "sound": 0.09,
+          "sprites": 3.23,
+          "vram": 0.0
+        },
+        "vblank_fields_to_final_presentation": 1520,
+        "vblank_fields_to_last_join": 1517
+      },
+      "jobs": 600,
+      "warmup": 40,
+      "final_erb_sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+      "comparisons": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/native/geometry_v1_only_f5_vs_r07.json",
+          "sha256": "f87aaa892557ff917a6d4debe527874a9a0db2e3fec09b7bece98a1e8006df7c",
+          "result": {
+            "passed": true,
+            "phase": 5,
+            "completed_jobs": 600,
+            "warmup_jobs": 40,
+            "control_logic_ms": 41.52,
+            "candidate_logic_ms": 41.485,
+            "logic_reduction_percent": 0.08429672447014536,
+            "control_presented_per_second": 23.60004159900666,
+            "candidate_presented_per_second": 23.6155679421639,
+            "presentation_increase_percent": 0.06578947368420796,
+            "final_erb_sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+            "exact_final_cpu_board_inputs_match": true,
+            "same_diagnostic_sources": true,
+            "same_runtime_and_bios": true,
+            "same_native_observer_and_configuration": true,
+            "physical_saturn_tested": false,
+            "control": "/tmp/cliffanger_region_8193/native/objects_final_f5",
+            "candidate": "/dev/shm/cliffanger_r08_8193/native/geometry_v1_only_f5",
+            "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
+          }
+        },
+        "808d": {
+          "path": "/dev/shm/cliffanger_r08_8193/native/geometry_v1_only_f5_vs_808d.json",
+          "sha256": "d87f21b89d3a847cc960336d1c1049edc1f8179fb1aba19f42b8230a99be96e5",
+          "result": {
+            "passed": true,
+            "phase": 5,
+            "completed_jobs": 600,
+            "warmup_jobs": 40,
+            "control_logic_ms": 43.74,
+            "candidate_logic_ms": 41.485,
+            "logic_reduction_percent": 5.155464106081398,
+            "control_presented_per_second": 22.42077655970589,
+            "candidate_presented_per_second": 23.6155679421639,
+            "presentation_increase_percent": 5.328947368421044,
+            "final_erb_sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+            "exact_final_cpu_board_inputs_match": true,
+            "same_diagnostic_sources": true,
+            "same_runtime_and_bios": true,
+            "same_native_observer_and_configuration": true,
+            "physical_saturn_tested": false,
+            "control": "/tmp/cliffanger_region_8193/native/control_f5",
+            "candidate": "/dev/shm/cliffanger_r08_8193/native/geometry_v1_only_f5",
+            "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
+          }
+        }
+      },
+      "passed": true
+    },
+    "6": {
+      "path": "/dev/shm/cliffanger_r08_8193/native/geometry_v1_only_f6_repeat",
+      "authenticated": {
+        "input_sha256": {
+          "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f6/diagnostic/BENCH.BIN": "23fc0ff35469ad005a8f1ef577049928b3aa3774a834fec8a7d3deef1f60e09b",
+          "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f6/diagnostic/inputs.tsv": "0f453621affa06b6aa59e9a930f18f0628f61621045a943814865ddeb293872b",
+          "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f6/diagnostic/main_diagnostic.c": "1c4f36cd84e9bc18d5ce98c6a52fd2fb0ef1ec2abf75735a1de1b55ccff779ea",
+          "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f6/diagnostic/manifest.json": "fed73d11485e21197ee1c2ae3c63f6a89a0d67d788517d98a185518f9ee9be3e",
+          "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f6/diagnostic/render_diagnostic.c": "254b2095cdf3ce833089e895a8d448c32c0e5798f4c73058517f98f5ff2b5a6f",
+          "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f6/game.bin": "722e76598cd7dca461e4203489c2f38235c05783fab7eb57411fa2e14900c565",
+          "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f6/game.cue": "c5ad8aa3ae11bcdb233e34d129a1998f9edc63c19d2d61478377afb8497360c9",
+          "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f6/game.elf": "b52275a9679b415992b674ddcd592f1f04609c9ce0bf348f9cc20ba69edcd883",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/runtime/AppDir/bin/mednafen": "b943527d09894d9e41da18d5d8b37ed4bdc1379ea1cb7f745853106aa61a3d25",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/runtime/AppDir/shared/bin/mednafen": "2a2df36c3a4231b0f9d61c8ebf2ea9fe339fe326ab20a67477170fa4ed8b3242",
+          "/workspace/scratch/8193d2d3004a/project_sources/04-mpr-17933.bin": "96e106f740ab448cf89f0dd49dfbac7fe5391cb6bd6e14ad5e3061c13330266f",
+          "/workspace/scratch/8193d2d3004a/source/tools/phase567_perf/benchmark.py": "49e3825d1b9bda19e2202bc07b717913e4dd2f7f3cee0ab5a07ba2335a9effcb",
+          "/workspace/scratch/8193d2d3004a/source/tools/phase567_perf/run_benchmark.py": "3c78d9650ccb183f2d092077741a0cf3f5d4951ee6625ce7500cf521c9b91426"
+        },
+        "observer_sha256": {
+          "controller.py": "c278896065c249dce5efc19fff5ba6ce167d2f63e1a1487f5ac234b96c6ac564",
+          "native_reader.py": "0bfe17953ea06dfdbbbcdc45d2c9b57a5a76cd09759bdec0c1a6096c740f6569",
+          "originals/host_keys.c": "a02cdeeec5d916cb0e6f583621718320fabe870d3d0806e604ae6cb9fdb5c53e",
+          "originals/inspect_edrandy_state.py": "88668c2dbc7732d3a6b2921f453a417fafcb366fbfce71eb3caff6f81b7013ee",
+          "phase567_perf/benchmark.py": "49e3825d1b9bda19e2202bc07b717913e4dd2f7f3cee0ab5a07ba2335a9effcb",
+          "phase567_perf/run_benchmark.py": "3c78d9650ccb183f2d092077741a0cf3f5d4951ee6625ce7500cf521c9b91426",
+          "run_route.py": "7d38d1425ff24a152ae2ebab278b33ea6772fed6c9e7e990d1be9399b7ac9720",
+          "transport.py": "0e3e1e31c749819175e794948a1efaf26099db3ada4cd3b031ab90497f9012f9"
+        },
+        "plan_sha256": "5293ed46440d70007c1b6d3c3751d60d39b9adb2174dfea0fd89e7ea6fed73b7",
+        "controller_result_sha256": "212aeb8f5ba849152fe67bba5dc026c38f244565e8999f97d43798571b8fca94"
+      },
+      "benchmark_summary_sha256": "764362d860bde98606ea333be850b0947960c673a0dd4e9d77751dd0ec976224",
+      "build_receipt_sha256": "ebe84cd853cbb9543c4f44bc76db6b5d312920495e23735d451a6e9d0b1a29ac",
+      "compiled_cpu_pins": {
+        "phase567/cpu/er_native_objects.inc": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+        "phase567/cpu/er_native_geometry.inc": "24924bfc390a50deb86096340d386028573e8e389af2c1b94110ff88489b406e",
+        "phase567/cpu/er_local_fast.inc": "69425d32fb5bf48a7e4b716eac365b5f2104abf354dbb98d774415146a03f3e1"
+      },
+      "timing": {
+        "emulated_seconds": 22.682405777777777,
+        "logic_frt_invalid": 0,
+        "logic_frt_total_ms": 22118,
+        "logic_frt_wraps": 0,
+        "logic_mean_ms": 36.86333333333334,
+        "mean_present_interval_ms": 37.80400962962963,
+        "note": "Concurrent worker and master timings are not additive; CD and VRAM are nested graphics measurements.",
+        "presented_states": 600,
+        "presented_states_per_emulated_second": 26.452220539490884,
+        "stage_ms_per_job": {
+          "cd": 0.0,
+          "logic": 36.86333333333334,
+          "maps": 0.6116666666666667,
+          "slave": 3.3,
+          "sound": 0.11166666666666666,
+          "sprites": 2.6783333333333332,
+          "vram": 0.0
+        },
+        "vblank_fields_to_final_presentation": 1357,
+        "vblank_fields_to_last_join": 1355
+      },
+      "jobs": 600,
+      "warmup": 40,
+      "final_erb_sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+      "comparisons": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/native/geometry_v1_only_f6_repeat_vs_r07.json",
+          "sha256": "a6b9f5f6220ae1ba7759e3760d230f31da9572fb8786f71f385703acdd5bafe9",
+          "result": {
+            "passed": true,
+            "phase": 6,
+            "completed_jobs": 600,
+            "warmup_jobs": 40,
+            "control_logic_ms": 39.413333333333334,
+            "candidate_logic_ms": 36.86333333333334,
+            "logic_reduction_percent": 6.469891745602164,
+            "control_presented_per_second": 24.77271447349146,
+            "candidate_presented_per_second": 26.452220539490884,
+            "presentation_increase_percent": 6.779661016949157,
+            "final_erb_sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+            "exact_final_cpu_board_inputs_match": true,
+            "same_diagnostic_sources": true,
+            "same_runtime_and_bios": true,
+            "same_native_observer_and_configuration": true,
+            "physical_saturn_tested": false,
+            "control": "/tmp/cliffanger_region_8193/native/objects_final_f6",
+            "candidate": "/dev/shm/cliffanger_r08_8193/native/geometry_v1_only_f6_repeat",
+            "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
+          }
+        },
+        "808d": {
+          "path": "/dev/shm/cliffanger_r08_8193/native/geometry_v1_only_f6_repeat_vs_808d.json",
+          "sha256": "0535a300027910d7f33cb9b62f92398227e6e73237dac8770992ca8ac5ab84fd",
+          "result": {
+            "passed": true,
+            "phase": 6,
+            "completed_jobs": 600,
+            "warmup_jobs": 40,
+            "control_logic_ms": 41.276666666666664,
+            "candidate_logic_ms": 36.86333333333334,
+            "logic_reduction_percent": 10.692077848663473,
+            "control_presented_per_second": 23.693507110289854,
+            "candidate_presented_per_second": 26.452220539490884,
+            "presentation_increase_percent": 11.64333087693441,
+            "final_erb_sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+            "exact_final_cpu_board_inputs_match": true,
+            "same_diagnostic_sources": true,
+            "same_runtime_and_bios": true,
+            "same_native_observer_and_configuration": true,
+            "physical_saturn_tested": false,
+            "control": "/tmp/cliffanger_region_8193/native/control_f6",
+            "candidate": "/dev/shm/cliffanger_r08_8193/native/geometry_v1_only_f6_repeat",
+            "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
+          }
+        }
+      },
+      "passed": true
+    },
+    "7": {
+      "path": "/dev/shm/cliffanger_r08_8193/native/geometry_v1_only_f7",
+      "authenticated": {
+        "input_sha256": {
+          "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f7/diagnostic/BENCH.BIN": "431000eafe0cbf683c3d12e61394f65b2d01c4ec0ee0d4200cc506667f59bdd6",
+          "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f7/diagnostic/inputs.tsv": "ab9d039381f56a950a4943425216ab202dc9773f1dababedb43495789b893ded",
+          "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f7/diagnostic/main_diagnostic.c": "3c3d09c517bb7bae9986a9af5a1205fcbda9fff6e2e63e6e5a2f5418aa69757a",
+          "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f7/diagnostic/manifest.json": "325b325cd2ae425cfad96f7bf61365d2987a08f213d5834a463a29edc832c60a",
+          "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f7/diagnostic/render_diagnostic.c": "254b2095cdf3ce833089e895a8d448c32c0e5798f4c73058517f98f5ff2b5a6f",
+          "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f7/game.bin": "8a6f0bdce90f6722bb625185b2e13a97e5184b9e1812804f2a42c2a0b0ff86ea",
+          "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f7/game.cue": "c5ad8aa3ae11bcdb233e34d129a1998f9edc63c19d2d61478377afb8497360c9",
+          "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f7/game.elf": "c538c779693c9eb1c3175bd1d4ea64a7ff14f2b7e821a378f55300be6bb4a851",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/runtime/AppDir/bin/mednafen": "b943527d09894d9e41da18d5d8b37ed4bdc1379ea1cb7f745853106aa61a3d25",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/runtime/AppDir/shared/bin/mednafen": "2a2df36c3a4231b0f9d61c8ebf2ea9fe339fe326ab20a67477170fa4ed8b3242",
+          "/workspace/scratch/8193d2d3004a/project_sources/04-mpr-17933.bin": "96e106f740ab448cf89f0dd49dfbac7fe5391cb6bd6e14ad5e3061c13330266f",
+          "/workspace/scratch/8193d2d3004a/source/tools/phase567_perf/benchmark.py": "49e3825d1b9bda19e2202bc07b717913e4dd2f7f3cee0ab5a07ba2335a9effcb",
+          "/workspace/scratch/8193d2d3004a/source/tools/phase567_perf/run_benchmark.py": "3c78d9650ccb183f2d092077741a0cf3f5d4951ee6625ce7500cf521c9b91426"
+        },
+        "observer_sha256": {
+          "controller.py": "c278896065c249dce5efc19fff5ba6ce167d2f63e1a1487f5ac234b96c6ac564",
+          "native_reader.py": "0bfe17953ea06dfdbbbcdc45d2c9b57a5a76cd09759bdec0c1a6096c740f6569",
+          "originals/host_keys.c": "a02cdeeec5d916cb0e6f583621718320fabe870d3d0806e604ae6cb9fdb5c53e",
+          "originals/inspect_edrandy_state.py": "88668c2dbc7732d3a6b2921f453a417fafcb366fbfce71eb3caff6f81b7013ee",
+          "phase567_perf/benchmark.py": "49e3825d1b9bda19e2202bc07b717913e4dd2f7f3cee0ab5a07ba2335a9effcb",
+          "phase567_perf/run_benchmark.py": "3c78d9650ccb183f2d092077741a0cf3f5d4951ee6625ce7500cf521c9b91426",
+          "run_route.py": "7d38d1425ff24a152ae2ebab278b33ea6772fed6c9e7e990d1be9399b7ac9720",
+          "transport.py": "0e3e1e31c749819175e794948a1efaf26099db3ada4cd3b031ab90497f9012f9"
+        },
+        "plan_sha256": "597fc1f9bb64069d147491d5b74565e00f83c4a778705352af5f4ed9b98d7879",
+        "controller_result_sha256": "e68f6f7bb337cc5ecfcdad9293e6e01d5b0952ba6c82ddfd660a555bd16c1c4c"
+      },
+      "benchmark_summary_sha256": "59f4c86df620b41051b427d2e8bd75c49878c900ff6fcaf0786b37baa4fce86e",
+      "build_receipt_sha256": "ee29388eff0374097954f74f9bc39aa7f65fef0e18eba13f1df88a559fa391e7",
+      "compiled_cpu_pins": {
+        "phase567/cpu/er_native_objects.inc": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+        "phase567/cpu/er_native_geometry.inc": "24924bfc390a50deb86096340d386028573e8e389af2c1b94110ff88489b406e",
+        "phase567/cpu/er_local_fast.inc": "69425d32fb5bf48a7e4b716eac365b5f2104abf354dbb98d774415146a03f3e1"
+      },
+      "timing": {
+        "emulated_seconds": 27.83066,
+        "logic_frt_invalid": 0,
+        "logic_frt_total_ms": 27308,
+        "logic_frt_wraps": 0,
+        "logic_mean_ms": 45.513333333333335,
+        "mean_present_interval_ms": 46.38443333333334,
+        "note": "Concurrent worker and master timings are not additive; CD and VRAM are nested graphics measurements.",
+        "presented_states": 600,
+        "presented_states_per_emulated_second": 21.55895692017365,
+        "stage_ms_per_job": {
+          "cd": 0.0,
+          "logic": 45.513333333333335,
+          "maps": 0.6583333333333333,
+          "slave": 3.1433333333333335,
+          "sound": 0.1,
+          "sprites": 2.4716666666666667,
+          "vram": 0.0
+        },
+        "vblank_fields_to_final_presentation": 1665,
+        "vblank_fields_to_last_join": 1663
+      },
+      "jobs": 600,
+      "warmup": 40,
+      "final_erb_sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+      "comparisons": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/native/geometry_v1_only_f7_vs_r07.json",
+          "sha256": "03c0dcb399e8d64fb611256ea7667d1ea9702753151d60971d4dceb9e40219db",
+          "result": {
+            "passed": true,
+            "phase": 7,
+            "completed_jobs": 600,
+            "warmup_jobs": 40,
+            "control_logic_ms": 48.06666666666667,
+            "candidate_logic_ms": 45.513333333333335,
+            "logic_reduction_percent": 5.3120665742025,
+            "control_presented_per_second": 20.430087235110488,
+            "candidate_presented_per_second": 21.55895692017365,
+            "presentation_increase_percent": 5.525525525525521,
+            "final_erb_sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+            "exact_final_cpu_board_inputs_match": true,
+            "same_diagnostic_sources": true,
+            "same_runtime_and_bios": true,
+            "same_native_observer_and_configuration": true,
+            "physical_saturn_tested": false,
+            "control": "/tmp/cliffanger_region_8193/native/objects_actor_words_v3_f7",
+            "candidate": "/dev/shm/cliffanger_r08_8193/native/geometry_v1_only_f7",
+            "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
+          }
+        },
+        "808d": {
+          "path": "/dev/shm/cliffanger_r08_8193/native/geometry_v1_only_f7_vs_808d.json",
+          "sha256": "83262ffd59186095ad4aaf1b55e457527bd09c23e2cd9190efb9cdbc6ffd41d0",
+          "result": {
+            "passed": true,
+            "phase": 7,
+            "completed_jobs": 600,
+            "warmup_jobs": 40,
+            "control_logic_ms": 49.29833333333333,
+            "candidate_logic_ms": 45.513333333333335,
+            "logic_reduction_percent": 7.677744345650628,
+            "control_presented_per_second": 19.930962394274918,
+            "candidate_presented_per_second": 21.55895692017365,
+            "presentation_increase_percent": 8.168168168168165,
+            "final_erb_sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+            "exact_final_cpu_board_inputs_match": true,
+            "same_diagnostic_sources": true,
+            "same_runtime_and_bios": true,
+            "same_native_observer_and_configuration": true,
+            "physical_saturn_tested": false,
+            "control": "/tmp/cliffanger_region_8193/native/control_f7",
+            "candidate": "/dev/shm/cliffanger_r08_8193/native/geometry_v1_only_f7",
+            "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
+          }
+        }
+      },
+      "passed": true
+    }
+  },
+  "passed": true,
+  "excluded_failed_f6": {
+    "path": "/dev/shm/cliffanger_r08_8193/native/geometry_v1_only_f6",
+    "benchmark_summary_sha256": "d8684eed55dd7a625bd5158d99b82d41d2edd29b3f2831c6ef263669b54ac90c",
+    "failure_analysis_sha256": "6cdacaf2394c0b145f76f8b8ea2a22e26d1b0b03c20a0f0c57213af90b6afe3d",
+    "analysis": {
+      "original_run_passed": false,
+      "original_error": "error: Error -3 while decompressing data: invalid stored block lengths",
+      "checks": [
+        {
+          "name": "000_0002.177.mc0",
+          "bytes": 804193,
+          "sha256": "148c55ed3cc27dd2622c1544662244184b50556ac756cf9a0a8677b704c95f83",
+          "gzip_passed": true,
+          "uncompressed_bytes": 5001500
+        },
+        {
+          "name": "012_0010.904.mc0",
+          "bytes": 857868,
+          "sha256": "3abc513f0a6758cee0b25e5537d8143e5080edbb7c541b37e256d83bb1768bba",
+          "gzip_passed": true,
+          "uncompressed_bytes": 5001500
+        },
+        {
+          "name": "013_0011.589.mc0",
+          "bytes": 869067,
+          "sha256": "aba40000e5fe058aec38e8100a5ee3f6fa8cc65a915dacb11b1013bbf5ac2327",
+          "gzip_passed": true,
+          "uncompressed_bytes": 5001500
+        },
+        {
+          "name": "016_0013.664.mc0",
+          "bytes": 835140,
+          "sha256": "d9fb3252977846a521896d36560570d9597812874e87c7326ac4409b476295f1",
+          "gzip_passed": true,
+          "uncompressed_bytes": 5001500
+        },
+        {
+          "name": "032_0026.079.mc0",
+          "bytes": 2236604,
+          "sha256": "8c38d89255d5f836db7a305c37016b6fa35df10517b47b8309b9c51a3897461b",
+          "gzip_passed": true,
+          "uncompressed_bytes": 5001500
+        },
+        {
+          "name": "041_0033.627.mc0",
+          "bytes": 2178809,
+          "sha256": "263485043d3388fc6ce59267f76cd4ad0013f8c89243621aa02b549dbf6c8baa",
+          "gzip_passed": true,
+          "uncompressed_bytes": 5001500
+        },
+        {
+          "name": "042_0035.106.mc0",
+          "bytes": 2209680,
+          "sha256": "48c2b686c02e63317697bf4ea168902dad0f2af4652d24dc2ada662ea38f7f9b",
+          "gzip_passed": true,
+          "uncompressed_bytes": 5001500
+        },
+        {
+          "name": "capture.pending",
+          "bytes": 155648,
+          "sha256": "74c391e0a95ef12cc6461bfe64ccace282f3b4a8bdc2b9e7e757616cf0f34f45",
+          "gzip_passed": false,
+          "error": "Error -3 while decompressing data: invalid stored block lengths"
+        },
+        {
+          "name": "latest_verified.mc0",
+          "bytes": 2165020,
+          "sha256": "5f6dd8cc3d34ba014b81872720554b4d8568e205e2453f81036ad0cd2c4b70bc",
+          "gzip_passed": true,
+          "uncompressed_bytes": 5001500
+        }
+      ],
+      "interpretation": "Observer captured a partial gzip in capture.pending; complete retained saves decode. This is consistent with a capture/write race, not a validated native result. Original failed receipts remain unchanged. Repeat exactly the same binary/config/observer into a new directory.",
+      "performance_claim": false
+    },
+    "repeat_same_inputs_observer_backend_and_cache": true,
+    "performance_claim": false
+  },
+  "cold_start": {
+    "path": "/dev/shm/cliffanger_r08_8193/native/geometry_v1_only_cold",
+    "authenticated": {
+      "input_sha256": {
+        "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_ordinary/game.bin": "d6c04a7e5a2e698df7fab969e56259abdcde81f06f7148920025427d4d3fb925",
+        "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_ordinary/game.cue": "ac3eaafeeb313c9707baf0490ee9762300c2ec0a5429e2038d2fb300554104bb",
+        "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_ordinary/game.elf": "c37a8d16c8eb597d8f2fe71feee7585fd3e71a9a84aa789dd285146c17ba2fa7",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/runtime/AppDir/bin/mednafen": "b943527d09894d9e41da18d5d8b37ed4bdc1379ea1cb7f745853106aa61a3d25",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/runtime/AppDir/shared/bin/mednafen": "2a2df36c3a4231b0f9d61c8ebf2ea9fe339fe326ab20a67477170fa4ed8b3242",
+        "/workspace/scratch/8193d2d3004a/project_sources/04-mpr-17933.bin": "96e106f740ab448cf89f0dd49dfbac7fe5391cb6bd6e14ad5e3061c13330266f"
+      },
+      "observer_sha256": {
+        "controller.py": "c278896065c249dce5efc19fff5ba6ce167d2f63e1a1487f5ac234b96c6ac564",
+        "native_reader.py": "0bfe17953ea06dfdbbbcdc45d2c9b57a5a76cd09759bdec0c1a6096c740f6569",
+        "originals/host_keys.c": "a02cdeeec5d916cb0e6f583621718320fabe870d3d0806e604ae6cb9fdb5c53e",
+        "originals/inspect_edrandy_state.py": "88668c2dbc7732d3a6b2921f453a417fafcb366fbfce71eb3caff6f81b7013ee",
+        "run_route.py": "7d38d1425ff24a152ae2ebab278b33ea6772fed6c9e7e990d1be9399b7ac9720",
+        "transport.py": "0e3e1e31c749819175e794948a1efaf26099db3ada4cd3b031ab90497f9012f9"
+      },
+      "plan_sha256": "640001c4de80f127ab9818cc0d136b89a51d8f4b0941a92d2c94767dfa2ea3d1",
+      "controller_result_sha256": "f0f8800460eb770b77cb9bb938e0c9b3486578a4aed10adefa3b26d0ab27d385"
+    },
+    "ordinary_artifacts": {
+      "game.elf": {
+        "bytes": 517764,
+        "sha256": "c37a8d16c8eb597d8f2fe71feee7585fd3e71a9a84aa789dd285146c17ba2fa7"
+      },
+      "game.raw": {
+        "bytes": 455960,
+        "sha256": "3375033f10e31f641e0530304834c28175afa7f19824e09a15238cc4ac11cd38"
+      },
+      "game.map": {
+        "bytes": 199831,
+        "sha256": "3b7b8d8ff9d03de623e01e428486599d2e1f8f8ffe0df7de0978d025d1f388de"
+      },
+      "game.bin": {
+        "bytes": 280753536,
+        "sha256": "d6c04a7e5a2e698df7fab969e56259abdcde81f06f7148920025427d4d3fb925"
+      },
+      "game.cue": {
+        "bytes": 576,
+        "sha256": "ac3eaafeeb313c9707baf0490ee9762300c2ec0a5429e2038d2fb300554104bb"
+      }
+    },
+    "observations_sha256": "fd922af3b10581dfadf2a59425b16a551708b95ff9b8f045d5bb09329d9b76bb",
+    "retained_decoded": [
+      {
+        "file": "/dev/shm/cliffanger_r08_8193/native/geometry_v1_only_cold/native/checkpoints/000_0002.179.mc0",
+        "sha256": "d734cc7444e347cd8a59a788b23f7ecf158d88bc6e8f9c12b4cd6501ed02d1fb",
+        "code_loaded": false,
+        "screen": 36439561,
+        "board_ticks": 20,
+        "displayed_tick": 134219776,
+        "resources": 244,
+        "working_logic": 10,
+        "active_track": 121438409,
+        "snapshot_pointer": "0x0",
+        "trusted_executor": "0xfe000600",
+        "overlay_executor": "0xf000f000"
+      },
+      {
+        "file": "/dev/shm/cliffanger_r08_8193/native/geometry_v1_only_cold/native/checkpoints/017_0009.971.mc0",
+        "sha256": "307dde324473920553682ab1dca57856e4b20ea89d3eb8f1375bfbb646e6ac8a",
+        "code_loaded": false,
+        "screen": 0,
+        "screen_name": "title",
+        "board_ticks": 0,
+        "displayed_tick": 0,
+        "resources": 0,
+        "working_logic": 0,
+        "active_track": 0,
+        "snapshot_pointer": "0x0",
+        "trusted_executor": "0x0",
+        "overlay_executor": "0x0"
+      },
+      {
+        "file": "/dev/shm/cliffanger_r08_8193/native/geometry_v1_only_cold/native/checkpoints/018_0010.435.mc0",
+        "sha256": "5e84d94b105eb63953705309db14239b5b728a8463e017e861efb3ae532b9c0e",
+        "code_loaded": true,
+        "screen": 0,
+        "screen_name": "title",
+        "board_ticks": 0,
+        "displayed_tick": 0,
+        "resources": 0,
+        "working_logic": 0,
+        "active_track": 0,
+        "snapshot_pointer": "0x0",
+        "trusted_executor": "0x0",
+        "overlay_executor": "0x0"
+      },
+      {
+        "file": "/dev/shm/cliffanger_r08_8193/native/geometry_v1_only_cold/native/checkpoints/019_0010.917.mc0",
+        "sha256": "bdf2de4443145beba73142bbf5378c2a9538bfcd3a32b743c41569f912b79ea5",
+        "code_loaded": true,
+        "screen": 0,
+        "screen_name": "title",
+        "board_ticks": 0,
+        "displayed_tick": 0,
+        "resources": 0,
+        "working_logic": 0,
+        "active_track": 0,
+        "snapshot_pointer": "0x0",
+        "trusted_executor": "0x0",
+        "overlay_executor": "0x0"
+      },
+      {
+        "file": "/dev/shm/cliffanger_r08_8193/native/geometry_v1_only_cold/native/checkpoints/026_0014.046.mc0",
+        "sha256": "6fd6786f280031e43b8b5d5ca11f7825a51eedb787453a75669ddd0b8093efeb",
+        "code_loaded": true,
+        "screen": 1,
+        "screen_name": "select",
+        "board_ticks": 0,
+        "displayed_tick": 0,
+        "resources": 0,
+        "working_logic": 0,
+        "active_track": 0,
+        "snapshot_pointer": "0x0",
+        "trusted_executor": "0x0",
+        "overlay_executor": "0x0"
+      },
+      {
+        "file": "/dev/shm/cliffanger_r08_8193/native/geometry_v1_only_cold/native/checkpoints/029_0015.423.mc0",
+        "sha256": "e0c83f2160060fc666e3fe0f2be5d1c071944304007e549f6fab01d9fc553a3c",
+        "code_loaded": true,
+        "screen": 3,
+        "screen_name": "starting",
+        "board_ticks": 0,
+        "displayed_tick": 0,
+        "resources": 0,
+        "working_logic": 0,
+        "active_track": 0,
+        "snapshot_pointer": "0x0",
+        "trusted_executor": "0x0",
+        "overlay_executor": "0x0"
+      },
+      {
+        "file": "/dev/shm/cliffanger_r08_8193/native/geometry_v1_only_cold/native/checkpoints/056_0029.187.mc0",
+        "sha256": "59e863b7e3f05462d956afb1c8a60b9586b9a9efc19a63ad9630b31ad41ce1bf",
+        "code_loaded": true,
+        "screen": 4,
+        "screen_name": "play",
+        "board_ticks": 155,
+        "displayed_tick": 0,
+        "resources": 1,
+        "working_logic": 0,
+        "active_track": 2,
+        "snapshot_pointer": "0x60ef9b8",
+        "trusted_executor": "0x0",
+        "overlay_executor": "0x0",
+        "snapshot": {
+          "ticks": 155,
+          "valid": 1,
+          "block_zone": 2,
+          "block_bytes": 27300,
+          "payload_bytes": 27292,
+          "payload_end": "0x60f6454",
+          "auxiliary_bytes_after_payload": 22444
+        }
+      },
+      {
+        "file": "/dev/shm/cliffanger_r08_8193/native/geometry_v1_only_cold/native/checkpoints/062_0031.980.mc0",
+        "sha256": "074dc5db7b96bcec5d5d2c2febf44044c955995bae477399be498dec9aa0d638",
+        "code_loaded": true,
+        "screen": 4,
+        "screen_name": "play",
+        "board_ticks": 359,
+        "displayed_tick": 356,
+        "resources": 1,
+        "working_logic": 1,
+        "active_track": 2,
+        "snapshot_pointer": "0x60ef9b8",
+        "trusted_executor": "0x0",
+        "overlay_executor": "0x0",
+        "snapshot": {
+          "ticks": 359,
+          "valid": 1,
+          "block_zone": 2,
+          "block_bytes": 27300,
+          "payload_bytes": 27292,
+          "payload_end": "0x60f6454",
+          "auxiliary_bytes_after_payload": 22444
+        }
+      }
+    ],
+    "passed": true,
+    "scope": "Ordinary cold title/menu/start into phase 1, bounded after tick 300; no whole-game or physical-hardware claim.",
+    "actual_snapshot_pointer": "0x60ef9b8",
+    "snapshot_bytes_including_allocator_header": 27300,
+    "diagnostic_initialization": false,
+    "state_loads": false,
+    "state_bytes_modified": false,
+    "emulated_memory_writes": false
+  }
+}

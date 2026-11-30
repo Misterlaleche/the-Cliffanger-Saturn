@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "command": [
+    "cc",
+    "-O2",
+    "-std=gnu99",
+    "-DER_TRANSLATE",
+    "-DER13_OVERLAY_HOST_TEST",
+    "-DER_EXPORT",
+    "-DER_SCALE_RESIDENT_KERNELS",
+    "-I/workspace/scratch/8193d2d3004a/source/project/logic",
+    "-I/workspace/scratch/8193d2d3004a/source/project/logic/core/include",
+    "/dev/shm/cliffanger_r08_8193/host/boot/combined_v1/candidate/replay.c",
+    "/dev/shm/cliffanger_r08_8193/host/combined_v1/source/phase567/cpu/er567_overlay.c",
+    "/dev/shm/cliffanger_r08_8193/host/combined_v1/frozen.o",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/m68k.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_arith.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_bit.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_control.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_logic.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_move.c",
+    "-o",
+    "/dev/shm/cliffanger_r08_8193/host/boot/combined_v1/candidate/replay"
+  ],
+  "binary_sha256": "474cc8ff030f5c7c745b00ef76f66a1aa4918145f31bcb2d80f8605ff697e1ab",
+  "original_build_receipt_sha256": "855dc6ec78a0e15a00f9918b604a47d45a0696f76a115dab82cf2b76d9f38d24",
+  "original_replay_sha256": "fdd613613cadcee9d4ff6f099b1d7950ccde06f1ea45532def132203b0542683",
+  "input_replacement_inverse_exact": true,
+  "trusted_install_preserved": true,
+  "tool_sha256": {
+    "/workspace/scratch/8193d2d3004a/repository/verification_tools/engine_scale/early_regression/build_boot.py": "3ae2aa26b99a3e54bbe00459529c1aa31d72f997020b7fdf34a1743810e9e159",
+    "/workspace/scratch/8193d2d3004a/repository/verification_tools/engine_scale/early_regression/run_boot.py": "e45df17d30471b4eb444a7d86b6262e5b6dfcb52b1825ce8bfa66d649513419e",
+    "/workspace/scratch/8193d2d3004a/repository/verification_tools/engine_scale/early_regression/run_windows.py": "a2fcece931ca70be95613fcf28db33af58a1c7e859cbe7e414b00a76ec91ffc3"
+  }
+}

@@ -1,0 +1,1973 @@
+{
+  "format": "cliffanger-native-build-audit-v1",
+  "scope": "Provenance/readback only; no new emulation or physical Saturn validation",
+  "audit_script_sha256": "8e238905a04c0dfe90d90f55a1c504728c4fdd5529d6f5f93f15d41a7ea0c5e9",
+  "frozen_tools": {
+    "tools/check_iso_capacity17.py": {
+      "copy_sha256": "9fc7da462650bceb65364084244d17adc72d6e79e40a4e19fc500f520500c810",
+      "r07_sha256": "9fc7da462650bceb65364084244d17adc72d6e79e40a4e19fc500f520500c810",
+      "control808d_sha256": "9fc7da462650bceb65364084244d17adc72d6e79e40a4e19fc500f520500c810"
+    },
+    "tools/verify_cdda_all_stages.py": {
+      "copy_sha256": "4396d8dd8118ecb44044f5c7661ea46b3022474a18ab33b7c7d90cda064af109",
+      "r07_sha256": "4396d8dd8118ecb44044f5c7661ea46b3022474a18ab33b7c7d90cda064af109",
+      "control808d_sha256": "4396d8dd8118ecb44044f5c7661ea46b3022474a18ab33b7c7d90cda064af109"
+    },
+    "tools/disc_resources.py": {
+      "copy_sha256": "06617cf47c56e0a3c65b4af621711598f3fe02723d709a3f8648f4e6c55ad7d1",
+      "r07_sha256": "06617cf47c56e0a3c65b4af621711598f3fe02723d709a3f8648f4e6c55ad7d1",
+      "control808d_sha256": "06617cf47c56e0a3c65b4af621711598f3fe02723d709a3f8648f4e6c55ad7d1"
+    },
+    "linker/jo.linker": {
+      "copy_sha256": "17756bbd217d4d21a1148e092f99f0b0a78834d54d7ba75c2ef64d6edd0efd90",
+      "r07_sha256": "17756bbd217d4d21a1148e092f99f0b0a78834d54d7ba75c2ef64d6edd0efd90",
+      "control808d_sha256": "17756bbd217d4d21a1148e092f99f0b0a78834d54d7ba75c2ef64d6edd0efd90"
+    },
+    "sdk/jo_engine/malloc.c": {
+      "copy_sha256": "8abbdb79a1631e720a3eed7480526a7e6e0db794ea5985a86cbb3f6a4188f1fa",
+      "r07_sha256": "8abbdb79a1631e720a3eed7480526a7e6e0db794ea5985a86cbb3f6a4188f1fa",
+      "control808d_sha256": "8abbdb79a1631e720a3eed7480526a7e6e0db794ea5985a86cbb3f6a4188f1fa"
+    },
+    "project/render.c": {
+      "copy_sha256": "a5545375e932a5421bfceed424d220690008e46297f12f3a7499ca0c471094ab",
+      "r07_sha256": "a5545375e932a5421bfceed424d220690008e46297f12f3a7499ca0c471094ab",
+      "control808d_sha256": "a5545375e932a5421bfceed424d220690008e46297f12f3a7499ca0c471094ab"
+    },
+    "project/logic/board.h": {
+      "copy_sha256": "cfbd0bdcaaabdfae5be90e77d34390f68cef53ac7639c2ede3a4d3890ba0cb4f",
+      "r07_sha256": "cfbd0bdcaaabdfae5be90e77d34390f68cef53ac7639c2ede3a4d3890ba0cb4f",
+      "control808d_sha256": "cfbd0bdcaaabdfae5be90e77d34390f68cef53ac7639c2ede3a4d3890ba0cb4f"
+    },
+    "build_late_perf.py": {
+      "copy_sha256": "63b2af73e002c76db5fa3bea9144aa446fe608c3173d9a717b6efd21d314f272",
+      "r07_sha256": "63b2af73e002c76db5fa3bea9144aa446fe608c3173d9a717b6efd21d314f272",
+      "control808d_sha256": "63b2af73e002c76db5fa3bea9144aa446fe608c3173d9a717b6efd21d314f272"
+    },
+    "rebuild17.py": {
+      "copy_sha256": "93a2ef72809672c44ad679888c8783d1c5895019787cf77a8bcc729ec0290e72",
+      "r07_sha256": "93a2ef72809672c44ad679888c8783d1c5895019787cf77a8bcc729ec0290e72",
+      "control808d_sha256": "93a2ef72809672c44ad679888c8783d1c5895019787cf77a8bcc729ec0290e72"
+    },
+    "sdk/jo_engine/core.c": {
+      "copy_sha256": "07f9706a3795a67c2aed6955904dbbe4eb4e608722cf1f15f1570d2bb5825bed",
+      "r07_sha256": "07f9706a3795a67c2aed6955904dbbe4eb4e608722cf1f15f1570d2bb5825bed",
+      "control808d_sha256": "07f9706a3795a67c2aed6955904dbbe4eb4e608722cf1f15f1570d2bb5825bed"
+    },
+    "sdk/jo_engine/jo/sega_saturn.h": {
+      "copy_sha256": "80e5f0cb0f6aa0230939c75bccc055ef38ca04d6c4cada98927685c9c026a7d2",
+      "r07_sha256": "80e5f0cb0f6aa0230939c75bccc055ef38ca04d6c4cada98927685c9c026a7d2",
+      "control808d_sha256": "80e5f0cb0f6aa0230939c75bccc055ef38ca04d6c4cada98927685c9c026a7d2"
+    }
+  },
+  "required_cpu_pins": {
+    "phase567/cpu/er_native_objects.inc": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+    "phase567/cpu/er_native_geometry.inc": "24924bfc390a50deb86096340d386028573e8e389af2c1b94110ff88489b406e",
+    "phase567/cpu/er_local_fast.inc": "69425d32fb5bf48a7e4b716eac365b5f2104abf354dbb98d774415146a03f3e1"
+  },
+  "source_cpu_headers_read": false,
+  "baselines": {
+    "r07_f7": {
+      "build": "/tmp/cliffanger_region_8193/builds/objects_actor_words_v3_f7",
+      "receipt_sha256": "627e529ae273b87918d7793542cced4daeb6206886568b650240806140f4b802",
+      "artifacts": {
+        "game.elf": {
+          "bytes": 509596,
+          "sha256": "d972341f4ef4d3424b1bd94248e4c5aa0fdd98d27fb181a54e905ecbeedd86e9"
+        },
+        "game.raw": {
+          "bytes": 447736,
+          "sha256": "e1bb8ba11a13d61e63a3d45df39d28870aca7316c221403bb5ca0e292744f4ac"
+        },
+        "game.map": {
+          "bytes": 198662,
+          "sha256": "393b8dbcd0bba4bc2663be6f4d905682335ce88e710114b55fe3c9d59ae15745"
+        },
+        "game.bin": {
+          "bytes": 280807632,
+          "sha256": "37478b68efa1139833a00717acf2e61162c476dddc89077c2180b1a325df99e0"
+        },
+        "game.cue": {
+          "bytes": 576,
+          "sha256": "04ae26fcc994c55f10ea9575d4deda579e9d8c115b46e598ad235d2f973238c6"
+        }
+      },
+      "s2cpu_sha256": "c941847c99624e6b12bcf348cdf26deb12ae6e424e2bd90d22b29cee02e204f2",
+      "memory_admission": {
+        "program_end": "0x60dd940",
+        "engine_work_start": "0x60e0000",
+        "engine_work_end": "0x60ef9a8",
+        "middle_bytes": 9920,
+        "auxiliary_bytes": 49744,
+        "trace_allocation_bytes": 0,
+        "snapshot_allocation_bytes": 27300,
+        "diagnostic_phase1_trace_disabled": true,
+        "legacy_phase1_trace_omitted": true,
+        "passed": true,
+        "remaining_middle_auxiliary": [
+          9920,
+          22444
+        ],
+        "scope": "Linked WRAM admission; actual allocation is checked separately in native F5 observations."
+      }
+    },
+    "r07_ordinary": {
+      "build": "/tmp/cliffanger_region_8193/builds/objects_final_production",
+      "receipt_sha256": "08d3466c8d55cc974028adf738f8f5181e02b5a8505d2c5ac53dac879c830d78",
+      "artifacts": {
+        "game.elf": {
+          "bytes": 511700,
+          "sha256": "c1191fb2fd8bf6b837717607946e9b1c35be6050a07aa2c3d3a635bc7a0a0e07"
+        },
+        "game.raw": {
+          "bytes": 449960,
+          "sha256": "058b38d24ae0c13cae10f81730da0ecd2ca7679e91b21e717634d3975a2dbfe5"
+        },
+        "game.map": {
+          "bytes": 197837,
+          "sha256": "8d991e45a9b2bf9c85719df849a8e416b86a0619401d11943762117998a0ff63"
+        },
+        "game.bin": {
+          "bytes": 280746480,
+          "sha256": "14bbecdaa0e9f4733ecefedc4805710a655da0e63e2f79873e0d10cf128574fc"
+        },
+        "game.cue": {
+          "bytes": 576,
+          "sha256": "e635b40be1acf374c6226d1c7bb1f750452a2e0f1ca11b35bd981d38f573992f"
+        }
+      },
+      "s2cpu_sha256": "c941847c99624e6b12bcf348cdf26deb12ae6e424e2bd90d22b29cee02e204f2",
+      "memory_admission": {
+        "program_end": "0x60de1c0",
+        "engine_work_start": "0x60e0000",
+        "engine_work_end": "0x60ef9a8",
+        "middle_bytes": 7744,
+        "auxiliary_bytes": 49744,
+        "trace_allocation_bytes": 0,
+        "snapshot_allocation_bytes": 27300,
+        "diagnostic_phase1_trace_disabled": false,
+        "legacy_phase1_trace_omitted": true,
+        "passed": true,
+        "remaining_middle_auxiliary": [
+          7744,
+          22444
+        ],
+        "scope": "Linked WRAM admission; actual allocation is checked separately in native F5 observations."
+      }
+    },
+    "control808d_f7": {
+      "build": "/tmp/cliffanger_region_8193/builds/control_f7",
+      "receipt_sha256": "8536ca1b4d5569ac1a914aacc352cea8b4107398fa8980875693196d34c16855",
+      "artifacts": {
+        "game.elf": {
+          "bytes": 496472,
+          "sha256": "9d909fa15016feb2f4d5d41cf92f8320ead2a12ebe3da98efe62ef080096be46"
+        },
+        "game.raw": {
+          "bytes": 435256,
+          "sha256": "242015a3ada11d80af4a73a7a2e42ec3aae8b4242aa9be2645482de4d94226f7"
+        },
+        "game.map": {
+          "bytes": 178555,
+          "sha256": "275a059d1ddbca391f1864efd0f8953a335c393ef732beba8dac0aaa460b1fa9"
+        },
+        "game.bin": {
+          "bytes": 280793520,
+          "sha256": "c3a9d1e5d012f53be19fbeed7619b092820d8fd001eb7e3312f83e949d3c9368"
+        },
+        "game.cue": {
+          "bytes": 576,
+          "sha256": "967e5d82955e842517d8dcbb70fa2819141def76d141581ad5816757a4410271"
+        }
+      },
+      "s2cpu_sha256": "c941847c99624e6b12bcf348cdf26deb12ae6e424e2bd90d22b29cee02e204f2",
+      "memory_admission": {
+        "program_end": "0x60da880",
+        "engine_work_start": "0x60dc000",
+        "engine_work_end": "0x60eb9a8",
+        "middle_bytes": 6016,
+        "auxiliary_bytes": 66128,
+        "trace_allocation_bytes": 0,
+        "snapshot_allocation_bytes": 27300,
+        "diagnostic_phase1_trace_disabled": true,
+        "legacy_phase1_trace_omitted": true,
+        "passed": true,
+        "remaining_middle_auxiliary": [
+          6016,
+          38828
+        ],
+        "scope": "Linked WRAM admission; actual allocation is checked separately in native F5 observations."
+      }
+    }
+  },
+  "builds": {
+    "geometry_v1_only_ordinary": {
+      "build": "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_ordinary",
+      "receipt_sha256": "3a4f6704af42ddd20aa65f7959094da419ee243f449d6f534fa8c776a1302af2",
+      "artifacts": {
+        "game.elf": {
+          "bytes": 517764,
+          "sha256": "c37a8d16c8eb597d8f2fe71feee7585fd3e71a9a84aa789dd285146c17ba2fa7"
+        },
+        "game.raw": {
+          "bytes": 455960,
+          "sha256": "3375033f10e31f641e0530304834c28175afa7f19824e09a15238cc4ac11cd38"
+        },
+        "game.map": {
+          "bytes": 199831,
+          "sha256": "3b7b8d8ff9d03de623e01e428486599d2e1f8f8ffe0df7de0978d025d1f388de"
+        },
+        "game.bin": {
+          "bytes": 280753536,
+          "sha256": "d6c04a7e5a2e698df7fab969e56259abdcde81f06f7148920025427d4d3fb925"
+        },
+        "game.cue": {
+          "bytes": 576,
+          "sha256": "ac3eaafeeb313c9707baf0490ee9762300c2ec0a5429e2038d2fb300554104bb"
+        }
+      },
+      "passed": true,
+      "compiled_input_count": 113,
+      "compiled_cpu_pins": {
+        "phase567/cpu/er_local_fast.inc": "69425d32fb5bf48a7e4b716eac365b5f2104abf354dbb98d774415146a03f3e1",
+        "phase567/cpu/er_native_geometry.inc": "24924bfc390a50deb86096340d386028573e8e389af2c1b94110ff88489b406e",
+        "phase567/cpu/er_native_objects.inc": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852"
+      },
+      "board_dependencies": {
+        "sha256": "419ce9190d44dd8a1a94daff24777394959fbeb2d4b1ab0c1b318c4f71e54f9b",
+        "headers": {
+          "phase567/cpu/er_local_fast.inc": true,
+          "phase567/cpu/er_native_geometry.inc": true,
+          "phase567/cpu/er_native_objects.inc": true
+        }
+      },
+      "elf_symbols": {
+        "_er_native_geometry": {
+          "address": "0x6011bbc",
+          "bytes": 5898,
+          "section": 2
+        },
+        "_er_native_objects": {
+          "address": "0x60132c8",
+          "bytes": 12532,
+          "section": 2
+        },
+        "_er09_run": {
+          "address": "0x6018aa0",
+          "bytes": 6804,
+          "section": 2
+        },
+        "__jo_work_start": {
+          "address": "0x60e0000",
+          "bytes": 0,
+          "section": 7
+        },
+        "__bend": {
+          "address": "0x60df940",
+          "bytes": 0,
+          "section": 6
+        },
+        "__jo_work_end": {
+          "address": "0x60ef9a8",
+          "bytes": 0,
+          "section": 7
+        },
+        "_er_scale_trusted_executor.lto_priv.409": {
+          "address": "0x609b600",
+          "bytes": 4,
+          "section": 6
+        },
+        "_er13_overlay_executor": {
+          "address": "0x609c034",
+          "bytes": 4,
+          "section": 6
+        }
+      },
+      "compile_contract": {
+        "resident_enabled": true,
+        "disable_cpu_absent": true,
+        "private_install_macro_only_assets": true,
+        "fs_capacity": 64,
+        "stack_guard_define_absent": true,
+        "board_command": [
+          "/workspace/scratch/8193d2d3004a/source/sdk/Compiler/LINUX/bin/sh-none-elf-gcc-8.2.0",
+          "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er567_board.c",
+          "-DJO_FRAMERATE=1",
+          "-DJO_COMPILE_WITH_AUDIO_SUPPORT",
+          "-DJO_COMPILE_WITH_FS_SUPPORT",
+          "-DJO_GLOBAL_MEMORY_SIZE_FOR_MALLOC=98304",
+          "-DJO_VDP1_MAX_COMMANDS=640",
+          "-DJO_MAX_SPRITE=16",
+          "-DJO_MAX_FILE_IN_IMAGE_PACK=32",
+          "-DJO_MAP_MAX_LAYER=8",
+          "-DJO_MAX_SPRITE_ANIM=16",
+          "-DJO_MAX_FS_BACKGROUND_JOBS=1",
+          "-DJO_SCREEN_WIDTH=320",
+          "-DJO_SCREEN_HEIGHT=240",
+          "-DJO_NTSC_VERSION",
+          "-DJO_COMPILE_WITH_DUAL_CPU_SUPPORT",
+          "-I/workspace/scratch/8193d2d3004a/source/sdk/Compiler/WINDOWS/sh-elf/include",
+          "-fno-isolate-erroneous-paths-dereference",
+          "-W",
+          "-Wall",
+          "-Wshadow",
+          "-Wbad-function-cast",
+          "-Winline",
+          "-Wcomment",
+          "-Wsign-compare",
+          "-Wextra",
+          "-Wno-strict-aliasing",
+          "-Werror=incompatible-pointer-types",
+          "-fno-common",
+          "-ffast-math",
+          "-fms-extensions",
+          "-std=gnu99",
+          "-fmerge-all-constants",
+          "-fno-ident",
+          "-fno-unwind-tables",
+          "-fno-asynchronous-unwind-tables",
+          "-O2",
+          "-nodefaultlibs",
+          "-nostdlib",
+          "-fno-builtin",
+          "-m2",
+          "-c",
+          "-I/workspace/scratch/8193d2d3004a/source/sdk/jo_engine",
+          "-flto",
+          "-DER_SATURN",
+          "-DER_TRANSLATE",
+          "-DNDEBUG",
+          "-DJO_VDP1_SUBMIT_MASTER",
+          "-o",
+          "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_ordinary/app_objects/logic/board.o",
+          "-I/workspace/scratch/8193d2d3004a/source/project/logic",
+          "-I/workspace/scratch/8193d2d3004a/source/project/logic",
+          "-MMD",
+          "-MF",
+          "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_ordinary/app_objects/logic/board.d",
+          "-DJO_FS_MAX_FILES=64",
+          "-I/workspace/scratch/8193d2d3004a/source/phase34/include",
+          "-I/workspace/scratch/8193d2d3004a/source/project",
+          "-I/workspace/scratch/8193d2d3004a/source/phase567/include",
+          "-DER34_COMPACT_COLOR_TABLE",
+          "-DER_PHASE567",
+          "-DER567_OMIT_LEGACY_TRACE",
+          "-DER_SCALE_RESIDENT_KERNELS"
+        ],
+        "assets_command": [
+          "/workspace/scratch/8193d2d3004a/source/sdk/Compiler/LINUX/bin/sh-none-elf-gcc-8.2.0",
+          "/workspace/scratch/8193d2d3004a/source/project/assets.c",
+          "-DJO_FRAMERATE=1",
+          "-DJO_COMPILE_WITH_AUDIO_SUPPORT",
+          "-DJO_COMPILE_WITH_FS_SUPPORT",
+          "-DJO_GLOBAL_MEMORY_SIZE_FOR_MALLOC=98304",
+          "-DJO_VDP1_MAX_COMMANDS=640",
+          "-DJO_MAX_SPRITE=16",
+          "-DJO_MAX_FILE_IN_IMAGE_PACK=32",
+          "-DJO_MAP_MAX_LAYER=8",
+          "-DJO_MAX_SPRITE_ANIM=16",
+          "-DJO_MAX_FS_BACKGROUND_JOBS=1",
+          "-DJO_SCREEN_WIDTH=320",
+          "-DJO_SCREEN_HEIGHT=240",
+          "-DJO_NTSC_VERSION",
+          "-DJO_COMPILE_WITH_DUAL_CPU_SUPPORT",
+          "-I/workspace/scratch/8193d2d3004a/source/sdk/Compiler/WINDOWS/sh-elf/include",
+          "-fno-isolate-erroneous-paths-dereference",
+          "-W",
+          "-Wall",
+          "-Wshadow",
+          "-Wbad-function-cast",
+          "-Winline",
+          "-Wcomment",
+          "-Wsign-compare",
+          "-Wextra",
+          "-Wno-strict-aliasing",
+          "-Werror=incompatible-pointer-types",
+          "-fno-common",
+          "-ffast-math",
+          "-fms-extensions",
+          "-std=gnu99",
+          "-fmerge-all-constants",
+          "-fno-ident",
+          "-fno-unwind-tables",
+          "-fno-asynchronous-unwind-tables",
+          "-O2",
+          "-nodefaultlibs",
+          "-nostdlib",
+          "-fno-builtin",
+          "-m2",
+          "-c",
+          "-I/workspace/scratch/8193d2d3004a/source/sdk/jo_engine",
+          "-flto",
+          "-DER_SATURN",
+          "-DER_TRANSLATE",
+          "-DNDEBUG",
+          "-DJO_VDP1_SUBMIT_MASTER",
+          "-o",
+          "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_ordinary/app_objects/assets.o",
+          "-I/workspace/scratch/8193d2d3004a/source/project/logic",
+          "-I/workspace/scratch/8193d2d3004a/source/project/logic",
+          "-MMD",
+          "-MF",
+          "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_ordinary/app_objects/assets.d",
+          "-DJO_FS_MAX_FILES=64",
+          "-I/workspace/scratch/8193d2d3004a/source/phase34/include",
+          "-I/workspace/scratch/8193d2d3004a/source/project",
+          "-I/workspace/scratch/8193d2d3004a/source/phase567/include",
+          "-DER34_COMPACT_COLOR_TABLE",
+          "-DER_PHASE567",
+          "-DER567_OMIT_LEGACY_TRACE",
+          "-DER_SCALE_RESIDENT_KERNELS",
+          "-Dboard_overlay_install=er_scale_install_trusted"
+        ]
+      },
+      "baseline_comparisons": {
+        "r07_f7": {
+          "compiled_identity": {
+            "same_count": 111,
+            "changed": {
+              "phase567/cpu/er_local_fast.inc": {
+                "baseline": "28eb8d8972d288370e2e34a9a394a1696c2919dfeb618a58442f33cb68139ba4",
+                "candidate": "69425d32fb5bf48a7e4b716eac365b5f2104abf354dbb98d774415146a03f3e1"
+              }
+            },
+            "added": {
+              "phase567/cpu/er_native_geometry.inc": "24924bfc390a50deb86096340d386028573e8e389af2c1b94110ff88489b406e"
+            },
+            "removed": {}
+          },
+          "disc_common_resources": 60,
+          "disc_changed_common": {
+            "0.bin": {
+              "baseline": "e1bb8ba11a13d61e63a3d45df39d28870aca7316c221403bb5ca0e292744f4ac",
+              "candidate": "3375033f10e31f641e0530304834c28175afa7f19824e09a15238cc4ac11cd38"
+            }
+          },
+          "disc_added": [],
+          "disc_removed": [
+            "BENCH.BIN"
+          ],
+          "normalized_commands_identical": false,
+          "virtual_member_hashes_identical": true,
+          "cdda_pcm_hashes_identical": true
+        },
+        "r07_ordinary": {
+          "compiled_identity": {
+            "same_count": 111,
+            "changed": {
+              "phase567/cpu/er_local_fast.inc": {
+                "baseline": "28eb8d8972d288370e2e34a9a394a1696c2919dfeb618a58442f33cb68139ba4",
+                "candidate": "69425d32fb5bf48a7e4b716eac365b5f2104abf354dbb98d774415146a03f3e1"
+              }
+            },
+            "added": {
+              "phase567/cpu/er_native_geometry.inc": "24924bfc390a50deb86096340d386028573e8e389af2c1b94110ff88489b406e"
+            },
+            "removed": {}
+          },
+          "disc_common_resources": 60,
+          "disc_changed_common": {
+            "0.bin": {
+              "baseline": "058b38d24ae0c13cae10f81730da0ecd2ca7679e91b21e717634d3975a2dbfe5",
+              "candidate": "3375033f10e31f641e0530304834c28175afa7f19824e09a15238cc4ac11cd38"
+            }
+          },
+          "disc_added": [],
+          "disc_removed": [],
+          "normalized_commands_identical": true,
+          "virtual_member_hashes_identical": true,
+          "cdda_pcm_hashes_identical": true
+        },
+        "control808d_f7": {
+          "compiled_identity": {
+            "same_count": 110,
+            "changed": {
+              "phase567/cpu/er_local_fast.inc": {
+                "baseline": "9d42686109db83e4fbb3f60816a2896d82785296dcf265134c7ddefba2af579f",
+                "candidate": "69425d32fb5bf48a7e4b716eac365b5f2104abf354dbb98d774415146a03f3e1"
+              }
+            },
+            "added": {
+              "phase567/cpu/er_native_geometry.inc": "24924bfc390a50deb86096340d386028573e8e389af2c1b94110ff88489b406e",
+              "phase567/cpu/er_native_objects.inc": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852"
+            },
+            "removed": {}
+          },
+          "disc_common_resources": 60,
+          "disc_changed_common": {
+            "0.bin": {
+              "baseline": "242015a3ada11d80af4a73a7a2e42ec3aae8b4242aa9be2645482de4d94226f7",
+              "candidate": "3375033f10e31f641e0530304834c28175afa7f19824e09a15238cc4ac11cd38"
+            }
+          },
+          "disc_added": [],
+          "disc_removed": [
+            "BENCH.BIN"
+          ],
+          "normalized_commands_identical": false,
+          "virtual_member_hashes_identical": true,
+          "cdda_pcm_hashes_identical": true
+        }
+      },
+      "external_link_inputs": {
+        "sdk/Compiler/LINUX/bin/sh-none-elf-gcc-8.2.0": {
+          "bytes": 1220992,
+          "sha256": "02e24e5ebc1bed33b47138f51491812156c4fc66fd10b85ccd37485de48d75f1"
+        },
+        "linker/jo.linker": {
+          "bytes": 2621,
+          "sha256": "17756bbd217d4d21a1148e092f99f0b0a78834d54d7ba75c2ef64d6edd0efd90"
+        },
+        "bootstrap/sdk/jo_engine/start.o": {
+          "bytes": 1300,
+          "sha256": "faa513568b71b4ae30f660506af72e9703852600905a680fb365166855192b38"
+        },
+        "bootstrap/sdk/jo_engine/link_warnings.o": {
+          "bytes": 8780,
+          "sha256": "1c033a20d2e854d194e7080e5ae33db9c5d456aaa944867da332427f69beae8a"
+        },
+        "bootstrap/sdk/jo_engine/backup.o": {
+          "bytes": 60368,
+          "sha256": "1a0729b447d254664ff10507fa74bff3723cdfda107ba962e57c7c70a570e351"
+        },
+        "bootstrap/sdk/jo_engine/serial.o": {
+          "bytes": 8188,
+          "sha256": "d54abb356a019724869bd234bb3d7b7ec17b7ad03a6f8ea69d5e95bd56b728c8"
+        },
+        "bootstrap/sdk/jo_engine/vcd_card.o": {
+          "bytes": 4756,
+          "sha256": "66311ece5ec52efe5741cccf9a7a4b3b33769cf904c3309a5c0d0155c9399bc6"
+        },
+        "bootstrap/sdk/jo_engine/software_renderer.o": {
+          "bytes": 74148,
+          "sha256": "17ba3fe258ff618584657318aaaabe9cbaf4997a783e3d006c75719a6631e5a6"
+        },
+        "bootstrap/sdk/jo_engine/voxel.o": {
+          "bytes": 25972,
+          "sha256": "016f19bccff582da2dcd3c52fb55f434d92f482c1ca85b29774b55ecbadf9fb1"
+        },
+        "bootstrap/sdk/jo_engine/level.o": {
+          "bytes": 39356,
+          "sha256": "e68a050154a1ee3a08409ada1a553b275f0ef1f74ee03dca9ac87d014fb2c3a2"
+        },
+        "bootstrap/sdk/jo_engine/entity.o": {
+          "bytes": 1796,
+          "sha256": "38080c21107af2093c8f73387522d0539656a7bb786f83ca37f438091f5aaf50"
+        },
+        "bootstrap/sdk/jo_engine/cell.o": {
+          "bytes": 1796,
+          "sha256": "3218253e2270f2ae16563599564914fd0a957f88724e874f772ba39b797fe102"
+        },
+        "bootstrap/sdk/jo_engine/weapon.o": {
+          "bytes": 27040,
+          "sha256": "feedc6ef15e9c37d6d3180e8971b355d40d0969c30b784aa030bb17eebde3373"
+        },
+        "bootstrap/sdk/jo_engine/vehicle.o": {
+          "bytes": 1796,
+          "sha256": "1ab7bc77f751441aee1663271aae1a4185b27b07cf57ecde9614250bda0d2d90"
+        },
+        "bootstrap/sdk/jo_engine/mode7.o": {
+          "bytes": 19284,
+          "sha256": "9756e47e0958b81d747916b60a5b5bbcddd0f36fbffde7f9cc881c63ff37d916"
+        },
+        "bootstrap/sdk/jo_engine/slave.o": {
+          "bytes": 26164,
+          "sha256": "bca15ac72eb0b554dce0c32c55250e0d5165ce750aaacf3c9af7fe97775d21d0"
+        },
+        "bootstrap/sdk/jo_engine/font.o": {
+          "bytes": 18952,
+          "sha256": "e0fa97c98bb889d58a829cc5f651b6a8f5aca79f93c74389ddc82fe5023fe8bf"
+        },
+        "bootstrap/sdk/jo_engine/input.o": {
+          "bytes": 24620,
+          "sha256": "a78ef282100303f335fdb9414730e7cb59e7e5a2c04d459a28f9e5b4e3f96d73"
+        },
+        "bootstrap/sdk/jo_engine/physics.o": {
+          "bytes": 1796,
+          "sha256": "aa7507b0899215ca30216ecd4a51b02ca5856135f8feb5d745a1f13ebfb783cf"
+        },
+        "bootstrap/sdk/jo_engine/core.o": {
+          "bytes": 46364,
+          "sha256": "4bb323ab2257e5edfb12ab90010fdb031de5a522ff731ec3e2f6e7a895816e52"
+        },
+        "bootstrap/sdk/jo_engine/math.o": {
+          "bytes": 150188,
+          "sha256": "1d8607ab3db39c871088f7d6207f45c6897eb4e9014e37474c5cce8c22078bd4"
+        },
+        "bootstrap/sdk/jo_engine/malloc.o": {
+          "bytes": 16652,
+          "sha256": "29e018cff44268d63eebd388667de837318ceb5195c48f70942d3d5efe343f07"
+        },
+        "bootstrap/sdk/jo_engine/tools.o": {
+          "bytes": 57248,
+          "sha256": "f88f1f91972209032ef5b23817b34fa16d65a501d6830ce89e2edca7e708d25c"
+        },
+        "bootstrap/sdk/jo_engine/palette.o": {
+          "bytes": 9152,
+          "sha256": "4b10ad9b6d3ecfef78a1b848e6490a9a468732aa6456c47af6c98df0789ec783"
+        },
+        "bootstrap/sdk/jo_engine/sprites.o": {
+          "bytes": 62184,
+          "sha256": "86fe625d8a104e4813a44808d1f3e30114a241eade9ef501ccf747d80cc43995"
+        },
+        "bootstrap/sdk/jo_engine/map.o": {
+          "bytes": 59196,
+          "sha256": "02c5a3fc6138140800e97bf65d4fe6c183d8d61614863545019df508ae124b77"
+        },
+        "bootstrap/sdk/jo_engine/list.o": {
+          "bytes": 12540,
+          "sha256": "f405a1d30b79845557f1d6e26b3017b5ee2c83042847bad1b9ccc4b597496975"
+        },
+        "bootstrap/sdk/jo_engine/sprite_animator.o": {
+          "bytes": 14032,
+          "sha256": "db0c06a02244b7905ef23314a6c3906e75d3b01ebb79c7fbabfc9f3aa9cd2851"
+        },
+        "bootstrap/sdk/jo_engine/image.o": {
+          "bytes": 25140,
+          "sha256": "d2b94406d245898aed64f2d18c7d4d9b811423494b65dd4e90bb06bd7735fc9d"
+        },
+        "bootstrap/sdk/jo_engine/vdp2.o": {
+          "bytes": 267684,
+          "sha256": "2cc50e0604c99d9cbe6495272c304ce37d6fa3958d5aca26ccbe1d6393bdf373"
+        },
+        "bootstrap/sdk/jo_engine/time.o": {
+          "bytes": 11184,
+          "sha256": "f5906693efda34105e5c760f4dc40c50766dfc93d28863cc1cfb46713f5e2efe"
+        },
+        "bootstrap/sdk/jo_engine/vdp1_command_pipeline.o": {
+          "bytes": 122768,
+          "sha256": "ba86f46c00a49121ea18b3d3fc76b30c98ac6e2c6becb8eaac658167ebf54985"
+        },
+        "bootstrap/sdk/jo_engine/vdp2_malloc.o": {
+          "bytes": 25476,
+          "sha256": "a233355b10e8eb867a2d7e6da90781c0513a411adc6cf65935ed4b0fd3939e9d"
+        },
+        "bootstrap/sdk/jo_engine/smpc.o": {
+          "bytes": 40604,
+          "sha256": "ae2c32c267b38c81146b7124b30a28f4bf33c3968e2694950833e4a558e7419a"
+        },
+        "bootstrap/sdk/jo_engine/dsp.o": {
+          "bytes": 6096,
+          "sha256": "5e9dc67bd3231a6ee3df43257043aee2dbc7750b11e2cbe37e8d850a2de7307d"
+        }
+      },
+      "elf_to_raw": {
+        "passed": true,
+        "objcopy_sha256": "63856f30ea7fc230f3eda28a71549c460166feecfa87701ce0df9beef1ffe6a9",
+        "command": [
+          "/workspace/scratch/8193d2d3004a/source/sdk/Compiler/LINUX/bin/sh-none-elf-objcopy",
+          "-O",
+          "binary",
+          "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_ordinary/game.elf",
+          "/dev/shm/cliffanger_r08_8193/final_review/geometry_readback/geometry_v1_only_ordinary/reconstructed.raw"
+        ],
+        "stdout": "",
+        "stderr": ""
+      },
+      "memory_admission": {
+        "program_end": "0x60df940",
+        "engine_work_start": "0x60e0000",
+        "engine_work_end": "0x60ef9a8",
+        "middle_bytes": 1728,
+        "auxiliary_bytes": 49744,
+        "trace_allocation_bytes": 0,
+        "snapshot_allocation_bytes": 27300,
+        "diagnostic_phase1_trace_disabled": false,
+        "legacy_phase1_trace_omitted": true,
+        "passed": true,
+        "remaining_middle_auxiliary": [
+          0,
+          22444
+        ],
+        "scope": "Linked WRAM admission; actual allocation is checked separately in native F5 observations."
+      },
+      "iso_readback": {
+        "directories": [
+          {
+            "path": "/",
+            "aliases": [],
+            "parent_extent": [
+              23,
+              4096
+            ],
+            "sector": 23,
+            "bytes": 4096,
+            "record_count": 62,
+            "capacity": 64,
+            "fits": true,
+            "sha256": "bce9bb7930a5287570dca1162dc3deb727211c1f817119e8d1378a219502641e",
+            "entries": [
+              {
+                "index": 0,
+                "name": ".",
+                "directory": true,
+                "sector": 23,
+                "bytes": 4096
+              },
+              {
+                "index": 1,
+                "name": "..",
+                "directory": true,
+                "sector": 23,
+                "bytes": 4096
+              },
+              {
+                "index": 2,
+                "name": "0.BIN;1",
+                "directory": false,
+                "sector": 25,
+                "bytes": 455960
+              },
+              {
+                "index": 3,
+                "name": "ABS.TXT;1",
+                "directory": false,
+                "sector": 248,
+                "bytes": 24
+              },
+              {
+                "index": 4,
+                "name": "BGBACK.BIN;1",
+                "directory": false,
+                "sector": 249,
+                "bytes": 1572864
+              },
+              {
+                "index": 5,
+                "name": "BGMAP.BIN;1",
+                "directory": false,
+                "sector": 1017,
+                "bytes": 24576
+              },
+              {
+                "index": 6,
+                "name": "BGTILES.BIN;1",
+                "directory": false,
+                "sector": 1029,
+                "bytes": 144000
+              },
+              {
+                "index": 7,
+                "name": "BIB.TXT;1",
+                "directory": false,
+                "sector": 1100,
+                "bytes": 29
+              },
+              {
+                "index": 8,
+                "name": "BOOT.BIN;1",
+                "directory": false,
+                "sector": 1101,
+                "bytes": 53902
+              },
+              {
+                "index": 9,
+                "name": "CPY.TXT;1",
+                "directory": false,
+                "sector": 1128,
+                "bytes": 2
+              },
+              {
+                "index": 10,
+                "name": "DEMO.BIN;1",
+                "directory": false,
+                "sector": 1129,
+                "bytes": 53902
+              },
+              {
+                "index": 11,
+                "name": "F3FX0.BNK;1",
+                "directory": false,
+                "sector": 1156,
+                "bytes": 352344
+              },
+              {
+                "index": 12,
+                "name": "F3FX1.BNK;1",
+                "directory": false,
+                "sector": 1329,
+                "bytes": 408132
+              },
+              {
+                "index": 13,
+                "name": "F4FX0.BNK;1",
+                "directory": false,
+                "sector": 1529,
+                "bytes": 327180
+              },
+              {
+                "index": 14,
+                "name": "F4FX1.BNK;1",
+                "directory": false,
+                "sector": 1689,
+                "bytes": 301836
+              },
+              {
+                "index": 15,
+                "name": "FONT.BIN;1",
+                "directory": false,
+                "sector": 1837,
+                "bytes": 131072
+              },
+              {
+                "index": 16,
+                "name": "FONTCMP.BIN;1",
+                "directory": false,
+                "sector": 1901,
+                "bytes": 100128
+              },
+              {
+                "index": 17,
+                "name": "FONTMAP.BIN;1",
+                "directory": false,
+                "sector": 1950,
+                "bytes": 6144
+              },
+              {
+                "index": 18,
+                "name": "FRONT.BIN;1",
+                "directory": false,
+                "sector": 1953,
+                "bytes": 84240
+              },
+              {
+                "index": 19,
+                "name": "FX2.BIN;1",
+                "directory": false,
+                "sector": 1995,
+                "bytes": 389244
+              },
+              {
+                "index": 20,
+                "name": "FXBANK.BIN;1",
+                "directory": false,
+                "sector": 2186,
+                "bytes": 424648
+              },
+              {
+                "index": 21,
+                "name": "MENUFONT.BIN;1",
+                "directory": false,
+                "sector": 2394,
+                "bytes": 3072
+              },
+              {
+                "index": 22,
+                "name": "PROGRAM.BIN;1",
+                "directory": false,
+                "sector": 2396,
+                "bytes": 1048576
+              },
+              {
+                "index": 23,
+                "name": "ROMPACK.BIN;1",
+                "directory": false,
+                "sector": 2908,
+                "bytes": 705463
+              },
+              {
+                "index": 24,
+                "name": "S0EX.BIN;1",
+                "directory": false,
+                "sector": 3253,
+                "bytes": 192888
+              },
+              {
+                "index": 25,
+                "name": "S0IX.BIN;1",
+                "directory": false,
+                "sector": 3348,
+                "bytes": 20480
+              },
+              {
+                "index": 26,
+                "name": "S0VA.BIN;1",
+                "directory": false,
+                "sector": 3358,
+                "bytes": 106484
+              },
+              {
+                "index": 27,
+                "name": "S0VB.BIN;1",
+                "directory": false,
+                "sector": 3410,
+                "bytes": 128942
+              },
+              {
+                "index": 28,
+                "name": "S0VC.BIN;1",
+                "directory": false,
+                "sector": 3473,
+                "bytes": 118040
+              },
+              {
+                "index": 29,
+                "name": "S1IX.BIN;1",
+                "directory": false,
+                "sector": 3531,
+                "bytes": 20480
+              },
+              {
+                "index": 30,
+                "name": "S1RAM.BIN;1",
+                "directory": false,
+                "sector": 3541,
+                "bytes": 93660
+              },
+              {
+                "index": 31,
+                "name": "S2BG.BIN;1",
+                "directory": false,
+                "sector": 3587,
+                "bytes": 256896
+              },
+              {
+                "index": 32,
+                "name": "S2COLD.BIN;1",
+                "directory": false,
+                "sector": 3713,
+                "bytes": 2772548
+              },
+              {
+                "index": 33,
+                "name": "S2CPU.BIN;1",
+                "directory": false,
+                "sector": 5067,
+                "bytes": 24496
+              },
+              {
+                "index": 34,
+                "name": "S2HIGH.BIN;1",
+                "directory": false,
+                "sector": 5079,
+                "bytes": 143748
+              },
+              {
+                "index": 35,
+                "name": "S2IX.BIN;1",
+                "directory": false,
+                "sector": 5150,
+                "bytes": 20480
+              },
+              {
+                "index": 36,
+                "name": "S2LOW.BIN;1",
+                "directory": false,
+                "sector": 5160,
+                "bytes": 302988
+              },
+              {
+                "index": 37,
+                "name": "S2MAP.BIN;1",
+                "directory": false,
+                "sector": 5308,
+                "bytes": 24576
+              },
+              {
+                "index": 38,
+                "name": "S3B001.BIN;1",
+                "directory": false,
+                "sector": 5320,
+                "bytes": 248448
+              },
+              {
+                "index": 39,
+                "name": "S3B002.BIN;1",
+                "directory": false,
+                "sector": 5442,
+                "bytes": 219392
+              },
+              {
+                "index": 40,
+                "name": "S3BG.BIN;1",
+                "directory": false,
+                "sector": 5550,
+                "bytes": 151680
+              },
+              {
+                "index": 41,
+                "name": "S3COLD.BIN;1",
+                "directory": false,
+                "sector": 5625,
+                "bytes": 2772548
+              },
+              {
+                "index": 42,
+                "name": "S3HIGH.BIN;1",
+                "directory": false,
+                "sector": 6979,
+                "bytes": 121140
+              },
+              {
+                "index": 43,
+                "name": "S3I001.BIN;1",
+                "directory": false,
+                "sector": 7039,
+                "bytes": 20480
+              },
+              {
+                "index": 44,
+                "name": "S3I002.BIN;1",
+                "directory": false,
+                "sector": 7049,
+                "bytes": 20480
+              },
+              {
+                "index": 45,
+                "name": "S3IX.BIN;1",
+                "directory": false,
+                "sector": 7059,
+                "bytes": 20480
+              },
+              {
+                "index": 46,
+                "name": "S3L001.BIN;1",
+                "directory": false,
+                "sector": 7069,
+                "bytes": 106620
+              },
+              {
+                "index": 47,
+                "name": "S3L002.BIN;1",
+                "directory": false,
+                "sector": 7122,
+                "bytes": 185608
+              },
+              {
+                "index": 48,
+                "name": "S3LOW.BIN;1",
+                "directory": false,
+                "sector": 7213,
+                "bytes": 303044
+              },
+              {
+                "index": 49,
+                "name": "S3M001.BIN;1",
+                "directory": false,
+                "sector": 7361,
+                "bytes": 24576
+              },
+              {
+                "index": 50,
+                "name": "S3M002.BIN;1",
+                "directory": false,
+                "sector": 7373,
+                "bytes": 24576
+              },
+              {
+                "index": 51,
+                "name": "S3MAP.BIN;1",
+                "directory": false,
+                "sector": 7385,
+                "bytes": 24576
+              },
+              {
+                "index": 52,
+                "name": "S4B001.BIN;1",
+                "directory": false,
+                "sector": 7397,
+                "bytes": 199552
+              },
+              {
+                "index": 53,
+                "name": "S4COLD.BIN;1",
+                "directory": false,
+                "sector": 7495,
+                "bytes": 2772548
+              },
+              {
+                "index": 54,
+                "name": "S4I001.BIN;1",
+                "directory": false,
+                "sector": 8849,
+                "bytes": 20480
+              },
+              {
+                "index": 55,
+                "name": "S4L001.BIN;1",
+                "directory": false,
+                "sector": 8859,
+                "bytes": 244912
+              },
+              {
+                "index": 56,
+                "name": "S4M001.BIN;1",
+                "directory": false,
+                "sector": 8979,
+                "bytes": 24576
+              },
+              {
+                "index": 57,
+                "name": "S567DATA.BIN;1",
+                "directory": false,
+                "sector": 8991,
+                "bytes": 13987840
+              },
+              {
+                "index": 58,
+                "name": "SPCOLD.BIN;1",
+                "directory": false,
+                "sector": 15821,
+                "bytes": 2176690
+              },
+              {
+                "index": 59,
+                "name": "SPRHIGH.BIN;1",
+                "directory": false,
+                "sector": 16884,
+                "bytes": 149996
+              },
+              {
+                "index": 60,
+                "name": "SPRLOW.BIN;1",
+                "directory": false,
+                "sector": 16958,
+                "bytes": 303044
+              },
+              {
+                "index": 61,
+                "name": "TITLE.BIN;1",
+                "directory": false,
+                "sector": 17106,
+                "bytes": 153600
+              }
+            ]
+          }
+        ],
+        "directory_count": 1,
+        "maximum_records": 62,
+        "passed": true,
+        "iso_sha256": "0299e7ff857c55669bf0d7d1a719124bb2d06ca2b4841e10ef1fe465524ab459",
+        "iso_bytes": 35493888,
+        "original_checker_sha256": "9fc7da462650bceb65364084244d17adc72d6e79e40a4e19fc500f520500c810"
+      },
+      "disc_resources": {
+        "0.bin": {
+          "lba": 25,
+          "bytes": 455960,
+          "sector_bytes": 2352,
+          "sha256": "3375033f10e31f641e0530304834c28175afa7f19824e09a15238cc4ac11cd38"
+        },
+        "ABS.TXT": {
+          "lba": 248,
+          "bytes": 24,
+          "sector_bytes": 2352,
+          "sha256": "0de6bb6e85e32c789338bd6e849bb2c25724f573d3fd3fbd0e0d94d9dd23fb63"
+        },
+        "BGBACK.BIN": {
+          "lba": 249,
+          "bytes": 1572864,
+          "sector_bytes": 2352,
+          "sha256": "0ed3e90a9f851fdb92abaac42cb6e150a0b01cc4d96fc93eb90dabeec26ca4f4"
+        },
+        "BGMAP.BIN": {
+          "lba": 1017,
+          "bytes": 24576,
+          "sector_bytes": 2352,
+          "sha256": "7c59710267b81b1ace447970ed556ebb9f65843a63042e54309d0585361df639"
+        },
+        "BGTILES.BIN": {
+          "lba": 1029,
+          "bytes": 144000,
+          "sector_bytes": 2352,
+          "sha256": "bdab106035ab2a4216bbedf4abeb08f420838bef63b556306180f55b40acc5df"
+        },
+        "BIB.TXT": {
+          "lba": 1100,
+          "bytes": 29,
+          "sector_bytes": 2352,
+          "sha256": "a5bc9c15022e81794f694af9b29c695741c04bddef410944e47466420b958ed1"
+        },
+        "BOOT.BIN": {
+          "lba": 1101,
+          "bytes": 53902,
+          "sector_bytes": 2352,
+          "sha256": "b967533d0c521f20997d6b9fd1c220b0650d5b3e25811aa3bcd713e2ce889da3"
+        },
+        "CPY.TXT": {
+          "lba": 1128,
+          "bytes": 2,
+          "sector_bytes": 2352,
+          "sha256": "75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070"
+        },
+        "DEMO.BIN": {
+          "lba": 1129,
+          "bytes": 53902,
+          "sector_bytes": 2352,
+          "sha256": "3fbb36884a3efa4ea11bf7b839f2435f12d27b01678fe7e7a31046fab2ea47ae"
+        },
+        "F3FX0.BNK": {
+          "lba": 1156,
+          "bytes": 352344,
+          "sector_bytes": 2352,
+          "sha256": "0ab42cd3b6a7420b2d60b76017b3d1ed8795bc6427abe9174cb16f9e55dc13b3"
+        },
+        "F3FX1.BNK": {
+          "lba": 1329,
+          "bytes": 408132,
+          "sector_bytes": 2352,
+          "sha256": "b659096cdcc568d913535208831965b8d71e9075d56b99b04822bed2fc418812"
+        },
+        "F4FX0.BNK": {
+          "lba": 1529,
+          "bytes": 327180,
+          "sector_bytes": 2352,
+          "sha256": "d2af57dec303d5cfadf93721e6ab2cb9dab53dc5380bf093bdeca435a8b6e4c2"
+        },
+        "F4FX1.BNK": {
+          "lba": 1689,
+          "bytes": 301836,
+          "sector_bytes": 2352,
+          "sha256": "609ced58e7591dbb586c8b1e2e928a72856c3156b1b2f98e6716ac2683272183"
+        },
+        "FONT.BIN": {
+          "lba": 1837,
+          "bytes": 131072,
+          "sector_bytes": 2352,
+          "sha256": "c91c2db168bfdc2e30e4c3f58505fd72ee38e617028c6f6c7fa924fb37477aec"
+        },
+        "FONTCMP.BIN": {
+          "lba": 1901,
+          "bytes": 100128,
+          "sector_bytes": 2352,
+          "sha256": "a825ffd8e7a0350383bff9da420b863523dcff7dfc3ddba0493aece933def781"
+        },
+        "FONTMAP.BIN": {
+          "lba": 1950,
+          "bytes": 6144,
+          "sector_bytes": 2352,
+          "sha256": "81e33487bbe332e0d355d72a31bf4f7af2363593504c915e0ffd24d8d71c4990"
+        },
+        "FRONT.BIN": {
+          "lba": 1953,
+          "bytes": 84240,
+          "sector_bytes": 2352,
+          "sha256": "04ba3bf17750cf20088c0b9371653792644567da786a52774d1e8405907126ed"
+        },
+        "FX2.BIN": {
+          "lba": 1995,
+          "bytes": 389244,
+          "sector_bytes": 2352,
+          "sha256": "2bda79bf8fd4a31c02effb2d33853e04121d47b21928ee71fcab3490e9f9cc86"
+        },
+        "FXBANK.BIN": {
+          "lba": 2186,
+          "bytes": 424648,
+          "sector_bytes": 2352,
+          "sha256": "046706567e5d9eb725198e52fa3fd53d561ae17eb2bb0b9b513e9f9ed845c452"
+        },
+        "MENUFONT.BIN": {
+          "lba": 2394,
+          "bytes": 3072,
+          "sector_bytes": 2352,
+          "sha256": "9f8ca1c85a29c0dc0db2dc3aa2d1669ba4996f842916e8bba66b1be0c2b7671b"
+        },
+        "PROGRAM.BIN": {
+          "lba": 2396,
+          "bytes": 1048576,
+          "sector_bytes": 2352,
+          "sha256": "899cda0a02f78a2adca384162d868a86c0523e904f99f68b64bcdab308538ffe"
+        },
+        "ROMPACK.BIN": {
+          "lba": 2908,
+          "bytes": 705463,
+          "sector_bytes": 2352,
+          "sha256": "89022b51645b925a11c6fd7ab0d1424b4e6b74a39a9471d1de4852743d8c30a6"
+        },
+        "S0EX.BIN": {
+          "lba": 3253,
+          "bytes": 192888,
+          "sector_bytes": 2352,
+          "sha256": "ff3ce051299bf694f75c7d3f2c1e4d2ba58ee39883948bb59f61f3549439db75"
+        },
+        "S0IX.BIN": {
+          "lba": 3348,
+          "bytes": 20480,
+          "sector_bytes": 2352,
+          "sha256": "6497775f2e18c3aef6c385a3a62e8c98884d9f3ea4df9e630f9f18b7c1be966c"
+        },
+        "S0VA.BIN": {
+          "lba": 3358,
+          "bytes": 106484,
+          "sector_bytes": 2352,
+          "sha256": "dfdfa7c705f2ba1423804f74ccbcdc1c2ab4defa66dd72d6f104464c7f5147f4"
+        },
+        "S0VB.BIN": {
+          "lba": 3410,
+          "bytes": 128942,
+          "sector_bytes": 2352,
+          "sha256": "7991e909ebc1a2b8b3ca5bbb1fa941ef6cc92d9f6f23a41425498ab0b55a7157"
+        },
+        "S0VC.BIN": {
+          "lba": 3473,
+          "bytes": 118040,
+          "sector_bytes": 2352,
+          "sha256": "53aa12e1bb07dc07f61e87a0260615e4c6bb03c452a0f1f2cba31e71983d3a07"
+        },
+        "S1IX.BIN": {
+          "lba": 3531,
+          "bytes": 20480,
+          "sector_bytes": 2352,
+          "sha256": "bb12b6e59b9b835d864e6d3050b60c9502fa2217faf508fb3945b5750a213571"
+        },
+        "S1RAM.BIN": {
+          "lba": 3541,
+          "bytes": 93660,
+          "sector_bytes": 2352,
+          "sha256": "cc251fd9a248e327126b8092e8541120517d635cf742bfda01f1c01c339271d8"
+        },
+        "S2BG.BIN": {
+          "lba": 3587,
+          "bytes": 256896,
+          "sector_bytes": 2352,
+          "sha256": "33f8a677cdb951c00921743d0f99a011cb8c733cf7f2f90c1e2830f4f1fbd6bc"
+        },
+        "S2COLD.BIN": {
+          "lba": 3713,
+          "bytes": 2772548,
+          "sector_bytes": 2352,
+          "sha256": "3a7bc1e7dad1af6813c9596384057eceac727690004e726e14194d31babd3dc5"
+        },
+        "S2CPU.BIN": {
+          "lba": 5067,
+          "bytes": 24496,
+          "sector_bytes": 2352,
+          "sha256": "c941847c99624e6b12bcf348cdf26deb12ae6e424e2bd90d22b29cee02e204f2"
+        },
+        "S2HIGH.BIN": {
+          "lba": 5079,
+          "bytes": 143748,
+          "sector_bytes": 2352,
+          "sha256": "442fe723820834c2547bdced47db8587ee14c95ca8d2ded090fd538c580a2011"
+        },
+        "S2IX.BIN": {
+          "lba": 5150,
+          "bytes": 20480,
+          "sector_bytes": 2352,
+          "sha256": "c1975b44436004617c62eeebcd835a58f4df6bfbbc0c32d95165541937fc25ac"
+        },
+        "S2LOW.BIN": {
+          "lba": 5160,
+          "bytes": 302988,
+          "sector_bytes": 2352,
+          "sha256": "de9d5f7667c29d7330868d10806596b4ecf21757b71a16cc5ab83a67914df364"
+        },
+        "S2MAP.BIN": {
+          "lba": 5308,
+          "bytes": 24576,
+          "sector_bytes": 2352,
+          "sha256": "2ce7f9d45e7feafdd144cd5c3bcb307e474feb55d056216ec95a88e2d3ea8b66"
+        },
+        "S3B001.BIN": {
+          "lba": 5320,
+          "bytes": 248448,
+          "sector_bytes": 2352,
+          "sha256": "6b949abd960984d4d1ea69079582b2612acfd4aa6e50c1c10bea38976861939f"
+        },
+        "S3B002.BIN": {
+          "lba": 5442,
+          "bytes": 219392,
+          "sector_bytes": 2352,
+          "sha256": "c7822dc58e58133911516e1a98b4dc1c4bcff462f7e876799a83b8f06aaaff8d"
+        },
+        "S3BG.BIN": {
+          "lba": 5550,
+          "bytes": 151680,
+          "sector_bytes": 2352,
+          "sha256": "08b82ddc8bd8993e325b8bd5bdca796888dd6e6030e4f6e20e6f0906f92a8cdd"
+        },
+        "S3COLD.BIN": {
+          "lba": 5625,
+          "bytes": 2772548,
+          "sector_bytes": 2352,
+          "sha256": "3a7bc1e7dad1af6813c9596384057eceac727690004e726e14194d31babd3dc5"
+        },
+        "S3HIGH.BIN": {
+          "lba": 6979,
+          "bytes": 121140,
+          "sector_bytes": 2352,
+          "sha256": "ffe17c8169ee961d044c23322c3b374bc1dfb15211afd5be265426f54118c9bb"
+        },
+        "S3I001.BIN": {
+          "lba": 7039,
+          "bytes": 20480,
+          "sector_bytes": 2352,
+          "sha256": "a70bc86f16cdaf0cc27969cb70492679fd36c6d42313f99f0e9ed181cc327571"
+        },
+        "S3I002.BIN": {
+          "lba": 7049,
+          "bytes": 20480,
+          "sector_bytes": 2352,
+          "sha256": "b7fa918e455d4c2dff6fb98ee6b5410a9d32775629f95ad691bf73d22626948e"
+        },
+        "S3IX.BIN": {
+          "lba": 7059,
+          "bytes": 20480,
+          "sector_bytes": 2352,
+          "sha256": "180914bab3726c1ce3cb78ecd6aa383f82cfa6280a7cb9d4b6c5a6bcde092fcd"
+        },
+        "S3L001.BIN": {
+          "lba": 7069,
+          "bytes": 106620,
+          "sector_bytes": 2352,
+          "sha256": "885865ee7095115a0888e39510675d5341deca1ffab2e90d5626ef244cc40910"
+        },
+        "S3L002.BIN": {
+          "lba": 7122,
+          "bytes": 185608,
+          "sector_bytes": 2352,
+          "sha256": "6743178ff12877eeefc53a837adb26187827671ceae99b1c92e99bd8e674c96a"
+        },
+        "S3LOW.BIN": {
+          "lba": 7213,
+          "bytes": 303044,
+          "sector_bytes": 2352,
+          "sha256": "a25ee50e916c3be6893129b6b5810afb11333a506b1e96ab05d3986e7f915ac1"
+        },
+        "S3M001.BIN": {
+          "lba": 7361,
+          "bytes": 24576,
+          "sector_bytes": 2352,
+          "sha256": "bb6f2deb062fc9ad8d49c02bb37ce9708d92e64de44c4198eeee0b1c535fb77f"
+        },
+        "S3M002.BIN": {
+          "lba": 7373,
+          "bytes": 24576,
+          "sector_bytes": 2352,
+          "sha256": "f3c951cce7ee70e91ed5ae08f4ece41634aca60e8f603ae68d1960d0bad75ea3"
+        },
+        "S3MAP.BIN": {
+          "lba": 7385,
+          "bytes": 24576,
+          "sector_bytes": 2352,
+          "sha256": "dca86a4071369457d9fcfcf2a957637420977edf29502e571150a321e49973db"
+        },
+        "S4B001.BIN": {
+          "lba": 7397,
+          "bytes": 199552,
+          "sector_bytes": 2352,
+          "sha256": "c3c52d93ddd780941af2984dbcc78993de50cbfc1f8a4ba2fbf4b79642cd2e2f"
+        },
+        "S4COLD.BIN": {
+          "lba": 7495,
+          "bytes": 2772548,
+          "sector_bytes": 2352,
+          "sha256": "3a7bc1e7dad1af6813c9596384057eceac727690004e726e14194d31babd3dc5"
+        },
+        "S4I001.BIN": {
+          "lba": 8849,
+          "bytes": 20480,
+          "sector_bytes": 2352,
+          "sha256": "2c7f69adc0ae136d2119a812a2a551759ca48e3dc8aa05c178cdb9c437fe9bf4"
+        },
+        "S4L001.BIN": {
+          "lba": 8859,
+          "bytes": 244912,
+          "sector_bytes": 2352,
+          "sha256": "f596c3d9934a25a79b515fc729471f4127a7d82a5eac5dad2737bf88d8cabba4"
+        },
+        "S4M001.BIN": {
+          "lba": 8979,
+          "bytes": 24576,
+          "sector_bytes": 2352,
+          "sha256": "744b8db717792a5252e760a505ebde7f69680d7f6f1e77ad90596aa1d73fab06"
+        },
+        "S567DATA.BIN": {
+          "lba": 8991,
+          "bytes": 13987840,
+          "sector_bytes": 2352,
+          "sha256": "dd5b2bba9d4a2be625efa44793791643872f1279ceed9183f07be2c04f40564b"
+        },
+        "SPCOLD.BIN": {
+          "lba": 15821,
+          "bytes": 2176690,
+          "sector_bytes": 2352,
+          "sha256": "7cb05564ab163da3b58909cca15499d8fef74e11fcb160c699af5417c810162c"
+        },
+        "SPRHIGH.BIN": {
+          "lba": 16884,
+          "bytes": 149996,
+          "sector_bytes": 2352,
+          "sha256": "0fbafb9341b1a9a9b7d56122ea295606090dd3b1665e69faa3533e50f798bdb1"
+        },
+        "SPRLOW.BIN": {
+          "lba": 16958,
+          "bytes": 303044,
+          "sector_bytes": 2352,
+          "sha256": "068c1802161b3a8f88b21ff75f20aaa3de2b33f6cad12fa9a3f6e3006fd886fb"
+        },
+        "TITLE.BIN": {
+          "lba": 17106,
+          "bytes": 153600,
+          "sector_bytes": 2352,
+          "sha256": "169da4e7cc163eaf23bc568274196fff820a416c6f486eb8027c9d3bc1150b14"
+        }
+      },
+      "s2cpu": {
+        "bytes": 24496,
+        "sha256": "c941847c99624e6b12bcf348cdf26deb12ae6e424e2bd90d22b29cee02e204f2",
+        "identical_to_all_baselines_and_disc": true
+      },
+      "virtual_members": {
+        "F5FX0.BNK": {
+          "offset": 2048,
+          "bytes": 221580,
+          "crc32": 4029098391,
+          "sha256": "42f90fca84435319a6054d1c0b3c8f6ff41f856905d86825a950137478ff8672"
+        },
+        "F5FX1.BNK": {
+          "offset": 225280,
+          "bytes": 353852,
+          "crc32": 362871378,
+          "sha256": "771822488568fa0ec7bf8406417f6e298ac595e834084de06e07f55d8fadff24"
+        },
+        "F5FX2.BNK": {
+          "offset": 579584,
+          "bytes": 197416,
+          "crc32": 184435683,
+          "sha256": "b070d1f0b691c57dba29a8f23852b12c9cbd0519adbd9e23827d2e6ba9a33817"
+        },
+        "F6FX0.BNK": {
+          "offset": 778240,
+          "bytes": 283516,
+          "crc32": 1109155582,
+          "sha256": "64e3823e922d3f1ffd6ce3ac47f4049dfc559db29b55b628e5fea27c03ac480b"
+        },
+        "F6FX1.BNK": {
+          "offset": 1062912,
+          "bytes": 399276,
+          "crc32": 708334348,
+          "sha256": "62a2d8f71174662c499c5ac620fd3a77e5fdb87af0c817b58d251f181b9d60dd"
+        },
+        "F6FX2.BNK": {
+          "offset": 1462272,
+          "bytes": 393984,
+          "crc32": 4138285083,
+          "sha256": "cc0d2672bc66310332541789af632b95b6e84f51d6cbd9fdc42424a8a4fdd5ae"
+        },
+        "F7FX0.BNK": {
+          "offset": 1857536,
+          "bytes": 400124,
+          "crc32": 713109054,
+          "sha256": "19bfe7864be47ba3cde817b0b4bb21d3ead52e31544aa6bd4460ecd056f07829"
+        },
+        "S5B001.BIN": {
+          "offset": 2258944,
+          "bytes": 228736,
+          "crc32": 266092142,
+          "sha256": "d19b282034b1df4e5417525c3bc32c773e99044a6874595df9ee18595e36b700"
+        },
+        "S5B002.BIN": {
+          "offset": 2488320,
+          "bytes": 250880,
+          "crc32": 2922790089,
+          "sha256": "86de8f3ef7e6e1a3b5a9a0605a301dab9aeb1c4f7f14d198b1e99dc11a3fe669"
+        },
+        "S5B003.BIN": {
+          "offset": 2740224,
+          "bytes": 208000,
+          "crc32": 2229296026,
+          "sha256": "f73b9e7a6621395710dee2380487e0ff733d9df08cf97a4332116fd9e7136db4"
+        },
+        "S5COLD.BIN": {
+          "offset": 2949120,
+          "bytes": 2772548,
+          "crc32": 3886392682,
+          "sha256": "3a7bc1e7dad1af6813c9596384057eceac727690004e726e14194d31babd3dc5"
+        },
+        "S5I001.BIN": {
+          "offset": 5722112,
+          "bytes": 20480,
+          "crc32": 3959918762,
+          "sha256": "e0d532d5b6f5781178174a1ac23e1f5b9c087200b7f6671b800fc7570881dd9d"
+        },
+        "S5I002.BIN": {
+          "offset": 5742592,
+          "bytes": 20480,
+          "crc32": 747337026,
+          "sha256": "3cd6a093f554f091ecc8d1141e8941376f4d86e98c498b18312a3f0f8ab459d2"
+        },
+        "S5I003.BIN": {
+          "offset": 5763072,
+          "bytes": 20480,
+          "crc32": 1490672478,
+          "sha256": "b109f2e546ebe8e2d5f9d6f3a5c9991f3c7b94e9401d17b2f260d78a8c4e4ddd"
+        },
+        "S5L001.BIN": {
+          "offset": 5783552,
+          "bytes": 281292,
+          "crc32": 2063904430,
+          "sha256": "3edb1852e18b5a41c9d251d4b88e95e717424d2387f9b0a9ba18055bd64d82dd"
+        },
+        "S5L002.BIN": {
+          "offset": 6066176,
+          "bytes": 126788,
+          "crc32": 2534053658,
+          "sha256": "a5526b3241fb961b06b4d1eefc58b1f62c7d341b68d260e15b8b7946d0739b5d"
+        },
+        "S5L003.BIN": {
+          "offset": 6193152,
+          "bytes": 40164,
+          "crc32": 3600448248,
+          "sha256": "b6353f9e1b4cb69e41ff4bb28c748d16e1ef16e2ba07b0a25a762fe4b1a177d0"
+        },
+        "S5M001.BIN": {
+          "offset": 6234112,
+          "bytes": 24576,
+          "crc32": 1055766780,
+          "sha256": "f2808cfac35605f041011adfddab6807571806c27b9eff239b1e6bfa54671a36"
+        },
+        "S5M002.BIN": {
+          "offset": 6258688,
+          "bytes": 24576,
+          "crc32": 1548613944,
+          "sha256": "f58a75e8e0de33e07cf98152bef25e60da0faaa26a1702c4bed09d33c17ba1e3"
+        },
+        "S5M003.BIN": {
+          "offset": 6283264,
+          "bytes": 24576,
+          "crc32": 963524563,
+          "sha256": "a047760945b60725cbf2947c25aa97d767b51d6b687647db3575a894cdf7e4a5"
+        },
+        "S6B001.BIN": {
+          "offset": 6307840,
+          "bytes": 232320,
+          "crc32": 3882046836,
+          "sha256": "4796cde45f85073ad2749c125a739b1f957a20c6b2649d3074b04c9ac7bac24e"
+        },
+        "S6B002.BIN": {
+          "offset": 6541312,
+          "bytes": 232320,
+          "crc32": 3882046836,
+          "sha256": "4796cde45f85073ad2749c125a739b1f957a20c6b2649d3074b04c9ac7bac24e"
+        },
+        "S6BG.BIN": {
+          "offset": 6774784,
+          "bytes": 233856,
+          "crc32": 2527166472,
+          "sha256": "8b8fde22c37712bd0a476f40a4243c3325a0739ebf25605f4e8dba881c9c15ef"
+        },
+        "S6COLD.BIN": {
+          "offset": 7010304,
+          "bytes": 2772548,
+          "crc32": 3886392682,
+          "sha256": "3a7bc1e7dad1af6813c9596384057eceac727690004e726e14194d31babd3dc5"
+        },
+        "S6H001.BIN": {
+          "offset": 9783296,
+          "bytes": 137816,
+          "crc32": 2312469337,
+          "sha256": "da5cdcbf5286953c4cc303b3ac2559076582ef9e67cb0c1d4c7e26bd1b985d62"
+        },
+        "S6I001.BIN": {
+          "offset": 9922560,
+          "bytes": 20480,
+          "crc32": 1791560756,
+          "sha256": "6cf214ea6b47e60ac9b90f3269bb36793895a606a9967add611f77f37d16c374"
+        },
+        "S6I002.BIN": {
+          "offset": 9943040,
+          "bytes": 20480,
+          "crc32": 3531113810,
+          "sha256": "0dbfe001fb9a8f8d8cfb74727f60d706d545f8700c3ed524466b12bfd545bdae"
+        },
+        "S6IX.BIN": {
+          "offset": 9963520,
+          "bytes": 20480,
+          "crc32": 1699356005,
+          "sha256": "bcfbfa6fe704c07058305ab262205e88071261ff703ecbfab1ebe96abc8cfc8d"
+        },
+        "S6L001.BIN": {
+          "offset": 9984000,
+          "bytes": 303044,
+          "crc32": 3053514066,
+          "sha256": "454cab27618f7779e94523e84b67262fb342d0615271fad4eaa8cfc83123e409"
+        },
+        "S6L002.BIN": {
+          "offset": 10287104,
+          "bytes": 201232,
+          "crc32": 2061300856,
+          "sha256": "dc7bbbd638f4150eb941af4ad4157c041e5678ee29a337fb60a910725e40facb"
+        },
+        "S6M001.BIN": {
+          "offset": 10489856,
+          "bytes": 24576,
+          "crc32": 208298832,
+          "sha256": "7283097924b712b2b80b7c014d48a835facfa537c5d79787818fe586543fdfbc"
+        },
+        "S6M002.BIN": {
+          "offset": 10514432,
+          "bytes": 24576,
+          "crc32": 208298832,
+          "sha256": "7283097924b712b2b80b7c014d48a835facfa537c5d79787818fe586543fdfbc"
+        },
+        "S6MAP.BIN": {
+          "offset": 10539008,
+          "bytes": 24576,
+          "crc32": 2581134040,
+          "sha256": "bb7ef23922e631fc104a669b58410aba87e841a3a1c745f360bf08c589880a63"
+        },
+        "S7BG.BIN": {
+          "offset": 10563584,
+          "bytes": 232320,
+          "crc32": 3882046836,
+          "sha256": "4796cde45f85073ad2749c125a739b1f957a20c6b2649d3074b04c9ac7bac24e"
+        },
+        "S7COLD.BIN": {
+          "offset": 10797056,
+          "bytes": 2772548,
+          "crc32": 3886392682,
+          "sha256": "3a7bc1e7dad1af6813c9596384057eceac727690004e726e14194d31babd3dc5"
+        },
+        "S7HIGH.BIN": {
+          "offset": 13570048,
+          "bytes": 68252,
+          "crc32": 1307419425,
+          "sha256": "c4bb9020eb79ec34d76ab28cc603a8f98f19c3680368e8e5b7bb3d82c79317de"
+        },
+        "S7IX.BIN": {
+          "offset": 13639680,
+          "bytes": 20480,
+          "crc32": 2855469626,
+          "sha256": "00a918bae8670b6106ae159122b10377023a3e5948f4c2d52c5a880e68ff42fb"
+        },
+        "S7LOW.BIN": {
+          "offset": 13660160,
+          "bytes": 302964,
+          "crc32": 1553849876,
+          "sha256": "7055007b60def501801b6a9623ff1652808783dc2291185d73e05d4fe3ea7a07"
+        },
+        "S7MAP.BIN": {
+          "offset": 13963264,
+          "bytes": 24576,
+          "crc32": 208298832,
+          "sha256": "7283097924b712b2b80b7c014d48a835facfa537c5d79787818fe586543fdfbc"
+        }
+      },
+      "cdda_readback": {
+        "schema": "edrandy-all-stages-cdda-readback-1",
+        "passed": true,
+        "cue": "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_ordinary/game.cue",
+        "cue_sha256": "ac3eaafeeb313c9707baf0490ee9762300c2ec0a5429e2038d2fb300554104bb",
+        "bin": "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_ordinary/game.bin",
+        "bin_sha256": "d6c04a7e5a2e698df7fab969e56259abdcde81f06f7148920025427d4d3fb925",
+        "bin_bytes": 280753536,
+        "iso": "/dev/shm/cliffanger_r08_8193/final_review/geometry_readback/geometry_v1_only_ordinary/reconstructed.iso",
+        "data_sectors": 17331,
+        "data_extent_basis": "source ISO byte size",
+        "audio_tracks_verified": 12,
+        "cdda_bytes_verified": 239991024,
+        "sample_byte_order": "little-endian, unchanged from source WAV PCM",
+        "logical_gaps_stored_in_bin": false,
+        "tracks": [
+          {
+            "source_name": "01_08.wav",
+            "source_path": "/dev/shm/cliffanger_r08_8193/final_review/geometry_readback/geometry_v1_only_ordinary/tracks/01_08.wav",
+            "source_wav_sha256": "ce1cccaa98477fbfbdc04b3c172caa6dbb4f2b29e22aae53eff150b4d964ed6f",
+            "data_offset": 44,
+            "pcm_bytes": 18204480,
+            "sectors": 7740,
+            "disc_track": 2,
+            "command_hex": "08",
+            "start_sector": 17331,
+            "end_sector": 25071,
+            "padded_bytes": 18204480,
+            "padding_bytes": 0,
+            "source_pcm_sha256": "e188ea51c63ba83d8a25568fe532fa0096fc38b5740449e83622ecd06cc31c8f",
+            "disc_pcm_sha256": "e188ea51c63ba83d8a25568fe532fa0096fc38b5740449e83622ecd06cc31c8f"
+          },
+          {
+            "source_name": "02_0C.wav",
+            "source_path": "/dev/shm/cliffanger_r08_8193/final_review/geometry_readback/geometry_v1_only_ordinary/tracks/02_0C.wav",
+            "source_wav_sha256": "c7dfe071fcb0cb26b0bbe8c9100081280a3e2275040b574015db2ee9d27d7834",
+            "data_offset": 44,
+            "pcm_bytes": 17146080,
+            "sectors": 7290,
+            "disc_track": 3,
+            "command_hex": "0C",
+            "start_sector": 25071,
+            "end_sector": 32361,
+            "padded_bytes": 17146080,
+            "padding_bytes": 0,
+            "source_pcm_sha256": "5a24e9a5557c73cc2dfd84e056f45eb1fd072ed846fbfd83f772203368c5e920",
+            "disc_pcm_sha256": "5a24e9a5557c73cc2dfd84e056f45eb1fd072ed846fbfd83f772203368c5e920"
+          },
+          {
+            "source_name": "03_0A.wav",
+            "source_path": "/dev/shm/cliffanger_r08_8193/final_review/geometry_readback/geometry_v1_only_ordinary/tracks/03_0A.wav",
+            "source_wav_sha256": "96a9f6da44a74beaad4d9a9bba7db9d8483998808493d955823cc238180a7a32",
+            "data_offset": 44,
+            "pcm_bytes": 966672,
+            "sectors": 411,
+            "disc_track": 4,
+            "command_hex": "0A",
+            "start_sector": 32361,
+            "end_sector": 32772,
+            "padded_bytes": 966672,
+            "padding_bytes": 0,
+            "source_pcm_sha256": "24faa01a9fe6e25164035d132fae74542c15dc790bfe9eb3bcd06a2b406c13b7",
+            "disc_pcm_sha256": "24faa01a9fe6e25164035d132fae74542c15dc790bfe9eb3bcd06a2b406c13b7"
+          },
+          {
+            "source_name": "04_0D.wav",
+            "source_path": "/dev/shm/cliffanger_r08_8193/final_review/geometry_readback/geometry_v1_only_ordinary/tracks/04_0D.wav",
+            "source_wav_sha256": "3a445c27e12dbd30e867080ab9d0c3f536cd05ba8549e83403ab0f7c188d4695",
+            "data_offset": 44,
+            "pcm_bytes": 1133664,
+            "sectors": 482,
+            "disc_track": 5,
+            "command_hex": "0D",
+            "start_sector": 32772,
+            "end_sector": 33254,
+            "padded_bytes": 1133664,
+            "padding_bytes": 0,
+            "source_pcm_sha256": "053c0d679c87a0a50603033ded0c1db1aa096ffa8d9e7d6a8b53978ac1b7982a",
+            "disc_pcm_sha256": "053c0d679c87a0a50603033ded0c1db1aa096ffa8d9e7d6a8b53978ac1b7982a"
+          },
+          {
+            "source_name": "05_0F.wav",
+            "source_path": "/dev/shm/cliffanger_r08_8193/final_review/geometry_readback/geometry_v1_only_ordinary/tracks/05_0F.wav",
+            "source_wav_sha256": "61a38dbe83f16ffd4118933199f5fd5b8a80425fc628c781d38dcff50a92818d",
+            "data_offset": 44,
+            "pcm_bytes": 3386880,
+            "sectors": 1440,
+            "disc_track": 6,
+            "command_hex": "0F",
+            "start_sector": 33254,
+            "end_sector": 34694,
+            "padded_bytes": 3386880,
+            "padding_bytes": 0,
+            "source_pcm_sha256": "2ef6583c47b2aae5365c1c92f87b758553699b995f3e66dca9e3dc35789cca8e",
+            "disc_pcm_sha256": "2ef6583c47b2aae5365c1c92f87b758553699b995f3e66dca9e3dc35789cca8e"
+          },
+          {
+            "source_name": "06_09.wav",
+            "source_path": "/dev/shm/cliffanger_r08_8193/final_review/geometry_readback/geometry_v1_only_ordinary/tracks/06_09.wav",
+            "source_wav_sha256": "049f3c72966c66e69c38eeb6fd0824a480f5482c86e9713c0d0c57aabe76d1a8",
+            "data_offset": 44,
+            "pcm_bytes": 50904336,
+            "sectors": 21643,
+            "disc_track": 7,
+            "command_hex": "09",
+            "start_sector": 34694,
+            "end_sector": 56337,
+            "padded_bytes": 50904336,
+            "padding_bytes": 0,
+            "source_pcm_sha256": "6c1ef69a25e2c17b1fe03274f3e898f8cc2435a481cd3025de3bed4d183d8a42",
+            "disc_pcm_sha256": "6c1ef69a25e2c17b1fe03274f3e898f8cc2435a481cd3025de3bed4d183d8a42"
+          },
+          {
+            "source_name": "07_11.wav",
+            "source_path": "/dev/shm/cliffanger_r08_8193/final_review/geometry_readback/geometry_v1_only_ordinary/tracks/07_11.wav",
+            "source_wav_sha256": "7a17463bfb9d393b955354840196e11fe804523ad1ef51b355e68afb813fd860",
+            "data_offset": 44,
+            "pcm_bytes": 16052400,
+            "sectors": 6825,
+            "disc_track": 8,
+            "command_hex": "11",
+            "start_sector": 56337,
+            "end_sector": 63162,
+            "padded_bytes": 16052400,
+            "padding_bytes": 0,
+            "source_pcm_sha256": "853bb6d7fd6b103eae62e0b8ff35aace48f4bbb3b51f3c66dc732b63a0d1cbad",
+            "disc_pcm_sha256": "853bb6d7fd6b103eae62e0b8ff35aace48f4bbb3b51f3c66dc732b63a0d1cbad"
+          },
+          {
+            "source_name": "08_07.wav",
+            "source_path": "/dev/shm/cliffanger_r08_8193/final_review/geometry_readback/geometry_v1_only_ordinary/tracks/08_07.wav",
+            "source_wav_sha256": "bf76981012280fa4138943b7bfbd005a808032031c928ac183fdee8f49c0abdf",
+            "data_offset": 44,
+            "pcm_bytes": 25540368,
+            "sectors": 10859,
+            "disc_track": 9,
+            "command_hex": "07",
+            "start_sector": 63162,
+            "end_sector": 74021,
+            "padded_bytes": 25540368,
+            "padding_bytes": 0,
+            "source_pcm_sha256": "deb02cc4b11b769a07040d6375370295b0f64bde9043a2cf7b8cae153013f2c1",
+            "disc_pcm_sha256": "deb02cc4b11b769a07040d6375370295b0f64bde9043a2cf7b8cae153013f2c1"
+          },
+          {
+            "source_name": "09_0B.wav",
+            "source_path": "/dev/shm/cliffanger_r08_8193/final_review/geometry_readback/geometry_v1_only_ordinary/tracks/09_0B.wav",
+            "source_wav_sha256": "5f27967dba583e5b256489b347dcc150a3a88ac5ffe367940869ae3b16d109da",
+            "data_offset": 44,
+            "pcm_bytes": 14768208,
+            "sectors": 6279,
+            "disc_track": 10,
+            "command_hex": "0B",
+            "start_sector": 74021,
+            "end_sector": 80300,
+            "padded_bytes": 14768208,
+            "padding_bytes": 0,
+            "source_pcm_sha256": "665a1690b819e75fc3324fdecb7ffd03552246a1007fdaa4129245e1f75aefd0",
+            "disc_pcm_sha256": "665a1690b819e75fc3324fdecb7ffd03552246a1007fdaa4129245e1f75aefd0"
+          },
+          {
+            "source_name": "10_04.wav",
+            "source_path": "/dev/shm/cliffanger_r08_8193/final_review/geometry_readback/geometry_v1_only_ordinary/tracks/10_04.wav",
+            "source_wav_sha256": "d223600f2dabee5a12910715431e91b25fc2a182ae7776f8d6067d36c43030ec",
+            "data_offset": 44,
+            "pcm_bytes": 12691392,
+            "sectors": 5396,
+            "disc_track": 11,
+            "command_hex": "04",
+            "start_sector": 80300,
+            "end_sector": 85696,
+            "padded_bytes": 12691392,
+            "padding_bytes": 0,
+            "source_pcm_sha256": "439bc9ba8858939c84d54e09948edf9d43ce687e700fa1e5123f990c5b9b9a7c",
+            "disc_pcm_sha256": "439bc9ba8858939c84d54e09948edf9d43ce687e700fa1e5123f990c5b9b9a7c"
+          },
+          {
+            "source_name": "11_06.wav",
+            "source_path": "/dev/shm/cliffanger_r08_8193/final_review/geometry_readback/geometry_v1_only_ordinary/tracks/11_06.wav",
+            "source_wav_sha256": "2452a5dbb9557915ef5ab11740e3b45437f9947da63494953b67026ec9bf7cf2",
+            "data_offset": 44,
+            "pcm_bytes": 38445792,
+            "sectors": 16346,
+            "disc_track": 12,
+            "command_hex": "06",
+            "start_sector": 85696,
+            "end_sector": 102042,
+            "padded_bytes": 38445792,
+            "padding_bytes": 0,
+            "source_pcm_sha256": "6dd5782b9d113947b1676b319fc8733893d128d9b8c0ee0e1c0c56bfb6a7af57",
+            "disc_pcm_sha256": "6dd5782b9d113947b1676b319fc8733893d128d9b8c0ee0e1c0c56bfb6a7af57"
+          },
+          {
+            "source_name": "12_0E.wav",
+            "source_path": "/dev/shm/cliffanger_r08_8193/final_review/geometry_readback/geometry_v1_only_ordinary/tracks/12_0E.wav",
+            "source_wav_sha256": "1abd3936f03199e73ee7f9c4d7dd551cbda9db2dec55685d996b990dbe201b00",
+            "data_offset": 44,
+            "pcm_bytes": 40750752,
+            "sectors": 17326,
+            "disc_track": 13,
+            "command_hex": "0E",
+            "start_sector": 102042,
+            "end_sector": 119368,
+            "padded_bytes": 40750752,
+            "padding_bytes": 0,
+            "source_pcm_sha256": "9118db0b26c546be4e6ef8a63b676cea39325ffa6ee777d5d4db6131a8c6a17e",
+            "disc_pcm_sha256": "9118db0b26c546be4e6ef8a63b676cea39325ffa6ee777d5d4db6131a8c6a17e"
+          }
+        ],
+        "checks": [
+          "all_pcm_bytes_equal",
+          "all_sector_padding_zero",
+          "all_index_offsets_exact",
+          "exact_bin_extent",
+          "nine_source_tracks_in_order",
+          "track07_command09",
+          "track08_command_hex11",
+          "logical_gaps_preserved"
+        ]
+      },
+      "reconstructed_temporary_files_removed": [
+        "reconstructed.raw",
+        "reconstructed.iso"
+      ]
+    }
+  },
+  "passed": true
+}

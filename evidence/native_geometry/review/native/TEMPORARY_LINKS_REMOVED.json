@@ -1,0 +1,239 @@
+{
+  "scope": "Only audit-owned temporary symlinks removed after successful validation. Target files and historical receipts are unchanged.",
+  "removed": [
+    {
+      "path": "combined_readback/combined_v1_f7/game.map",
+      "target": "/dev/shm/cliffanger_r08_8193/builds/combined_v1_f7/game.map",
+      "target_bytes": 187665,
+      "target_sha256": "af0943488b380df78982e50b21b6469ffe8762266fbf75c4b323e3d12fb5417c"
+    },
+    {
+      "path": "combined_readback/combined_v1_f7/tracks/01_08.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/project/tracks/01_08.wav",
+      "target_bytes": 18204524,
+      "target_sha256": "ce1cccaa98477fbfbdc04b3c172caa6dbb4f2b29e22aae53eff150b4d964ed6f"
+    },
+    {
+      "path": "combined_readback/combined_v1_f7/tracks/02_0C.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/project/tracks/02_0C.wav",
+      "target_bytes": 17146124,
+      "target_sha256": "c7dfe071fcb0cb26b0bbe8c9100081280a3e2275040b574015db2ee9d27d7834"
+    },
+    {
+      "path": "combined_readback/combined_v1_f7/tracks/03_0A.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/project/tracks/03_0A.wav",
+      "target_bytes": 966716,
+      "target_sha256": "96a9f6da44a74beaad4d9a9bba7db9d8483998808493d955823cc238180a7a32"
+    },
+    {
+      "path": "combined_readback/combined_v1_f7/tracks/04_0D.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/project/tracks/04_0D.wav",
+      "target_bytes": 1133708,
+      "target_sha256": "3a445c27e12dbd30e867080ab9d0c3f536cd05ba8549e83403ab0f7c188d4695"
+    },
+    {
+      "path": "combined_readback/combined_v1_f7/tracks/05_0F.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/project/tracks/05_0F.wav",
+      "target_bytes": 3386924,
+      "target_sha256": "61a38dbe83f16ffd4118933199f5fd5b8a80425fc628c781d38dcff50a92818d"
+    },
+    {
+      "path": "combined_readback/combined_v1_f7/tracks/06_09.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/project/tracks/06_09.wav",
+      "target_bytes": 50904380,
+      "target_sha256": "049f3c72966c66e69c38eeb6fd0824a480f5482c86e9713c0d0c57aabe76d1a8"
+    },
+    {
+      "path": "combined_readback/combined_v1_f7/tracks/07_11.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/phase567/generated/audio/07_11.wav",
+      "target_bytes": 16052444,
+      "target_sha256": "7a17463bfb9d393b955354840196e11fe804523ad1ef51b355e68afb813fd860"
+    },
+    {
+      "path": "combined_readback/combined_v1_f7/tracks/08_07.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/phase34/generated/audio/08_07.wav",
+      "target_bytes": 25540412,
+      "target_sha256": "bf76981012280fa4138943b7bfbd005a808032031c928ac183fdee8f49c0abdf"
+    },
+    {
+      "path": "combined_readback/combined_v1_f7/tracks/09_0B.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/phase34/generated/audio/09_0B.wav",
+      "target_bytes": 14768252,
+      "target_sha256": "5f27967dba583e5b256489b347dcc150a3a88ac5ffe367940869ae3b16d109da"
+    },
+    {
+      "path": "combined_readback/combined_v1_f7/tracks/10_04.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/phase567/generated/audio/10_04.wav",
+      "target_bytes": 12691436,
+      "target_sha256": "d223600f2dabee5a12910715431e91b25fc2a182ae7776f8d6067d36c43030ec"
+    },
+    {
+      "path": "combined_readback/combined_v1_f7/tracks/11_06.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/phase567/generated/audio/11_06.wav",
+      "target_bytes": 38445836,
+      "target_sha256": "2452a5dbb9557915ef5ab11740e3b45437f9947da63494953b67026ec9bf7cf2"
+    },
+    {
+      "path": "combined_readback/combined_v1_f7/tracks/12_0E.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/phase567/generated/audio/12_0E.wav",
+      "target_bytes": 40750796,
+      "target_sha256": "1abd3936f03199e73ee7f9c4d7dd551cbda9db2dec55685d996b990dbe201b00"
+    },
+    {
+      "path": "combined_readback/combined_v1_ordinary/game.map",
+      "target": "/dev/shm/cliffanger_r08_8193/builds/combined_v1_ordinary/game.map",
+      "target_bytes": 193259,
+      "target_sha256": "4f0f7e4827c136670f0b713d16ac989f7159967cd9ff88a4b0ae61334a7f72af"
+    },
+    {
+      "path": "combined_readback/combined_v1_ordinary/tracks/01_08.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/project/tracks/01_08.wav",
+      "target_bytes": 18204524,
+      "target_sha256": "ce1cccaa98477fbfbdc04b3c172caa6dbb4f2b29e22aae53eff150b4d964ed6f"
+    },
+    {
+      "path": "combined_readback/combined_v1_ordinary/tracks/02_0C.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/project/tracks/02_0C.wav",
+      "target_bytes": 17146124,
+      "target_sha256": "c7dfe071fcb0cb26b0bbe8c9100081280a3e2275040b574015db2ee9d27d7834"
+    },
+    {
+      "path": "combined_readback/combined_v1_ordinary/tracks/03_0A.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/project/tracks/03_0A.wav",
+      "target_bytes": 966716,
+      "target_sha256": "96a9f6da44a74beaad4d9a9bba7db9d8483998808493d955823cc238180a7a32"
+    },
+    {
+      "path": "combined_readback/combined_v1_ordinary/tracks/04_0D.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/project/tracks/04_0D.wav",
+      "target_bytes": 1133708,
+      "target_sha256": "3a445c27e12dbd30e867080ab9d0c3f536cd05ba8549e83403ab0f7c188d4695"
+    },
+    {
+      "path": "combined_readback/combined_v1_ordinary/tracks/05_0F.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/project/tracks/05_0F.wav",
+      "target_bytes": 3386924,
+      "target_sha256": "61a38dbe83f16ffd4118933199f5fd5b8a80425fc628c781d38dcff50a92818d"
+    },
+    {
+      "path": "combined_readback/combined_v1_ordinary/tracks/06_09.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/project/tracks/06_09.wav",
+      "target_bytes": 50904380,
+      "target_sha256": "049f3c72966c66e69c38eeb6fd0824a480f5482c86e9713c0d0c57aabe76d1a8"
+    },
+    {
+      "path": "combined_readback/combined_v1_ordinary/tracks/07_11.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/phase567/generated/audio/07_11.wav",
+      "target_bytes": 16052444,
+      "target_sha256": "7a17463bfb9d393b955354840196e11fe804523ad1ef51b355e68afb813fd860"
+    },
+    {
+      "path": "combined_readback/combined_v1_ordinary/tracks/08_07.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/phase34/generated/audio/08_07.wav",
+      "target_bytes": 25540412,
+      "target_sha256": "bf76981012280fa4138943b7bfbd005a808032031c928ac183fdee8f49c0abdf"
+    },
+    {
+      "path": "combined_readback/combined_v1_ordinary/tracks/09_0B.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/phase34/generated/audio/09_0B.wav",
+      "target_bytes": 14768252,
+      "target_sha256": "5f27967dba583e5b256489b347dcc150a3a88ac5ffe367940869ae3b16d109da"
+    },
+    {
+      "path": "combined_readback/combined_v1_ordinary/tracks/10_04.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/phase567/generated/audio/10_04.wav",
+      "target_bytes": 12691436,
+      "target_sha256": "d223600f2dabee5a12910715431e91b25fc2a182ae7776f8d6067d36c43030ec"
+    },
+    {
+      "path": "combined_readback/combined_v1_ordinary/tracks/11_06.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/phase567/generated/audio/11_06.wav",
+      "target_bytes": 38445836,
+      "target_sha256": "2452a5dbb9557915ef5ab11740e3b45437f9947da63494953b67026ec9bf7cf2"
+    },
+    {
+      "path": "combined_readback/combined_v1_ordinary/tracks/12_0E.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/phase567/generated/audio/12_0E.wav",
+      "target_bytes": 40750796,
+      "target_sha256": "1abd3936f03199e73ee7f9c4d7dd551cbda9db2dec55685d996b990dbe201b00"
+    },
+    {
+      "path": "geometry_readback/geometry_v1_only_ordinary/game.map",
+      "target": "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_ordinary/game.map",
+      "target_bytes": 199831,
+      "target_sha256": "3b7b8d8ff9d03de623e01e428486599d2e1f8f8ffe0df7de0978d025d1f388de"
+    },
+    {
+      "path": "geometry_readback/geometry_v1_only_ordinary/tracks/01_08.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/project/tracks/01_08.wav",
+      "target_bytes": 18204524,
+      "target_sha256": "ce1cccaa98477fbfbdc04b3c172caa6dbb4f2b29e22aae53eff150b4d964ed6f"
+    },
+    {
+      "path": "geometry_readback/geometry_v1_only_ordinary/tracks/02_0C.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/project/tracks/02_0C.wav",
+      "target_bytes": 17146124,
+      "target_sha256": "c7dfe071fcb0cb26b0bbe8c9100081280a3e2275040b574015db2ee9d27d7834"
+    },
+    {
+      "path": "geometry_readback/geometry_v1_only_ordinary/tracks/03_0A.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/project/tracks/03_0A.wav",
+      "target_bytes": 966716,
+      "target_sha256": "96a9f6da44a74beaad4d9a9bba7db9d8483998808493d955823cc238180a7a32"
+    },
+    {
+      "path": "geometry_readback/geometry_v1_only_ordinary/tracks/04_0D.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/project/tracks/04_0D.wav",
+      "target_bytes": 1133708,
+      "target_sha256": "3a445c27e12dbd30e867080ab9d0c3f536cd05ba8549e83403ab0f7c188d4695"
+    },
+    {
+      "path": "geometry_readback/geometry_v1_only_ordinary/tracks/05_0F.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/project/tracks/05_0F.wav",
+      "target_bytes": 3386924,
+      "target_sha256": "61a38dbe83f16ffd4118933199f5fd5b8a80425fc628c781d38dcff50a92818d"
+    },
+    {
+      "path": "geometry_readback/geometry_v1_only_ordinary/tracks/06_09.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/project/tracks/06_09.wav",
+      "target_bytes": 50904380,
+      "target_sha256": "049f3c72966c66e69c38eeb6fd0824a480f5482c86e9713c0d0c57aabe76d1a8"
+    },
+    {
+      "path": "geometry_readback/geometry_v1_only_ordinary/tracks/07_11.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/phase567/generated/audio/07_11.wav",
+      "target_bytes": 16052444,
+      "target_sha256": "7a17463bfb9d393b955354840196e11fe804523ad1ef51b355e68afb813fd860"
+    },
+    {
+      "path": "geometry_readback/geometry_v1_only_ordinary/tracks/08_07.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/phase34/generated/audio/08_07.wav",
+      "target_bytes": 25540412,
+      "target_sha256": "bf76981012280fa4138943b7bfbd005a808032031c928ac183fdee8f49c0abdf"
+    },
+    {
+      "path": "geometry_readback/geometry_v1_only_ordinary/tracks/09_0B.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/phase34/generated/audio/09_0B.wav",
+      "target_bytes": 14768252,
+      "target_sha256": "5f27967dba583e5b256489b347dcc150a3a88ac5ffe367940869ae3b16d109da"
+    },
+    {
+      "path": "geometry_readback/geometry_v1_only_ordinary/tracks/10_04.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/phase567/generated/audio/10_04.wav",
+      "target_bytes": 12691436,
+      "target_sha256": "d223600f2dabee5a12910715431e91b25fc2a182ae7776f8d6067d36c43030ec"
+    },
+    {
+      "path": "geometry_readback/geometry_v1_only_ordinary/tracks/11_06.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/phase567/generated/audio/11_06.wav",
+      "target_bytes": 38445836,
+      "target_sha256": "2452a5dbb9557915ef5ab11740e3b45437f9947da63494953b67026ec9bf7cf2"
+    },
+    {
+      "path": "geometry_readback/geometry_v1_only_ordinary/tracks/12_0E.wav",
+      "target": "/workspace/scratch/8193d2d3004a/source/phase567/generated/audio/12_0E.wav",
+      "target_bytes": 40750796,
+      "target_sha256": "1abd3936f03199e73ee7f9c4d7dd551cbda9db2dec55685d996b990dbe201b00"
+    }
+  ]
+}

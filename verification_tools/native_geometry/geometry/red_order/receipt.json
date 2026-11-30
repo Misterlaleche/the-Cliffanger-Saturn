@@ -1,0 +1,49 @@
+{
+  "format": "r08-geometry-pinned-host-oracle-v1",
+  "compile_command": [
+    "cc",
+    "-O2",
+    "-std=gnu99",
+    "-DER_TRANSLATE",
+    "-DER34_DISABLE_CPU",
+    "-DER13_OVERLAY_HOST_TEST",
+    "-DER_SCALE_RESIDENT_KERNELS",
+    "-I/dev/shm/cliffanger_r08_8193/geometry/red_order",
+    "-I/dev/shm/cliffanger_r08_8193/r07_source/project/logic",
+    "-I/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/include",
+    "/dev/shm/cliffanger_r08_8193/geometry/red_order/oracle.c",
+    "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/m68k.c",
+    "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/ops_arith.c",
+    "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/ops_bit.c",
+    "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/ops_control.c",
+    "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/ops_logic.c",
+    "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/ops_move.c",
+    "-o",
+    "/dev/shm/cliffanger_r08_8193/geometry/red_order/oracle"
+  ],
+  "run": [
+    "/dev/shm/cliffanger_r08_8193/geometry/red_order/oracle",
+    "smoke"
+  ],
+  "cwd": "/dev/shm/cliffanger_r08_8193/r07_source",
+  "control_source": "/workspace/scratch/5ff592c17efa/performance_recovery/work",
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "mismatch start=002994 variant=0 ccr=31 budget=213 scenario=0 end=0029da/0029da ppc=0029d6/0029d6 ir=3d43/3d43 debt=1/1 sr=2700/2700 fault=a55a1202,0/a55a1202,0 events=18/18\nevent4 got 1/2/195264/00000000 want 1/2/195262/00000000\n",
+  "source_unchanged": true,
+  "copied_inputs_unchanged": true,
+  "inputs_manifest_sha256": "15e0508df9bc05d300213568d846c819c680c58d625e8ab80319c330881c122a",
+  "inputs": {
+    "er_native_geometry.inc": "5014733dad0acd3408c7130020495184498341d12c8f12cdd41845f411248a0e",
+    "oracle.c": "dab176e299c355385d3ee1e5d8b6ef93a2c2a655a107d8da1dfbfaf562e2cd12",
+    "oracle_fast.inc": "5896196a9b07c7def7e3ecbf6d5722b77c0d24e14ed11b8e998cb4f9fdbaa34c",
+    "oracle_board.inc": "69eae7b85df56882f18f9d0ba3e57d3924cdb622a54b0cf81504576e371555f9",
+    "integrated_run.inc": "a1f497432a72bacc12f6fc5e5fb600139763708ace00ee4659157ff6b4309292"
+  },
+  "decoder_sha256": "72c2c28092728e049f242e4afbcdf1065b048fa723cbb7eeaf9d1f42cf3b4ca1",
+  "rom_sha256": "899cda0a02f78a2adca384162d868a86c0523e904f99f68b64bcdab308538ffe",
+  "mutant": "order",
+  "header_sha256": "5014733dad0acd3408c7130020495184498341d12c8f12cdd41845f411248a0e",
+  "oracle_sha256": "dab176e299c355385d3ee1e5d8b6ef93a2c2a655a107d8da1dfbfaf562e2cd12",
+  "native_timing_claim": false
+}

@@ -1,0 +1,123 @@
+{
+  "format": "r06-original-intro-exact-state-v1",
+  "label": "geometry_v1_only",
+  "start": 85,
+  "end": 725,
+  "joined_frames_compared": 640,
+  "different_frames": 0,
+  "first_differences": [],
+  "fixture": "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/cd/BOOT.BIN",
+  "fixture_sha256": "b967533d0c521f20997d6b9fd1c220b0650d5b3e25811aa3bcd713e2ce889da3",
+  "inputs_sha256": "a53e8325b3d23fac01bb42b35ef716c27fd22105285b1823c440fa50be012866",
+  "original_input_rows_verified": 640,
+  "input_source_sha256": "b73d3e9b717be7b00340711eab8f00185135b552680945c0ce2f29e99afb1e93",
+  "binary_sha256": {
+    "baseline": "b92f1b9b9aafa1fa2925cad10fa65e29fdc454a063e549442542aa5a8535edfc",
+    "candidate": "05b3a41b13c9e9dbf4265a498a1a67f714fc4cad0def711633d61e9737093dc0"
+  },
+  "binaries_unchanged": true,
+  "commands": {
+    "baseline": [
+      "/dev/shm/cliffanger_r08_8193/host/boot/geometry_v1_only/baseline/replay",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/cd/BOOT.BIN",
+      "85",
+      "725",
+      "/dev/shm/cliffanger_r08_8193/host/boot/geometry_v1_only/validation/baseline"
+    ],
+    "candidate": [
+      "/dev/shm/cliffanger_r08_8193/host/boot/geometry_v1_only/candidate/replay",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/cd/BOOT.BIN",
+      "85",
+      "725",
+      "/dev/shm/cliffanger_r08_8193/host/boot/geometry_v1_only/validation/candidate"
+    ]
+  },
+  "cwd": "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base",
+  "schema": {
+    "cpu": 146,
+    "cpu_extra": 68,
+    "board": 53336,
+    "ports": 512,
+    "device": 24,
+    "map_dirty": 32,
+    "row_dirty": 16,
+    "pal_dirty": 8,
+    "pal_generation": 4,
+    "raster": 550,
+    "visible_rows": 2048,
+    "board_ram_offset": 32800
+  },
+  "frame_bytes": 56744,
+  "stream_sha256": {
+    "baseline": "c95a0cca53e5367de5821151c2fff411961f0d5f13f7444c8aa87b7449336e0d",
+    "candidate": "c95a0cca53e5367de5821151c2fff411961f0d5f13f7444c8aa87b7449336e0d"
+  },
+  "final_state_sha256": {
+    "baseline": "592b88377609e05d919acf6021304ef76b900f195d84c471d8778a0ee955ad3b",
+    "candidate": "592b88377609e05d919acf6021304ef76b900f195d84c471d8778a0ee955ad3b"
+  },
+  "final_erb_sha256": {
+    "baseline": "a0385d716d72d4d5276e1b51e37af04c470938902b6ecff6361c22e0bb4fc640",
+    "candidate": "a0385d716d72d4d5276e1b51e37af04c470938902b6ecff6361c22e0bb4fc640"
+  },
+  "exit_codes": {
+    "baseline": 0,
+    "candidate": 0
+  },
+  "run_info": {
+    "baseline": {
+      "overlay_active_at_end": true,
+      "terminal_tick": 725
+    },
+    "candidate": {
+      "overlay_active_at_end": true,
+      "terminal_tick": 725,
+      "native_object_groups": {},
+      "native_geometry_groups": {}
+    }
+  },
+  "scene_changes": [
+    {
+      "tick": 86,
+      "mode": 0,
+      "selector": 0,
+      "ordinal4": 0,
+      "script": 0,
+      "ending_scene": null,
+      "active_phase": 0
+    },
+    {
+      "tick": 150,
+      "mode": 0,
+      "selector": 8,
+      "ordinal4": 0,
+      "script": 0,
+      "ending_scene": null,
+      "active_phase": 0
+    },
+    {
+      "tick": 152,
+      "mode": 4,
+      "selector": 8,
+      "ordinal4": 0,
+      "script": 0,
+      "ending_scene": null,
+      "active_phase": 0
+    },
+    {
+      "tick": 154,
+      "mode": 8,
+      "selector": 8,
+      "ordinal4": 0,
+      "script": 0,
+      "ending_scene": null,
+      "active_phase": 1
+    }
+  ],
+  "active_phase_jobs": {
+    "0": 68,
+    "1": 572
+  },
+  "scope": "Portable BOOT.BIN checkpoint and original logic intro inputs only. Complete joined CPU/raw-fault/Board/device/dirty/raster state. Does not execute cold native boot, resident TITLE/SELECT/STARTING, or a continuous campaign.",
+  "passed": true
+}

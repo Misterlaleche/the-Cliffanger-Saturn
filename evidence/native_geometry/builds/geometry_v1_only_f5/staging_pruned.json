@@ -1,0 +1,9 @@
+{
+  "reason": "Original build memory/resource/ISO/CDDA gates passed; all five executable/disc artifact pins and benchmark inputs retained.",
+  "removed": [
+    "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f5/cd",
+    "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f5/tracks",
+    "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f5/tmp",
+    "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f5/game.iso"
+  ]
+}

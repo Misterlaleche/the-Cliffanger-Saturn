@@ -1,0 +1,50 @@
+{
+  "command": [
+    "cc",
+    "-O2",
+    "-std=gnu99",
+    "-DER_TRANSLATE",
+    "-DER34_DISABLE_CPU",
+    "-DER_SCALE_RESIDENT_KERNELS",
+    "-I/dev/shm/cliffanger_r08_8193/object_special/negative_admission_v1",
+    "-I/dev/shm/cliffanger_r08_8193/object_special",
+    "-I/dev/shm/cliffanger_r08_8193/r07_source/project/logic",
+    "-I/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/include",
+    "/dev/shm/cliffanger_r08_8193/object_special/negative_admission_v1/oracle.c",
+    "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/m68k.c",
+    "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/ops_arith.c",
+    "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/ops_bit.c",
+    "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/ops_control.c",
+    "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/ops_logic.c",
+    "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/ops_move.c",
+    "-o",
+    "/dev/shm/cliffanger_r08_8193/object_special/negative_admission_v1/oracle"
+  ],
+  "run": [
+    "/dev/shm/cliffanger_r08_8193/object_special/negative_admission_v1/oracle",
+    "full"
+  ],
+  "cwd": "/dev/shm/cliffanger_r08_8193/r07_source",
+  "control_source": "/workspace/scratch/5ff592c17efa/performance_recovery/work",
+  "gate_source": "/dev/shm/cliffanger_r08_8193/object_special/r07_gate_tree",
+  "compile_returncode": 0,
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "budget overshoot pc=060640\n",
+  "source_unchanged": true,
+  "input_unchanged": true,
+  "inputs_manifest_sha256": "c4e24ed6980da6896e88b2dd2d87d8a2b57b9ec5a3584eb1d1f0286929e5bbdf",
+  "inputs": {
+    "er_native_objects.inc": "78f195f105b7ea8bb03dc372c5f287a3501fc5e0edde778189619f491faea5c4",
+    "oracle.c": "35ec9b85b449765985fe9c7813f5bfe4f26ec1054813505436b7293521d17671",
+    "oracle_fast.inc": "5896196a9b07c7def7e3ecbf6d5722b77c0d24e14ed11b8e998cb4f9fdbaa34c",
+    "oracle_board.inc": "8be9fe182eaa36de30a58433da1b94dc16805d8cba02d5a3cbcf31296e0e1e85",
+    "oracle_context.inc": "ed72d0dc1e517475187f37cc187aa62d25ff6a39d637cb1eb98fa8596b1cec25",
+    "oracle_run.inc": "5b535b48697f3d5a5f73ccaba73931fbbc9607d6a3d468ba7f8f9bc9ae283f7c"
+  },
+  "decoder_sha256": "72c2c28092728e049f242e4afbcdf1065b048fa723cbb7eeaf9d1f42cf3b4ca1",
+  "rom_sha256": "899cda0a02f78a2adca384162d868a86c0523e904f99f68b64bcdab308538ffe",
+  "mutant": "admission",
+  "header_sha256": "78f195f105b7ea8bb03dc372c5f287a3501fc5e0edde778189619f491faea5c4",
+  "oracle_sha256": "35ec9b85b449765985fe9c7813f5bfe4f26ec1054813505436b7293521d17671"
+}

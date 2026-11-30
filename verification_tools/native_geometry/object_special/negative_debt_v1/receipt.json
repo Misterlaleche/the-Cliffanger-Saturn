@@ -1,0 +1,50 @@
+{
+  "command": [
+    "cc",
+    "-O2",
+    "-std=gnu99",
+    "-DER_TRANSLATE",
+    "-DER34_DISABLE_CPU",
+    "-DER_SCALE_RESIDENT_KERNELS",
+    "-I/dev/shm/cliffanger_r08_8193/object_special/negative_debt_v1",
+    "-I/dev/shm/cliffanger_r08_8193/object_special",
+    "-I/dev/shm/cliffanger_r08_8193/r07_source/project/logic",
+    "-I/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/include",
+    "/dev/shm/cliffanger_r08_8193/object_special/negative_debt_v1/oracle.c",
+    "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/m68k.c",
+    "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/ops_arith.c",
+    "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/ops_bit.c",
+    "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/ops_control.c",
+    "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/ops_logic.c",
+    "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/ops_move.c",
+    "-o",
+    "/dev/shm/cliffanger_r08_8193/object_special/negative_debt_v1/oracle"
+  ],
+  "run": [
+    "/dev/shm/cliffanger_r08_8193/object_special/negative_debt_v1/oracle",
+    "smoke"
+  ],
+  "cwd": "/dev/shm/cliffanger_r08_8193/r07_source",
+  "control_source": "/workspace/scratch/5ff592c17efa/performance_recovery/work",
+  "gate_source": "/dev/shm/cliffanger_r08_8193/object_special/r07_gate_tree",
+  "compile_returncode": 0,
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "mismatch start=060640 variant=0 ccr=31 budget=4096 scenario=0 end=00c4ee/00c4f2 ppc=0606cc/00c4ee ir=4e75/4bed debt=3829/3822 sr=2714/2714 events=17/17\nreg5 D=a5850505/a5850505 A=00195200/00195240\n",
+  "source_unchanged": true,
+  "input_unchanged": true,
+  "inputs_manifest_sha256": "2047be3087b71406f0fea4225793ecf0ecaa190a4e6397556c3cb7a5afbb0c1a",
+  "inputs": {
+    "er_native_objects.inc": "ddaf95d58e07c5993bdaa0e8a98f1986876938ada7352a2c20f66a3dec8ffe0b",
+    "oracle.c": "35ec9b85b449765985fe9c7813f5bfe4f26ec1054813505436b7293521d17671",
+    "oracle_fast.inc": "5896196a9b07c7def7e3ecbf6d5722b77c0d24e14ed11b8e998cb4f9fdbaa34c",
+    "oracle_board.inc": "dd78124fa83d29fa90acc96093b3884d8d21531ce1e2896e34a953320d8a9ccc",
+    "oracle_context.inc": "ed72d0dc1e517475187f37cc187aa62d25ff6a39d637cb1eb98fa8596b1cec25",
+    "oracle_run.inc": "5b535b48697f3d5a5f73ccaba73931fbbc9607d6a3d468ba7f8f9bc9ae283f7c"
+  },
+  "decoder_sha256": "72c2c28092728e049f242e4afbcdf1065b048fa723cbb7eeaf9d1f42cf3b4ca1",
+  "rom_sha256": "899cda0a02f78a2adca384162d868a86c0523e904f99f68b64bcdab308538ffe",
+  "mutant": "debt",
+  "header_sha256": "ddaf95d58e07c5993bdaa0e8a98f1986876938ada7352a2c20f66a3dec8ffe0b",
+  "oracle_sha256": "35ec9b85b449765985fe9c7813f5bfe4f26ec1054813505436b7293521d17671"
+}

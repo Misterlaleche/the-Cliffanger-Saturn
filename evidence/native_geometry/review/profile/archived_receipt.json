@@ -1,0 +1,709 @@
+{
+  "format": "r08-independent-archived-profile-review-v1",
+  "passed": true,
+  "script_sha256": "14c2e73fa76f4184840ce597d786eff8186d2df823ff27e1678b19c68596b615",
+  "delivery_index_sha256": "337ee125d5b15188afeab99736f74b452fef7ebf3dfb891f61ce07e35a0126a9",
+  "text_entries_verified": 147,
+  "original_binary_artifacts_verified": 56,
+  "baseline_pins_sha256": "ef2f4be0d8ef6d15adfc6db5b81e828e0ac2c57ae887f3b76f34409da9ed8c2d",
+  "baseline_binary_sha256": "4f425560ccc6f97b98972c27e136d7dd8829d87a68fd4917b4e3faebafb375df",
+  "baseline_receipt_sha256": "42f2cbba4264fcace968c7cf947f5f794f3e5600a366094d10734a15af8b5ec6",
+  "variants": {
+    "r07": {
+      "manifest_sha256": "933bfd33140509a54cd59b810b4eff9a039497d046a5da578c72808af9da477b",
+      "build_receipt_sha256": "3207f3edda012b54f3c606b3eff3ce1595e50402f3ce90e52ac64e79e598d67e",
+      "profile_binary_sha256": "de463e924514d753e76cb3b7e1626b92292b8593d649ef3fda9c70618b5ec683",
+      "source_sha256": {
+        "phase567/cpu/er_local_fast.inc": "28eb8d8972d288370e2e34a9a394a1696c2919dfeb618a58442f33cb68139ba4",
+        "phase567/cpu/er_native_objects.inc": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852"
+      },
+      "archived_states_verified": 1920
+    },
+    "geometry_only_v1": {
+      "manifest_sha256": "de08f820ce487495232e17920b8308f8127fe9070b0e49d0d963d4de7e280f4c",
+      "build_receipt_sha256": "aaa798249f167c15b156ccbb6d09f964304baf1ead985e9d160869f889a57f6f",
+      "profile_binary_sha256": "acd5969794af1106750994643ce8a4c635728d499be35dde620ad655e240b720",
+      "source_sha256": {
+        "phase567/cpu/er_local_fast.inc": "69425d32fb5bf48a7e4b716eac365b5f2104abf354dbb98d774415146a03f3e1",
+        "phase567/cpu/er_native_objects.inc": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+        "phase567/cpu/er_native_geometry.inc": "24924bfc390a50deb86096340d386028573e8e389af2c1b94110ff88489b406e"
+      },
+      "archived_states_verified": 1920
+    },
+    "special_objects_v1": {
+      "manifest_sha256": "66e44319fbba5e778b2afe331190cc644b5fb85887dc86cf0a1987e21e42074d",
+      "build_receipt_sha256": "c8639e7e96bcc71142d9aaac03b5cd6dc98f5323e3a121d529fc76f9dcab81ba",
+      "profile_binary_sha256": "f2cce99ed24f843ca44817d696019b8bdbe873cd5b2bf5b6384b4c470ca3c3a2",
+      "source_sha256": {
+        "phase567/cpu/er_local_fast.inc": "28eb8d8972d288370e2e34a9a394a1696c2919dfeb618a58442f33cb68139ba4",
+        "phase567/cpu/er_native_objects.inc": "9423c3ac3e1090091da6002c9ae40b621c9f5ba102fca4d6257fac548e6e4b58"
+      },
+      "archived_states_verified": 1920
+    },
+    "combined_v1": {
+      "manifest_sha256": "2869ad86a88af473fe03a2baa118d70b964771ed4a414713292b884a34044b0f",
+      "build_receipt_sha256": "f448de87d2ee9675c9938b6f76edb097747e5fb4421b1b307ab38aae3dc0181f",
+      "profile_binary_sha256": "fa3834569427063778a694314664e429b6cd520cdb7b7da9a7d23f55ccc6fc95",
+      "source_sha256": {
+        "phase567/cpu/er_local_fast.inc": "69425d32fb5bf48a7e4b716eac365b5f2104abf354dbb98d774415146a03f3e1",
+        "phase567/cpu/er_native_objects.inc": "9423c3ac3e1090091da6002c9ae40b621c9f5ba102fca4d6257fac548e6e4b58",
+        "phase567/cpu/er_native_geometry.inc": "24924bfc390a50deb86096340d386028573e8e389af2c1b94110ff88489b406e"
+      },
+      "archived_states_verified": 1920
+    }
+  },
+  "selected_geometry_work_deltas": {
+    "5": {
+      "measured_jobs": {
+        "r07": 600,
+        "geometry_only": 600,
+        "delta": 0
+      },
+      "first_pre_step_tick": {
+        "r07": 54422,
+        "geometry_only": 54422,
+        "delta": 0
+      },
+      "end_pre_step_tick_exclusive": {
+        "r07": 55022,
+        "geometry_only": 55022,
+        "delta": 0
+      },
+      "outer_dispatch_calls": {
+        "r07": 272365,
+        "geometry_only": 272365,
+        "delta": 0
+      },
+      "generic_run_calls": {
+        "r07": 65645,
+        "geometry_only": 65645,
+        "delta": 0
+      },
+      "generic_instruction_calls": {
+        "r07": 411431,
+        "geometry_only": 411431,
+        "delta": 0
+      },
+      "generic_instruction_object_region_calls": {
+        "r07": 8091,
+        "geometry_only": 8091,
+        "delta": 0
+      },
+      "generic_instruction_return_0": {
+        "r07": 27181,
+        "geometry_only": 27181,
+        "delta": 0
+      },
+      "generic_instruction_return_1": {
+        "r07": 383050,
+        "geometry_only": 383050,
+        "delta": 0
+      },
+      "generic_instruction_return_2": {
+        "r07": 0,
+        "geometry_only": 0,
+        "delta": 0
+      },
+      "generic_instruction_return_3": {
+        "r07": 1200,
+        "geometry_only": 1200,
+        "delta": 0
+      },
+      "generic_opcode_fetch_words": {
+        "r07": 411431,
+        "geometry_only": 411431,
+        "delta": 0
+      },
+      "generic_extension_fetch_words": {
+        "r07": 332037,
+        "geometry_only": 332037,
+        "delta": 0
+      },
+      "object_region_opcode_fetch_words": {
+        "r07": 8091,
+        "geometry_only": 8091,
+        "delta": 0
+      },
+      "object_region_extension_fetch_words": {
+        "r07": 6922,
+        "geometry_only": 6922,
+        "delta": 0
+      },
+      "ea_resolution_calls": {
+        "r07": 218372,
+        "geometry_only": 218372,
+        "delta": 0
+      },
+      "ea_resolution_success": {
+        "r07": 198400,
+        "geometry_only": 198400,
+        "delta": 0
+      },
+      "ea_resolution_decline": {
+        "r07": 19972,
+        "geometry_only": 19972,
+        "delta": 0
+      },
+      "native_kernel_calls": {
+        "r07": 12168,
+        "geometry_only": 12168,
+        "delta": 0
+      },
+      "native_kernel_declines": {
+        "r07": 8091,
+        "geometry_only": 8091,
+        "delta": 0
+      },
+      "native_kernel_accepts": {
+        "r07": 4077,
+        "geometry_only": 4077,
+        "delta": 0
+      },
+      "native_object_groups": {
+        "r07": 27602,
+        "geometry_only": 27602,
+        "delta": 0
+      },
+      "native_data_read_requests": {
+        "r07": 63825,
+        "geometry_only": 63825,
+        "delta": 0
+      },
+      "native_data_write_requests": {
+        "r07": 35662,
+        "geometry_only": 35662,
+        "delta": 0
+      },
+      "native_data_read_bytes": {
+        "r07": 122022,
+        "geometry_only": 122022,
+        "delta": 0
+      },
+      "native_data_write_bytes": {
+        "r07": 68842,
+        "geometry_only": 68842,
+        "delta": 0
+      },
+      "native_pc_outside_region": {
+        "r07": 0,
+        "geometry_only": 0,
+        "delta": 0
+      },
+      "geometry_region_outer_dispatch_calls": {
+        "r07": 0,
+        "geometry_only": 0,
+        "delta": 0
+      },
+      "geometry_region_generic_run_calls": {
+        "r07": 0,
+        "geometry_only": 0,
+        "delta": 0
+      },
+      "generic_instruction_geometry_region_calls": {
+        "r07": 0,
+        "geometry_only": 0,
+        "delta": 0
+      },
+      "geometry_region_opcode_fetch_words": {
+        "r07": 0,
+        "geometry_only": 0,
+        "delta": 0
+      },
+      "geometry_region_extension_fetch_words": {
+        "r07": 0,
+        "geometry_only": 0,
+        "delta": 0
+      },
+      "native_geometry_kernel_calls": {
+        "r07": 0,
+        "geometry_only": 0,
+        "delta": 0
+      },
+      "native_geometry_kernel_declines": {
+        "r07": 0,
+        "geometry_only": 0,
+        "delta": 0
+      },
+      "native_geometry_kernel_accepts": {
+        "r07": 0,
+        "geometry_only": 0,
+        "delta": 0
+      },
+      "native_geometry_groups": {
+        "r07": 0,
+        "geometry_only": 0,
+        "delta": 0
+      },
+      "native_geometry_data_read_requests": {
+        "r07": 0,
+        "geometry_only": 0,
+        "delta": 0
+      },
+      "native_geometry_data_write_requests": {
+        "r07": 0,
+        "geometry_only": 0,
+        "delta": 0
+      },
+      "native_geometry_data_read_bytes": {
+        "r07": 0,
+        "geometry_only": 0,
+        "delta": 0
+      },
+      "native_geometry_data_write_bytes": {
+        "r07": 0,
+        "geometry_only": 0,
+        "delta": 0
+      },
+      "native_geometry_data_events": {
+        "r07": 0,
+        "geometry_only": 0,
+        "delta": 0
+      },
+      "native_geometry_data_invalid_kinds": {
+        "r07": 0,
+        "geometry_only": 0,
+        "delta": 0
+      },
+      "native_geometry_pc_outside_region": {
+        "r07": 0,
+        "geometry_only": 0,
+        "delta": 0
+      }
+    },
+    "6": {
+      "measured_jobs": {
+        "r07": 600,
+        "geometry_only": 600,
+        "delta": 0
+      },
+      "first_pre_step_tick": {
+        "r07": 68440,
+        "geometry_only": 68440,
+        "delta": 0
+      },
+      "end_pre_step_tick_exclusive": {
+        "r07": 69040,
+        "geometry_only": 69040,
+        "delta": 0
+      },
+      "outer_dispatch_calls": {
+        "r07": 205153,
+        "geometry_only": 205153,
+        "delta": 0
+      },
+      "generic_run_calls": {
+        "r07": 50935,
+        "geometry_only": 50935,
+        "delta": 0
+      },
+      "generic_instruction_calls": {
+        "r07": 560802,
+        "geometry_only": 486921,
+        "delta": -73881
+      },
+      "generic_instruction_object_region_calls": {
+        "r07": 8429,
+        "geometry_only": 8429,
+        "delta": 0
+      },
+      "generic_instruction_return_0": {
+        "r07": 18309,
+        "geometry_only": 18309,
+        "delta": 0
+      },
+      "generic_instruction_return_1": {
+        "r07": 541246,
+        "geometry_only": 467365,
+        "delta": -73881
+      },
+      "generic_instruction_return_2": {
+        "r07": 0,
+        "geometry_only": 0,
+        "delta": 0
+      },
+      "generic_instruction_return_3": {
+        "r07": 1247,
+        "geometry_only": 1247,
+        "delta": 0
+      },
+      "generic_opcode_fetch_words": {
+        "r07": 560802,
+        "geometry_only": 486921,
+        "delta": -73881
+      },
+      "generic_extension_fetch_words": {
+        "r07": 421642,
+        "geometry_only": 379917,
+        "delta": -41725
+      },
+      "object_region_opcode_fetch_words": {
+        "r07": 8429,
+        "geometry_only": 8429,
+        "delta": 0
+      },
+      "object_region_extension_fetch_words": {
+        "r07": 8450,
+        "geometry_only": 8450,
+        "delta": 0
+      },
+      "ea_resolution_calls": {
+        "r07": 288305,
+        "geometry_only": 254197,
+        "delta": -34108
+      },
+      "ea_resolution_success": {
+        "r07": 273807,
+        "geometry_only": 239699,
+        "delta": -34108
+      },
+      "ea_resolution_decline": {
+        "r07": 14498,
+        "geometry_only": 14498,
+        "delta": 0
+      },
+      "native_kernel_calls": {
+        "r07": 12512,
+        "geometry_only": 12512,
+        "delta": 0
+      },
+      "native_kernel_declines": {
+        "r07": 8429,
+        "geometry_only": 8429,
+        "delta": 0
+      },
+      "native_kernel_accepts": {
+        "r07": 4083,
+        "geometry_only": 4083,
+        "delta": 0
+      },
+      "native_object_groups": {
+        "r07": 24982,
+        "geometry_only": 24982,
+        "delta": 0
+      },
+      "native_data_read_requests": {
+        "r07": 59620,
+        "geometry_only": 59620,
+        "delta": 0
+      },
+      "native_data_write_requests": {
+        "r07": 34065,
+        "geometry_only": 34065,
+        "delta": 0
+      },
+      "native_data_read_bytes": {
+        "r07": 113209,
+        "geometry_only": 113209,
+        "delta": 0
+      },
+      "native_data_write_bytes": {
+        "r07": 65261,
+        "geometry_only": 65261,
+        "delta": 0
+      },
+      "native_pc_outside_region": {
+        "r07": 0,
+        "geometry_only": 0,
+        "delta": 0
+      },
+      "geometry_region_outer_dispatch_calls": {
+        "r07": 1562,
+        "geometry_only": 1562,
+        "delta": 0
+      },
+      "geometry_region_generic_run_calls": {
+        "r07": 1562,
+        "geometry_only": 1562,
+        "delta": 0
+      },
+      "generic_instruction_geometry_region_calls": {
+        "r07": 81854,
+        "geometry_only": 7973,
+        "delta": -73881
+      },
+      "geometry_region_opcode_fetch_words": {
+        "r07": 81854,
+        "geometry_only": 7973,
+        "delta": -73881
+      },
+      "geometry_region_extension_fetch_words": {
+        "r07": 47477,
+        "geometry_only": 5752,
+        "delta": -41725
+      },
+      "native_geometry_kernel_calls": {
+        "r07": 0,
+        "geometry_only": 9402,
+        "delta": 9402
+      },
+      "native_geometry_kernel_declines": {
+        "r07": 0,
+        "geometry_only": 7973,
+        "delta": 7973
+      },
+      "native_geometry_kernel_accepts": {
+        "r07": 0,
+        "geometry_only": 1429,
+        "delta": 1429
+      },
+      "native_geometry_groups": {
+        "r07": 0,
+        "geometry_only": 12452,
+        "delta": 12452
+      },
+      "native_geometry_data_read_requests": {
+        "r07": 0,
+        "geometry_only": 25357,
+        "delta": 25357
+      },
+      "native_geometry_data_write_requests": {
+        "r07": 0,
+        "geometry_only": 8240,
+        "delta": 8240
+      },
+      "native_geometry_data_read_bytes": {
+        "r07": 0,
+        "geometry_only": 46509,
+        "delta": 46509
+      },
+      "native_geometry_data_write_bytes": {
+        "r07": 0,
+        "geometry_only": 13341,
+        "delta": 13341
+      },
+      "native_geometry_data_events": {
+        "r07": 0,
+        "geometry_only": 33597,
+        "delta": 33597
+      },
+      "native_geometry_data_invalid_kinds": {
+        "r07": 0,
+        "geometry_only": 0,
+        "delta": 0
+      },
+      "native_geometry_pc_outside_region": {
+        "r07": 0,
+        "geometry_only": 0,
+        "delta": 0
+      }
+    },
+    "7": {
+      "measured_jobs": {
+        "r07": 600,
+        "geometry_only": 600,
+        "delta": 0
+      },
+      "first_pre_step_tick": {
+        "r07": 76241,
+        "geometry_only": 76241,
+        "delta": 0
+      },
+      "end_pre_step_tick_exclusive": {
+        "r07": 76841,
+        "geometry_only": 76841,
+        "delta": 0
+      },
+      "outer_dispatch_calls": {
+        "r07": 280446,
+        "geometry_only": 280446,
+        "delta": 0
+      },
+      "generic_run_calls": {
+        "r07": 80074,
+        "geometry_only": 80074,
+        "delta": 0
+      },
+      "generic_instruction_calls": {
+        "r07": 499477,
+        "geometry_only": 416480,
+        "delta": -82997
+      },
+      "generic_instruction_object_region_calls": {
+        "r07": 25008,
+        "geometry_only": 25008,
+        "delta": 0
+      },
+      "generic_instruction_return_0": {
+        "r07": 51030,
+        "geometry_only": 51030,
+        "delta": 0
+      },
+      "generic_instruction_return_1": {
+        "r07": 446115,
+        "geometry_only": 363118,
+        "delta": -82997
+      },
+      "generic_instruction_return_2": {
+        "r07": 0,
+        "geometry_only": 0,
+        "delta": 0
+      },
+      "generic_instruction_return_3": {
+        "r07": 2332,
+        "geometry_only": 2332,
+        "delta": 0
+      },
+      "generic_opcode_fetch_words": {
+        "r07": 504277,
+        "geometry_only": 421280,
+        "delta": -82997
+      },
+      "generic_extension_fetch_words": {
+        "r07": 357518,
+        "geometry_only": 309782,
+        "delta": -47736
+      },
+      "object_region_opcode_fetch_words": {
+        "r07": 25008,
+        "geometry_only": 25008,
+        "delta": 0
+      },
+      "object_region_extension_fetch_words": {
+        "r07": 18507,
+        "geometry_only": 18507,
+        "delta": 0
+      },
+      "ea_resolution_calls": {
+        "r07": 275644,
+        "geometry_only": 237063,
+        "delta": -38581
+      },
+      "ea_resolution_success": {
+        "r07": 232277,
+        "geometry_only": 193696,
+        "delta": -38581
+      },
+      "ea_resolution_decline": {
+        "r07": 43367,
+        "geometry_only": 43367,
+        "delta": 0
+      },
+      "native_kernel_calls": {
+        "r07": 29155,
+        "geometry_only": 29155,
+        "delta": 0
+      },
+      "native_kernel_declines": {
+        "r07": 25008,
+        "geometry_only": 25008,
+        "delta": 0
+      },
+      "native_kernel_accepts": {
+        "r07": 4147,
+        "geometry_only": 4147,
+        "delta": 0
+      },
+      "native_object_groups": {
+        "r07": 23182,
+        "geometry_only": 23182,
+        "delta": 0
+      },
+      "native_data_read_requests": {
+        "r07": 56952,
+        "geometry_only": 56952,
+        "delta": 0
+      },
+      "native_data_write_requests": {
+        "r07": 33937,
+        "geometry_only": 33937,
+        "delta": 0
+      },
+      "native_data_read_bytes": {
+        "r07": 110130,
+        "geometry_only": 110130,
+        "delta": 0
+      },
+      "native_data_write_bytes": {
+        "r07": 65787,
+        "geometry_only": 65787,
+        "delta": 0
+      },
+      "native_pc_outside_region": {
+        "r07": 0,
+        "geometry_only": 0,
+        "delta": 0
+      },
+      "geometry_region_outer_dispatch_calls": {
+        "r07": 1731,
+        "geometry_only": 1731,
+        "delta": 0
+      },
+      "geometry_region_generic_run_calls": {
+        "r07": 1731,
+        "geometry_only": 1731,
+        "delta": 0
+      },
+      "generic_instruction_geometry_region_calls": {
+        "r07": 92298,
+        "geometry_only": 9301,
+        "delta": -82997
+      },
+      "geometry_region_opcode_fetch_words": {
+        "r07": 92298,
+        "geometry_only": 9301,
+        "delta": -82997
+      },
+      "geometry_region_extension_fetch_words": {
+        "r07": 54594,
+        "geometry_only": 6858,
+        "delta": -47736
+      },
+      "native_geometry_kernel_calls": {
+        "r07": 0,
+        "geometry_only": 10901,
+        "delta": 10901
+      },
+      "native_geometry_kernel_declines": {
+        "r07": 0,
+        "geometry_only": 9301,
+        "delta": 9301
+      },
+      "native_geometry_kernel_accepts": {
+        "r07": 0,
+        "geometry_only": 1600,
+        "delta": 1600
+      },
+      "native_geometry_groups": {
+        "r07": 0,
+        "geometry_only": 13819,
+        "delta": 13819
+      },
+      "native_geometry_data_read_requests": {
+        "r07": 0,
+        "geometry_only": 27598,
+        "delta": 27598
+      },
+      "native_geometry_data_write_requests": {
+        "r07": 0,
+        "geometry_only": 8999,
+        "delta": 8999
+      },
+      "native_geometry_data_read_bytes": {
+        "r07": 0,
+        "geometry_only": 50918,
+        "delta": 50918
+      },
+      "native_geometry_data_write_bytes": {
+        "r07": 0,
+        "geometry_only": 14592,
+        "delta": 14592
+      },
+      "native_geometry_data_events": {
+        "r07": 0,
+        "geometry_only": 36597,
+        "delta": 36597
+      },
+      "native_geometry_data_invalid_kinds": {
+        "r07": 0,
+        "geometry_only": 0,
+        "delta": 0
+      },
+      "native_geometry_pc_outside_region": {
+        "r07": 0,
+        "geometry_only": 0,
+        "delta": 0
+      }
+    }
+  },
+  "scope": "Archived identity, state-pin and counter arithmetic verification. Does not infer SH-2 time."
+}

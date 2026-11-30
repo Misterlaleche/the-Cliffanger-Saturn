@@ -1,0 +1,275 @@
+{
+  "active_kernel_sha256": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+  "active_gate_sha256": "28eb8d8972d288370e2e34a9a394a1696c2919dfeb618a58442f33cb68139ba4",
+  "legacy_buckets": {
+    "060640": 0,
+    "060650": 0,
+    "060660": 0,
+    "060670": 0,
+    "060680": 0,
+    "060690": 0,
+    "0606a0": 0,
+    "0606b0": 0,
+    "0606c0": 0,
+    "0606d0": 0,
+    "0606e0": 0,
+    "0606f0": 0,
+    "060700": 0,
+    "060710": 0,
+    "060720": 0
+  },
+  "profile_rows": {
+    "f5": [],
+    "f6": [],
+    "f7": [
+      {
+        "pc": "060640",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060644",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060646",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060648",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "06064c",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060652",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060656",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "06065a",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060678",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "06067c",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060680",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060682",
+        "calls": "88",
+        "declines": "88",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060688",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "06068c",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060690",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060692",
+        "calls": "21",
+        "declines": "21",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060696",
+        "calls": "21",
+        "declines": "21",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "06069c",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "0606a0",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "0606a2",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "0606a6",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "0606c6",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "0606ca",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "0606cc",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "0606fa",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "0606fe",
+        "calls": "600",
+        "declines": "600",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060700",
+        "calls": "520",
+        "declines": "520",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060702",
+        "calls": "80",
+        "declines": "80",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060706",
+        "calls": "80",
+        "declines": "80",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "06070a",
+        "calls": "80",
+        "declines": "80",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "06070e",
+        "calls": "80",
+        "declines": "80",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060712",
+        "calls": "157",
+        "declines": "157",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060716",
+        "calls": "80",
+        "declines": "80",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "06071e",
+        "calls": "80",
+        "declines": "80",
+        "accepts": "0",
+        "groups": "0"
+      },
+      {
+        "pc": "060722",
+        "calls": "80",
+        "declines": "80",
+        "accepts": "0",
+        "groups": "0"
+      }
+    ]
+  },
+  "f7_total_attempts": 15167,
+  "f7_original_mmio_attempts": 317,
+  "changes_product_source": false
+}

@@ -1,0 +1,50 @@
+{
+  "command": [
+    "cc",
+    "-O2",
+    "-std=gnu99",
+    "-DER_TRANSLATE",
+    "-DER34_DISABLE_CPU",
+    "-DER_SCALE_RESIDENT_KERNELS",
+    "-I/dev/shm/cliffanger_r08_8193/object_special/red_r07_fixed",
+    "-I/dev/shm/cliffanger_r08_8193/object_special",
+    "-I/workspace/scratch/8193d2d3004a/source/project/logic",
+    "-I/workspace/scratch/8193d2d3004a/source/project/logic/core/include",
+    "/dev/shm/cliffanger_r08_8193/object_special/red_r07_fixed/oracle.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/m68k.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_arith.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_bit.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_control.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_logic.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_move.c",
+    "-o",
+    "/dev/shm/cliffanger_r08_8193/object_special/red_r07_fixed/oracle"
+  ],
+  "run": [
+    "/dev/shm/cliffanger_r08_8193/object_special/red_r07_fixed/oracle",
+    "smoke"
+  ],
+  "cwd": "/workspace/scratch/8193d2d3004a/source",
+  "control_source": "/workspace/scratch/5ff592c17efa/performance_recovery/work",
+  "gate_source": "/workspace/scratch/8193d2d3004a/source",
+  "compile_returncode": 1,
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "In file included from /dev/shm/cliffanger_r08_8193/object_special/red_r07_fixed/oracle_context.inc:4,\n                 from /dev/shm/cliffanger_r08_8193/object_special/red_r07_fixed/oracle.c:38:\n/workspace/scratch/8193d2d3004a/source/project/logic/overlay_api.h:46:1: error: static assertion failed: \"SH2 overlay pointers are 32-bit\"\n   46 | _Static_assert(sizeof(void *)==4,\"SH2 overlay pointers are 32-bit\");\n      | ^~~~~~~~~~~~~~\n/workspace/scratch/8193d2d3004a/source/project/logic/overlay_api.h:47:1: error: static assertion failed: \"overlay ABI3 size\"\n   47 | _Static_assert(sizeof(Er13OverlayContext)==ER13_OVERLAY_CONTEXT_BYTES,\"overlay ABI3 size\");\n      | ^~~~~~~~~~~~~~\n/workspace/scratch/8193d2d3004a/source/project/logic/overlay_api.h:49:1: error: static assertion failed: \"overlay Board slot\"\n   49 | _Static_assert(offsetof(Er13OverlayContext,board)==12,\"overlay Board slot\");\n      | ^~~~~~~~~~~~~~\n/workspace/scratch/8193d2d3004a/source/project/logic/overlay_api.h:50:1: error: static assertion failed: \"overlay pages slot\"\n   50 | _Static_assert(offsetof(Er13OverlayContext,pages)==16,\"overlay pages slot\");\n      | ^~~~~~~~~~~~~~\n/workspace/scratch/8193d2d3004a/source/project/logic/overlay_api.h:51:1: error: static assertion failed: \"overlay fetch slow slot\"\n   51 | _Static_assert(offsetof(Er13OverlayContext,rom16)==20,\"overlay fetch slow slot\");\n      | ^~~~~~~~~~~~~~\n/workspace/scratch/8193d2d3004a/source/project/logic/overlay_api.h:52:1: error: static assertion failed: \"overlay byte read slot\"\n   52 | _Static_assert(offsetof(Er13OverlayContext,r1)==24,\"overlay byte read slot\");\n      | ^~~~~~~~~~~~~~\n/workspace/scratch/8193d2d3004a/source/project/logic/overlay_api.h:53:1: error: static assertion failed: \"overlay word read slot\"\n   53 | _Static_assert(offsetof(Er13OverlayContext,r2)==28,\"overlay word read slot\");\n      | ^~~~~~~~~~~~~~\n/workspace/scratch/8193d2d3004a/source/project/logic/overlay_api.h:54:1: error: static assertion failed: \"overlay long read slot\"\n   54 | _Static_assert(offsetof(Er13OverlayContext,r4)==32,\"overlay long read slot\");\n      | ^~~~~~~~~~~~~~\n/workspace/scratch/8193d2d3004a/source/project/logic/overlay_api.h:55:1: error: static assertion failed: \"overlay byte write slot\"\n   55 | _Static_assert(offsetof(Er13OverlayContext,w1)==36,\"overlay byte write slot\");\n      | ^~~~~~~~~~~~~~\n/workspace/scratch/8193d2d3004a/source/project/logic/overlay_api.h:56:1: error: static assertion failed: \"overlay word write slot\"\n   56 | _Static_assert(offsetof(Er13OverlayContext,w2)==40,\"overlay word write slot\");\n      | ^~~~~~~~~~~~~~\n/workspace/scratch/8193d2d3004a/source/project/logic/overlay_api.h:57:1: error: static assertion failed: \"overlay long write slot\"\n   57 | _Static_assert(offsetof(Er13OverlayContext,w4)==44,\"overlay long write slot\");\n      | ^~~~~~~~~~~~~~\n/dev/shm/cliffanger_r08_8193/object_special/red_r07_fixed/oracle.c: In function \u2018check_run\u2019:\n/dev/shm/cliffanger_r08_8193/object_special/red_r07_fixed/oracle.c:244:29: error: assignment to \u2018M68kWaitBusCallback\u2019 {aka \u2018int (*)(struct M68kCpu *, unsigned int,  M68kSize,  _Bool)\u2019} from \u2018int\u2019 makes pointer from integer without a cast [-Wint-conversion]\n  244 |  if(contract==8)cpu.wait_bus=1;\n      |                             ^\n",
+  "source_unchanged": true,
+  "input_unchanged": true,
+  "inputs_manifest_sha256": "05f829a34029c82fa182a2058e6613c1fad83912bff1fc4f20154e9bd8779d6c",
+  "inputs": {
+    "er_native_objects.inc": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+    "oracle.c": "12a23340b9efee83681c30078015d5a5b68eab6177a21f442702f96c6e63e517",
+    "oracle_fast.inc": "5896196a9b07c7def7e3ecbf6d5722b77c0d24e14ed11b8e998cb4f9fdbaa34c",
+    "oracle_board.inc": "69dd1d557918170f0811b5f96757a07c87216233b0936ec14b889f43d7b1256f",
+    "oracle_context.inc": "ed72d0dc1e517475187f37cc187aa62d25ff6a39d637cb1eb98fa8596b1cec25",
+    "oracle_run.inc": "5b535b48697f3d5a5f73ccaba73931fbbc9607d6a3d468ba7f8f9bc9ae283f7c"
+  },
+  "decoder_sha256": "72c2c28092728e049f242e4afbcdf1065b048fa723cbb7eeaf9d1f42cf3b4ca1",
+  "rom_sha256": "899cda0a02f78a2adca384162d868a86c0523e904f99f68b64bcdab308538ffe",
+  "mutant": null,
+  "header_sha256": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+  "oracle_sha256": "12a23340b9efee83681c30078015d5a5b68eab6177a21f442702f96c6e63e517"
+}

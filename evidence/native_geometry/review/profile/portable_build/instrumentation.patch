@@ -1,0 +1,142 @@
+--- variant/phase567/cpu/er567_board.c
++++ diagnostic/phase567/cpu/er567_board.c
+@@ -1,3 +1,4 @@
++#include "/workspace/scratch/8193d2d3004a/repository/verification_tools/native_geometry/post_profile/post_counters.h"
+ /* Add one routing boundary while compiling every frozen Board/core helper
+  * from its original source. Nothing in project/logic is replaced or edited. */
+ #define er_fast er567_frozen_fast
+@@ -14,7 +15,8 @@
+  * therefore resumes the unchanged dispatcher with no guest state retired.
+  * Keep this call present in ER567_DISABLE_CPU builds to measure its overhead. */
+ __attribute__((optimize("Os")))
+-int er_fast(unsigned pc)
++int er_fast(unsigned pc);
++int rp_impl_er_fast(unsigned pc)
+ {
+ #if defined(ER_SATURN) || defined(ER13_OVERLAY_HOST_TEST)
+ #if defined(ER_SCALE_RESIDENT_KERNELS) && !defined(ER567_DISABLE_CPU)
+@@ -30,3 +32,7 @@
+ #endif
+  return er567_frozen_fast(pc);
+ }
++int er_fast(unsigned pc)
++{
++ pp_outer_enter(pc);return rp_impl_er_fast(pc);
++}
+--- variant/phase567/cpu/er_local_fast.inc
++++ diagnostic/phase567/cpu/er_local_fast.inc
+@@ -35,7 +35,9 @@
+ }
+ #define ER09_FETCH16(a) er09_fetch16(a)
+ #else
+-#define ER09_FETCH16(a) ER09_R2(a)
++static inline unsigned pp_generic_fetch(unsigned a)
++{pp_fetch(cpu.pc,a);return ER09_R2(a);}
++#define ER09_FETCH16(a) pp_generic_fetch(a)
+ #endif
+ static const unsigned char er09_sizes[4]={1,2,4,8};
+ 
+@@ -109,6 +111,8 @@
+  * access: 0 address only, 1 read, 2 write. No device access occurs here.
+  */
+ static __attribute__((always_inline)) inline int er10_resolve(Er09Ea *e,unsigned code,unsigned size,
++ unsigned *next,unsigned changed,unsigned changed_value,int access);
++static __attribute__((always_inline)) inline int rp_impl_er10_resolve(Er09Ea *e,unsigned code,unsigned size,
+  unsigned *next,unsigned changed,unsigned changed_value,int access)
+ {
+  unsigned mode=(code>>3)&7u,reg=code&7u,ext,base;
+@@ -150,6 +154,11 @@
+  }
+ checked:
+  return !access || er09_span(e->address,size,access==2);
++}
++static __attribute__((always_inline)) inline int er10_resolve(Er09Ea *e,unsigned code,unsigned size,
++ unsigned *next,unsigned changed,unsigned changed_value,int access)
++{
++ int result=rp_impl_er10_resolve(e,code,size,next,changed,changed_value,access);pp_resolve(result);return result;
+ }
+ /* MOVE with two bus operands must validate both addresses before reading. */
+ static __attribute__((noinline)) int er09_ea(Er09Ea *e,unsigned code,unsigned size,
+@@ -345,7 +354,8 @@
+ }
+ 
+ #include "er_local_forms.inc"
+-static __attribute__((always_inline)) inline int er09_instruction(unsigned pc,unsigned op,unsigned *pending)
++static __attribute__((always_inline)) inline int er09_instruction(unsigned pc,unsigned op,unsigned *pending);
++static __attribute__((always_inline)) inline int rp_impl_er09_instruction(unsigned pc,unsigned op,unsigned *pending)
+ {
+  unsigned next=pc+2,sr=cpu.sr,cost=0;
+  /* Branches use no effective-address fields. Resolve this frequent family
+@@ -698,6 +708,10 @@
+  cpu.pc=next;cpu.ppc=pc;cpu.ir=op;cpu.sr=sr;cpu.cycles_remaining-=cost;
+  return 1;
+ }
++static __attribute__((always_inline)) inline int er09_instruction(unsigned pc,unsigned op,unsigned *pending)
++{
++ pp_generic_instruction_enter(pc);int result=rp_impl_er09_instruction(pc,op,pending);pp_generic_instruction_leave(result);return result;
++}
+ #if (defined(ER_SATURN) || defined(ER13_OVERLAY_HOST_TEST)) && defined(ER_SCALE_RESIDENT_KERNELS) && !defined(ER567_DISABLE_CPU)
+ #define ER_HAVE_NATIVE_OBJECTS 1
+ #include "er_native_objects.inc"
+@@ -714,7 +728,8 @@
+ }
+ 
+ #define ER09_HAVE_RUN 1
+-static __attribute__((noinline,optimize("Os"))) int er09_run(unsigned pc)
++static __attribute__((noinline,optimize("Os"))) int er09_run(unsigned pc);
++static __attribute__((noinline,optimize("Os"))) int rp_impl_er09_run(unsigned pc)
+ {
+  if(!er09_ready(pc))return 0;
+  int progressed=0;
+@@ -765,4 +780,8 @@
+  if(progressed)er09_sync_fault(cpu.ppc,cpu.ir);
+  return progressed;
+ }
+-#endif
++static __attribute__((noinline,optimize("Os"))) int er09_run(unsigned pc)
++{
++ pp_generic_run_enter(pc);return rp_impl_er09_run(pc);
++}
++#endif
+--- variant/phase567/cpu/er_native_objects.inc
++++ diagnostic/phase567/cpu/er_native_objects.inc
+@@ -79,7 +79,8 @@
+ static __attribute__((always_inline)) inline unsigned eno_apeek4(u16 *words,unsigned offset)
+ {return ((unsigned)words[offset>>1]<<16)|words[(offset+2)>>1];}
+ 
+-static __attribute__((noinline,noclone,optimize("Os"))) int er_native_objects(unsigned pc)
++static __attribute__((noinline,noclone,optimize("Os"))) int er_native_objects(unsigned pc);
++static __attribute__((noinline,noclone,optimize("Os"))) int rp_impl_er_native_objects(unsigned pc)
+ {
+  unsigned actor=cpu.a_regs[5].l;
+  if(cpu.pc!=pc||cpu.cycles_remaining<=0||cpu.a_regs[6].l!=0x194000u||
+@@ -360,4 +361,8 @@
+ #undef SUB_LONG
+ #undef MASK_WORD
+ }
++static __attribute__((noinline,noclone,optimize("Os"))) int er_native_objects(unsigned pc)
++{
++ pp_native_before(pc);int result=rp_impl_er_native_objects(pc);pp_native_after(pc,result);return result;
++}
+ #endif
+--- variant/phase567/cpu/er_native_geometry.inc
++++ diagnostic/phase567/cpu/er_native_geometry.inc
+@@ -53,7 +53,8 @@
+  {0x2d64,0x2e3c,0x86,0x72,0x66,0x6b},
+  {0x2e3c,0x2f16,0x88,0x72,0x68,0x6b},
+ };
+-static __attribute__((noinline,noclone,optimize("Os"))) int er_native_geometry(unsigned pc)
++static __attribute__((noinline,noclone,optimize("Os"))) int er_native_geometry(unsigned pc);
++static __attribute__((noinline,noclone,optimize("Os"))) int rp_impl_er_native_geometry(unsigned pc)
+ {
+  unsigned actor=cpu.a_regs[5].l;
+  if(cpu.pc!=pc||cpu.cycles_remaining<=0||cpu.a_regs[6].l!=0x194000u||
+@@ -231,4 +232,8 @@
+ #undef SHIFT_HEIGHT
+  return progress;
+ }
++static __attribute__((noinline,noclone,optimize("Os"))) int er_native_geometry(unsigned pc)
++{
++ pp_geometry_before(pc);int result=rp_impl_er_native_geometry(pc);pp_geometry_after(pc,result);return result;
++}
+ #endif

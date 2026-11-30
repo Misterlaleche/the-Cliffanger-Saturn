@@ -1,0 +1,16 @@
+{
+  "inputs": {
+    "/dev/shm/cliffanger_r08_8193/geometry/er_native_geometry_v1.inc": "24924bfc390a50deb86096340d386028573e8e389af2c1b94110ff88489b406e",
+    "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er_local_fast.inc": "69425d32fb5bf48a7e4b716eac365b5f2104abf354dbb98d774415146a03f3e1",
+    "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er_exact_legacy_membership.inc": "ae451f00b34c96e279faec8f460f077b5306c6574752457a4a3137befa1bc78e",
+    "/dev/shm/cliffanger_r08_8193/geometry/essentials_v1/integrated_run.inc": "a1f497432a72bacc12f6fc5e5fb600139763708ace00ee4659157ff6b4309292",
+    "/dev/shm/cliffanger_r08_8193/geometry/oracle.c": "dab176e299c355385d3ee1e5d8b6ef93a2c2a655a107d8da1dfbfaf562e2cd12"
+  },
+  "nonzero_buckets_in_interval": {
+    "002f10": 32
+  },
+  "head_count": 84,
+  "native_heads_are_legacy_exact": false,
+  "enabled_geometry_gate_and_tail_match_tested_copy_ignoring_whitespace_and_object_hook": true,
+  "gate_note": "Compile-time guards differ by integration context: actual ER_HAVE_NATIVE_GEOMETRY is defined only with Saturn/host-test, resident kernels and !ER567_DISABLE_CPU. Both paths checked here are the enabled branch."
+}

@@ -1,0 +1,93 @@
+{
+  "format": "cliffanger-r08-native-geometry-windows-v1",
+  "performance_control_commit": "808d2ea8141cf960d965a2dd16e493b5a01f7258",
+  "incremental_control_commit": "d15d754d6fb802a9703c6a3c571736f228ae7560",
+  "semantic_reference_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "selected_variant": "geometry_v1_only",
+  "passed": true,
+  "scope": "600 newly presented states after40warmup, Saturn-emulated FRT/VBlank; bounded windows, not whole-phase averages or physical hardware.",
+  "phases": [
+    {
+      "phase": 5,
+      "window": {
+        "warmup_states": 40,
+        "measured_states": 600
+      },
+      "logic_mean_ms": {
+        "control_808d": 43.74,
+        "control_r07": 41.52,
+        "selected_r08": 41.485
+      },
+      "new_presented_states_per_second": {
+        "control_808d": 22.42077655970589,
+        "control_r07": 23.60004159900666,
+        "selected_r08": 23.6155679421639
+      },
+      "logic_reduction_percent_vs_808d": 5.155464106081398,
+      "logic_reduction_percent_vs_r07": 0.08429672447014536,
+      "cadence_increase_percent_vs_808d": 5.328947368421044,
+      "cadence_increase_percent_vs_r07": 0.06578947368420796,
+      "final_erb_sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+      "r07_comparison": "native/geometry_v1_only_f5_vs_r07.json",
+      "global_comparison": "native/geometry_v1_only_f5_vs_808d.json",
+      "native_receipt": "native/geometry_v1_only_f5/benchmark_summary.json",
+      "comparators_passed": true
+    },
+    {
+      "phase": 6,
+      "window": {
+        "warmup_states": 40,
+        "measured_states": 600
+      },
+      "logic_mean_ms": {
+        "control_808d": 41.276666666666664,
+        "control_r07": 39.413333333333334,
+        "selected_r08": 36.86333333333334
+      },
+      "new_presented_states_per_second": {
+        "control_808d": 23.693507110289854,
+        "control_r07": 24.77271447349146,
+        "selected_r08": 26.452220539490884
+      },
+      "logic_reduction_percent_vs_808d": 10.692077848663473,
+      "logic_reduction_percent_vs_r07": 6.469891745602164,
+      "cadence_increase_percent_vs_808d": 11.64333087693441,
+      "cadence_increase_percent_vs_r07": 6.779661016949157,
+      "final_erb_sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+      "r07_comparison": "native/geometry_v1_only_f6_repeat_vs_r07.json",
+      "global_comparison": "native/geometry_v1_only_f6_repeat_vs_808d.json",
+      "native_receipt": "native/geometry_v1_only_f6_repeat/benchmark_summary.json",
+      "comparators_passed": true
+    },
+    {
+      "phase": 7,
+      "window": {
+        "warmup_states": 40,
+        "measured_states": 600
+      },
+      "logic_mean_ms": {
+        "control_808d": 49.29833333333333,
+        "control_r07": 48.06666666666667,
+        "selected_r08": 45.513333333333335
+      },
+      "new_presented_states_per_second": {
+        "control_808d": 19.930962394274918,
+        "control_r07": 20.430087235110488,
+        "selected_r08": 21.55895692017365
+      },
+      "logic_reduction_percent_vs_808d": 7.677744345650628,
+      "logic_reduction_percent_vs_r07": 5.3120665742025,
+      "cadence_increase_percent_vs_808d": 8.168168168168165,
+      "cadence_increase_percent_vs_r07": 5.525525525525521,
+      "final_erb_sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+      "r07_comparison": "native/geometry_v1_only_f7_vs_r07.json",
+      "global_comparison": "native/geometry_v1_only_f7_vs_808d.json",
+      "native_receipt": "native/geometry_v1_only_f7/benchmark_summary.json",
+      "comparators_passed": true
+    }
+  ],
+  "f5_qualification": "No geometry attempts or groups in this window; the tiny R07 difference is not credited to executing geometry.",
+  "f6_retry": "native/f6_retry_identity.json",
+  "continuous_native_campaign": false,
+  "physical_saturn_tested": false
+}

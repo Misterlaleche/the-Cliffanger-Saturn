@@ -1,0 +1,85 @@
+{
+  "format": "cliffanger-r08-final-delivery-closure-v1",
+  "passed": true,
+  "timestamp_utc": "2026-11-30T13:40:10.001927+00:00",
+  "selected_variant": "geometry_v1_only",
+  "controls": {
+    "performance_control_commit": "808d2ea8141cf960d965a2dd16e493b5a01f7258",
+    "incremental_control_commit": "d15d754d6fb802a9703c6a3c571736f228ae7560",
+    "semantic_reference_commit": "9d0293255f759e2ef538429827c405714d16f093"
+  },
+  "checks": {
+    "cumulative_source_files": 47,
+    "selected_code_matches_active_source_and_changes": true,
+    "host_states_exact": 11720,
+    "original_tests_verified_unique": 193,
+    "original_initial_suite_passed": false,
+    "reported_test_executions": 195,
+    "contract_configurations": [
+      7,
+      3,
+      3
+    ],
+    "disabled_states_exact": 1920,
+    "native_comparators_passed": 6,
+    "failed_f6_excluded_and_unchanged_retry_verified": true,
+    "ordinary_artifacts_hashes_match": true,
+    "ordinary_memory_passed": true,
+    "ordinary_cold_boot_to_f1_only": true,
+    "binary_archives_verified": 2,
+    "relative_document_links_resolve": 38,
+    "control_refs_unchanged": true
+  },
+  "inputs_sha256": {
+    "evidence/native_geometry/adoption.json": "cddd7946afc20d594eba7c1c9e9120be3fdba8678d39a3bc7c625d70dfacf7f1",
+    "CHANGES_SHA256.json": "634a87b42395225b9b7284ff7abf9b8c64808eef8373f21628c3c5fa1e960a88",
+    "NATIVE_GEOMETRY_FILES_SHA256.json": "64f7dd2ee9918f3863b30b0d7a240cbdc363b02f92a1be56f13ba446600ddfa2",
+    "evidence/native_geometry/final_validation/FINAL_VALIDATION.json": "5a40917b9d452b04dc2dc515c24ab7d17e77251b0f22217f75cee043a12c06f3",
+    "evidence/native_geometry/final_validation/RECONCILED_ORIGINAL_TESTS.json": "85791801d0411ad7a2de08a2c03779e38abe6dfa8f0571116635b115b90fbbe2",
+    "evidence/native_geometry/host/geometry_v1_only_windows/summary.json": "5f9e4c26cb78a4bb6ed231263d63d8ea959d925bf1c0e55082184620b66b9556",
+    "evidence/native_geometry/host/geometry_v1_only_early/summary.json": "802bac9536f3f2403a7d38f4cdd44d558347b870db80a31132bedcd7c82296f7",
+    "evidence/native_geometry/host/boot/geometry_v1_only/validation/validation.json": "6f61b246d8dc419126358c0101d5f46551fb87d2f13e4a611b094e528c100a11",
+    "evidence/native_geometry/native_windows.json": "fb3a0ad1062307fc8a1bd4722c6bfd53d84ae182787b62cf8fa16d73d3f73186",
+    "evidence/native_geometry/review/native/NATIVE_AUDIT.json": "0ff805fecb91b416ce26aa6a2e7d50bb59cae17eecc278d7eb199aefb4d64efe",
+    "evidence/native_geometry/native/geometry_v1_only_f5_vs_r07.json": "f87aaa892557ff917a6d4debe527874a9a0db2e3fec09b7bece98a1e8006df7c",
+    "evidence/native_geometry/native/geometry_v1_only_f5_vs_808d.json": "d87f21b89d3a847cc960336d1c1049edc1f8179fb1aba19f42b8230a99be96e5",
+    "evidence/native_geometry/native/geometry_v1_only_f6_repeat_vs_r07.json": "a6b9f5f6220ae1ba7759e3760d230f31da9572fb8786f71f385703acdd5bafe9",
+    "evidence/native_geometry/native/geometry_v1_only_f6_repeat_vs_808d.json": "0535a300027910d7f33cb9b62f92398227e6e73237dac8770992ca8ac5ab84fd",
+    "evidence/native_geometry/native/geometry_v1_only_f7_vs_r07.json": "03c0dcb399e8d64fb611256ea7667d1ea9702753151d60971d4dceb9e40219db",
+    "evidence/native_geometry/native/geometry_v1_only_f7_vs_808d.json": "83262ffd59186095ad4aaf1b55e457527bd09c23e2cd9190efb9cdbc6ffd41d0",
+    "evidence/native_geometry/native/f6_retry_identity.json": "cf97886bd728d3e6b2213cf4d2ed43132f4345c8147ae1ebc91f837b84d836be",
+    "evidence/native_geometry/delivery/BINARY_SPEC.json": "89484274541a14a4177d0f063c71fa5fd5fb5033cf23a067dfd031eb394851bb",
+    "evidence/native_geometry/delivery/RECEIPT.json": "c9168f3ba326535c6bb81f065ea2fdf0c396208c5b010c68ce7b4b47caecfa63",
+    "README_NATIVE_GEOMETRY.md": "ba77c93a53923dc1c6f5bb1626849afa2c3ca5727b4b3227e4f4392b56cd5506",
+    "evidence/native_geometry/COST_ATTRIBUTION.md": "f65bff1685fc1602cbc248ffab623f9bb52dcd7cca75de306fb2ee63eac7e5cd",
+    "verification_tools/native_geometry/README.md": "03e197db6c91fc3687c0fe96d7238673fbd61efcf2154a5005d8f7ed3527da1b",
+    "verification_tools/native_geometry/post_profile/README.md": "c2facaab419866344c38b3d9836082d2e75946aaf5c572554fbc8c15b90ff88c",
+    "verification_tools/native_geometry/contract/README.md": "d9c3a738f6052627c9d8792f13f9288e0c01f3548b872915e3cad8f377bd1526",
+    "evidence/native_geometry/final_validation/README.md": "90852056876d3422e8aa3319bd0c01012bce725c88f62691b82897185d1cdacf"
+  },
+  "archives": [
+    {
+      "filename": "Cliffanger_R08_geometry_disc.zip",
+      "bytes": 204130130,
+      "sha256": "27dd3ecd3c52a00199f6565afcc716a78a0fa54e00788fec73a4537e1454f0ce",
+      "members": 6,
+      "crc_verified": true,
+      "payload_sha256_verified_after_compression": true
+    },
+    {
+      "filename": "Cliffanger_R08_geometry_verification.zip",
+      "bytes": 31152807,
+      "sha256": "8cdc5a2a1eea36b3457d5b09ccc048cc73566984daf449543a09cf1954b80143",
+      "members": 218,
+      "crc_verified": true,
+      "payload_sha256_verified_after_compression": true
+    }
+  ],
+  "limits": [
+    "No new continuous native full campaign",
+    "No physical Saturn test",
+    "No new F2/F3/F4 native performance/CD measurements",
+    "53–55 new states per second target not achieved"
+  ],
+  "scope": "Final artifact identity and receipt reconciliation, not additional emulation or a rerun of tests. Publication and Library upload receipts are outside this commit to avoid self-referential hashes."
+}

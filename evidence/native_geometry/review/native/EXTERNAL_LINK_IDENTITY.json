@@ -1,0 +1,583 @@
+{
+  "scope": "Actual linked external bootstrap objects, compiler and linker, compared with independently preserved control inputs.",
+  "passed": true,
+  "inputs": {
+    "sdk/Compiler/LINUX/bin/sh-none-elf-gcc-8.2.0": {
+      "bytes": 1220992,
+      "sha256": "02e24e5ebc1bed33b47138f51491812156c4fc66fd10b85ccd37485de48d75f1",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/sdk/Compiler/LINUX/bin/sh-none-elf-gcc-8.2.0",
+          "sha256": "02e24e5ebc1bed33b47138f51491812156c4fc66fd10b85ccd37485de48d75f1",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/sdk/Compiler/LINUX/bin/sh-none-elf-gcc-8.2.0",
+          "sha256": "02e24e5ebc1bed33b47138f51491812156c4fc66fd10b85ccd37485de48d75f1",
+          "passed": true
+        }
+      }
+    },
+    "linker/jo.linker": {
+      "bytes": 2621,
+      "sha256": "17756bbd217d4d21a1148e092f99f0b0a78834d54d7ba75c2ef64d6edd0efd90",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/linker/jo.linker",
+          "sha256": "17756bbd217d4d21a1148e092f99f0b0a78834d54d7ba75c2ef64d6edd0efd90",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/linker/jo.linker",
+          "sha256": "17756bbd217d4d21a1148e092f99f0b0a78834d54d7ba75c2ef64d6edd0efd90",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/start.o": {
+      "bytes": 1300,
+      "sha256": "faa513568b71b4ae30f660506af72e9703852600905a680fb365166855192b38",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/start.o",
+          "sha256": "faa513568b71b4ae30f660506af72e9703852600905a680fb365166855192b38",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/start.o",
+          "sha256": "faa513568b71b4ae30f660506af72e9703852600905a680fb365166855192b38",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/link_warnings.o": {
+      "bytes": 8780,
+      "sha256": "1c033a20d2e854d194e7080e5ae33db9c5d456aaa944867da332427f69beae8a",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/link_warnings.o",
+          "sha256": "1c033a20d2e854d194e7080e5ae33db9c5d456aaa944867da332427f69beae8a",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/link_warnings.o",
+          "sha256": "1c033a20d2e854d194e7080e5ae33db9c5d456aaa944867da332427f69beae8a",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/backup.o": {
+      "bytes": 60368,
+      "sha256": "1a0729b447d254664ff10507fa74bff3723cdfda107ba962e57c7c70a570e351",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/backup.o",
+          "sha256": "1a0729b447d254664ff10507fa74bff3723cdfda107ba962e57c7c70a570e351",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/backup.o",
+          "sha256": "1a0729b447d254664ff10507fa74bff3723cdfda107ba962e57c7c70a570e351",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/serial.o": {
+      "bytes": 8188,
+      "sha256": "d54abb356a019724869bd234bb3d7b7ec17b7ad03a6f8ea69d5e95bd56b728c8",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/serial.o",
+          "sha256": "d54abb356a019724869bd234bb3d7b7ec17b7ad03a6f8ea69d5e95bd56b728c8",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/serial.o",
+          "sha256": "d54abb356a019724869bd234bb3d7b7ec17b7ad03a6f8ea69d5e95bd56b728c8",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/vcd_card.o": {
+      "bytes": 4756,
+      "sha256": "66311ece5ec52efe5741cccf9a7a4b3b33769cf904c3309a5c0d0155c9399bc6",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/vcd_card.o",
+          "sha256": "66311ece5ec52efe5741cccf9a7a4b3b33769cf904c3309a5c0d0155c9399bc6",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/vcd_card.o",
+          "sha256": "66311ece5ec52efe5741cccf9a7a4b3b33769cf904c3309a5c0d0155c9399bc6",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/software_renderer.o": {
+      "bytes": 74148,
+      "sha256": "17ba3fe258ff618584657318aaaabe9cbaf4997a783e3d006c75719a6631e5a6",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/software_renderer.o",
+          "sha256": "17ba3fe258ff618584657318aaaabe9cbaf4997a783e3d006c75719a6631e5a6",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/software_renderer.o",
+          "sha256": "17ba3fe258ff618584657318aaaabe9cbaf4997a783e3d006c75719a6631e5a6",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/voxel.o": {
+      "bytes": 25972,
+      "sha256": "016f19bccff582da2dcd3c52fb55f434d92f482c1ca85b29774b55ecbadf9fb1",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/voxel.o",
+          "sha256": "016f19bccff582da2dcd3c52fb55f434d92f482c1ca85b29774b55ecbadf9fb1",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/voxel.o",
+          "sha256": "016f19bccff582da2dcd3c52fb55f434d92f482c1ca85b29774b55ecbadf9fb1",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/level.o": {
+      "bytes": 39356,
+      "sha256": "e68a050154a1ee3a08409ada1a553b275f0ef1f74ee03dca9ac87d014fb2c3a2",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/level.o",
+          "sha256": "e68a050154a1ee3a08409ada1a553b275f0ef1f74ee03dca9ac87d014fb2c3a2",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/level.o",
+          "sha256": "e68a050154a1ee3a08409ada1a553b275f0ef1f74ee03dca9ac87d014fb2c3a2",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/entity.o": {
+      "bytes": 1796,
+      "sha256": "38080c21107af2093c8f73387522d0539656a7bb786f83ca37f438091f5aaf50",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/entity.o",
+          "sha256": "38080c21107af2093c8f73387522d0539656a7bb786f83ca37f438091f5aaf50",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/entity.o",
+          "sha256": "38080c21107af2093c8f73387522d0539656a7bb786f83ca37f438091f5aaf50",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/cell.o": {
+      "bytes": 1796,
+      "sha256": "3218253e2270f2ae16563599564914fd0a957f88724e874f772ba39b797fe102",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/cell.o",
+          "sha256": "3218253e2270f2ae16563599564914fd0a957f88724e874f772ba39b797fe102",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/cell.o",
+          "sha256": "3218253e2270f2ae16563599564914fd0a957f88724e874f772ba39b797fe102",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/weapon.o": {
+      "bytes": 27040,
+      "sha256": "feedc6ef15e9c37d6d3180e8971b355d40d0969c30b784aa030bb17eebde3373",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/weapon.o",
+          "sha256": "feedc6ef15e9c37d6d3180e8971b355d40d0969c30b784aa030bb17eebde3373",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/weapon.o",
+          "sha256": "feedc6ef15e9c37d6d3180e8971b355d40d0969c30b784aa030bb17eebde3373",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/vehicle.o": {
+      "bytes": 1796,
+      "sha256": "1ab7bc77f751441aee1663271aae1a4185b27b07cf57ecde9614250bda0d2d90",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/vehicle.o",
+          "sha256": "1ab7bc77f751441aee1663271aae1a4185b27b07cf57ecde9614250bda0d2d90",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/vehicle.o",
+          "sha256": "1ab7bc77f751441aee1663271aae1a4185b27b07cf57ecde9614250bda0d2d90",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/mode7.o": {
+      "bytes": 19284,
+      "sha256": "9756e47e0958b81d747916b60a5b5bbcddd0f36fbffde7f9cc881c63ff37d916",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/mode7.o",
+          "sha256": "9756e47e0958b81d747916b60a5b5bbcddd0f36fbffde7f9cc881c63ff37d916",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/mode7.o",
+          "sha256": "9756e47e0958b81d747916b60a5b5bbcddd0f36fbffde7f9cc881c63ff37d916",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/slave.o": {
+      "bytes": 26164,
+      "sha256": "bca15ac72eb0b554dce0c32c55250e0d5165ce750aaacf3c9af7fe97775d21d0",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/slave.o",
+          "sha256": "bca15ac72eb0b554dce0c32c55250e0d5165ce750aaacf3c9af7fe97775d21d0",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/slave.o",
+          "sha256": "bca15ac72eb0b554dce0c32c55250e0d5165ce750aaacf3c9af7fe97775d21d0",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/font.o": {
+      "bytes": 18952,
+      "sha256": "e0fa97c98bb889d58a829cc5f651b6a8f5aca79f93c74389ddc82fe5023fe8bf",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/font.o",
+          "sha256": "e0fa97c98bb889d58a829cc5f651b6a8f5aca79f93c74389ddc82fe5023fe8bf",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/font.o",
+          "sha256": "e0fa97c98bb889d58a829cc5f651b6a8f5aca79f93c74389ddc82fe5023fe8bf",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/input.o": {
+      "bytes": 24620,
+      "sha256": "a78ef282100303f335fdb9414730e7cb59e7e5a2c04d459a28f9e5b4e3f96d73",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/input.o",
+          "sha256": "a78ef282100303f335fdb9414730e7cb59e7e5a2c04d459a28f9e5b4e3f96d73",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/input.o",
+          "sha256": "a78ef282100303f335fdb9414730e7cb59e7e5a2c04d459a28f9e5b4e3f96d73",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/physics.o": {
+      "bytes": 1796,
+      "sha256": "aa7507b0899215ca30216ecd4a51b02ca5856135f8feb5d745a1f13ebfb783cf",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/physics.o",
+          "sha256": "aa7507b0899215ca30216ecd4a51b02ca5856135f8feb5d745a1f13ebfb783cf",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/physics.o",
+          "sha256": "aa7507b0899215ca30216ecd4a51b02ca5856135f8feb5d745a1f13ebfb783cf",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/core.o": {
+      "bytes": 46364,
+      "sha256": "4bb323ab2257e5edfb12ab90010fdb031de5a522ff731ec3e2f6e7a895816e52",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/core.o",
+          "sha256": "4bb323ab2257e5edfb12ab90010fdb031de5a522ff731ec3e2f6e7a895816e52",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/core.o",
+          "sha256": "4bb323ab2257e5edfb12ab90010fdb031de5a522ff731ec3e2f6e7a895816e52",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/math.o": {
+      "bytes": 150188,
+      "sha256": "1d8607ab3db39c871088f7d6207f45c6897eb4e9014e37474c5cce8c22078bd4",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/math.o",
+          "sha256": "1d8607ab3db39c871088f7d6207f45c6897eb4e9014e37474c5cce8c22078bd4",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/math.o",
+          "sha256": "1d8607ab3db39c871088f7d6207f45c6897eb4e9014e37474c5cce8c22078bd4",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/malloc.o": {
+      "bytes": 16652,
+      "sha256": "29e018cff44268d63eebd388667de837318ceb5195c48f70942d3d5efe343f07",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/malloc.o",
+          "sha256": "29e018cff44268d63eebd388667de837318ceb5195c48f70942d3d5efe343f07",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/malloc.o",
+          "sha256": "29e018cff44268d63eebd388667de837318ceb5195c48f70942d3d5efe343f07",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/tools.o": {
+      "bytes": 57248,
+      "sha256": "f88f1f91972209032ef5b23817b34fa16d65a501d6830ce89e2edca7e708d25c",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/tools.o",
+          "sha256": "f88f1f91972209032ef5b23817b34fa16d65a501d6830ce89e2edca7e708d25c",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/tools.o",
+          "sha256": "f88f1f91972209032ef5b23817b34fa16d65a501d6830ce89e2edca7e708d25c",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/palette.o": {
+      "bytes": 9152,
+      "sha256": "4b10ad9b6d3ecfef78a1b848e6490a9a468732aa6456c47af6c98df0789ec783",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/palette.o",
+          "sha256": "4b10ad9b6d3ecfef78a1b848e6490a9a468732aa6456c47af6c98df0789ec783",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/palette.o",
+          "sha256": "4b10ad9b6d3ecfef78a1b848e6490a9a468732aa6456c47af6c98df0789ec783",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/sprites.o": {
+      "bytes": 62184,
+      "sha256": "86fe625d8a104e4813a44808d1f3e30114a241eade9ef501ccf747d80cc43995",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/sprites.o",
+          "sha256": "86fe625d8a104e4813a44808d1f3e30114a241eade9ef501ccf747d80cc43995",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/sprites.o",
+          "sha256": "86fe625d8a104e4813a44808d1f3e30114a241eade9ef501ccf747d80cc43995",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/map.o": {
+      "bytes": 59196,
+      "sha256": "02c5a3fc6138140800e97bf65d4fe6c183d8d61614863545019df508ae124b77",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/map.o",
+          "sha256": "02c5a3fc6138140800e97bf65d4fe6c183d8d61614863545019df508ae124b77",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/map.o",
+          "sha256": "02c5a3fc6138140800e97bf65d4fe6c183d8d61614863545019df508ae124b77",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/list.o": {
+      "bytes": 12540,
+      "sha256": "f405a1d30b79845557f1d6e26b3017b5ee2c83042847bad1b9ccc4b597496975",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/list.o",
+          "sha256": "f405a1d30b79845557f1d6e26b3017b5ee2c83042847bad1b9ccc4b597496975",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/list.o",
+          "sha256": "f405a1d30b79845557f1d6e26b3017b5ee2c83042847bad1b9ccc4b597496975",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/sprite_animator.o": {
+      "bytes": 14032,
+      "sha256": "db0c06a02244b7905ef23314a6c3906e75d3b01ebb79c7fbabfc9f3aa9cd2851",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/sprite_animator.o",
+          "sha256": "db0c06a02244b7905ef23314a6c3906e75d3b01ebb79c7fbabfc9f3aa9cd2851",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/sprite_animator.o",
+          "sha256": "db0c06a02244b7905ef23314a6c3906e75d3b01ebb79c7fbabfc9f3aa9cd2851",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/image.o": {
+      "bytes": 25140,
+      "sha256": "d2b94406d245898aed64f2d18c7d4d9b811423494b65dd4e90bb06bd7735fc9d",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/image.o",
+          "sha256": "d2b94406d245898aed64f2d18c7d4d9b811423494b65dd4e90bb06bd7735fc9d",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/image.o",
+          "sha256": "d2b94406d245898aed64f2d18c7d4d9b811423494b65dd4e90bb06bd7735fc9d",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/vdp2.o": {
+      "bytes": 267684,
+      "sha256": "2cc50e0604c99d9cbe6495272c304ce37d6fa3958d5aca26ccbe1d6393bdf373",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/vdp2.o",
+          "sha256": "2cc50e0604c99d9cbe6495272c304ce37d6fa3958d5aca26ccbe1d6393bdf373",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/vdp2.o",
+          "sha256": "2cc50e0604c99d9cbe6495272c304ce37d6fa3958d5aca26ccbe1d6393bdf373",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/time.o": {
+      "bytes": 11184,
+      "sha256": "f5906693efda34105e5c760f4dc40c50766dfc93d28863cc1cfb46713f5e2efe",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/time.o",
+          "sha256": "f5906693efda34105e5c760f4dc40c50766dfc93d28863cc1cfb46713f5e2efe",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/time.o",
+          "sha256": "f5906693efda34105e5c760f4dc40c50766dfc93d28863cc1cfb46713f5e2efe",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/vdp1_command_pipeline.o": {
+      "bytes": 122768,
+      "sha256": "ba86f46c00a49121ea18b3d3fc76b30c98ac6e2c6becb8eaac658167ebf54985",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/vdp1_command_pipeline.o",
+          "sha256": "ba86f46c00a49121ea18b3d3fc76b30c98ac6e2c6becb8eaac658167ebf54985",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/vdp1_command_pipeline.o",
+          "sha256": "ba86f46c00a49121ea18b3d3fc76b30c98ac6e2c6becb8eaac658167ebf54985",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/vdp2_malloc.o": {
+      "bytes": 25476,
+      "sha256": "a233355b10e8eb867a2d7e6da90781c0513a411adc6cf65935ed4b0fd3939e9d",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/vdp2_malloc.o",
+          "sha256": "a233355b10e8eb867a2d7e6da90781c0513a411adc6cf65935ed4b0fd3939e9d",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/vdp2_malloc.o",
+          "sha256": "a233355b10e8eb867a2d7e6da90781c0513a411adc6cf65935ed4b0fd3939e9d",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/smpc.o": {
+      "bytes": 40604,
+      "sha256": "ae2c32c267b38c81146b7124b30a28f4bf33c3968e2694950833e4a558e7419a",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/smpc.o",
+          "sha256": "ae2c32c267b38c81146b7124b30a28f4bf33c3968e2694950833e4a558e7419a",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/smpc.o",
+          "sha256": "ae2c32c267b38c81146b7124b30a28f4bf33c3968e2694950833e4a558e7419a",
+          "passed": true
+        }
+      }
+    },
+    "bootstrap/sdk/jo_engine/dsp.o": {
+      "bytes": 6096,
+      "sha256": "5e9dc67bd3231a6ee3df43257043aee2dbc7750b11e2cbe37e8d850a2de7307d",
+      "controls": {
+        "r07": {
+          "path": "/dev/shm/cliffanger_r08_8193/r07_source/bootstrap/sdk/jo_engine/dsp.o",
+          "sha256": "5e9dc67bd3231a6ee3df43257043aee2dbc7750b11e2cbe37e8d850a2de7307d",
+          "passed": true
+        },
+        "control808d": {
+          "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/bootstrap/sdk/jo_engine/dsp.o",
+          "sha256": "5e9dc67bd3231a6ee3df43257043aee2dbc7750b11e2cbe37e8d850a2de7307d",
+          "passed": true
+        }
+      }
+    }
+  },
+  "original_objcopy": {
+    "path": "/workspace/scratch/8193d2d3004a/source/sdk/Compiler/LINUX/bin/sh-none-elf-objcopy",
+    "sha256": "63856f30ea7fc230f3eda28a71549c460166feecfa87701ce0df9beef1ffe6a9",
+    "controls": {
+      "r07": {
+        "path": "/dev/shm/cliffanger_r08_8193/r07_source/sdk/Compiler/LINUX/bin/sh-none-elf-objcopy",
+        "sha256": "63856f30ea7fc230f3eda28a71549c460166feecfa87701ce0df9beef1ffe6a9",
+        "passed": true
+      },
+      "control808d": {
+        "path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/sdk/Compiler/LINUX/bin/sh-none-elf-objcopy",
+        "sha256": "63856f30ea7fc230f3eda28a71549c460166feecfa87701ce0df9beef1ffe6a9",
+        "passed": true
+      }
+    }
+  },
+  "geometry_selected_external_link_inputs_identical_to_combined": true
+}

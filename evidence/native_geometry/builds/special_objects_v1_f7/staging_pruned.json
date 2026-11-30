@@ -1,0 +1,21 @@
+{
+  "reason": "Reproducible disc staging after original build readbacks and native comparison passed; BIN/CUE/ELF/raw/map, receipts and resources retained.",
+  "removed": [
+    {
+      "path": "/dev/shm/cliffanger_r08_8193/builds/special_objects_v1_f7/cd",
+      "logical_bytes": 35138400
+    },
+    {
+      "path": "/dev/shm/cliffanger_r08_8193/builds/special_objects_v1_f7/tracks",
+      "logical_bytes": 239991552
+    },
+    {
+      "path": "/dev/shm/cliffanger_r08_8193/builds/special_objects_v1_f7/tmp",
+      "logical_bytes": 3990816
+    },
+    {
+      "path": "/dev/shm/cliffanger_r08_8193/builds/special_objects_v1_f7/game.iso",
+      "logical_bytes": 35543040
+    }
+  ]
+}

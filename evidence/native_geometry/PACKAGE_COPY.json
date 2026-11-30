@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "packages": [
+    {
+      "package": "verification_tools/native_geometry/object_special",
+      "manifest": "ARTIFACTS_SHA256.json",
+      "manifest_sha256": "1c4a6958ecfb5a9b45dbad299dab8219c3cebf24c9a114f8ccd01e6f6cd7768a",
+      "verified_files": 157,
+      "copied_bytes": 1175141
+    },
+    {
+      "package": "verification_tools/native_geometry/geometry",
+      "manifest": "PACKAGE_SHA256.json",
+      "manifest_sha256": "2606d5a79efbe7d14888d141d674f7b8ed91b1e70894e9d627c366f356e581de",
+      "verified_files": 100,
+      "copied_bytes": 842073
+    }
+  ]
+}

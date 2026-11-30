@@ -1,0 +1,23 @@
+{
+  "manifest": "/workspace/scratch/8193d2d3004a/repository/NATIVE_REGIONS_FILES_SHA256.json",
+  "manifest_sha256": "f0a0720ed1830a8eb16eaf4426cda8e92ac0e4e9d87ed48239c7532cfd4077b2",
+  "verified": [
+    {
+      "path": "phase567/cpu/er_local_fast.inc",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er_local_fast.inc",
+      "expected": "28eb8d8972d288370e2e34a9a394a1696c2919dfeb618a58442f33cb68139ba4",
+      "actual": "28eb8d8972d288370e2e34a9a394a1696c2919dfeb618a58442f33cb68139ba4",
+      "expected_bytes": 29980,
+      "actual_bytes": 29980
+    },
+    {
+      "path": "phase567/cpu/er_native_objects.inc",
+      "source_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er_native_objects.inc",
+      "expected": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+      "actual": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+      "expected_bytes": 21162,
+      "actual_bytes": 21162
+    }
+  ],
+  "differences": []
+}

@@ -1,0 +1,5856 @@
+{
+  "format": "r06-early-complete-state-window-v1",
+  "name": "credits_middle",
+  "start": 87712,
+  "end": 88352,
+  "joined_frames": 640,
+  "required_active_phases": [],
+  "observed_active_phase_jobs": {
+    "0": 640
+  },
+  "required_phases_observed": true,
+  "fixture": "evidence/r03/route/87712_state.erb",
+  "fixture_sha256": "449528f2b3cdccd896b9a44422be9fa5b94426a0fbc11e9607194b13cc9788e5",
+  "original_fixture_scene": null,
+  "controls": "Neutral after original ending entry, matching frozen phase567 replay",
+  "controls_verified_against_original_input_rows": 0,
+  "schema": {
+    "cpu": 146,
+    "cpu_extra": 68,
+    "board": 53336,
+    "ports": 512,
+    "device": 24,
+    "map_dirty": 32,
+    "row_dirty": 16,
+    "pal_dirty": 8,
+    "pal_generation": 4,
+    "raster": 550,
+    "visible_rows": 2048,
+    "board_ram_offset": 32800
+  },
+  "frame_bytes": 56744,
+  "different_frames": 0,
+  "first_differences": [],
+  "stream_sha256": {
+    "baseline": "b34fd6f7ad80a26cc2ecc6812bd7088809f347b2d3652b3a089b740e01fc4a7c",
+    "candidate": "b34fd6f7ad80a26cc2ecc6812bd7088809f347b2d3652b3a089b740e01fc4a7c"
+  },
+  "final_state_sha256": {
+    "baseline": "9bb0a67991a6d2e6f740128cc6d879214c2cc41868aa32d0ec04e0128c980607",
+    "candidate": "9bb0a67991a6d2e6f740128cc6d879214c2cc41868aa32d0ec04e0128c980607"
+  },
+  "scene_changes": [
+    {
+      "tick": 87713,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 68,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87714,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 69,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87715,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 70,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87716,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 71,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87717,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 72,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87718,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 73,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87719,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 74,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87720,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 75,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87721,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 76,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87722,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 77,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87723,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 78,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87724,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 79,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87725,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 80,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87726,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 81,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87727,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 82,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87728,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 83,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87729,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 84,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87730,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 85,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87731,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 86,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87732,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 87,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87733,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 88,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87734,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 89,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87735,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 90,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87736,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 91,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87737,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 92,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87738,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 93,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87739,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 94,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87740,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 95,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87741,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 96,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87742,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 97,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87743,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 98,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87744,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 99,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87745,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 100,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87746,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 101,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87747,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 102,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87748,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 103,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87749,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 104,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87750,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 105,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87751,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 106,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87752,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 107,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87753,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 108,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87754,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 109,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87755,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 110,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87756,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 111,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87757,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 112,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87758,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 113,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87759,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 114,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87760,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 115,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87761,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 116,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87762,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 117,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87763,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 118,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87764,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 119,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87765,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 120,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87766,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 121,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87767,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 122,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87768,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 123,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87769,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 124,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87770,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 125,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87771,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 126,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87772,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 127,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87773,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 128,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87774,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 129,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87775,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 130,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87776,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 131,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87777,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 132,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87778,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 133,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87779,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 134,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87780,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 135,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87781,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 136,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87782,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 137,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87783,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 138,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87784,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 139,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87785,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 140,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87786,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 141,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87787,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 142,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87788,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 143,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87789,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 144,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87790,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 145,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87791,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 146,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87792,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 147,
+      "ending_scene": 52,
+      "active_phase": 0
+    },
+    {
+      "tick": 87793,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 149,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87794,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 150,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87795,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 151,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87796,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 152,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87797,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 153,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87798,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 154,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87799,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 155,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87800,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 156,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87801,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 157,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87802,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 158,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87803,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 159,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87804,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 160,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87805,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 161,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87806,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 162,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87807,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 163,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87808,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 164,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87809,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 165,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87810,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 166,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87811,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 167,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87812,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 168,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87813,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 169,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87814,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 170,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87815,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 171,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87816,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 172,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87817,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 173,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87818,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 174,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87819,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 175,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87820,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 176,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87821,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 177,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87822,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 178,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87823,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 179,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87824,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 180,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87825,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 181,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87826,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 182,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87827,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 183,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87828,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 184,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87829,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 185,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87830,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 186,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87831,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 187,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87832,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 188,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87833,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 189,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87834,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 190,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87835,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 191,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87836,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 192,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87837,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 193,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87838,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 194,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87839,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 195,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87840,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 196,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87841,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 197,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87842,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 198,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87843,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 199,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87844,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 200,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87845,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 201,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87846,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 202,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87847,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 203,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87848,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 204,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87849,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 205,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87850,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 206,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87851,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 207,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87852,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 208,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87853,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 209,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87854,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 210,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87855,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 211,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87856,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 212,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87857,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 213,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87858,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 214,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87859,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 215,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87860,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 216,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87861,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 217,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87862,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 218,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87863,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 219,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87864,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 220,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87865,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 221,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87866,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 222,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87867,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 223,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87868,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 224,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87869,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 225,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87870,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 226,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87871,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 227,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87872,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 228,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87873,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 229,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87874,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 230,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87875,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 231,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87876,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 232,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87877,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 233,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87878,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 234,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87879,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 235,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87880,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 236,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87881,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 237,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87882,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 238,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87883,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 239,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87884,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 240,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87885,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 241,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87886,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 242,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87887,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 243,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87888,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 244,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87889,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 245,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87890,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 246,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87891,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 247,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87892,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 248,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87893,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 249,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87894,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 250,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87895,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 251,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87896,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 252,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87897,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 253,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87898,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 254,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87899,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 255,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87900,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 256,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87901,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 257,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87902,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 258,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87903,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 259,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87904,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 260,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87905,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 261,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87906,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 262,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87907,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 263,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87908,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 264,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87909,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 265,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87910,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 266,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87911,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 267,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87912,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 268,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87913,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 269,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87914,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 270,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87915,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 271,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87916,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 272,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87917,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 273,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87918,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 274,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87919,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 275,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87920,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 276,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87921,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 277,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87922,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 278,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87923,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 279,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87924,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 280,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87925,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 281,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87926,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 282,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87927,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 283,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87928,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 284,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87929,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 285,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87930,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 286,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87931,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 287,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87932,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 288,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87933,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 289,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87934,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 290,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87935,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 291,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87936,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 292,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87937,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 293,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87938,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 294,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87939,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 295,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87940,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 296,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87941,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 297,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87942,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 298,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87943,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 299,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87944,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 300,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87945,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 301,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87946,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 302,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87947,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 303,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87948,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 304,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87949,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 305,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87950,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 306,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87951,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 307,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87952,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 308,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87953,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 309,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87954,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 310,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87955,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 311,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87956,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 312,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87957,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 313,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87958,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 314,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87959,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 315,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87960,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 316,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87961,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 317,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87962,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 318,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87963,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 319,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87964,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 320,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87965,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 321,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87966,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 322,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87967,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 323,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87968,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 324,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87969,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 325,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87970,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 326,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87971,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 327,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87972,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 328,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87973,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 329,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87974,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 330,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87975,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 331,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87976,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 332,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87977,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 333,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87978,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 334,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87979,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 335,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87980,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 336,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87981,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 337,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87982,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 338,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87983,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 339,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87984,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 340,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87985,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 341,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87986,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 342,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87987,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 343,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87988,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 344,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87989,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 345,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87990,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 346,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87991,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 347,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87992,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 348,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87993,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 349,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87994,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 350,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87995,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 351,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87996,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 352,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87997,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 353,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87998,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 354,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 87999,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 355,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88000,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 356,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88001,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 357,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88002,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 358,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88003,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 359,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88004,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 360,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88005,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 361,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88006,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 362,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88007,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 363,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88008,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 364,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88009,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 365,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88010,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 366,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88011,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 367,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88012,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 368,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88013,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 369,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88014,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 370,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88015,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 371,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88016,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 372,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88017,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 373,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88018,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 374,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88019,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 375,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88020,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 376,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88021,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 377,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88022,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 378,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88023,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 379,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88024,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 380,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88025,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 381,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88026,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 382,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88027,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 383,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88028,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 384,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88029,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 385,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88030,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 386,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88031,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 387,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88032,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 388,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88033,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 389,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88034,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 390,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88035,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 391,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88036,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 392,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88037,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 393,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88038,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 394,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88039,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 395,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88040,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 396,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88041,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 397,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88042,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 398,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88043,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 399,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88044,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 400,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88045,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 401,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88046,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 402,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88047,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 403,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88048,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 404,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88049,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 405,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88050,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 406,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88051,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 407,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88052,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 408,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88053,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 409,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88054,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 410,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88055,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 411,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88056,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 412,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88057,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 413,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88058,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 414,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88059,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 415,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88060,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 416,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88061,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 417,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88062,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 418,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88063,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 419,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88064,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 420,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88065,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 421,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88066,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 422,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88067,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 423,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88068,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 424,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88069,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 425,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88070,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 426,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88071,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 427,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88072,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 428,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88073,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 429,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88074,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 430,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88075,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 431,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88076,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 432,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88077,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 433,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88078,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 434,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88079,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 435,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88080,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 436,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88081,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 437,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88082,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 438,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88083,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 439,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88084,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 440,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88085,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 441,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88086,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 442,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88087,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 443,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88088,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 444,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88089,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 445,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88090,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 446,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88091,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 447,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88092,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 448,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88093,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 449,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88094,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 450,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88095,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 451,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88096,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 452,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88097,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 453,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88098,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 454,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88099,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 455,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88100,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 456,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88101,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 457,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88102,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 458,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88103,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 459,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88104,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 460,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88105,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 461,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88106,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 462,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88107,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 463,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88108,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 464,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88109,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 465,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88110,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 466,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88111,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 467,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88112,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 468,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88113,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 469,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88114,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 470,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88115,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 471,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88116,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 472,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88117,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 473,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88118,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 474,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88119,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 475,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88120,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 476,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88121,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 477,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88122,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 478,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88123,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 479,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88124,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 480,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88125,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 481,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88126,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 482,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88127,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 483,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88128,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 484,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88129,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 485,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88130,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 486,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88131,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 487,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88132,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 488,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88133,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 489,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88134,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 490,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88135,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 491,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88136,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 492,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88137,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 493,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88138,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 494,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88139,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 495,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88140,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 496,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88141,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 497,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88142,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 498,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88143,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 499,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88144,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 500,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88145,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 501,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88146,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 502,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88147,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 503,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88148,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 504,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88149,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 505,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88150,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 506,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88151,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 507,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88152,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 508,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88153,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 509,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88154,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 510,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88155,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 511,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88156,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 512,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88157,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 513,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88158,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 514,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88159,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 515,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88160,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 516,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88161,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 517,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88162,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 518,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88163,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 519,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88164,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 520,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88165,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 521,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88166,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 522,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88167,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 523,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88168,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 524,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88169,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 525,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88170,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 526,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88171,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 527,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88172,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 528,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88173,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 529,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88174,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 530,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88175,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 531,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88176,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 532,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88177,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 533,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88178,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 534,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88179,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 535,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88180,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 536,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88181,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 537,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88182,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 538,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88183,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 539,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88184,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 540,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88185,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 541,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88186,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 542,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88187,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 543,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88188,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 544,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88189,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 545,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88190,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 546,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88191,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 547,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88192,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 548,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88193,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 549,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88194,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 550,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88195,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 551,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88196,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 552,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88197,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 553,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88198,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 554,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88199,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 555,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88200,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 556,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88201,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 557,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88202,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 558,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88203,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 559,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88204,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 560,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88205,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 561,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88206,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 562,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88207,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 563,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88208,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 564,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88209,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 565,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88210,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 566,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88211,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 567,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88212,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 568,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88213,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 569,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88214,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 570,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88215,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 571,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88216,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 572,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88217,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 573,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88218,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 574,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88219,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 575,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88220,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 576,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88221,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 577,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88222,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 578,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88223,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 579,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88224,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 580,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88225,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 581,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88226,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 582,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88227,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 583,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88228,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 584,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88229,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 585,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88230,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 586,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88231,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 587,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88232,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 588,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88233,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 589,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88234,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 590,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88235,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 591,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88236,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 592,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88237,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 593,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88238,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 594,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88239,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 595,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88240,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 596,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88241,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 597,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88242,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 598,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88243,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 599,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88244,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 600,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88245,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 601,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88246,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 602,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88247,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 603,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88248,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 604,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88249,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 605,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88250,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 606,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88251,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 607,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88252,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 608,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88253,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 609,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88254,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 610,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88255,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 611,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88256,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 612,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88257,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 613,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88258,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 614,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88259,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 615,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88260,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 616,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88261,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 617,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88262,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 618,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88263,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 619,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88264,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 620,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88265,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 621,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88266,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 622,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88267,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 623,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88268,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 624,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88269,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 625,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88270,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 626,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88271,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 627,
+      "ending_scene": 56,
+      "active_phase": 0
+    },
+    {
+      "tick": 88272,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 629,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88273,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 630,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88274,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 631,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88275,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 632,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88276,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 633,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88277,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 634,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88278,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 635,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88279,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 636,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88280,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 637,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88281,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 638,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88282,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 639,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88283,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 640,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88284,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 641,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88285,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 642,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88286,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 643,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88287,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 644,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88288,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 645,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88289,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 646,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88290,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 647,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88291,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 648,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88292,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 649,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88293,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 650,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88294,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 651,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88295,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 652,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88296,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 653,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88297,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 654,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88298,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 655,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88299,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 656,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88300,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 657,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88301,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 658,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88302,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 659,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88303,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 660,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88304,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 661,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88305,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 662,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88306,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 663,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88307,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 664,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88308,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 665,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88309,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 666,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88310,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 667,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88311,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 668,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88312,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 669,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88313,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 670,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88314,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 671,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88315,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 672,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88316,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 673,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88317,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 674,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88318,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 675,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88319,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 676,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88320,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 677,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88321,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 678,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88322,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 679,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88323,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 680,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88324,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 681,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88325,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 682,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88326,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 683,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88327,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 684,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88328,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 685,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88329,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 686,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88330,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 687,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88331,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 688,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88332,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 689,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88333,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 690,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88334,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 691,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88335,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 692,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88336,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 693,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88337,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 694,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88338,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 695,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88339,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 696,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88340,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 697,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88341,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 698,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88342,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 699,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88343,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 700,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88344,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 701,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88345,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 702,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88346,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 703,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88347,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 704,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88348,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 705,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88349,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 706,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88350,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 707,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88351,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 708,
+      "ending_scene": 60,
+      "active_phase": 0
+    },
+    {
+      "tick": 88352,
+      "mode": 20,
+      "selector": 24,
+      "ordinal4": 28,
+      "script": 709,
+      "ending_scene": 60,
+      "active_phase": 0
+    }
+  ],
+  "first_scene": {
+    "mode": 20,
+    "selector": 24,
+    "ordinal4": 28,
+    "script": 68,
+    "ending_scene": 52,
+    "active_phase": 0
+  },
+  "final_scene": {
+    "mode": 20,
+    "selector": 24,
+    "ordinal4": 28,
+    "script": 709,
+    "ending_scene": 60,
+    "active_phase": 0
+  },
+  "exit_codes": {
+    "baseline": 0,
+    "candidate": 0
+  },
+  "commands": {
+    "baseline": [
+      "/workspace/scratch/5ff592c17efa/performance_recovery/generic_profile/baseline",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/evidence/r03/route/87712_state.erb",
+      "87712",
+      "88352",
+      "/dev/shm/cliffanger_r08_8193/host/combined_v1_early/credits_middle/baseline"
+    ],
+    "candidate": [
+      "/dev/shm/cliffanger_r08_8193/host/combined_v1/replay",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/evidence/r03/route/87712_state.erb",
+      "87712",
+      "88352",
+      "/dev/shm/cliffanger_r08_8193/host/combined_v1_early/credits_middle/candidate"
+    ]
+  },
+  "cwd": "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base",
+  "binary_sha256": {
+    "baseline": "f876cb04aef977b277231f659571b38f08b5976a632bc2d25b142ca3d15853e5",
+    "candidate": "a3be2ed31a0be123036630cf239508f058e107f84f942b91e94650a9c6a8efd2"
+  },
+  "binaries_unchanged": true,
+  "candidate_run_info": {
+    "overlay_active_at_end": true,
+    "terminal_tick": 88352,
+    "native_object_groups": {},
+    "native_geometry_groups": {}
+  },
+  "candidate_final_erb_sha256": "2af3f4cfcec8e0767faab59bd6dadd15bb84b0d685721437c505fd11fba3ae6a",
+  "host_observer_elapsed_seconds": 0.08059654899989255,
+  "scope": "Complete CPU/raw fault/Board/device/dirty/raster host-state comparison. Independent checkpoint window; not a continuous campaign, resident menu, rendering/audio proof, or Saturn performance measurement.",
+  "passed": true
+}

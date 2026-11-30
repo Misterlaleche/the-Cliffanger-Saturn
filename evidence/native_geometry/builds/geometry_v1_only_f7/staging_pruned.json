@@ -1,0 +1,21 @@
+{
+  "reason": "Original readback gates and native comparison passed; original disc and executable artifacts retained.",
+  "removed": [
+    {
+      "path": "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f7/cd",
+      "logical_bytes": 35142640
+    },
+    {
+      "path": "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f7/tracks",
+      "logical_bytes": 239991552
+    },
+    {
+      "path": "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f7/tmp",
+      "logical_bytes": 4019245
+    },
+    {
+      "path": "/dev/shm/cliffanger_r08_8193/builds/geometry_v1_only_f7/game.iso",
+      "logical_bytes": 35547136
+    }
+  ]
+}

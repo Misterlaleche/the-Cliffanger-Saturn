@@ -1,0 +1,564 @@
+{
+  "format": "r08-independent-special-objects-review-v1",
+  "passed": true,
+  "scope": "Fresh static/evidence identity verification; no oracle rerun, compilation, replay or emulator.",
+  "checker_sha256": "ccdd0182b4135625454ffd6158719450e6b35d1e578dab7426c5b5ef8f6dafcc",
+  "candidate_sha256": "9423c3ac3e1090091da6002c9ae40b621c9f5ba102fca4d6257fac548e6e4b58",
+  "r07_base_sha256": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+  "r07_gate_sha256": "28eb8d8972d288370e2e34a9a394a1696c2919dfeb618a58442f33cb68139ba4",
+  "context_sha256": "ed72d0dc1e517475187f37cc187aa62d25ff6a39d637cb1eb98fa8596b1cec25",
+  "decoder_sha256": "72c2c28092728e049f242e4afbcdf1065b048fa723cbb7eeaf9d1f42cf3b4ca1",
+  "rom_sha256": "899cda0a02f78a2adca384162d868a86c0523e904f99f68b64bcdab308538ffe",
+  "inventory_files_verified": 157,
+  "inventory_sha256": "1c4a6958ecfb5a9b45dbad299dab8219c3cebf24c9a114f8ccd01e6f6cd7768a",
+  "candidate_diff_exact": true,
+  "existing_r07_code_unchanged": true,
+  "base_heads": 78,
+  "candidate_heads": 105,
+  "added_heads": [
+    "060640",
+    "06065c",
+    "060660",
+    "06066e",
+    "060672",
+    "060678",
+    "060682",
+    "060688",
+    "060692",
+    "060696",
+    "06069c",
+    "0606a0",
+    "0606a8",
+    "0606ae",
+    "0606c0",
+    "0606c6",
+    "0606cc",
+    "0606ce",
+    "0606de",
+    "0606e6",
+    "0606ee",
+    "0606f2",
+    "0606f8",
+    "0606fa",
+    "060700",
+    "060702",
+    "060722"
+  ],
+  "rom_instruction_starts": 58,
+  "rom_non_mmio_instruction_starts": 54,
+  "r07_run_rename_exact": true,
+  "without_hook_equals_control_run": true,
+  "public_same_callback_revocation_unconditional": true,
+  "special_legacy_buckets": {
+    "060640": 0,
+    "060650": 0,
+    "060660": 0,
+    "060670": 0,
+    "060680": 0,
+    "060690": 0,
+    "0606a0": 0,
+    "0606b0": 0,
+    "0606c0": 0,
+    "0606d0": 0,
+    "0606e0": 0,
+    "0606f0": 0,
+    "060700": 0,
+    "060710": 0,
+    "060720": 0
+  },
+  "device_cost_probe_rows": [
+    {
+      "pc": "060668",
+      "opcode": "1d7c",
+      "variant": "0",
+      "cost": "0",
+      "next": "060668",
+      "accepted": "0"
+    },
+    {
+      "pc": "060668",
+      "opcode": "1d7c",
+      "variant": "1",
+      "cost": "0",
+      "next": "060668",
+      "accepted": "0"
+    },
+    {
+      "pc": "060712",
+      "opcode": "2d40",
+      "variant": "0",
+      "cost": "0",
+      "next": "060712",
+      "accepted": "0"
+    },
+    {
+      "pc": "060712",
+      "opcode": "2d40",
+      "variant": "1",
+      "cost": "0",
+      "next": "060712",
+      "accepted": "0"
+    },
+    {
+      "pc": "060716",
+      "opcode": "2d7c",
+      "variant": "0",
+      "cost": "0",
+      "next": "060716",
+      "accepted": "0"
+    },
+    {
+      "pc": "060716",
+      "opcode": "2d7c",
+      "variant": "1",
+      "cost": "0",
+      "next": "060716",
+      "accepted": "0"
+    },
+    {
+      "pc": "06071e",
+      "opcode": "3d47",
+      "variant": "0",
+      "cost": "12",
+      "next": "060722",
+      "accepted": "3"
+    },
+    {
+      "pc": "06071e",
+      "opcode": "3d47",
+      "variant": "1",
+      "cost": "12",
+      "next": "060722",
+      "accepted": "3"
+    },
+    {
+      "pc": "060722",
+      "opcode": "4e75",
+      "variant": "0",
+      "cost": "16",
+      "next": "00c4ee",
+      "accepted": "1"
+    },
+    {
+      "pc": "060722",
+      "opcode": "4e75",
+      "variant": "1",
+      "cost": "16",
+      "next": "00c4ee",
+      "accepted": "1"
+    }
+  ],
+  "receipts_verified": [
+    {
+      "name": "red_r07_scope",
+      "returncode": 1,
+      "receipt_sha256": "e4ef29b9f37c1a061ffc05519a6f6a2f93bf208514cc60ccf925125ab406b5fe",
+      "copied_input_count": 6,
+      "result": "coverage missing pc=060640 budget=4096 scenario=0"
+    },
+    {
+      "name": "red_stub",
+      "returncode": 1,
+      "receipt_sha256": "2be5f2ab27c28662f64bd6a976f5946ae9c8bf2408cfb71df44bd8e2bd54586c",
+      "copied_input_count": 6,
+      "result": "coverage missing pc=060640 budget=4096 scenario=0"
+    },
+    {
+      "name": "green_smoke_v1",
+      "returncode": 0,
+      "receipt_sha256": "d2ddb78b3d843c9e42b07ff8627f02f6018e5f8910e82910e935e11041ee8f73",
+      "copied_input_count": 6,
+      "result": {
+        "cases": 28,
+        "hits": 28,
+        "declines": 0,
+        "original_steps": 179,
+        "groups": 27,
+        "group_heads": [
+          "060640",
+          "06065c",
+          "060660",
+          "06066e",
+          "060672",
+          "060678",
+          "060682",
+          "060688",
+          "060692",
+          "060696",
+          "06069c",
+          "0606a0",
+          "0606a8",
+          "0606ae",
+          "0606c0",
+          "0606c6",
+          "0606cc",
+          "0606ce",
+          "0606de",
+          "0606e6",
+          "0606ee",
+          "0606f2",
+          "0606f8",
+          "0606fa",
+          "060700",
+          "060702",
+          "060722"
+        ]
+      }
+    },
+    {
+      "name": "green_directed_v1",
+      "returncode": 0,
+      "receipt_sha256": "c8ec7d3a555a8a63f4a9eaf45dcce54a068fcf0bad756b3ec6586e9fc2d91414",
+      "copied_input_count": 6,
+      "result": {
+        "cases": 189360,
+        "hits": 40812,
+        "declines": 148548,
+        "original_steps": 171299,
+        "groups": 27,
+        "group_heads": [
+          "060640",
+          "06065c",
+          "060660",
+          "06066e",
+          "060672",
+          "060678",
+          "060682",
+          "060688",
+          "060692",
+          "060696",
+          "06069c",
+          "0606a0",
+          "0606a8",
+          "0606ae",
+          "0606c0",
+          "0606c6",
+          "0606cc",
+          "0606ce",
+          "0606de",
+          "0606e6",
+          "0606ee",
+          "0606f2",
+          "0606f8",
+          "0606fa",
+          "060700",
+          "060702",
+          "060722"
+        ]
+      }
+    },
+    {
+      "name": "green_full_v1",
+      "returncode": 0,
+      "receipt_sha256": "4b37d5c81ea63d7db8f58d5ea3e94592eff655e0801f04a4b2b14eebc6d4a9a1",
+      "copied_input_count": 6,
+      "result": {
+        "cases": 1841180,
+        "hits": 727580,
+        "declines": 1113600,
+        "original_steps": 2045779,
+        "groups": 27,
+        "group_heads": [
+          "060640",
+          "06065c",
+          "060660",
+          "06066e",
+          "060672",
+          "060678",
+          "060682",
+          "060688",
+          "060692",
+          "060696",
+          "06069c",
+          "0606a0",
+          "0606a8",
+          "0606ae",
+          "0606c0",
+          "0606c6",
+          "0606cc",
+          "0606ce",
+          "0606de",
+          "0606e6",
+          "0606ee",
+          "0606f2",
+          "0606f8",
+          "0606fa",
+          "060700",
+          "060702",
+          "060722"
+        ]
+      }
+    },
+    {
+      "name": "green_boundaries_v1",
+      "returncode": 0,
+      "receipt_sha256": "ae412c04f41eb2a38a8e5357ee2e652df0b578328898fa6c0f5acd0ac32fc845",
+      "copied_input_count": 6,
+      "result": {
+        "cases": 1484828,
+        "hits": 644636,
+        "declines": 840192,
+        "original_steps": 2373827,
+        "groups": 27,
+        "group_heads": [
+          "060640",
+          "06065c",
+          "060660",
+          "06066e",
+          "060672",
+          "060678",
+          "060682",
+          "060688",
+          "060692",
+          "060696",
+          "06069c",
+          "0606a0",
+          "0606a8",
+          "0606ae",
+          "0606c0",
+          "0606c6",
+          "0606cc",
+          "0606ce",
+          "0606de",
+          "0606e6",
+          "0606ee",
+          "0606f2",
+          "0606f8",
+          "0606fa",
+          "060700",
+          "060702",
+          "060722"
+        ]
+      }
+    },
+    {
+      "name": "green_run_v1",
+      "returncode": 0,
+      "receipt_sha256": "673fd212056757db1ec1d0363377c4a8461fd1c8ce0ef3d929a29a113fdd7986",
+      "copied_input_count": 6,
+      "result": {
+        "run_cases": 239424,
+        "run_hits": 147824
+      }
+    },
+    {
+      "name": "negative_flags_v1",
+      "returncode": 1,
+      "receipt_sha256": "763b2866b2a2647cfbeb34530fcd5fd64899d39c58f394d75ef5c0baa889762d",
+      "copied_input_count": 6,
+      "result": "mismatch start=060640 variant=0 ccr=31 budget=4096 scenario=0 end=00c4ee/00c4ee ppc=0606cc/0606cc ir=4e75/4e75 debt=3830/3830 sr=2704/2714 events=17/17"
+    },
+    {
+      "name": "negative_debt_v1",
+      "returncode": 1,
+      "receipt_sha256": "48b9a9a5432bd02c91712b90d472467bd216a2045128b1a4140f4becd2e69d9e",
+      "copied_input_count": 6,
+      "result": "mismatch start=060640 variant=0 ccr=31 budget=4096 scenario=0 end=00c4ee/00c4f2 ppc=0606cc/00c4ee ir=4e75/4bed debt=3829/3822 sr=2714/2714 events=17/17\nreg5 D=a5850505/a5850505 A=00195200/00195240"
+    },
+    {
+      "name": "negative_order_v1",
+      "returncode": 1,
+      "receipt_sha256": "7e1e04d9804c700e6060d6b08b8f6a32a7e5a2e03dae85ff1a9e032c6131f355",
+      "copied_input_count": 6,
+      "result": "mismatch start=060640 variant=0 ccr=31 budget=4096 scenario=0 end=00c4ee/00c4ee ppc=0606cc/0606cc ir=4e75/4e75 debt=3830/3830 sr=2714/2714 events=17/17\nevent3 got 1/2/19520e/000079f6 want 1/2/19520c/00000009"
+    },
+    {
+      "name": "negative_fault_v1",
+      "returncode": 1,
+      "receipt_sha256": "d0261c9d17cb0b0e65292659a0aa241689a913df9777da5dd824d7b2985eb6fa",
+      "copied_input_count": 6,
+      "result": "mismatch start=06065c variant=0 ccr=31 budget=4096 scenario=0 end=06121c/06121c ppc=06065c/06065c ir=4eba/4eba debt=4078/4078 sr=271f/271f events=2/2"
+    },
+    {
+      "name": "negative_admission_v1",
+      "returncode": 1,
+      "receipt_sha256": "4e72b3bc43d973148d8ed239d8250ed0f0b0c70abe44b4bcb16cc4afac390f8c",
+      "copied_input_count": 6,
+      "result": "budget overshoot pc=060640"
+    }
+  ],
+  "original_dependency_count": 35,
+  "original_dependencies_verified_via_frozen_roots": [
+    {
+      "recorded_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/phase567/cpu/er_exact_legacy_membership.inc",
+      "verified_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/phase567/cpu/er_exact_legacy_membership.inc",
+      "sha256": "ae451f00b34c96e279faec8f460f077b5306c6574752457a4a3137befa1bc78e"
+    },
+    {
+      "recorded_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/phase567/cpu/er_local_fast.inc",
+      "verified_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/phase567/cpu/er_local_fast.inc",
+      "sha256": "9d42686109db83e4fbb3f60816a2896d82785296dcf265134c7ddefba2af579f"
+    },
+    {
+      "recorded_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/phase567/cpu/er_local_forms.inc",
+      "verified_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/phase567/cpu/er_local_forms.inc",
+      "sha256": "9de87e8716123b96435d1d5fce4d4b1a2721d5ea50b1eff9530f16daa7e06eb0"
+    },
+    {
+      "recorded_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/phase567/cpu/er_native_board.inc",
+      "verified_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/phase567/cpu/er_native_board.inc",
+      "sha256": "dc5e3a3a8d73e9aa3a4555a85f96697a34a9affd76032aa258ad359903663504"
+    },
+    {
+      "recorded_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/phase567/cpu/er_native_pages.inc",
+      "verified_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/phase567/cpu/er_native_pages.inc",
+      "sha256": "3f2000f5c90f225f6d41371a7465914cfed273913bcbedde08fa686e8a5953be"
+    },
+    {
+      "recorded_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/phase567/cpu/er_scale_overlay_context.inc",
+      "verified_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/phase567/cpu/er_scale_overlay_context.inc",
+      "sha256": "ed72d0dc1e517475187f37cc187aa62d25ff6a39d637cb1eb98fa8596b1cec25"
+    },
+    {
+      "recorded_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/board.h",
+      "verified_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/board.h",
+      "sha256": "cfbd0bdcaaabdfae5be90e77d34390f68cef53ac7639c2ede3a4d3890ba0cb4f"
+    },
+    {
+      "recorded_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/include/m68k.h",
+      "verified_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/core/include/m68k.h",
+      "sha256": "d999c0fb0572185c5689b970d91da719181c40e6852626e545a42b3ef30ccfb9"
+    },
+    {
+      "recorded_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/deco_table.inc",
+      "verified_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/deco_table.inc",
+      "sha256": "021deafba994bfb722983b49344aea82dafb2d6fa90478c143e65ae9907d6c03"
+    },
+    {
+      "recorded_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/fast_fault.inc",
+      "verified_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/fast_fault.inc",
+      "sha256": "ddb3f41d5f4ef3b04858b18d6501f8509ff736e5644e9d4ea12549d59f640cd8"
+    },
+    {
+      "recorded_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/palette.inc",
+      "verified_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/palette.inc",
+      "sha256": "7849d4ae4d1a30e840c6e3da6964b378da76fce9b4ce2e7bac19a05583ad71b5"
+    },
+    {
+      "recorded_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/phase2_cpu.inc",
+      "verified_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/phase2_cpu.inc",
+      "sha256": "b0cdf9361ad85d48c567f4e134690588aa61fec01f55476ea716394f2a6b7d99"
+    },
+    {
+      "recorded_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/phase34_gateway.inc",
+      "verified_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/phase34_gateway.inc",
+      "sha256": "36bdb811d6b4ad9d527f7c9ddf5810ca25823bd8bb1a3fe2f7b5867204b8073e"
+    },
+    {
+      "recorded_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/raster.h",
+      "verified_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/raster.h",
+      "sha256": "7d3856236ed9a55bf4975154994a0d3fa9428747d7ca59f3040a23b93f6a3b38"
+    },
+    {
+      "recorded_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/raster_cpu.inc",
+      "verified_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/raster_cpu.inc",
+      "sha256": "efab60dd443f761c03b360831db5eb0026e62e053e2023e5c384d69218294410"
+    },
+    {
+      "recorded_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/rom.h",
+      "verified_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/rom.h",
+      "sha256": "ffba22d4476e07f5d81fb8f6d1cd4d70f584f6584fc43c723f3caf93d59ac6b5"
+    },
+    {
+      "recorded_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/sprite_chain.inc",
+      "verified_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/sprite_chain.inc",
+      "sha256": "4faf3a07daae208ff93f55cb483e9dc2aa549b220c2ee86370981bbe082e62b3"
+    },
+    {
+      "recorded_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/transfer.inc",
+      "verified_path": "/workspace/scratch/5ff592c17efa/performance_recovery/work/project/logic/transfer.inc",
+      "sha256": "cf3ef18b17e7d7ea9982f9e1e13def7ef9e972fa956efebcf0871c4265a4acdb"
+    },
+    {
+      "recorded_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er_local_fast.inc",
+      "verified_path": "/dev/shm/cliffanger_r08_8193/r07_source/phase567/cpu/er_local_fast.inc",
+      "sha256": "28eb8d8972d288370e2e34a9a394a1696c2919dfeb618a58442f33cb68139ba4"
+    },
+    {
+      "recorded_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er_local_forms.inc",
+      "verified_path": "/dev/shm/cliffanger_r08_8193/r07_source/phase567/cpu/er_local_forms.inc",
+      "sha256": "9de87e8716123b96435d1d5fce4d4b1a2721d5ea50b1eff9530f16daa7e06eb0"
+    },
+    {
+      "recorded_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er_native_objects.inc",
+      "verified_path": "/dev/shm/cliffanger_r08_8193/r07_source/phase567/cpu/er_native_objects.inc",
+      "sha256": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852"
+    },
+    {
+      "recorded_path": "/workspace/scratch/8193d2d3004a/source/phase567/cpu/er_scale_overlay_context.inc",
+      "verified_path": "/dev/shm/cliffanger_r08_8193/r07_source/phase567/cpu/er_scale_overlay_context.inc",
+      "sha256": "ed72d0dc1e517475187f37cc187aa62d25ff6a39d637cb1eb98fa8596b1cec25"
+    },
+    {
+      "recorded_path": "/workspace/scratch/8193d2d3004a/source/project/logic/board.h",
+      "verified_path": "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/board.h",
+      "sha256": "cfbd0bdcaaabdfae5be90e77d34390f68cef53ac7639c2ede3a4d3890ba0cb4f"
+    },
+    {
+      "recorded_path": "/workspace/scratch/8193d2d3004a/source/project/logic/core/include/m68k.h",
+      "verified_path": "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/include/m68k.h",
+      "sha256": "d999c0fb0572185c5689b970d91da719181c40e6852626e545a42b3ef30ccfb9"
+    },
+    {
+      "recorded_path": "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/m68k.c",
+      "verified_path": "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/m68k.c",
+      "sha256": "f6e0f82a46557a3e76198fef51d9a9313cf830ba418780c184e46e992c70378b"
+    },
+    {
+      "recorded_path": "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/m68k_internal.h",
+      "verified_path": "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/m68k_internal.h",
+      "sha256": "90be1b52d99224cbbfd16d33645696758198d3fe0c45e3bc6dba1b1365f5ffd8"
+    },
+    {
+      "recorded_path": "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_arith.c",
+      "verified_path": "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/ops_arith.c",
+      "sha256": "0a331a6e6fc3778be6ad689f822c0d54420663c693989d37afa3d5cb3404e99e"
+    },
+    {
+      "recorded_path": "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_bit.c",
+      "verified_path": "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/ops_bit.c",
+      "sha256": "7a0cf826822a9f51727ec4c4660b4f68189c5fbe57c0a7a635896eb3103b33ee"
+    },
+    {
+      "recorded_path": "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_control.c",
+      "verified_path": "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/ops_control.c",
+      "sha256": "dfc5efb985ef22d0ef07a645660ee9e4518f84e18eb71df7cf89d384379cbff2"
+    },
+    {
+      "recorded_path": "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_logic.c",
+      "verified_path": "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/ops_logic.c",
+      "sha256": "1912091e26208ae7fd2151dc24934093f8f2af79fc534a09fd3905aafdecc0bd"
+    },
+    {
+      "recorded_path": "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_move.c",
+      "verified_path": "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/core/src/m68k/ops_move.c",
+      "sha256": "e36c29f4051de06154103dc36c4b1b8b07cad060b3a53d8de4c13b38a7be73f0"
+    },
+    {
+      "recorded_path": "/workspace/scratch/8193d2d3004a/source/project/logic/fast_fault.inc",
+      "verified_path": "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/fast_fault.inc",
+      "sha256": "ddb3f41d5f4ef3b04858b18d6501f8509ff736e5644e9d4ea12549d59f640cd8"
+    },
+    {
+      "recorded_path": "/workspace/scratch/8193d2d3004a/source/project/logic/overlay_api.h",
+      "verified_path": "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/overlay_api.h",
+      "sha256": "934026ca3fd3e8326a88d3229bfa8b0b343b116e30403cfffa4e015b596800ae"
+    },
+    {
+      "recorded_path": "/workspace/scratch/8193d2d3004a/source/project/logic/rom.h",
+      "verified_path": "/dev/shm/cliffanger_r08_8193/r07_source/project/logic/rom.h",
+      "sha256": "ffba22d4476e07f5d81fb8f6d1cd4d70f584f6584fc43c723f3caf93d59ac6b5"
+    },
+    {
+      "recorded_path": "/workspace/scratch/8193d2d3004a/source/project/cd/PROGRAM.BIN",
+      "verified_path": "/dev/shm/cliffanger_r08_8193/r07_source/project/cd/PROGRAM.BIN",
+      "sha256": "899cda0a02f78a2adca384162d868a86c0523e904f99f68b64bcdab308538ffe"
+    }
+  ],
+  "limits": [
+    "This review covers the special-object extension against the frozen R07 gate.",
+    "It does not independently certify the composed geometry/objects executable.",
+    "Archived test matrices overlap; their case counts must not be added as unique cases.",
+    "Host semantic evidence establishes no Saturn speed, linked placement or cold-start result."
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "format": "cliffanger-r08-special-objects-v1-profile-comparison-v1",
+  "scope": "Structural host work counts only; no native or SH-2 timing claim.",
+  "control": "calibration_results",
+  "candidate": "special_objects_v1_results",
+  "phases": [
+    {
+      "phase": 7,
+      "passed": true,
+      "states": 640,
+      "state_stream_equal": true,
+      "measured_stream_equal": true,
+      "final_erb_equal": true,
+      "count_changes": {
+        "generic_instruction_calls": {
+          "r07": 499477,
+          "candidate": 484903,
+          "delta": -14574
+        },
+        "generic_instruction_object_region_calls": {
+          "r07": 25008,
+          "candidate": 10434,
+          "delta": -14574
+        },
+        "generic_instruction_return_1": {
+          "r07": 446115,
+          "candidate": 431541,
+          "delta": -14574
+        },
+        "generic_opcode_fetch_words": {
+          "r07": 504277,
+          "candidate": 489703,
+          "delta": -14574
+        },
+        "generic_extension_fetch_words": {
+          "r07": 357518,
+          "candidate": 348752,
+          "delta": -8766
+        },
+        "object_region_opcode_fetch_words": {
+          "r07": 25008,
+          "candidate": 10434,
+          "delta": -14574
+        },
+        "object_region_extension_fetch_words": {
+          "r07": 18507,
+          "candidate": 9741,
+          "delta": -8766
+        },
+        "ea_resolution_calls": {
+          "r07": 275644,
+          "candidate": 270654,
+          "delta": -4990
+        },
+        "ea_resolution_success": {
+          "r07": 232277,
+          "candidate": 227287,
+          "delta": -4990
+        },
+        "native_kernel_calls": {
+          "r07": 29155,
+          "candidate": 14799,
+          "delta": -14356
+        },
+        "native_kernel_declines": {
+          "r07": 25008,
+          "candidate": 10434,
+          "delta": -14574
+        },
+        "native_kernel_accepts": {
+          "r07": 4147,
+          "candidate": 4365,
+          "delta": 218
+        },
+        "native_object_groups": {
+          "r07": 23182,
+          "candidate": 28653,
+          "delta": 5471
+        },
+        "native_data_read_requests": {
+          "r07": 56952,
+          "candidate": 64274,
+          "delta": 7322
+        },
+        "native_data_write_requests": {
+          "r07": 33937,
+          "candidate": 37013,
+          "delta": 3076
+        },
+        "native_data_read_bytes": {
+          "r07": 110130,
+          "candidate": 121757,
+          "delta": 11627
+        },
+        "native_data_write_bytes": {
+          "r07": 65787,
+          "candidate": 71263,
+          "delta": 5476
+        }
+      },
+      "geometry_pc_table_equal": true,
+      "object_pc_table_equal": false,
+      "validation_sha256": {
+        "r07": "488a63d34baadfae779452571292f8d954da3aaeddb94b81981fa0f0f02122e2",
+        "candidate": "7d06f7b4529ca7d66f81ac8a0c00183781077ff3d7d399031ea9fd851050cd7f"
+      }
+    },
+    {
+      "phase": 5,
+      "passed": true,
+      "states": 640,
+      "state_stream_equal": true,
+      "measured_stream_equal": true,
+      "final_erb_equal": true,
+      "count_changes": {},
+      "geometry_pc_table_equal": true,
+      "object_pc_table_equal": true,
+      "validation_sha256": {
+        "r07": "3727072cf203ee4f46b934bd4bff3b2a7aea449087d078f1c5ce33a3f8f6af42",
+        "candidate": "9fffa5df527e300752723b55e0bf61109890548fe98da8daecc2f560f095dfd7"
+      }
+    },
+    {
+      "phase": 6,
+      "passed": true,
+      "states": 640,
+      "state_stream_equal": true,
+      "measured_stream_equal": true,
+      "final_erb_equal": true,
+      "count_changes": {},
+      "geometry_pc_table_equal": true,
+      "object_pc_table_equal": true,
+      "validation_sha256": {
+        "r07": "1d43c92b4bc4a679d8e50054fc565f83bcb3642c97646675a6ef97ecbf58a306",
+        "candidate": "05e85e3b7140536e4175f8bf2c81ff7360c45e114c4f767d28a9bc8d12fac322"
+      }
+    }
+  ],
+  "passed": true
+}

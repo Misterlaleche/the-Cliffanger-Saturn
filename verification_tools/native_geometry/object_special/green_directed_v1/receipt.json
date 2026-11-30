@@ -1,0 +1,24 @@
+{
+  "build_receipt": "/dev/shm/cliffanger_r08_8193/object_special/green_smoke_v1/receipt.json",
+  "build_receipt_sha256": "d2ddb78b3d843c9e42b07ff8627f02f6018e5f8910e82910e935e11041ee8f73",
+  "build_binary_sha256": "e83df2c26588a43895e2a428673c8e04cd2da01ede328ee984a395b2d7d5e0fe",
+  "inputs": {
+    "er_native_objects.inc": "9423c3ac3e1090091da6002c9ae40b621c9f5ba102fca4d6257fac548e6e4b58",
+    "oracle.c": "35ec9b85b449765985fe9c7813f5bfe4f26ec1054813505436b7293521d17671",
+    "oracle_fast.inc": "5896196a9b07c7def7e3ecbf6d5722b77c0d24e14ed11b8e998cb4f9fdbaa34c",
+    "oracle_board.inc": "f85882aee1cc4f6474c22e1678d18afffd25d814700c993b8dbcef92f548b3a7",
+    "oracle_context.inc": "ed72d0dc1e517475187f37cc187aa62d25ff6a39d637cb1eb98fa8596b1cec25",
+    "oracle_run.inc": "5b535b48697f3d5a5f73ccaba73931fbbc9607d6a3d468ba7f8f9bc9ae283f7c"
+  },
+  "run": [
+    "/dev/shm/cliffanger_r08_8193/object_special/green_smoke_v1/oracle",
+    "directed"
+  ],
+  "cwd": "/workspace/scratch/8193d2d3004a/source",
+  "returncode": 0,
+  "stdout": "{\"cases\":189360,\"hits\":40812,\"declines\":148548,\"original_steps\":171299,\"groups\":27,\"group_heads\":[\"060640\",\"06065c\",\"060660\",\"06066e\",\"060672\",\"060678\",\"060682\",\"060688\",\"060692\",\"060696\",\"06069c\",\"0606a0\",\"0606a8\",\"0606ae\",\"0606c0\",\"0606c6\",\"0606cc\",\"0606ce\",\"0606de\",\"0606e6\",\"0606ee\",\"0606f2\",\"0606f8\",\"0606fa\",\"060700\",\"060702\",\"060722\"]}\n",
+  "stderr": "",
+  "source_unchanged": true,
+  "input_unchanged": true,
+  "runner_sha256": "d35f19a65e7beb8f8735200156faf9bfe6a175e1c5a72e1244a92ab392278a94"
+}

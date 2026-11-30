@@ -1,0 +1,307 @@
+{
+  "format": "cliffanger-r08-combined-v1-profile-comparison-v1",
+  "passed": true,
+  "scope": "Host structural work counts; not timing or SH-2 cycle attribution.",
+  "phases": [
+    {
+      "phase": 5,
+      "passed": true,
+      "checks": {
+        "full_state_pins_pass": true,
+        "full_stream_equal": true,
+        "measured_stream_equal": true,
+        "final_erb_equal": true,
+        "object_pc_table_equals_special": true,
+        "geometry_pc_table_equals_geometry": true,
+        "geometry_data_order_equals_geometry": true,
+        "structural_integer_counter_deltas_add": true
+      },
+      "count_changes": {},
+      "validation_sha256": {
+        "r07": "3727072cf203ee4f46b934bd4bff3b2a7aea449087d078f1c5ce33a3f8f6af42",
+        "special": "9fffa5df527e300752723b55e0bf61109890548fe98da8daecc2f560f095dfd7",
+        "geometry": "2d0bd7fb8c252a4b3d71a83e6e0dca4a120a291f2d64501d5a376b4b5af1af6d",
+        "combined": "7c5f0922286dcba9e3f64c27577a82a2218010c710ee3e6d52daebdf66a14299"
+      }
+    },
+    {
+      "phase": 6,
+      "passed": true,
+      "checks": {
+        "full_state_pins_pass": true,
+        "full_stream_equal": true,
+        "measured_stream_equal": true,
+        "final_erb_equal": true,
+        "object_pc_table_equals_special": true,
+        "geometry_pc_table_equals_geometry": true,
+        "geometry_data_order_equals_geometry": true,
+        "structural_integer_counter_deltas_add": true
+      },
+      "count_changes": {
+        "generic_instruction_calls": {
+          "r07": 560802,
+          "combined": 486921,
+          "delta": -73881
+        },
+        "generic_instruction_return_1": {
+          "r07": 541246,
+          "combined": 467365,
+          "delta": -73881
+        },
+        "generic_opcode_fetch_words": {
+          "r07": 560802,
+          "combined": 486921,
+          "delta": -73881
+        },
+        "generic_extension_fetch_words": {
+          "r07": 421642,
+          "combined": 379917,
+          "delta": -41725
+        },
+        "ea_resolution_calls": {
+          "r07": 288305,
+          "combined": 254197,
+          "delta": -34108
+        },
+        "ea_resolution_success": {
+          "r07": 273807,
+          "combined": 239699,
+          "delta": -34108
+        },
+        "generic_instruction_geometry_region_calls": {
+          "r07": 81854,
+          "combined": 7973,
+          "delta": -73881
+        },
+        "geometry_region_opcode_fetch_words": {
+          "r07": 81854,
+          "combined": 7973,
+          "delta": -73881
+        },
+        "geometry_region_extension_fetch_words": {
+          "r07": 47477,
+          "combined": 5752,
+          "delta": -41725
+        },
+        "native_geometry_kernel_calls": {
+          "r07": 0,
+          "combined": 9402,
+          "delta": 9402
+        },
+        "native_geometry_kernel_declines": {
+          "r07": 0,
+          "combined": 7973,
+          "delta": 7973
+        },
+        "native_geometry_kernel_accepts": {
+          "r07": 0,
+          "combined": 1429,
+          "delta": 1429
+        },
+        "native_geometry_groups": {
+          "r07": 0,
+          "combined": 12452,
+          "delta": 12452
+        },
+        "native_geometry_data_read_requests": {
+          "r07": 0,
+          "combined": 25357,
+          "delta": 25357
+        },
+        "native_geometry_data_write_requests": {
+          "r07": 0,
+          "combined": 8240,
+          "delta": 8240
+        },
+        "native_geometry_data_read_bytes": {
+          "r07": 0,
+          "combined": 46509,
+          "delta": 46509
+        },
+        "native_geometry_data_write_bytes": {
+          "r07": 0,
+          "combined": 13341,
+          "delta": 13341
+        },
+        "native_geometry_data_events": {
+          "r07": 0,
+          "combined": 33597,
+          "delta": 33597
+        }
+      },
+      "validation_sha256": {
+        "r07": "1d43c92b4bc4a679d8e50054fc565f83bcb3642c97646675a6ef97ecbf58a306",
+        "special": "05e85e3b7140536e4175f8bf2c81ff7360c45e114c4f767d28a9bc8d12fac322",
+        "geometry": "b21f19c014e139dab0bc3819a264e9e42a2b3248a53d5882eaeac073df71ede1",
+        "combined": "a2fc06eb29c88f87e5b6d26337767f92a600f8f4d648667e76a14eb578d9a823"
+      }
+    },
+    {
+      "phase": 7,
+      "passed": true,
+      "checks": {
+        "full_state_pins_pass": true,
+        "full_stream_equal": true,
+        "measured_stream_equal": true,
+        "final_erb_equal": true,
+        "object_pc_table_equals_special": true,
+        "geometry_pc_table_equals_geometry": true,
+        "geometry_data_order_equals_geometry": true,
+        "structural_integer_counter_deltas_add": true
+      },
+      "count_changes": {
+        "generic_instruction_calls": {
+          "r07": 499477,
+          "combined": 401906,
+          "delta": -97571
+        },
+        "generic_instruction_object_region_calls": {
+          "r07": 25008,
+          "combined": 10434,
+          "delta": -14574
+        },
+        "generic_instruction_return_1": {
+          "r07": 446115,
+          "combined": 348544,
+          "delta": -97571
+        },
+        "generic_opcode_fetch_words": {
+          "r07": 504277,
+          "combined": 406706,
+          "delta": -97571
+        },
+        "generic_extension_fetch_words": {
+          "r07": 357518,
+          "combined": 301016,
+          "delta": -56502
+        },
+        "object_region_opcode_fetch_words": {
+          "r07": 25008,
+          "combined": 10434,
+          "delta": -14574
+        },
+        "object_region_extension_fetch_words": {
+          "r07": 18507,
+          "combined": 9741,
+          "delta": -8766
+        },
+        "ea_resolution_calls": {
+          "r07": 275644,
+          "combined": 232073,
+          "delta": -43571
+        },
+        "ea_resolution_success": {
+          "r07": 232277,
+          "combined": 188706,
+          "delta": -43571
+        },
+        "native_kernel_calls": {
+          "r07": 29155,
+          "combined": 14799,
+          "delta": -14356
+        },
+        "native_kernel_declines": {
+          "r07": 25008,
+          "combined": 10434,
+          "delta": -14574
+        },
+        "native_kernel_accepts": {
+          "r07": 4147,
+          "combined": 4365,
+          "delta": 218
+        },
+        "native_object_groups": {
+          "r07": 23182,
+          "combined": 28653,
+          "delta": 5471
+        },
+        "native_data_read_requests": {
+          "r07": 56952,
+          "combined": 64274,
+          "delta": 7322
+        },
+        "native_data_write_requests": {
+          "r07": 33937,
+          "combined": 37013,
+          "delta": 3076
+        },
+        "native_data_read_bytes": {
+          "r07": 110130,
+          "combined": 121757,
+          "delta": 11627
+        },
+        "native_data_write_bytes": {
+          "r07": 65787,
+          "combined": 71263,
+          "delta": 5476
+        },
+        "generic_instruction_geometry_region_calls": {
+          "r07": 92298,
+          "combined": 9301,
+          "delta": -82997
+        },
+        "geometry_region_opcode_fetch_words": {
+          "r07": 92298,
+          "combined": 9301,
+          "delta": -82997
+        },
+        "geometry_region_extension_fetch_words": {
+          "r07": 54594,
+          "combined": 6858,
+          "delta": -47736
+        },
+        "native_geometry_kernel_calls": {
+          "r07": 0,
+          "combined": 10901,
+          "delta": 10901
+        },
+        "native_geometry_kernel_declines": {
+          "r07": 0,
+          "combined": 9301,
+          "delta": 9301
+        },
+        "native_geometry_kernel_accepts": {
+          "r07": 0,
+          "combined": 1600,
+          "delta": 1600
+        },
+        "native_geometry_groups": {
+          "r07": 0,
+          "combined": 13819,
+          "delta": 13819
+        },
+        "native_geometry_data_read_requests": {
+          "r07": 0,
+          "combined": 27598,
+          "delta": 27598
+        },
+        "native_geometry_data_write_requests": {
+          "r07": 0,
+          "combined": 8999,
+          "delta": 8999
+        },
+        "native_geometry_data_read_bytes": {
+          "r07": 0,
+          "combined": 50918,
+          "delta": 50918
+        },
+        "native_geometry_data_write_bytes": {
+          "r07": 0,
+          "combined": 14592,
+          "delta": 14592
+        },
+        "native_geometry_data_events": {
+          "r07": 0,
+          "combined": 36597,
+          "delta": 36597
+        }
+      },
+      "validation_sha256": {
+        "r07": "488a63d34baadfae779452571292f8d954da3aaeddb94b81981fa0f0f02122e2",
+        "special": "7d06f7b4529ca7d66f81ac8a0c00183781077ff3d7d399031ea9fd851050cd7f",
+        "geometry": "e82fdcc9bbf99ec37f7ae39bcdb1d425d081fb34ddbd7096cb3316333b51b7fe",
+        "combined": "8d1d1b666cf509b7e1b4cfb9aa74c6d0eb41163d159991567a475a1501b31c87"
+      }
+    }
+  ]
+}

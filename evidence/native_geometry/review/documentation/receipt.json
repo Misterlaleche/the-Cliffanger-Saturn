@@ -1,0 +1,444 @@
+{
+  "format": "r08-independent-documentation-review-v1",
+  "passed": true,
+  "scope": "Read-only review of the six requested documents, linked receipts and relative links. No compilation, replay or emulator.",
+  "documents": {
+    "README_NATIVE_GEOMETRY.md": "ba77c93a53923dc1c6f5bb1626849afa2c3ca5727b4b3227e4f4392b56cd5506",
+    "README.md": "0b01e722590659af3ac633eeb76f3d40636a9c66e77bc88b158409264a5b432e",
+    "verification_tools/native_geometry/README.md": "03e197db6c91fc3687c0fe96d7238673fbd61efcf2154a5005d8f7ed3527da1b",
+    "evidence/native_geometry/COST_ATTRIBUTION.md": "f65bff1685fc1602cbc248ffab623f9bb52dcd7cca75de306fb2ee63eac7e5cd",
+    "evidence/native_geometry/native_windows.json": "fb3a0ad1062307fc8a1bd4722c6bfd53d84ae182787b62cf8fa16d73d3f73186",
+    "evidence/native_geometry/experiments.json": "3e3016f632b911749dafaea1b615fe3fd41a6d346a644cd969a889ea98e3fe17"
+  },
+  "script_sha256": "ffabe0f4b833b846262a286c739eb9c371b0e6f6e7dc2963d24ab0ab127543fb",
+  "inputs_sha256": {
+    "/workspace/scratch/8193d2d3004a/repository/README_NATIVE_GEOMETRY.md": "ba77c93a53923dc1c6f5bb1626849afa2c3ca5727b4b3227e4f4392b56cd5506",
+    "/workspace/scratch/8193d2d3004a/repository/README.md": "0b01e722590659af3ac633eeb76f3d40636a9c66e77bc88b158409264a5b432e",
+    "/workspace/scratch/8193d2d3004a/repository/verification_tools/native_geometry/README.md": "03e197db6c91fc3687c0fe96d7238673fbd61efcf2154a5005d8f7ed3527da1b",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/COST_ATTRIBUTION.md": "f65bff1685fc1602cbc248ffab623f9bb52dcd7cca75de306fb2ee63eac7e5cd",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/native_windows.json": "fb3a0ad1062307fc8a1bd4722c6bfd53d84ae182787b62cf8fa16d73d3f73186",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/experiments.json": "3e3016f632b911749dafaea1b615fe3fd41a6d346a644cd969a889ea98e3fe17",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/native/geometry_v1_only_f5_vs_r07.json": "f87aaa892557ff917a6d4debe527874a9a0db2e3fec09b7bece98a1e8006df7c",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/native/geometry_v1_only_f5_vs_808d.json": "d87f21b89d3a847cc960336d1c1049edc1f8179fb1aba19f42b8230a99be96e5",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/native/geometry_v1_only_f5/benchmark_summary.json": "909962f264b304240b8814abe083b32e5b7fe0ffeee388f5f946a1cfc3c8f72e",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/native/geometry_v1_only_f6_repeat_vs_r07.json": "a6b9f5f6220ae1ba7759e3760d230f31da9572fb8786f71f385703acdd5bafe9",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/native/geometry_v1_only_f6_repeat_vs_808d.json": "0535a300027910d7f33cb9b62f92398227e6e73237dac8770992ca8ac5ab84fd",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/native/geometry_v1_only_f6_repeat/benchmark_summary.json": "764362d860bde98606ea333be850b0947960c673a0dd4e9d77751dd0ec976224",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/native/geometry_v1_only_f7_vs_r07.json": "03c0dcb399e8d64fb611256ea7667d1ea9702753151d60971d4dceb9e40219db",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/native/geometry_v1_only_f7_vs_808d.json": "83262ffd59186095ad4aaf1b55e457527bd09c23e2cd9190efb9cdbc6ffd41d0",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/native/geometry_v1_only_f7/benchmark_summary.json": "59f4c86df620b41051b427d2e8bd75c49878c900ff6fcaf0786b37baa4fce86e",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/native/special_objects_v1_f7_vs_r07.json": "09e9271f23012fbfe02487eb75c5571bd852eb4607d611cbd80588e7469aa24e",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/native/combined_v1_f5_vs_r07.json": "9938f371c47deedc975c91caee3f25920d62acb631fcff0ab77756ab6ba17be9",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/native/combined_v1_f6_vs_r07.json": "2745fc015bd0d2ab52fe070f95f6b2e3f9d878f4698142e0a162b38c05ed8d0a",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/native/combined_v1_f7_vs_r07.json": "876e40b2cdcf475ad6d6e1af26d8e5447ac4e2e3805d0184a15771ad8b23efa0",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/native/f6_retry_identity.json": "cf97886bd728d3e6b2213cf4d2ed43132f4345c8147ae1ebc91f837b84d836be",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/post_profile/r07/results/f5/profile.post_counts.json": "1fad5edb2a03dd3f341d18b8901db184eefaf004c97b7262c72bafc0b674a8f4",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/post_profile/geometry_only_v1/results/f5/profile.post_counts.json": "1fad5edb2a03dd3f341d18b8901db184eefaf004c97b7262c72bafc0b674a8f4",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/post_profile/special_objects_v1/results/f5/profile.post_counts.json": "1fad5edb2a03dd3f341d18b8901db184eefaf004c97b7262c72bafc0b674a8f4",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/post_profile/combined_v1/results/f5/profile.post_counts.json": "1fad5edb2a03dd3f341d18b8901db184eefaf004c97b7262c72bafc0b674a8f4",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/post_profile/r07/results/f6/profile.post_counts.json": "52ab9c2109c6bf0f1948ae53495155f63fba45c43486f74d7229cca262980182",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/post_profile/geometry_only_v1/results/f6/profile.post_counts.json": "155f1e93297b72f8d69d9707fdb4f57f9c14779f59aa4bb12e38a158e064ab08",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/post_profile/r07/results/f7/profile.post_counts.json": "c3fa9f25728fb9d8cb3252c99d1132f296debe91e14732b905d3d4e2ad2ffe22",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/post_profile/geometry_only_v1/results/f7/profile.post_counts.json": "11705c375c966be6764842ddd850acfb0eb7ca553a802a7ca1a0e298c49a4958",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/summary.json": "598bc6daa6f17b0fb617a0fb699ab2381f5b1b56910a84d827f5084f7e569f7f",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/retry_map/receipt.json": "6d46224182234b02a132c86fddd47af42e1ddfb8a5589d8d3be94b1c02144324",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/final_validation/RECONCILED_ORIGINAL_TESTS.json": "85791801d0411ad7a2de08a2c03779e38abe6dfa8f0571116635b115b90fbbe2",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_audio_bank.py.log": "d076594c5f5a754be967c98fd2bd626009e228c392628e740419e06056dc6d4f",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_logic_clock.py.log": "8ecbe10a61ceaeeecd0553c4c2bbcb5cf1f02399b64cd30b01319c2fbce84f48",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_phase2_assets.py.log": "88e023ed777e7baabcddfd220920020a61a97305a5ef5e8f76ed44203456d259",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_phase34_audio_backend.py.log": "4eece389de31f77553780cfa7a83fba5db3abcdf784122d68e9b87ccf8a753c7",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_phase34_build_gates.py.log": "9fab5d19a2a5cb0e9e444f92abb37073e061d7b9ad3583eada2bae84f2c3cc16",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_phase34_cpu.py.log": "34348f8564e2c843b9870958232a6b450039e4ebc0cd013d92ffe20fdf33f9e1",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_phase34_cpu_color.py.log": "3b9094980adade300cb63b6000f8b924517c5c64a24eb61506eb02b297e5ecff",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_phase34_graphics.py.log": "a84ed40a8bdedf1bd598dc295d1b45203a5af65ce1d2ed94032dca8c55ba6790",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_phase34_main_adapter.py.log": "e299f03421fc7bf7957213957814d8c7128be3dec3b86beb69266d70083ed0ef",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_phase34_native_controller.py.log": "d072eb3115d965713227083f9a2bca12728b0a902f1cbff2d9ed1b7911bb9709",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_phase34_runner.py.log": "f8aae8826483e759cba5c606ce3f0eb199d02873cbbb621d31b885afa219de4d",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_raster_lines.py.log": "482b2d8ce9b1e86da7ca107420aed39dfa01f72a727cb9051515f11b3e086ce1",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_render_memory.py.log": "aea19124e4a4ecbfc897f25ae52db0f7f1b46f060625133592d1edbfd52684ac",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_rom_cache.py.log": "f3b56df46b2204bffcd360a7ebae3a5b88d226b1a898cfe68c7c179080ecd384",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_scene.py.log": "7bc11c7b66690ca21276ed60d124af4c1e4885d6ebb2cc5f4f18a760b974836d",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_sprite_cache.py.log": "cf0d13fcd4d044dea84a233e9e4941ccd275df51bf66f686b1f08af512a1bda5",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_actor_full.py.log": "640f908df8a1ee603f45765a04303b1684af40dd27fe971644f11e680f54364a",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_actor_prefix.py.log": "ad8f253fb429dd36dee5d170e60dd0009b0bf05be8e2c866149d33f9a2d64f9f",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_collision_compact.py.log": "de5b26d8f83ca089190c5f8f1920dddc37fd9d65080ecf1b1447f869524f47ab",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_collision_cpu.py.log": "fd4a0c10fa3ab441a004052d9c0f48550407522dcc8dc1f879e31cf6bd830830",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_collision_dispatch.py.log": "08be78b0997c2cdba26979c9aa9261e88fec28aa21ac69ed323eb16473b11a0b",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_cpu.py.log": "c097e723b4a5be5c91453ea577a07da0d425a8d39780cd1256a91e6db655be82",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_diagnostic.py.log": "ce1073a97aed48551df1800d09c741346438aacb727172f56368bdd9c22ba427",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_disc.py.log": "d397317e57a41797206bb9f29a48cf4b187f79089273d5010e363ec7ce272bce",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_gateway.py.log": "4ac77bcb61d86f88b901655167759b942a754ef8c49e6544be3717e65c004dfc",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_graphics.py.log": "f49578e8286f0919b1a530dcaccc403c5a765d2bec2ed39bcbb826272df4bb14",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_map_cpu.py.log": "9c1c8b8da4e2b4830f022f6dee9710a2049d00bba21fcb4d19e66e7177698530",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_native_controller.py.log": "61c15ab48a4a933030f4333f20afb24c310836236d3510d0972094b207a7a5a3",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_overlay_build.py.log": "070c4a09befd91090dd63fcb444104513a1df70c362cefb29e13cd90986176d1",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_pack.py.log": "56cd29efdc7c272beba29bec54c9bbacc6f0dbd1d3404f91c60ffc3a5adff16a",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_perf_benchmark.py.log": "631992e67bddf8cbe386df4813a031dbc1976884dd4c05f012c6e1aa944cafab",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_resources.py.log": "5f435e8341b1da232d0d84eca22c0ca87e9cbdf1f935a55e781c606b503343d6",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_scroll_fusion.py.log": "cfa5a2cf53e04266bc7490bc3e14ea97fb90caf2af089712b48db94fc6231c54",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_stage567_sequence.py.log": "ddea1366c25f136cea895352c8ea6f3836b839f19fd8ec2bc428264df5f4102a",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/tests_test_viewport.py.log": "bbb3e5be27207de08cae45b77056e4bd51015deef45fb0e2d15ed27927dc6f53",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/phase34_tests_test_module.py.log": "e579c94383969a958756e729dd31f2ca59638bfd105352652049bf6214af5472",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/phase34_tests_test_route.py.log": "55889861c5c611652c4d4a70c58b9d356b4bf8c2dfc484585b4c45c0e6e220c6",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/phase34_tests_test_stage_assets.py.log": "43d3c9a1369ff4f445f6d7c13787f3f4b285f66926c55328e20f19835fe4f7ec",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/phase34_tests_test_stage_audio.py.log": "93acda65e7bf7acab36457c1ed91056d10180e9bd0f5291456d4a8658e8e1b99",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/phase567_tests_test_audio_backend.py.log": "d384e1c70290c44e0350e8721370e557328db165d0025fb8683b9ede37fae3ae",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/phase567_tests_test_stage_audio.py.log": "bad87c8c654e8299382a72cc93543782fa06b16d04f21781e0e9cf9bcbb2e335",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/initial_suite/phase567_reference_test_reference.py.log": "d414fee07e0792b5bb221a18de90d18ecd54761f8e324516cf8f9d32a6d4263f",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/original_tests/final/retry_map/tests_test_stage567_map_cpu.py.log": "afee6d01680bf63b7b2c769737f9ee638a5ae15a4ae9e1df47783960a90c00d4",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/host/geometry_v1_only_windows/summary.json": "5f9e4c26cb78a4bb6ed231263d63d8ea959d925bf1c0e55082184620b66b9556",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/host/geometry_v1_only_early/summary.json": "802bac9536f3f2403a7d38f4cdd44d558347b870db80a31132bedcd7c82296f7",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/host/boot/geometry_v1_only/validation/validation.json": "6f61b246d8dc419126358c0101d5f46551fb87d2f13e4a611b094e528c100a11",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/final_validation/FINAL_VALIDATION.json": "5a40917b9d452b04dc2dc515c24ab7d17e77251b0f22217f75cee043a12c06f3",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/cold_start/controller_result.json": "f0f8800460eb770b77cb9bb938e0c9b3486578a4aed10adefa3b26d0ab27d385",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/review/native/NATIVE_AUDIT.json": "0ff805fecb91b416ce26aa6a2e7d50bb59cae17eecc278d7eb199aefb4d64efe",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/review/native/MEMORY_COMPARISON.json": "31dded3a01592b71fc486ac2b6df1c5595f7752cd99e312a9d75c189d5f86b95",
+    "/workspace/scratch/8193d2d3004a/repository/evidence/native_geometry/review/native/geometry_readback/geometry_v1_only_ordinary/BUILD_AUDIT.json": "ee6b047b3005cef55a92b7b32fa5ea6cb079b0ea7e7a2738fc0e3db6dbb68db8"
+  },
+  "inputs_unchanged": true,
+  "links": [
+    {
+      "document": "README_NATIVE_GEOMETRY.md",
+      "href": "evidence/native_geometry/native_windows.json",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "README_NATIVE_GEOMETRY.md",
+      "href": "evidence/native_geometry/experiments.json",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "README_NATIVE_GEOMETRY.md",
+      "href": "evidence/native_geometry/native/f6_retry_identity.json",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "README_NATIVE_GEOMETRY.md",
+      "href": "evidence/native_geometry/COST_ATTRIBUTION.md",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "README_NATIVE_GEOMETRY.md",
+      "href": "NATIVE_GEOMETRY_FILES_SHA256.json",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "README_NATIVE_GEOMETRY.md",
+      "href": "verification_tools/native_geometry/object_special/README.md",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "README_NATIVE_GEOMETRY.md",
+      "href": "evidence/native_geometry/review/objects/REVIEW.md",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "README_NATIVE_GEOMETRY.md",
+      "href": "evidence/native_geometry/adoption.json",
+      "exists": true,
+      "excluded_as_in_progress": true
+    },
+    {
+      "document": "README_NATIVE_GEOMETRY.md",
+      "href": "verification_tools/native_geometry/README.md",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "README_NATIVE_GEOMETRY.md",
+      "href": "BASE_R04.json",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "README_NATIVE_GEOMETRY.md",
+      "href": "CHANGES_SHA256.json",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "README.md",
+      "href": "README_NATIVE_GEOMETRY.md",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "README.md",
+      "href": "BASE_R04.json",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "README.md",
+      "href": "CHANGES_SHA256.json",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "README.md",
+      "href": "NATIVE_GEOMETRY_FILES_SHA256.json",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "README.md",
+      "href": "evidence/native_geometry/adoption.json",
+      "exists": true,
+      "excluded_as_in_progress": true
+    },
+    {
+      "document": "README.md",
+      "href": "evidence/native_geometry/native_windows.json",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "README.md",
+      "href": "verification_tools/native_geometry/README.md",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "README.md",
+      "href": "README_ENGINE_SCALE.md",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "README.md",
+      "href": "README_NATIVE_REGIONS.md",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "verification_tools/native_geometry/README.md",
+      "href": "../../evidence/native_geometry/base/BASE_AUDIT.md",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "verification_tools/native_geometry/README.md",
+      "href": "../../NATIVE_GEOMETRY_FILES_SHA256.json",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "verification_tools/native_geometry/README.md",
+      "href": "../../evidence/native_geometry/adoption.json",
+      "exists": true,
+      "excluded_as_in_progress": true
+    },
+    {
+      "document": "verification_tools/native_geometry/README.md",
+      "href": "post_profile/README.md",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "verification_tools/native_geometry/README.md",
+      "href": "../../evidence/native_geometry/COST_ATTRIBUTION.md",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "verification_tools/native_geometry/README.md",
+      "href": "geometry/ANALYSIS.md",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "verification_tools/native_geometry/README.md",
+      "href": "object_special/README.md",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "verification_tools/native_geometry/README.md",
+      "href": "contract/README.md",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "verification_tools/native_geometry/README.md",
+      "href": "../../evidence/native_geometry/final_validation/README.md",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "verification_tools/native_geometry/README.md",
+      "href": "../../evidence/native_geometry/final_validation/RECONCILED_ORIGINAL_TESTS.json",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "verification_tools/native_geometry/README.md",
+      "href": "../../evidence/native_geometry/review/native/REPORT.md",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "verification_tools/native_geometry/README.md",
+      "href": "../../evidence/native_geometry/native_windows.json",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "verification_tools/native_geometry/README.md",
+      "href": "../../evidence/native_geometry/experiments.json",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "verification_tools/native_geometry/README.md",
+      "href": "../../evidence/native_geometry/COST_ATTRIBUTION.md",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "verification_tools/native_geometry/README.md",
+      "href": "../../evidence/native_geometry/final_validation/FINAL_VALIDATION.json",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "verification_tools/native_geometry/README.md",
+      "href": "../../evidence/native_geometry/review/geometry/REVIEW.md",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "verification_tools/native_geometry/README.md",
+      "href": "../../evidence/native_geometry/review/profile/REVIEW.md",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "verification_tools/native_geometry/README.md",
+      "href": "../../evidence/native_geometry/review/native/REPORT.md",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "evidence/native_geometry/COST_ATTRIBUTION.md",
+      "href": "post_profile/CALIBRATION.json",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "evidence/native_geometry/COST_ATTRIBUTION.md",
+      "href": "../../verification_tools/native_geometry/geometry/ANALYSIS.md",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "evidence/native_geometry/COST_ATTRIBUTION.md",
+      "href": "review/profile/REVIEW.md",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "evidence/native_geometry/COST_ATTRIBUTION.md",
+      "href": "post_profile/GEOMETRY_ONLY_V1_COMPARISON.json",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "evidence/native_geometry/COST_ATTRIBUTION.md",
+      "href": "review/profile/portable_cli_receipt.json",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "evidence/native_geometry/COST_ATTRIBUTION.md",
+      "href": "native/f6_retry_identity.json",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "evidence/native_geometry/COST_ATTRIBUTION.md",
+      "href": "native_windows.json",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "evidence/native_geometry/COST_ATTRIBUTION.md",
+      "href": "experiments.json",
+      "exists": true,
+      "excluded_as_in_progress": false
+    },
+    {
+      "document": "evidence/native_geometry/COST_ATTRIBUTION.md",
+      "href": "controls/r07_repeat_comparison.json",
+      "exists": true,
+      "excluded_as_in_progress": false
+    }
+  ],
+  "markdown_link_count": 47,
+  "pending_adoption_links_excluded": 3,
+  "broken_finalized_links": [],
+  "windows_verified": [
+    {
+      "phase": 5,
+      "logic_ms": {
+        "control_808d": 43.74,
+        "control_r07": 41.52,
+        "selected_r08": 41.485
+      },
+      "states_per_second": {
+        "control_808d": 22.42077655970589,
+        "control_r07": 23.60004159900666,
+        "selected_r08": 23.6155679421639
+      }
+    },
+    {
+      "phase": 6,
+      "logic_ms": {
+        "control_808d": 41.276666666666664,
+        "control_r07": 39.413333333333334,
+        "selected_r08": 36.86333333333334
+      },
+      "states_per_second": {
+        "control_808d": 23.693507110289854,
+        "control_r07": 24.77271447349146,
+        "selected_r08": 26.452220539490884
+      }
+    },
+    {
+      "phase": 7,
+      "logic_ms": {
+        "control_808d": 49.29833333333333,
+        "control_r07": 48.06666666666667,
+        "selected_r08": 45.513333333333335
+      },
+      "states_per_second": {
+        "control_808d": 19.930962394274918,
+        "control_r07": 20.430087235110488,
+        "selected_r08": 21.55895692017365
+      }
+    }
+  ],
+  "combined_minus_selected_ms": {
+    "5": 0.5066666666666677,
+    "6": 0.3399999999999963,
+    "7": -0.19166666666666998
+  },
+  "first_suite_without_error": 192,
+  "retry_tests": 2,
+  "reported_test_executions": 195,
+  "verified_unique_tests": 193,
+  "r06_replay_states": 11720,
+  "f5_geometry_attempts": 0,
+  "f5_geometry_groups": 0,
+  "cold_last_retained_tick": 359,
+  "cold_last_displayed_tick": 356,
+  "cold_capture_is_asynchronous": true,
+  "adoption_and_final_package_not_reviewed": true,
+  "findings": []
+}

@@ -1,0 +1,15 @@
+{
+  "format": "cliffanger-r08-native-observer-retry-v1",
+  "passed": true,
+  "failed_attempt": "native/geometry_v1_only_f6_capture_failure",
+  "qualified_attempt": "native/geometry_v1_only_f6_repeat",
+  "unchanged_fields": {
+    "input_sha256": true,
+    "source_sha256": true,
+    "cache_mode": true,
+    "maximum_host_seconds": true,
+    "controller": true
+  },
+  "failed_attempt_used_for_performance": false,
+  "qualification": "Original observer failed decoding capture.pending; no product, workload, runtime, BIOS or observer change. New run completed the original protocol."
+}

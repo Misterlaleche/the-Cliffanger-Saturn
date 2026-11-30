@@ -1,0 +1,59 @@
+0028a0 2404             move.l     d4, d2
+0028a2 2605             move.l     d5, d3
+0028a4 d46e0176         add.w      $176(a6), d2
+0028a8 d66e0178         add.w      $178(a6), d3
+0028ac 1d430170         move.b     d3, $170(a6)
+0028b0 024201f8         andi.w     #$1f8, d2
+0028b4 024301f8         andi.w     #$1f8, d3
+0028b8 08820008         bclr.b     #$8, d2
+0028bc 6742             beq.b      $2900
+0028be 08830008         bclr.b     #$8, d3
+0028c2 673c             beq.b      $2900
+0028c4 e44a             lsr.w      #$2, d2
+0028c6 e74b             lsl.w      #$3, d3
+0028c8 d642             add.w      d2, d3
+0028ca 34313000         move.w     (a1, d3.w), d2
+0028ce 6730             beq.b      $2900
+0028d0 3b420068         move.w     d2, $68(a5)
+0028d4 024200ff         andi.w     #$ff, d2
+0028d8 162e0170         move.b     $170(a6), d3
+0028dc 02430007         andi.w     #$7, d3
+0028e0 1b7c0020006b     move.b     #$20, $6b(a5)
+0028e6 e70a             lsl.b      #$3, d2
+0028e8 02440007         andi.w     #$7, d4
+0028ec d842             add.w      d2, d4
+0028ee 342e01bc         move.w     $1bc(a6), d2
+0028f2 26722000         movea.l    (a2, d2.w), a3
+0028f6 18334000         move.b     (a3, d4.w), d4
+0028fa 9803             sub.b      d3, d4
+0028fc 1b440069         move.b     d4, $69(a5)
+002900 4e75             rts        
+002f1a 026d01ff0014     andi.w     #$1ff, $14(a5)
+002f20 026d01ff0016     andi.w     #$1ff, $16(a5)
+002f26 2b470062         move.l     d7, $62(a5)
+002f2a 2b470066         move.l     d7, $66(a5)
+002f2e 2b47006a         move.l     d7, $6a(a5)
+002f32 7000             moveq      #$0, d0
+002f34 7200             moveq      #$0, d1
+002f36 343c0180         move.w     #$180, d2
+002f3a 3602             move.w     d2, d3
+002f3c 966e01a0         sub.w      $1a0(a6), d3
+002f40 3d430172         move.w     d3, $172(a6)
+002f44 3602             move.w     d2, d3
+002f46 966e01a2         sub.w      $1a2(a6), d3
+002f4a 3d430174         move.w     d3, $174(a6)
+002f4e 3602             move.w     d2, d3
+002f50 966e01b0         sub.w      $1b0(a6), d3
+002f54 3d430176         move.w     d3, $176(a6)
+002f58 3602             move.w     d2, d3
+002f5a 966e01b2         sub.w      $1b2(a6), d3
+002f5e 3d430178         move.w     d3, $178(a6)
+002f62 3602             move.w     d2, d3
+002f64 966e01c0         sub.w      $1c0(a6), d3
+002f68 3d43017a         move.w     d3, $17a(a6)
+002f6c 3602             move.w     d2, d3
+002f6e 966e01c2         sub.w      $1c2(a6), d3
+002f72 3d43017c         move.w     d3, $17c(a6)
+002f76 3602             move.w     d2, d3
+002f78 946e01d0         sub.w      $1d0(a6), d2
+002f7c 3d42017e         move.w     d2, $17e(a6)

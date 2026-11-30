@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "scope": "Repeat of the same selected R07 F7 binary; no product change and no speedup claim.",
+  "published_logic_mean_ms": 48.06666666666667,
+  "repeat_logic_mean_ms": 48.065,
+  "total_logic_ms_difference": -1,
+  "same_cadence": true,
+  "states_per_second": 20.430087235110488,
+  "same_final_erb": true,
+  "binary_inputs": {
+    "/tmp/cliffanger_region_8193/builds/objects_actor_words_v3_f7/game.bin": "37478b68efa1139833a00717acf2e61162c476dddc89077c2180b1a325df99e0",
+    "/tmp/cliffanger_region_8193/builds/objects_actor_words_v3_f7/game.cue": "04ae26fcc994c55f10ea9575d4deda579e9d8c115b46e598ad235d2f973238c6",
+    "/tmp/cliffanger_region_8193/builds/objects_actor_words_v3_f7/game.elf": "d972341f4ef4d3424b1bd94248e4c5aa0fdd98d27fb181a54e905ecbeedd86e9",
+    "/workspace/scratch/8193d2d3004a/project_sources/04-mpr-17933.bin": "96e106f740ab448cf89f0dd49dfbac7fe5391cb6bd6e14ad5e3061c13330266f"
+  }
+}

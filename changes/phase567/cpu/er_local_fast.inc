@@ -701,6 +701,8 @@ finish:
 #if (defined(ER_SATURN) || defined(ER13_OVERLAY_HOST_TEST)) && defined(ER_SCALE_RESIDENT_KERNELS) && !defined(ER567_DISABLE_CPU)
 #define ER_HAVE_NATIVE_OBJECTS 1
 #include "er_native_objects.inc"
+#define ER_HAVE_NATIVE_GEOMETRY 1
+#include "er_native_geometry.inc"
 #endif
 /* Exposed inside this translation unit for the independent single-step
  * oracle. Production uses the same body inside the bounded run below. */
@@ -722,6 +724,10 @@ static __attribute__((noinline,optimize("Os"))) int er09_run(unsigned pc)
    * the original boundary/fault tail and private publication contract. */
   if(pc-0x60510u<0x882u && er_scale_resident_enabled() &&
      er_native_objects(pc))goto retired;
+#endif
+#ifdef ER_HAVE_NATIVE_GEOMETRY
+  if(pc-0x2902u<0x618u && er_scale_resident_enabled() &&
+     er_native_geometry(pc))goto retired;
 #endif
   unsigned op=ER09_FETCH16(pc),pending;
 execute:;

@@ -1,0 +1,205 @@
+{
+  "scope": "Only delivered small files; excludes this manifest. External builds, inputs and native saves are pinned in the receipts and intentionally not copied.",
+  "files": {
+    "AUDIT_TOOL_IDENTITY.json": {
+      "bytes": 3310,
+      "sha256": "1e1865ea773f3d3024e42e6895df4d2807ca0cee63578eb164ea9859b95643eb"
+    },
+    "EXTERNAL_LINK_IDENTITY.json": {
+      "bytes": 24750,
+      "sha256": "53a72655626b80a1f66cf36bac4c8c84a8af4a4fa209e62cdda94a5a7307713c"
+    },
+    "GEOMETRY_SOURCE_FREEZE.json": {
+      "bytes": 1087,
+      "sha256": "4d2021a2a5aeeefe6691f7cc52acdfd94f643dd33cc15e55c04fcd87a526426a"
+    },
+    "MEMORY_COMPARISON.json": {
+      "bytes": 1996,
+      "sha256": "31dded3a01592b71fc486ac2b6df1c5595f7752cd99e312a9d75c189d5f86b95"
+    },
+    "NATIVE_AUDIT.json": {
+      "bytes": 34104,
+      "sha256": "0ff805fecb91b416ce26aa6a2e7d50bb59cae17eecc278d7eb199aefb4d64efe"
+    },
+    "README.md": {
+      "bytes": 5107,
+      "sha256": "b7eaf955e978bb36ea8e290e09b0b25252fb1202dba1eb580f7cabf2e56affcd"
+    },
+    "REPORT.md": {
+      "bytes": 12931,
+      "sha256": "5a211052254b8f0806dc547f3e5f82742af2b155a4e68cd77e338917ff3d838e"
+    },
+    "SOURCE_FREEZE.json": {
+      "bytes": 1920,
+      "sha256": "36efc07764d9e756ac559b09bd7aad3efdfd9d5bddcaf25d0fa54a2418bb3bd8"
+    },
+    "TEMPORARY_LINKS_REMOVED.json": {
+      "bytes": 11634,
+      "sha256": "a7df39f8b9c7d014ea16382a1a9b285fcf719bceae209e5d25df0b367d46bc53"
+    },
+    "audit_builds.py": {
+      "bytes": 17314,
+      "sha256": "8e238905a04c0dfe90d90f55a1c504728c4fdd5529d6f5f93f15d41a7ea0c5e9"
+    },
+    "audit_native.py": {
+      "bytes": 10790,
+      "sha256": "90d50672a8062db328773e743e2f8bf241b85c3ef11abff1fa725fb7dad95e40"
+    },
+    "combined_cpu_pins.json": {
+      "bytes": 324,
+      "sha256": "b50968db09dedeb39fcaec783e495332bd9e0040c273dcf92fe9c59750a2f64e"
+    },
+    "combined_readback/AUDIT.json": {
+      "bytes": 136809,
+      "sha256": "bf6433f1cfcb1b1e633c1fc3471f88180001686368d2b62fac159b5b76a8723b"
+    },
+    "combined_readback/combined_v1_f7/BUILD_AUDIT.json": {
+      "bytes": 56763,
+      "sha256": "9b2a89428af0556d42ba7bc57f616a337b9005d537b205588ad533a397e1d684"
+    },
+    "combined_readback/combined_v1_f7/CDDA_READBACK.json": {
+      "bytes": 9264,
+      "sha256": "b31e0eebfc443bbd7c2bb3efb8ef147bcba616e9cc7c7a7d2e0d51a8634783a1"
+    },
+    "combined_readback/combined_v1_f7/ISO_READBACK.json": {
+      "bytes": 10593,
+      "sha256": "d12a9269aed863d65cfe3eb4570ecafd988ab59e26346052f67c53de1f2fa40e"
+    },
+    "combined_readback/combined_v1_f7/memory_admission.json": {
+      "bytes": 485,
+      "sha256": "a8c68d41dc16595b5365ce63b8a2004020eef473dcf683d32ecf077715bd7b27"
+    },
+    "combined_readback/combined_v1_ordinary/BUILD_AUDIT.json": {
+      "bytes": 56676,
+      "sha256": "67bd40cc238d74d9e9c1d7beeb390aa721b0df6469b634ac366fc53009ccd542"
+    },
+    "combined_readback/combined_v1_ordinary/CDDA_READBACK.json": {
+      "bytes": 9354,
+      "sha256": "f4f62183fbbb367a77f7b28253dff137144657665dfc98f901a563f4e161927c"
+    },
+    "combined_readback/combined_v1_ordinary/ISO_READBACK.json": {
+      "bytes": 10436,
+      "sha256": "054663ca6ad0c2f7beac0b1fbdc54be901e540056e1c6fd5515acadd9ffcf2d3"
+    },
+    "combined_readback/combined_v1_ordinary/memory_admission.json": {
+      "bytes": 490,
+      "sha256": "74b3b63d29cfd86c5392de372b34c06727d2e02e2fe41d1533c0d82745bdd45e"
+    },
+    "combined_readback.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "combined_readback.stdout": {
+      "bytes": 438,
+      "sha256": "69c3af85a825e0988fbac358eb85e81c39b45a5e185994f793f99a54517ff542"
+    },
+    "geometry_cpu_pins.json": {
+      "bytes": 324,
+      "sha256": "ef34970e0aad0102f91bdb589db1ebdb5b9ebd18ba06836cb49d4d31595e1a5b"
+    },
+    "geometry_readback/AUDIT.json": {
+      "bytes": 72484,
+      "sha256": "a7fb01cefb5db0ea9dbeccf93c95d5338d39cb928341994428aa93a4b8b68863"
+    },
+    "geometry_readback/geometry_v1_only_ordinary/BUILD_AUDIT.json": {
+      "bytes": 56288,
+      "sha256": "ee6b047b3005cef55a92b7b32fa5ea6cb079b0ea7e7a2738fc0e3db6dbb68db8"
+    },
+    "geometry_readback/geometry_v1_only_ordinary/CDDA_READBACK.json": {
+      "bytes": 9429,
+      "sha256": "98465b34181e32cabb2e2114e83e8485ef5cdb6781a30b19eb9ce72cbca61cc2"
+    },
+    "geometry_readback/geometry_v1_only_ordinary/ISO_READBACK.json": {
+      "bytes": 10436,
+      "sha256": "40ee99fa3891255a48bd0a1df563fa46400824aabafd01fd5be279cd5a16bce9"
+    },
+    "geometry_readback/geometry_v1_only_ordinary/memory_admission.json": {
+      "bytes": 486,
+      "sha256": "97917917b0e3f2833fc43ea8adf8dfe639ac2635403020b087a5de9294410a09"
+    },
+    "geometry_readback.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "geometry_readback.stdout": {
+      "bytes": 276,
+      "sha256": "9d9073e4e4d6096ea7054907ed3fe4677457f8632f5235dd84e3e2d204431c28"
+    },
+    "native_audit.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "native_audit.stdout": {
+      "bytes": 163,
+      "sha256": "9c64d1f04ba815e76fa665a8ddefa75448aaf56047b69d58df89de0d2c793cda"
+    },
+    "selected_geometry_sources/phase567/cpu/er_local_fast.inc": {
+      "bytes": 30185,
+      "sha256": "69425d32fb5bf48a7e4b716eac365b5f2104abf354dbb98d774415146a03f3e1"
+    },
+    "selected_geometry_sources/phase567/cpu/er_native_geometry.inc": {
+      "bytes": 11758,
+      "sha256": "24924bfc390a50deb86096340d386028573e8e389af2c1b94110ff88489b406e"
+    },
+    "selected_geometry_sources/phase567/cpu/er_native_objects.inc": {
+      "bytes": 21162,
+      "sha256": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852"
+    },
+    "selected_sources/build_late_perf.py": {
+      "bytes": 17930,
+      "sha256": "63b2af73e002c76db5fa3bea9144aa446fe608c3173d9a717b6efd21d314f272"
+    },
+    "selected_sources/linker/jo.linker": {
+      "bytes": 2621,
+      "sha256": "17756bbd217d4d21a1148e092f99f0b0a78834d54d7ba75c2ef64d6edd0efd90"
+    },
+    "selected_sources/phase567/cpu/er_local_fast.inc": {
+      "bytes": 30185,
+      "sha256": "69425d32fb5bf48a7e4b716eac365b5f2104abf354dbb98d774415146a03f3e1"
+    },
+    "selected_sources/phase567/cpu/er_native_geometry.inc": {
+      "bytes": 11758,
+      "sha256": "24924bfc390a50deb86096340d386028573e8e389af2c1b94110ff88489b406e"
+    },
+    "selected_sources/phase567/cpu/er_native_objects.inc": {
+      "bytes": 24509,
+      "sha256": "9423c3ac3e1090091da6002c9ae40b621c9f5ba102fca4d6257fac548e6e4b58"
+    },
+    "selected_sources/project/logic/board.h": {
+      "bytes": 702,
+      "sha256": "cfbd0bdcaaabdfae5be90e77d34390f68cef53ac7639c2ede3a4d3890ba0cb4f"
+    },
+    "selected_sources/project/render.c": {
+      "bytes": 34420,
+      "sha256": "a5545375e932a5421bfceed424d220690008e46297f12f3a7499ca0c471094ab"
+    },
+    "selected_sources/rebuild17.py": {
+      "bytes": 22740,
+      "sha256": "93a2ef72809672c44ad679888c8783d1c5895019787cf77a8bcc729ec0290e72"
+    },
+    "selected_sources/sdk/jo_engine/core.c": {
+      "bytes": 55349,
+      "sha256": "07f9706a3795a67c2aed6955904dbbe4eb4e608722cf1f15f1570d2bb5825bed"
+    },
+    "selected_sources/sdk/jo_engine/jo/sega_saturn.h": {
+      "bytes": 56023,
+      "sha256": "80e5f0cb0f6aa0230939c75bccc055ef38ca04d6c4cada98927685c9c026a7d2"
+    },
+    "selected_sources/sdk/jo_engine/malloc.c": {
+      "bytes": 13938,
+      "sha256": "8abbdb79a1631e720a3eed7480526a7e6e0db794ea5985a86cbb3f6a4188f1fa"
+    },
+    "selected_sources/tools/check_iso_capacity17.py": {
+      "bytes": 5351,
+      "sha256": "9fc7da462650bceb65364084244d17adc72d6e79e40a4e19fc500f520500c810"
+    },
+    "selected_sources/tools/disc_resources.py": {
+      "bytes": 3024,
+      "sha256": "06617cf47c56e0a3c65b4af621711598f3fe02723d709a3f8648f4e6c55ad7d1"
+    },
+    "selected_sources/tools/verify_cdda_all_stages.py": {
+      "bytes": 10854,
+      "sha256": "4396d8dd8118ecb44044f5c7661ea46b3022474a18ab33b7c7d90cda064af109"
+    }
+  }
+}

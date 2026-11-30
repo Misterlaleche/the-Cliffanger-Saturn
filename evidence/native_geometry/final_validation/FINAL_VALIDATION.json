@@ -1,0 +1,195 @@
+{
+  "format": "cliffanger-r08-selected-geometry-only-final-host-validation-v1",
+  "passed": true,
+  "timestamp_utc": "2026-11-30T13:15:03.859763+00:00",
+  "identity": {
+    "source": "/workspace/scratch/8193d2d3004a/source",
+    "selected_variant": "geometry V1 plus unchanged R07 objects; special objects excluded",
+    "source_sha256": {
+      "phase567/cpu/er_local_fast.inc": "69425d32fb5bf48a7e4b716eac365b5f2104abf354dbb98d774415146a03f3e1",
+      "phase567/cpu/er_native_objects.inc": "79b6f2e3c352906a31982d231413d5c5574b825a4dcd7f2a2d1e9d230889a852",
+      "phase567/cpu/er_native_geometry.inc": "24924bfc390a50deb86096340d386028573e8e389af2c1b94110ff88489b406e"
+    },
+    "head_selector_absent": true
+  },
+  "source_frozen_and_unchanged_at_close": true,
+  "original_tests": {
+    "passed": true,
+    "verified_unique_tests": 193,
+    "modules": 42,
+    "initial_suite_passed": false,
+    "initial_suite_successful_tests": 192,
+    "resource_retry_tests": 2,
+    "total_reported_test_executions": 195,
+    "tracked_source_count": 309,
+    "source_before_sha256": "821ee87ba71fddf74fe7c9242caad130c4bf3369416ca7b41c8c8adea2167234",
+    "original_logs_verified": 42,
+    "retry_logs_verified": 1,
+    "reconciled_receipt": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/RECONCILED_ORIGINAL_TESTS.json",
+    "reconciled_receipt_sha256": "85791801d0411ad7a2de08a2c03779e38abe6dfa8f0571116635b115b90fbbe2",
+    "failure_and_retry_preserved": true
+  },
+  "contracts": {
+    "original_contract": {
+      "passed": true,
+      "configurations": 7,
+      "receipt": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/original_contract/receipt.json",
+      "receipt_sha256": "b8e03c3c41530238f712cb16fe64f65741e588dcfe15fa0a8a369897b2067cb7",
+      "source_inputs_unchanged": true
+    },
+    "r07_object_contract": {
+      "passed": true,
+      "configurations": 3,
+      "receipt": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/r07_object_contract/receipt.json",
+      "receipt_sha256": "a0914bedd99bbbf588c2a09ab58d9da67c0793ad6dd2fe534f0a3a627cb225d4",
+      "source_inputs_unchanged": true
+    },
+    "native_regions_contract": {
+      "passed": true,
+      "configurations": 3,
+      "receipt": "/dev/shm/cliffanger_r08_8193/final_geometry_validation/native_regions_contract/receipt.json",
+      "receipt_sha256": "62cf644e9803884987598a49ada68624a57a9c26a7d26b42292ed1175d7a4457",
+      "source_inputs_unchanged": true,
+      "original_probe_sha256": "c26b9f6c55ca591a6a9027c5cc456cc2bc0be48db76d376bb8fe70293774050f",
+      "r07_object_probe_sha256": "017dabcd71d42872e84b28b55f91524bc76828d08fa764aa6823b5b7226cbaf9",
+      "new_probe_sha256": "3e36ccdf64722ced4067f6370a359c9a901a52abae3ee4366085972bf4e6076b",
+      "old_expectations_unchanged": true,
+      "entry_only_main_identifier_renamed": true,
+      "fixed_output_records_match": true,
+      "records": {
+        "default": [
+          {
+            "cases": 12,
+            "custom_callback_contract": true
+          },
+          {
+            "object_cases": 5,
+            "object_admissions": 0,
+            "object_group_id": 0,
+            "object_fallbacks": 5,
+            "callback_priority_cases": 21,
+            "pending_cases": 10,
+            "raw_cpu_board_reference": true,
+            "original_contract_expectations_unchanged": true
+          },
+          {
+            "native_regions_contract": true,
+            "object_front_cases": 5,
+            "geometry_front_cases": 5,
+            "object_front_admissions": 0,
+            "geometry_front_admissions": 0,
+            "object_front_fallbacks": 5,
+            "geometry_front_fallbacks": 5,
+            "readiness_priority_cases": 28,
+            "actual_core_hook_cases": 2,
+            "callback_priority_cases": 21,
+            "pending_priority_cases": 10,
+            "raw_cpu_board_reference": true,
+            "unauthorized_admissions": 0,
+            "original_and_r07_expectations_unchanged": true
+          }
+        ],
+        "trusted": [
+          {
+            "cases": 23,
+            "custom_callback_contract": true
+          },
+          {
+            "object_cases": 8,
+            "object_admissions": 2,
+            "object_group_id": 395530,
+            "object_fallbacks": 6,
+            "callback_priority_cases": 21,
+            "pending_cases": 16,
+            "raw_cpu_board_reference": true,
+            "original_contract_expectations_unchanged": true
+          },
+          {
+            "native_regions_contract": true,
+            "object_front_cases": 8,
+            "geometry_front_cases": 8,
+            "object_front_admissions": 2,
+            "geometry_front_admissions": 2,
+            "object_front_fallbacks": 6,
+            "geometry_front_fallbacks": 6,
+            "readiness_priority_cases": 28,
+            "actual_core_hook_cases": 2,
+            "callback_priority_cases": 21,
+            "pending_priority_cases": 16,
+            "raw_cpu_board_reference": true,
+            "unauthorized_admissions": 0,
+            "original_and_r07_expectations_unchanged": true
+          }
+        ],
+        "disabled": [
+          {
+            "cases": 23,
+            "custom_callback_contract": true
+          },
+          {
+            "object_cases": 8,
+            "object_admissions": 0,
+            "object_group_id": 0,
+            "object_fallbacks": 8,
+            "callback_priority_cases": 21,
+            "pending_cases": 16,
+            "raw_cpu_board_reference": true,
+            "original_contract_expectations_unchanged": true
+          },
+          {
+            "native_regions_contract": true,
+            "object_front_cases": 8,
+            "geometry_front_cases": 8,
+            "object_front_admissions": 0,
+            "geometry_front_admissions": 0,
+            "object_front_fallbacks": 8,
+            "geometry_front_fallbacks": 8,
+            "readiness_priority_cases": 28,
+            "actual_core_hook_cases": 2,
+            "callback_priority_cases": 21,
+            "pending_priority_cases": 16,
+            "raw_cpu_board_reference": true,
+            "unauthorized_admissions": 0,
+            "original_and_r07_expectations_unchanged": true
+          }
+        ]
+      }
+    }
+  },
+  "disabled_replay": {
+    "passed": true,
+    "states": 1920,
+    "differences": 0,
+    "object_groups": 0,
+    "geometry_groups": 0,
+    "both_observers_explicitly_checked": true,
+    "binary_sha256": "3ef20e0f3cbb40289fad980680cbb645660b2e0f542a4d87a13dbdbdb0e27b3d",
+    "build_receipt_sha256": "dfbd51e87027c629647e71575e7a2c9833f65bc0aaa420e38076ebe89ef23aab",
+    "summary_sha256": "b289bef2441d8a92d4d9a292d177211d3f19b8806c281473375cfeec038ee9ef",
+    "geometry_observer_receipt_sha256": "73bf9d02d9ebee76b26931ab3c29b9c83af0516f5ff39d282a61a748024d29e4"
+  },
+  "selected_profile": {
+    "passed": true,
+    "states": 1920,
+    "differences": 0,
+    "reused_by_exact_source_identity": true,
+    "variant_label": "r08-geometry-only-v1-r07-objects-explicit",
+    "source_changes": 3,
+    "build_receipt": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_build/build_receipt.json",
+    "build_receipt_sha256": "aaa798249f167c15b156ccbb6d09f964304baf1ead985e9d160869f889a57f6f",
+    "summary": "/dev/shm/cliffanger_r08_8193/post_profile/geometry_only_v1_results/summary.json",
+    "summary_sha256": "a19b441e6d6a3e278e8856d5beaa28902d90b8ea14a40fa5d4745fd10be63d91",
+    "baseline_pins_sha256": "ef2f4be0d8ef6d15adfc6db5b81e828e0ac2c57ae887f3b76f34409da9ed8c2d",
+    "binary_sha256": "acd5969794af1106750994643ce8a4c635728d499be35dde620ad655e240b720",
+    "r07_profiler_calibration_passed": true
+  },
+  "contract_negative_control": {
+    "expected_red_verified": true,
+    "product_passed": false,
+    "only_trusted_geometry_activation_failed": true,
+    "receipt": "/dev/shm/cliffanger_r08_8193/contract/geometry_activation_red/receipt.json",
+    "receipt_sha256": "c0e25e8fa04b4cee86bfb4a327018cf9c8f54a0e7261fab869826526bca80fef",
+    "same_new_probe_sha256": true
+  },
+  "scope": "Final HOST validation only for the selected geometry-only identity: preserved193 cases with one explicit unchanged compiler-termination retry, original7 plus R07 object3 plus extended3 contracts, disabled1920, and exact-identity selected profile. Native emulator timings, ordinary linked memory, early/intro/cold-start and artifact/disc validation are separate parent/reviewer receipts. No emulator was executed by this auditor."
+}

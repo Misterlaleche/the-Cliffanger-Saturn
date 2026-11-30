@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "command": [
+    "cc",
+    "-O2",
+    "-std=gnu99",
+    "-DER_TRANSLATE",
+    "-DER13_OVERLAY_HOST_TEST",
+    "-DER_EXPORT",
+    "-DER_SCALE_RESIDENT_KERNELS",
+    "-I/workspace/scratch/8193d2d3004a/source/project/logic",
+    "-I/workspace/scratch/8193d2d3004a/source/project/logic/core/include",
+    "/dev/shm/cliffanger_r08_8193/host/boot/geometry_v1_only/candidate/replay.c",
+    "/dev/shm/cliffanger_r08_8193/host/geometry_v1_only/source/phase567/cpu/er567_overlay.c",
+    "/dev/shm/cliffanger_r08_8193/host/geometry_v1_only/frozen.o",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/m68k.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_arith.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_bit.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_control.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_logic.c",
+    "/workspace/scratch/8193d2d3004a/source/project/logic/core/src/m68k/ops_move.c",
+    "-o",
+    "/dev/shm/cliffanger_r08_8193/host/boot/geometry_v1_only/candidate/replay"
+  ],
+  "binary_sha256": "05b3a41b13c9e9dbf4265a498a1a67f714fc4cad0def711633d61e9737093dc0",
+  "original_build_receipt_sha256": "a50731734a26098fec33d6a6a7304d7649c639826d3447c68a488ff758690e4a",
+  "original_replay_sha256": "8df876a8e93f77006064b06dc3e81c1d8f2592d9b01306a9fc6cb9198a000e75",
+  "input_replacement_inverse_exact": true,
+  "trusted_install_preserved": true,
+  "tool_sha256": {
+    "/workspace/scratch/8193d2d3004a/repository/verification_tools/engine_scale/early_regression/build_boot.py": "3ae2aa26b99a3e54bbe00459529c1aa31d72f997020b7fdf34a1743810e9e159",
+    "/workspace/scratch/8193d2d3004a/repository/verification_tools/engine_scale/early_regression/run_boot.py": "e45df17d30471b4eb444a7d86b6262e5b6dfcb52b1825ce8bfa66d649513419e",
+    "/workspace/scratch/8193d2d3004a/repository/verification_tools/engine_scale/early_regression/run_windows.py": "a2fcece931ca70be95613fcf28db33af58a1c7e859cbe7e414b00a76ec91ffc3"
+  }
+}

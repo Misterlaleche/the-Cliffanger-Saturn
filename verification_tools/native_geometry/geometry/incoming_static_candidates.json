@@ -1,0 +1,12 @@
+{
+  "scope": "Raw aligned opcode scan, possible code/data false positives; no dynamic edge frequency claim. Literal-pointer occurrences are not proven incoming call edges.",
+  "candidates": [],
+  "literal_pointer_occurrences": {
+    "002902": [
+      "0022f2"
+    ],
+    "002994": [
+      "0022de"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "scope": "Frozen inputs of combined_v1 candidate; not an adoption decision.",
+  "files": {
+    "phase567/cpu/er_native_objects.inc": {
+      "sha256": "9423c3ac3e1090091da6002c9ae40b621c9f5ba102fca4d6257fac548e6e4b58",
+      "copied_path": "/dev/shm/cliffanger_r08_8193/final_review/selected_sources/phase567/cpu/er_native_objects.inc"
+    },
+    "phase567/cpu/er_native_geometry.inc": {
+      "sha256": "24924bfc390a50deb86096340d386028573e8e389af2c1b94110ff88489b406e",
+      "copied_path": "/dev/shm/cliffanger_r08_8193/final_review/selected_sources/phase567/cpu/er_native_geometry.inc"
+    },
+    "phase567/cpu/er_local_fast.inc": {
+      "sha256": "69425d32fb5bf48a7e4b716eac365b5f2104abf354dbb98d774415146a03f3e1",
+      "copied_path": "/dev/shm/cliffanger_r08_8193/final_review/selected_sources/phase567/cpu/er_local_fast.inc"
+    },
+    "build_late_perf.py": {
+      "sha256": "63b2af73e002c76db5fa3bea9144aa446fe608c3173d9a717b6efd21d314f272",
+      "copied_path": "/dev/shm/cliffanger_r08_8193/final_review/selected_sources/build_late_perf.py"
+    },
+    "rebuild17.py": {
+      "sha256": "93a2ef72809672c44ad679888c8783d1c5895019787cf77a8bcc729ec0290e72",
+      "copied_path": "/dev/shm/cliffanger_r08_8193/final_review/selected_sources/rebuild17.py"
+    },
+    "sdk/jo_engine/core.c": {
+      "sha256": "07f9706a3795a67c2aed6955904dbbe4eb4e608722cf1f15f1570d2bb5825bed",
+      "copied_path": "/dev/shm/cliffanger_r08_8193/final_review/selected_sources/sdk/jo_engine/core.c"
+    },
+    "sdk/jo_engine/jo/sega_saturn.h": {
+      "sha256": "80e5f0cb0f6aa0230939c75bccc055ef38ca04d6c4cada98927685c9c026a7d2",
+      "copied_path": "/dev/shm/cliffanger_r08_8193/final_review/selected_sources/sdk/jo_engine/jo/sega_saturn.h"
+    }
+  },
+  "combined_v1_f7": {
+    "compiled_inputs": 113,
+    "current_mismatches": {}
+  },
+  "combined_v1_ordinary": {
+    "compiled_inputs": 113,
+    "current_mismatches": {}
+  }
+}

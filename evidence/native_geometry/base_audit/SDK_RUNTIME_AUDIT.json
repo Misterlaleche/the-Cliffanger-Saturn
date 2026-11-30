@@ -1,0 +1,3070 @@
+{
+  "format": "cliffanger-r08-cached-sdk-runtime-identity-v1",
+  "sdk_source": "/workspace/scratch/8193d2d3004a/source/sdk",
+  "new_joengine_attachment_used": false,
+  "new_attachment_status": "Unavailable per task context; no claim of recovery or use.",
+  "original_manifest_sha256": "3ee4ccdd11d5ea24a25a0035e9ab44b6b2ee30e862ef78d9aaae38f6282c6f21",
+  "original_manifest_matches_r06_copy": true,
+  "sdk_files": [
+    {
+      "path": "sdk/Compiler/COMMON/IP.BIN",
+      "expected": "490b2a86c91a32fb98e1c246f966507fb9890d180de8b6372bbabd90f04334b6",
+      "actual": "490b2a86c91a32fb98e1c246f966507fb9890d180de8b6372bbabd90f04334b6",
+      "bytes": 6144,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/COMMON/JoEngineCueMaker.c",
+      "expected": "2f91bee4d574d0e0526e30132bb56d9a70900406b83d4d36a01b11fb411a4436",
+      "actual": "2f91bee4d574d0e0526e30132bb56d9a70900406b83d4d36a01b11fb411a4436",
+      "bytes": 10362,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/COMMON/JoEngineIsoToBin.c",
+      "expected": "51eb9938f9545cfb2e04936e6dd06b44dbde543dd95c74898564a30226ac6f24",
+      "actual": "51eb9938f9545cfb2e04936e6dd06b44dbde543dd95c74898564a30226ac6f24",
+      "bytes": 19762,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/COMMON/ip.S",
+      "expected": "1b8f145b47e11695acd014c9a03ffce8b5689be3e2bdb797b806e36c63e692b2",
+      "actual": "1b8f145b47e11695acd014c9a03ffce8b5689be3e2bdb797b806e36c63e692b2",
+      "bytes": 4013,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/COMMON/jo.linker",
+      "expected": "1b198defb3c031d2c3f9c3dd2470a5b426051110c363cc47d870fdd6c690e82e",
+      "actual": "1b198defb3c031d2c3f9c3dd2470a5b426051110c363cc47d870fdd6c690e82e",
+      "bytes": 2518,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/COMMON/jo_engine_makefile",
+      "expected": "a5044e06a5a94f8c486b4c0b6ed9253624107b00636c1bc8da917681aac43ce0",
+      "actual": "a5044e06a5a94f8c486b4c0b6ed9253624107b00636c1bc8da917681aac43ce0",
+      "bytes": 21632,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/COMMON/jo_level/__init__.py",
+      "expected": "f4526104fbd8e09ba3c297fc98fddef556ff227036f27969c467fd8c22f97281",
+      "actual": "f4526104fbd8e09ba3c297fc98fddef556ff227036f27969c467fd8c22f97281",
+      "bytes": 476,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/COMMON/jo_level/__main__.py",
+      "expected": "70aae74b0ac805c138798e4051198f3ed6d6e113ba369ca099a59b692f30a227",
+      "actual": "70aae74b0ac805c138798e4051198f3ed6d6e113ba369ca099a59b692f30a227",
+      "bytes": 864,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/COMMON/jo_level/gen.py",
+      "expected": "ef3551adbfb4d4b97ada3725c155786cde062b1bd2cb3a3d10077c0c60cb5511",
+      "actual": "ef3551adbfb4d4b97ada3725c155786cde062b1bd2cb3a3d10077c0c60cb5511",
+      "bytes": 11922,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/COMMON/jo_level/level.py",
+      "expected": "8d13d853b300309d023ebb096d68e3b5a286624d48a33fb0c74cd15ba811cc24",
+      "actual": "8d13d853b300309d023ebb096d68e3b5a286624d48a33fb0c74cd15ba811cc24",
+      "bytes": 27727,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/COMMON/jo_level/quantize.py",
+      "expected": "973056661b283b3bc4210603ab414af5a50e1a1f3e05b16c3b157e9d5f07d763",
+      "actual": "973056661b283b3bc4210603ab414af5a50e1a1f3e05b16c3b157e9d5f07d763",
+      "bytes": 3438,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/COMMON/jo_level/schema.py",
+      "expected": "e1b5c0419fcfc8055c1fa817078eadd756c43d6ad83562610c8ab5ddeaf0b9b4",
+      "actual": "e1b5c0419fcfc8055c1fa817078eadd756c43d6ad83562610c8ab5ddeaf0b9b4",
+      "bytes": 32699,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/COMMON/jo_level/sun.py",
+      "expected": "7cd9e1d9673fc1af69d9bb275566ac98aeab729b7cbcbd248d822aa5e9a14ea8",
+      "actual": "7cd9e1d9673fc1af69d9bb275566ac98aeab729b7cbcbd248d822aa5e9a14ea8",
+      "bytes": 10871,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/COMMON/jo_lz.py",
+      "expected": "717bb1dce6d869ea8b3ba4f031ad73d661bf62889e8cc2384a2f93fe07379592",
+      "actual": "717bb1dce6d869ea8b3ba4f031ad73d661bf62889e8cc2384a2f93fe07379592",
+      "bytes": 3129,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/COMMON/jo_mesh.py",
+      "expected": "139eb4cd03d8b06ac0c851c6fc329cd571405225cdb1cb59b0fd70485ee223c4",
+      "actual": "139eb4cd03d8b06ac0c851c6fc329cd571405225cdb1cb59b0fd70485ee223c4",
+      "bytes": 16348,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/COMMON/jo_model.py",
+      "expected": "205ab2a015dafd01296d1bd7b1ad3b332b44178270abf2100ed43b9eef774490",
+      "actual": "205ab2a015dafd01296d1bd7b1ad3b332b44178270abf2100ed43b9eef774490",
+      "bytes": 78157,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/COMMON/scsp_dsp_asm.py",
+      "expected": "935189c3fb11e6dbb157e67fbdbbc672147cc4b1b2b520334c71d2317f0e7cf2",
+      "actual": "935189c3fb11e6dbb157e67fbdbbc672147cc4b1b2b520334c71d2317f0e7cf2",
+      "bytes": 19377,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/COMMON/scudsp_asm.py",
+      "expected": "c3a5361acb8796d67eeba35173c5ffcb7ad207785744f2c72affe96f95acf656",
+      "actual": "c3a5361acb8796d67eeba35173c5ffcb7ad207785744f2c72affe96f95acf656",
+      "bytes": 6960,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/Other Utilities/JoEngineCueMaker",
+      "expected": "b45095f165db3262421c055d2807965ca991f0070c40de1fc2f39dbd0c100d9f",
+      "actual": "b45095f165db3262421c055d2807965ca991f0070c40de1fc2f39dbd0c100d9f",
+      "bytes": 710672,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/Other Utilities/JoEngineIsoToBin",
+      "expected": "1a6633248c4a7fb38b1e3b835b7a8f27ec0faf99a55e4aff8a00e4f7dcda562c",
+      "actual": "1a6633248c4a7fb38b1e3b835b7a8f27ec0faf99a55e4aff8a00e4f7dcda562c",
+      "bytes": 845840,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/bin/sh-none-elf-gcc-8.2.0",
+      "expected": "02e24e5ebc1bed33b47138f51491812156c4fc66fd10b85ccd37485de48d75f1",
+      "actual": "02e24e5ebc1bed33b47138f51491812156c4fc66fd10b85ccd37485de48d75f1",
+      "bytes": 1220992,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/bin/sh-none-elf-objcopy",
+      "expected": "63856f30ea7fc230f3eda28a71549c460166feecfa87701ce0df9beef1ffe6a9",
+      "actual": "63856f30ea7fc230f3eda28a71549c460166feecfa87701ce0df9beef1ffe6a9",
+      "bytes": 1493960,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/lib/gcc/sh-none-elf/8.2.0/include-fixed/README",
+      "expected": "05e045706e9ca18ce2aefbb0f351c20f8bd346b74f3848daa12ac050f57a8a88",
+      "actual": "05e045706e9ca18ce2aefbb0f351c20f8bd346b74f3848daa12ac050f57a8a88",
+      "bytes": 764,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/lib/gcc/sh-none-elf/8.2.0/include-fixed/limits.h",
+      "expected": "11a46268c0c90ee87031ae79e162b96c2b7dad92581713f2949bfcadac6ed03a",
+      "actual": "11a46268c0c90ee87031ae79e162b96c2b7dad92581713f2949bfcadac6ed03a",
+      "bytes": 4560,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/lib/gcc/sh-none-elf/8.2.0/include-fixed/syslimits.h",
+      "expected": "302b7cd5f96f9ab750a60e60bb15604dc573abdb6861cee5481686899a7be5b1",
+      "actual": "302b7cd5f96f9ab750a60e60bb15604dc573abdb6861cee5481686899a7be5b1",
+      "bytes": 338,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/lib/gcc/sh-none-elf/8.2.0/include/float.h",
+      "expected": "47a4b36dd4b6391fed61c02f0f08b7522859b8f909c1c2c325135ca3da56af2b",
+      "actual": "47a4b36dd4b6391fed61c02f0f08b7522859b8f909c1c2c325135ca3da56af2b",
+      "bytes": 17423,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/lib/gcc/sh-none-elf/8.2.0/include/gcov.h",
+      "expected": "81683d82453d307cef918262218204e9253a58f8146da4f40abbf32e473988b4",
+      "actual": "81683d82453d307cef918262218204e9253a58f8146da4f40abbf32e473988b4",
+      "bytes": 1435,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/lib/gcc/sh-none-elf/8.2.0/include/iso646.h",
+      "expected": "b8c2de70fc1fe86f83e81cfb2ad9cd87ee053541b7f3ace5f0962f5466f9b847",
+      "actual": "b8c2de70fc1fe86f83e81cfb2ad9cd87ee053541b7f3ace5f0962f5466f9b847",
+      "bytes": 1317,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/lib/gcc/sh-none-elf/8.2.0/include/stdalign.h",
+      "expected": "fbd5162c15b333dd3d4871473409361a0f7785aecb3528308bc551b039a36afd",
+      "actual": "fbd5162c15b333dd3d4871473409361a0f7785aecb3528308bc551b039a36afd",
+      "bytes": 1249,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/lib/gcc/sh-none-elf/8.2.0/include/stdarg.h",
+      "expected": "a02edc1e7bc00f298ce25186024370608e64d4ce82e3248ffdf1bff147543789",
+      "actual": "a02edc1e7bc00f298ce25186024370608e64d4ce82e3248ffdf1bff147543789",
+      "bytes": 4199,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/lib/gcc/sh-none-elf/8.2.0/include/stdatomic.h",
+      "expected": "8dc21e7a60f888588a2ac4e5a9fe2a2f28877073a1af3a8d452e51caba205852",
+      "actual": "8dc21e7a60f888588a2ac4e5a9fe2a2f28877073a1af3a8d452e51caba205852",
+      "bytes": 9564,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/lib/gcc/sh-none-elf/8.2.0/include/stdbool.h",
+      "expected": "66553197f1249ec033fd1777b7343701a8d7d3be4758edc848cc595183db0056",
+      "actual": "66553197f1249ec033fd1777b7343701a8d7d3be4758edc848cc595183db0056",
+      "bytes": 1578,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/lib/gcc/sh-none-elf/8.2.0/include/stddef.h",
+      "expected": "167aafbd948211868025fc19a3cb470d33d57174732df45524e083c1a06f6b71",
+      "actual": "167aafbd948211868025fc19a3cb470d33d57174732df45524e083c1a06f6b71",
+      "bytes": 14591,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/lib/gcc/sh-none-elf/8.2.0/include/stdfix.h",
+      "expected": "ae783fb599935104913fa047f9d2391c0a95eb083d9adcf1856221a7cbf853cf",
+      "actual": "ae783fb599935104913fa047f9d2391c0a95eb083d9adcf1856221a7cbf853cf",
+      "bytes": 6204,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/lib/gcc/sh-none-elf/8.2.0/include/stdint-gcc.h",
+      "expected": "c696a75a1c56627f65ba3f07875fadbaf1c5182f0a02c52e68a8db6d506612f4",
+      "actual": "c696a75a1c56627f65ba3f07875fadbaf1c5182f0a02c52e68a8db6d506612f4",
+      "bytes": 9821,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/lib/gcc/sh-none-elf/8.2.0/include/stdint.h",
+      "expected": "301099c873d5152e5abcba8755dcf21a5d3bbb33909acae114f1b7ecc30d37c8",
+      "actual": "301099c873d5152e5abcba8755dcf21a5d3bbb33909acae114f1b7ecc30d37c8",
+      "bytes": 342,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/lib/gcc/sh-none-elf/8.2.0/include/stdnoreturn.h",
+      "expected": "5d8382867db0e0746775ddef531def4b2d96800a82ab37f714483438fcc0b08b",
+      "actual": "5d8382867db0e0746775ddef531def4b2d96800a82ab37f714483438fcc0b08b",
+      "bytes": 1171,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/lib/gcc/sh-none-elf/8.2.0/include/tgmath.h",
+      "expected": "5b5cd7c00558247abc6f004e64847244507d4b7141cab077fafe1acbd09edd45",
+      "actual": "5b5cd7c00558247abc6f004e64847244507d4b7141cab077fafe1acbd09edd45",
+      "bytes": 5588,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/lib/gcc/sh-none-elf/8.2.0/include/unwind.h",
+      "expected": "decd23bef40178affd71e4696536585ffc5176cc929154b1f60d6ab0bb06eccc",
+      "actual": "decd23bef40178affd71e4696536585ffc5176cc929154b1f60d6ab0bb06eccc",
+      "bytes": 11202,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/lib/gcc/sh-none-elf/8.2.0/include/varargs.h",
+      "expected": "7d2fce73d222d5f107bb1b9a6edf6b2e63bddd47acd068fa32a2401e56c0a9cd",
+      "actual": "7d2fce73d222d5f107bb1b9a6edf6b2e63bddd47acd068fa32a2401e56c0a9cd",
+      "bytes": 146,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/lib/gcc/sh-none-elf/8.2.0/libgcc-4-300.a",
+      "expected": "5cec88005f71cbf8298a75c2c3ef7e19aefcfeb612a82b547cfbcf92464f4b99",
+      "actual": "5cec88005f71cbf8298a75c2c3ef7e19aefcfeb612a82b547cfbcf92464f4b99",
+      "bytes": 656,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/lib/gcc/sh-none-elf/8.2.0/libgcc-Os-4-200.a",
+      "expected": "d797b5d070b8fc16b8723871f24d7e244d395b6d6dcc7720425897210e219ce8",
+      "actual": "d797b5d070b8fc16b8723871f24d7e244d395b6d6dcc7720425897210e219ce8",
+      "bytes": 73982,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/lib/gcc/sh-none-elf/8.2.0/libgcc.a",
+      "expected": "f293eab76518498684193581c5f2b316d84ba0738d4b272532554b99e642c362",
+      "actual": "f293eab76518498684193581c5f2b316d84ba0738d4b272532554b99e642c362",
+      "bytes": 967954,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/lib/gcc/sh-none-elf/8.2.0/libgcov.a",
+      "expected": "2d902924e0a1754f67f4f3b8cdebbbbb1e2997994fe41a03c980b51e27e62766",
+      "actual": "2d902924e0a1754f67f4f3b8cdebbbbb1e2997994fe41a03c980b51e27e62766",
+      "bytes": 162502,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/lib/gcc/sh-none-elf/8.2.0/libic_invalidate_array_4-100.a",
+      "expected": "f1e28f05b6b7c95babd760d95f7d561e51e163246e9c8c7344ce1148a3165118",
+      "actual": "f1e28f05b6b7c95babd760d95f7d561e51e163246e9c8c7344ce1148a3165118",
+      "bytes": 666,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/lib/gcc/sh-none-elf/8.2.0/libic_invalidate_array_4-200.a",
+      "expected": "90ec7e4cf716bb43dd49b6247add84f12e1288e09c0af3448681ad9c16b07ada",
+      "actual": "90ec7e4cf716bb43dd49b6247add84f12e1288e09c0af3448681ad9c16b07ada",
+      "bytes": 666,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/lib/gcc/sh-none-elf/8.2.0/libic_invalidate_array_4a.a",
+      "expected": "9ca583b2ce0811650994d0f612ae000cf2893a3db6ea0832fb258146e61b7656",
+      "actual": "9ca583b2ce0811650994d0f612ae000cf2893a3db6ea0832fb258146e61b7656",
+      "bytes": 662,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/libexec/gcc/sh-none-elf/8.2.0/cc1",
+      "expected": "e08a882c4a1288c4abbe52c0de93eb2bd9140c7e96f906a374068b45a310d2b1",
+      "actual": "e08a882c4a1288c4abbe52c0de93eb2bd9140c7e96f906a374068b45a310d2b1",
+      "bytes": 27001736,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/libexec/gcc/sh-none-elf/8.2.0/cc1plus",
+      "expected": "46e0a8bf38934d29555cc03c116f249472d3f52758a369c85c150b5856e7f0a8",
+      "actual": "46e0a8bf38934d29555cc03c116f249472d3f52758a369c85c150b5856e7f0a8",
+      "bytes": 29022184,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/libexec/gcc/sh-none-elf/8.2.0/collect2",
+      "expected": "ddfcafb26119245d35234794f3b6b2e37bc65cf69d8c1f0b0191971531f75aa9",
+      "actual": "ddfcafb26119245d35234794f3b6b2e37bc65cf69d8c1f0b0191971531f75aa9",
+      "bytes": 779432,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/libexec/gcc/sh-none-elf/8.2.0/liblto_plugin.la",
+      "expected": "ae07de83104bcb1290dce3ae24956af3602feca1c4ad63f5dd5e45b236e97cbe",
+      "actual": "ae07de83104bcb1290dce3ae24956af3602feca1c4ad63f5dd5e45b236e97cbe",
+      "bytes": 1045,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/libexec/gcc/sh-none-elf/8.2.0/liblto_plugin.so",
+      "expected": "dc1277d6c3733db092cb9b5e9e6442ae04385121ac29a69db501580a747a5a77",
+      "actual": "dc1277d6c3733db092cb9b5e9e6442ae04385121ac29a69db501580a747a5a77",
+      "bytes": 122448,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/libexec/gcc/sh-none-elf/8.2.0/lto-wrapper",
+      "expected": "340ad7b826cd854c6755c4a591104bf14e5350496284ac1106bd5a21e2b773af",
+      "actual": "340ad7b826cd854c6755c4a591104bf14e5350496284ac1106bd5a21e2b773af",
+      "bytes": 1115704,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/libexec/gcc/sh-none-elf/8.2.0/lto1",
+      "expected": "6faea3b35590d0f027d60254144fe5687a51093072b0477ddf733752ad16e6cc",
+      "actual": "6faea3b35590d0f027d60254144fe5687a51093072b0477ddf733752ad16e6cc",
+      "bytes": 25757352,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/sh-none-elf/bin/as",
+      "expected": "1da6d1e918e65a48074034e8589e752466419c9c4ffe8552270fd9f34923fffe",
+      "actual": "1da6d1e918e65a48074034e8589e752466419c9c4ffe8552270fd9f34923fffe",
+      "bytes": 1704152,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/sh-none-elf/bin/ld",
+      "expected": "d0f8272fee9cff977134d2acb3d687e7fc07dceb06777c3380079eb896d44f33",
+      "actual": "d0f8272fee9cff977134d2acb3d687e7fc07dceb06777c3380079eb896d44f33",
+      "bytes": 1799000,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/sh-none-elf/bin/ld.bfd",
+      "expected": "d0f8272fee9cff977134d2acb3d687e7fc07dceb06777c3380079eb896d44f33",
+      "actual": "d0f8272fee9cff977134d2acb3d687e7fc07dceb06777c3380079eb896d44f33",
+      "bytes": 1799000,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/sh-none-elf/lib/libc.a",
+      "expected": "0cbb98244723415a139df1a36fe2f199ac871919b3fb607775bc822375516313",
+      "actual": "0cbb98244723415a139df1a36fe2f199ac871919b3fb607775bc822375516313",
+      "bytes": 6234764,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/sh-none-elf/lib/libnosys.a",
+      "expected": "d995e2a5c8c627dd5dce56e55d50e7c999a0e4450b6c8a47c88ec87cac9abebd",
+      "actual": "d995e2a5c8c627dd5dce56e55d50e7c999a0e4450b6c8a47c88ec87cac9abebd",
+      "bytes": 171186,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/LINUX/sh-none-elf/lib/nosys.specs",
+      "expected": "3bc8ab887fc0e43503d93c688cd13f0fac03a572bfbe460b207d70ca7ab2e52c",
+      "actual": "3bc8ab887fc0e43503d93c688cd13f0fac03a572bfbe460b207d70ca7ab2e52c",
+      "bytes": 288,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/_ansi.h",
+      "expected": "5c6403b471ee897c9a6c12e00a58617247804eb3ee72d7baeb7c08616090dd1d",
+      "actual": "5c6403b471ee897c9a6c12e00a58617247804eb3ee72d7baeb7c08616090dd1d",
+      "bytes": 2625,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/_newlib_version.h",
+      "expected": "93a397574a25b9c143cee7fcb86d8fc9a0c9ba418e4710a30d2d19ba1e4120db",
+      "actual": "93a397574a25b9c143cee7fcb86d8fc9a0c9ba418e4710a30d2d19ba1e4120db",
+      "bytes": 337,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/_syslist.h",
+      "expected": "a588085e0b013247fada5cfd2a294d79ea0fef0223b57443e0c86f529e68f5ac",
+      "actual": "a588085e0b013247fada5cfd2a294d79ea0fef0223b57443e0c86f529e68f5ac",
+      "bytes": 1170,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/alloca.h",
+      "expected": "fdebd60de65105d933b55dcde1650f6c9b3cf6142c225397c5f956638208d4de",
+      "actual": "fdebd60de65105d933b55dcde1650f6c9b3cf6142c225397c5f956638208d4de",
+      "bytes": 412,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/ar.h",
+      "expected": "d7aad21a7db658f45925014ea2ffd6cb7ba3d40fad05c9a00e77bfe912577ae3",
+      "actual": "d7aad21a7db658f45925014ea2ffd6cb7ba3d40fad05c9a00e77bfe912577ae3",
+      "bytes": 2958,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/argz.h",
+      "expected": "24aa4dd94a5b1d542ae5638cb0232ae5115e0040e029c535581fd7b0a3ebc3a4",
+      "actual": "24aa4dd94a5b1d542ae5638cb0232ae5115e0040e029c535581fd7b0a3ebc3a4",
+      "bytes": 1337,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/assert.h",
+      "expected": "76d2c321e49e268077d5e6f14e3da71b8f1e28ced650fe3cd403261b3d09923f",
+      "actual": "76d2c321e49e268077d5e6f14e3da71b8f1e28ced650fe3cd403261b3d09923f",
+      "bytes": 1172,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/complex.h",
+      "expected": "d83dc1d2527932324a5822c3330bc9070769401eea42d23b6079f779f4710fe5",
+      "actual": "d83dc1d2527932324a5822c3330bc9070769401eea42d23b6079f779f4710fe5",
+      "bytes": 4384,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/cpio.h",
+      "expected": "70007b46d90fb58e511086afe37241abe27a54464105418b41c2b0cc541a1d61",
+      "actual": "70007b46d90fb58e511086afe37241abe27a54464105418b41c2b0cc541a1d61",
+      "bytes": 1072,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/ctype.h",
+      "expected": "cdf15e7581347623ec96e3dd5e17d002e852ffcb2dd9ab0ea8e2c1a980e154dc",
+      "actual": "cdf15e7581347623ec96e3dd5e17d002e852ffcb2dd9ab0ea8e2c1a980e154dc",
+      "bytes": 5990,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/devctl.h",
+      "expected": "6c3d63c205b497231dcb74b92c1c509a1bcdf2c2cd766dac9149255700efa452",
+      "actual": "6c3d63c205b497231dcb74b92c1c509a1bcdf2c2cd766dac9149255700efa452",
+      "bytes": 2493,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/dirent.h",
+      "expected": "0d2c0fa9f6fc0844a2bef3502b21e24aa95200b9faa77b71cf4b73efa3bcef7a",
+      "actual": "0d2c0fa9f6fc0844a2bef3502b21e24aa95200b9faa77b71cf4b73efa3bcef7a",
+      "bytes": 3111,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/elf.h",
+      "expected": "ec24622d27f989cde00b6843fe088f0b4423842f6ab16b549a2238b52c39d6a4",
+      "actual": "ec24622d27f989cde00b6843fe088f0b4423842f6ab16b549a2238b52c39d6a4",
+      "bytes": 75903,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/envlock.h",
+      "expected": "09f86b8887f4b636701b99199a6b5184755c33174ce7b68035aa60c364ff5f53",
+      "actual": "09f86b8887f4b636701b99199a6b5184755c33174ce7b68035aa60c364ff5f53",
+      "bytes": 350,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/envz.h",
+      "expected": "de0aaab946479a0d95063cfbfcab5793487a5a0b19e051f7be3c3319c351b347",
+      "actual": "de0aaab946479a0d95063cfbfcab5793487a5a0b19e051f7be3c3319c351b347",
+      "bytes": 781,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/errno.h",
+      "expected": "53d288d669b43f2341048bf58bc5e6e46a5cfbe68c6d296a3b2e2f1378ac3ca8",
+      "actual": "53d288d669b43f2341048bf58bc5e6e46a5cfbe68c6d296a3b2e2f1378ac3ca8",
+      "bytes": 174,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/fastmath.h",
+      "expected": "7fb7ff119150be066f9e06ea4afa62c4fd13def8a15d3dde3968d57d7f82ba66",
+      "actual": "7fb7ff119150be066f9e06ea4afa62c4fd13def8a15d3dde3968d57d7f82ba66",
+      "bytes": 185,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/fcntl.h",
+      "expected": "637889253928e98bc028dbdcd58560492aed8e981eff349c43a8e7e6a45f75f5",
+      "actual": "637889253928e98bc028dbdcd58560492aed8e981eff349c43a8e7e6a45f75f5",
+      "bytes": 23,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/fenv.h",
+      "expected": "950a1a60988c93532171fc60b08e690afbdf9bc75509001344e43d4a910abd2e",
+      "actual": "950a1a60988c93532171fc60b08e690afbdf9bc75509001344e43d4a910abd2e",
+      "bytes": 1111,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/fnmatch.h",
+      "expected": "3a6ca8bce057d57213e430ebff2ebb478d55edcc2fe844eebf13326f2e272f9a",
+      "actual": "3a6ca8bce057d57213e430ebff2ebb478d55edcc2fe844eebf13326f2e272f9a",
+      "bytes": 2325,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/getopt.h",
+      "expected": "3cc4000afb3722b80000c39012d826aeaf15451d05fb77228eeb982558bf26f0",
+      "actual": "3cc4000afb3722b80000c39012d826aeaf15451d05fb77228eeb982558bf26f0",
+      "bytes": 6564,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/glob.h",
+      "expected": "6f5f880b43e6a992ce9dc2ce475d0c903f07a24599768cd97dd010e56348e049",
+      "actual": "6f5f880b43e6a992ce9dc2ce475d0c903f07a24599768cd97dd010e56348e049",
+      "bytes": 3787,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/grp.h",
+      "expected": "8970a8bf7064a4e5843f5bbd838be36c2f1c923e0b87d08b6818e61d339eb7f4",
+      "actual": "8970a8bf7064a4e5843f5bbd838be36c2f1c923e0b87d08b6818e61d339eb7f4",
+      "bytes": 3310,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/iconv.h",
+      "expected": "0a91edea4d05ac47f67e8c67e3928445b1079d033fd0c94cd167f94456af25ed",
+      "actual": "0a91edea4d05ac47f67e8c67e3928445b1079d033fd0c94cd167f94456af25ed",
+      "bytes": 2127,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/ieeefp.h",
+      "expected": "b5832d987da4574360acb486ee2dc93e9300ae0ee8001219cb2e41c3df43225e",
+      "actual": "b5832d987da4574360acb486ee2dc93e9300ae0ee8001219cb2e41c3df43225e",
+      "bytes": 6446,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/inttypes.h",
+      "expected": "20298be1c77c2dc2415575862f7636164965188b293e3465237773928e4380c5",
+      "actual": "20298be1c77c2dc2415575862f7636164965188b293e3465237773928e4380c5",
+      "bytes": 9724,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/langinfo.h",
+      "expected": "8bdf054e265cab5b7b243650303c2a477c85910e2a2ed9de7c232546fb71d1fe",
+      "actual": "8bdf054e265cab5b7b243650303c2a477c85910e2a2ed9de7c232546fb71d1fe",
+      "bytes": 8479,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/libgen.h",
+      "expected": "b8abf8738f130d5d9085af48ae67449a76ea0b6e7b39124a1a36dd23eb96728f",
+      "actual": "b8abf8738f130d5d9085af48ae67449a76ea0b6e7b39124a1a36dd23eb96728f",
+      "bytes": 854,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/limits.h",
+      "expected": "16b91bb4b4f7053ddfbbe6ec0925d901093499468151289d5c224d718ec25e44",
+      "actual": "16b91bb4b4f7053ddfbbe6ec0925d901093499468151289d5c224d718ec25e44",
+      "bytes": 3888,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/locale.h",
+      "expected": "fc543dc6cf75255649ba5b6799feb643fbf6992191246fb034abfc5167cd1e5e",
+      "actual": "fc543dc6cf75255649ba5b6799feb643fbf6992191246fb034abfc5167cd1e5e",
+      "bytes": 2225,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/machine/_arc4random.h",
+      "expected": "88a214651e481bc693c67b4c00447cb3f08f3c13285c9971fae24bf4630176ae",
+      "actual": "88a214651e481bc693c67b4c00447cb3f08f3c13285c9971fae24bf4630176ae",
+      "bytes": 51,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/machine/_default_types.h",
+      "expected": "5d8f9f7ead7927e4b8b7ed00172e84f2ae82ea7f5f6ba3240ff813a9236771b3",
+      "actual": "5d8f9f7ead7927e4b8b7ed00172e84f2ae82ea7f5f6ba3240ff813a9236771b3",
+      "bytes": 6650,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/machine/_endian.h",
+      "expected": "6a2878de2ce76eed443de3891e5dd49c67e3f41eea7054b47f9bd7ec27a144d0",
+      "actual": "6a2878de2ce76eed443de3891e5dd49c67e3f41eea7054b47f9bd7ec27a144d0",
+      "bytes": 665,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/machine/_time.h",
+      "expected": "30d5767d9856a34b13effab3cc2663bc48d77eaf778d313f243b25015dfe1d8b",
+      "actual": "30d5767d9856a34b13effab3cc2663bc48d77eaf778d313f243b25015dfe1d8b",
+      "bytes": 91,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/machine/_types.h",
+      "expected": "44544ecbbc10c8aa58ca2da6d0617ffeee5af847af24515ab108c8218d6d92c8",
+      "actual": "44544ecbbc10c8aa58ca2da6d0617ffeee5af847af24515ab108c8218d6d92c8",
+      "bytes": 112,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/machine/ansi.h",
+      "expected": "b8920447822ad8f3d5698a3fd70cd0c72d28c1b4d0a57f849ce6e6ccdca2ce72",
+      "actual": "b8920447822ad8f3d5698a3fd70cd0c72d28c1b4d0a57f849ce6e6ccdca2ce72",
+      "bytes": 48,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/machine/endian.h",
+      "expected": "c9cb16333e537785dde867ed059915ef2d09661dbab7cc8b4519b646735eace4",
+      "actual": "c9cb16333e537785dde867ed059915ef2d09661dbab7cc8b4519b646735eace4",
+      "bytes": 1725,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/machine/fastmath.h",
+      "expected": "a8ceea7a1395306b3cd8c9046eaca22bfe6ce26b146a86ed27c85d36aa26bda3",
+      "actual": "a8ceea7a1395306b3cd8c9046eaca22bfe6ce26b146a86ed27c85d36aa26bda3",
+      "bytes": 2804,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/machine/ieeefp.h",
+      "expected": "92e2d8e284bf07456ffa9b38ed6628b57d4dd1d64a85d20e252144c1cc80b238",
+      "actual": "92e2d8e284bf07456ffa9b38ed6628b57d4dd1d64a85d20e252144c1cc80b238",
+      "bytes": 9975,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/machine/malloc.h",
+      "expected": "c6e33eb2fa8cf9038cf4114d87df62468b476caffb045f33949ba97fcaf78a79",
+      "actual": "c6e33eb2fa8cf9038cf4114d87df62468b476caffb045f33949ba97fcaf78a79",
+      "bytes": 138,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/machine/param.h",
+      "expected": "04400a508514ef63937aa1067163ac8d1e56549c2fed1c518607d739d1e4ee1d",
+      "actual": "04400a508514ef63937aa1067163ac8d1e56549c2fed1c518607d739d1e4ee1d",
+      "bytes": 50,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/machine/setjmp-dj.h",
+      "expected": "4b50c451e3f13d626d70a8087a2749fdc21c24cefa63ba416d0f07da92499765",
+      "actual": "4b50c451e3f13d626d70a8087a2749fdc21c24cefa63ba416d0f07da92499765",
+      "bytes": 947,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/machine/setjmp.h",
+      "expected": "a7c43830d97e728ebcbd60d5e714769967a270bd42a79b77a6931ffe47bd1409",
+      "actual": "a7c43830d97e728ebcbd60d5e714769967a270bd42a79b77a6931ffe47bd1409",
+      "bytes": 9556,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/machine/stdlib.h",
+      "expected": "43552e520d412993325ba62cb496839cd03fd46b0df67149a5ccbe1b95c45fdd",
+      "actual": "43552e520d412993325ba62cb496839cd03fd46b0df67149a5ccbe1b95c45fdd",
+      "bytes": 138,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/machine/termios.h",
+      "expected": "d6e16ee56b728aff179afd72ac18247320a64c124e43060a9d96261be2ea462c",
+      "actual": "d6e16ee56b728aff179afd72ac18247320a64c124e43060a9d96261be2ea462c",
+      "bytes": 29,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/machine/time.h",
+      "expected": "ac7672170b5e2df1fe1d40a9aa5a83356e7df9c221de771c8dbf79da68e0757d",
+      "actual": "ac7672170b5e2df1fe1d40a9aa5a83356e7df9c221de771c8dbf79da68e0757d",
+      "bytes": 384,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/machine/types.h",
+      "expected": "3be8e785d201f2972db6a96ae1adb4263227623c7e298aded1a662cb8da93ea3",
+      "actual": "3be8e785d201f2972db6a96ae1adb4263227623c7e298aded1a662cb8da93ea3",
+      "bytes": 372,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/malloc.h",
+      "expected": "bfe98e78707f66256511d839874b60c9f5d1424510faedce6c8e71c118175a8a",
+      "actual": "bfe98e78707f66256511d839874b60c9f5d1424510faedce6c8e71c118175a8a",
+      "bytes": 4166,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/math.h",
+      "expected": "64ba451d5f24af831b08ac0504e90a729b24759c7f472c1d4a0f3f6b1be35777",
+      "actual": "64ba451d5f24af831b08ac0504e90a729b24759c7f472c1d4a0f3f6b1be35777",
+      "bytes": 19520,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/memory.h",
+      "expected": "026f83881db9f03068affceaa81aea160f603e11f3c9d657f7140e7af9bb8fc9",
+      "actual": "026f83881db9f03068affceaa81aea160f603e11f3c9d657f7140e7af9bb8fc9",
+      "bytes": 80,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/ndbm.h",
+      "expected": "840730d709a942f5050418a7c4c617745a3988cbe40bf2290c95196a1e224380",
+      "actual": "840730d709a942f5050418a7c4c617745a3988cbe40bf2290c95196a1e224380",
+      "bytes": 3167,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/newlib.h",
+      "expected": "a9eb3c72af4cbdd2510c95e32dc46f72a7dceffdf8ccd1d00a93d9b386e20a00",
+      "actual": "a9eb3c72af4cbdd2510c95e32dc46f72a7dceffdf8ccd1d00a93d9b386e20a00",
+      "bytes": 7314,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/paths.h",
+      "expected": "d8a6145404b72ccff930347f8301720350ed3bc11febaf4a1ede636fcb5c8a0c",
+      "actual": "d8a6145404b72ccff930347f8301720350ed3bc11febaf4a1ede636fcb5c8a0c",
+      "bytes": 193,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/pthread.h",
+      "expected": "2d33d992f86f8b6e41f742bc75381b0d35cbcf4ae3ae6a9bb543d0817def15be",
+      "actual": "2d33d992f86f8b6e41f742bc75381b0d35cbcf4ae3ae6a9bb543d0817def15be",
+      "bytes": 14671,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/pwd.h",
+      "expected": "5ebae08652f20a8f7d02ff25621ca7607512776ffa1569c6f533203f98263980",
+      "actual": "5ebae08652f20a8f7d02ff25621ca7607512776ffa1569c6f533203f98263980",
+      "bytes": 2999,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/reent.h",
+      "expected": "34629ef5629f53f52053dbb4bad484735aebf48da7e7eb0c14063ec57fe90370",
+      "actual": "34629ef5629f53f52053dbb4bad484735aebf48da7e7eb0c14063ec57fe90370",
+      "bytes": 8493,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/regdef.h",
+      "expected": "e889cdb89b2b0c335eeaff98d11bd5cb455118c798d66d6239130860558197d9",
+      "actual": "e889cdb89b2b0c335eeaff98d11bd5cb455118c798d66d6239130860558197d9",
+      "bytes": 220,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/regex.h",
+      "expected": "3ee2a3455b2a2444c160c0da92e63db6116e5c23f9c6249fa91f1335d5dac32f",
+      "actual": "3ee2a3455b2a2444c160c0da92e63db6116e5c23f9c6249fa91f1335d5dac32f",
+      "bytes": 3562,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sched.h",
+      "expected": "f764c017b8afb592a04b39c21df42a3c50c5d7276e692e6de64be67bd5c1f522",
+      "actual": "f764c017b8afb592a04b39c21df42a3c50c5d7276e692e6de64be67bd5c1f522",
+      "bytes": 2699,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/search.h",
+      "expected": "83dddcba8f3ae086761221b81f1b525bbf199d7446b9d4d853f1ba7c59d924ec",
+      "actual": "83dddcba8f3ae086761221b81f1b525bbf199d7446b9d4d853f1ba7c59d924ec",
+      "bytes": 1367,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/setjmp.h",
+      "expected": "0fddf586b71d441243c6daae9431999872533020d2d39db8a3362d30b754b547",
+      "actual": "0fddf586b71d441243c6daae9431999872533020d2d39db8a3362d30b754b547",
+      "bytes": 361,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/signal.h",
+      "expected": "663ea64d0ea7288f6b7bd4c9c61a28b182a0199278bc39bf5e1cd9570cf24d39",
+      "actual": "663ea64d0ea7288f6b7bd4c9c61a28b182a0199278bc39bf5e1cd9570cf24d39",
+      "bytes": 774,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/spawn.h",
+      "expected": "46df6e92c290cb63cecff0ade8ed3959a451cab79e77d0dedd39bf2334ce4ebf",
+      "actual": "46df6e92c290cb63cecff0ade8ed3959a451cab79e77d0dedd39bf2334ce4ebf",
+      "bytes": 4138,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/stdarg.h",
+      "expected": "0b1d4f68c42c238ae96d07e0e9d5868732054fc8ba704c1dde891649ff117483",
+      "actual": "0b1d4f68c42c238ae96d07e0e9d5868732054fc8ba704c1dde891649ff117483",
+      "bytes": 4072,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/stdatomic.h",
+      "expected": "3ceed215c277f7c5ad201531617065372787468a20a33dab84102d05f81a7e6c",
+      "actual": "3ceed215c277f7c5ad201531617065372787468a20a33dab84102d05f81a7e6c",
+      "bytes": 14400,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/stddef.h",
+      "expected": "45e80e1302342753d2f9e5945248fe3af7cf328a99804d2ec561850bbb550f7d",
+      "actual": "45e80e1302342753d2f9e5945248fe3af7cf328a99804d2ec561850bbb550f7d",
+      "bytes": 12959,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/stdint.h",
+      "expected": "99fe201684856075ccd92704f63b702f6fa882b9dab61bd7a9bcce2588275861",
+      "actual": "99fe201684856075ccd92704f63b702f6fa882b9dab61bd7a9bcce2588275861",
+      "bytes": 12432,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/stdio.h",
+      "expected": "48c6e22a842695f5ea6147a796da05b8cb3d9422c9d507ac6ccf411fdcac98c9",
+      "actual": "48c6e22a842695f5ea6147a796da05b8cb3d9422c9d507ac6ccf411fdcac98c9",
+      "bytes": 29725,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/stdio_ext.h",
+      "expected": "9c150a3ae08e82d3876a25a254eb8a19b9e80bd7e94e68d38ac4b0b7909404fd",
+      "actual": "9c150a3ae08e82d3876a25a254eb8a19b9e80bd7e94e68d38ac4b0b7909404fd",
+      "bytes": 1799,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/stdlib.h",
+      "expected": "c9b59cff66dd5f523dae818c7268959c7c640461ce6723913fc2732acb01a962",
+      "actual": "c9b59cff66dd5f523dae818c7268959c7c640461ce6723913fc2732acb01a962",
+      "bytes": 11687,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/string.h",
+      "expected": "3dfccecfe9a38d9cb6d32c371c8269ca5c20e8103ea7f4547c82d38347220634",
+      "actual": "3dfccecfe9a38d9cb6d32c371c8269ca5c20e8103ea7f4547c82d38347220634",
+      "bytes": 5593,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/strings.h",
+      "expected": "743121afb2f530045eb63bcfa3fdbc4ecf555131bd1cf7ce36a268f758bb4be5",
+      "actual": "743121afb2f530045eb63bcfa3fdbc4ecf555131bd1cf7ce36a268f758bb4be5",
+      "bytes": 2788,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/_default_fcntl.h",
+      "expected": "a413af867956f1e0938361bb5be5dc2dd6effa924a07848829dae50494b0279d",
+      "actual": "a413af867956f1e0938361bb5be5dc2dd6effa924a07848829dae50494b0279d",
+      "bytes": 7261,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/_intsup.h",
+      "expected": "1af8abe244b43a3a5b5a85f6c834aa206930b6938e8109fbec430bc140b68df5",
+      "actual": "1af8abe244b43a3a5b5a85f6c834aa206930b6938e8109fbec430bc140b68df5",
+      "bytes": 5741,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/_locale.h",
+      "expected": "adc8e11513e5f83a0c73ac641c256815b0aa6cc8a09a43d2c97b1ee79db9f154",
+      "actual": "adc8e11513e5f83a0c73ac641c256815b0aa6cc8a09a43d2c97b1ee79db9f154",
+      "bytes": 247,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/_pthreadtypes.h",
+      "expected": "e0924bdccdc1b9983c51436971b690cd58024aa7c56b83f3e076bfc4f51091b6",
+      "actual": "e0924bdccdc1b9983c51436971b690cd58024aa7c56b83f3e076bfc4f51091b6",
+      "bytes": 7510,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/_sigset.h",
+      "expected": "16e78626ff97ef85ec70ba9898082fccf70b741b0c6586c57e4421fc60b9a07d",
+      "actual": "16e78626ff97ef85ec70ba9898082fccf70b741b0c6586c57e4421fc60b9a07d",
+      "bytes": 2087,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/_stdint.h",
+      "expected": "49f8328943afa2a83ed4a35fcb808ed08b8c9fcb55373c786fb1b1d3a21952d7",
+      "actual": "49f8328943afa2a83ed4a35fcb808ed08b8c9fcb55373c786fb1b1d3a21952d7",
+      "bytes": 1824,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/_timespec.h",
+      "expected": "cea8007561c4c9285063cc2f941a284d008e9f044fdfa346572e8bb39f236391",
+      "actual": "cea8007561c4c9285063cc2f941a284d008e9f044fdfa346572e8bb39f236391",
+      "bytes": 2173,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/_timeval.h",
+      "expected": "976b01c11c44422953444b3f612ca6a7d41d70569e25a4c0674e9f8899101b22",
+      "actual": "976b01c11c44422953444b3f612ca6a7d41d70569e25a4c0674e9f8899101b22",
+      "bytes": 2188,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/_types.h",
+      "expected": "1bf0428859ddd602938cd25864ba4ebcb7bac003893c1a89d6ff1f11cd04752f",
+      "actual": "1bf0428859ddd602938cd25864ba4ebcb7bac003893c1a89d6ff1f11cd04752f",
+      "bytes": 5027,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/cdefs.h",
+      "expected": "d8db73988994274b0d28d8abddb8bc555a9687db55d1f54f680e0842e959d296",
+      "actual": "d8db73988994274b0d28d8abddb8bc555a9687db55d1f54f680e0842e959d296",
+      "bytes": 23259,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/config.h",
+      "expected": "04eb2740ca84bfc67686e0650fb6ff449dc6c752e5c256709b22e07d0f9c06e4",
+      "actual": "04eb2740ca84bfc67686e0650fb6ff449dc6c752e5c256709b22e07d0f9c06e4",
+      "bytes": 7172,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/custom_file.h",
+      "expected": "7a8f3cc9612d591c93281dc05188d874e2dc7ebfce430f6f44e16b9b1e499bc7",
+      "actual": "7a8f3cc9612d591c93281dc05188d874e2dc7ebfce430f6f44e16b9b1e499bc7",
+      "bytes": 50,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/dir.h",
+      "expected": "1b4d4865531636af9f7a493bbbb662e221b6bdfa5061807fbc5a237c94c5b68d",
+      "actual": "1b4d4865531636af9f7a493bbbb662e221b6bdfa5061807fbc5a237c94c5b68d",
+      "bytes": 171,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/dirent.h",
+      "expected": "be21c82d8ce7898426689c520d0e01fb19d2dda10988ba3dac8f19514723882c",
+      "actual": "be21c82d8ce7898426689c520d0e01fb19d2dda10988ba3dac8f19514723882c",
+      "bytes": 395,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/errno.h",
+      "expected": "9a9125c78ab81fd223146630c99996f81bc4049a2a488360c78609092acc9fca",
+      "actual": "9a9125c78ab81fd223146630c99996f81bc4049a2a488360c78609092acc9fca",
+      "bytes": 7439,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/fcntl.h",
+      "expected": "471e655eee7e30a4a8c5c34a465c0891c85a0bed33a26bd555d7538a91bd6e9b",
+      "actual": "471e655eee7e30a4a8c5c34a465c0891c85a0bed33a26bd555d7538a91bd6e9b",
+      "bytes": 83,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/features.h",
+      "expected": "92eead7ab3bf7ecb315fd81d0f1eaec250f6d8d7d8574e3cd5d7f80dc779e771",
+      "actual": "92eead7ab3bf7ecb315fd81d0f1eaec250f6d8d7d8574e3cd5d7f80dc779e771",
+      "bytes": 15828,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/fenv.h",
+      "expected": "5650cf5c0c5853231f2930c43e20c9d4e0a5977d2b0f8a2f4cbc1a910bdd7dcf",
+      "actual": "5650cf5c0c5853231f2930c43e20c9d4e0a5977d2b0f8a2f4cbc1a910bdd7dcf",
+      "bytes": 4357,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/file.h",
+      "expected": "c4e08fdb66f877ddc18fc704b7127aea39766f08593fa833d7f385beea0b5a35",
+      "actual": "c4e08fdb66f877ddc18fc704b7127aea39766f08593fa833d7f385beea0b5a35",
+      "bytes": 24,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/iconvnls.h",
+      "expected": "dbcc72531a4590fd2b94c75ef02730ed5a1985abbddc7ffee7dff26a4f23a0dc",
+      "actual": "dbcc72531a4590fd2b94c75ef02730ed5a1985abbddc7ffee7dff26a4f23a0dc",
+      "bytes": 2714,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/lock.h",
+      "expected": "f5cad9196ce745967fd2673e085b5c03df7887d4d11d7544aff05ff6679be6b8",
+      "actual": "f5cad9196ce745967fd2673e085b5c03df7887d4d11d7544aff05ff6679be6b8",
+      "bytes": 2455,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/param.h",
+      "expected": "e440a04d5d95c0712db3d434b03fbfd2e996c36eb3453fb26c6f7e62f142902c",
+      "actual": "e440a04d5d95c0712db3d434b03fbfd2e996c36eb3453fb26c6f7e62f142902c",
+      "bytes": 703,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/queue.h",
+      "expected": "c622d82410a368e1c437d38473b71fd796b538f9bc322f0a1ef45deb016d6e8b",
+      "actual": "c622d82410a368e1c437d38473b71fd796b538f9bc322f0a1ef45deb016d6e8b",
+      "bytes": 30288,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/reent.h",
+      "expected": "b2c7139f17213669456551b525f782427627d7e92cf18d6f1f6806e8d74e53b0",
+      "actual": "b2c7139f17213669456551b525f782427627d7e92cf18d6f1f6806e8d74e53b0",
+      "bytes": 25720,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/resource.h",
+      "expected": "df19ba388a1576abb28635ce59770a378a222db5eaa95c2bf1a23e225a1961aa",
+      "actual": "df19ba388a1576abb28635ce59770a378a222db5eaa95c2bf1a23e225a1961aa",
+      "bytes": 345,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/sched.h",
+      "expected": "a905a789e215093f6207948dc700e0ce9789cba8b491a6f1b58888a79b466526",
+      "actual": "a905a789e215093f6207948dc700e0ce9789cba8b491a6f1b58888a79b466526",
+      "bytes": 1872,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/select.h",
+      "expected": "c7a8995e47c133c28b7e976aa5cc6877b4a439b9064e8f555f4aed673a786c60",
+      "actual": "c7a8995e47c133c28b7e976aa5cc6877b4a439b9064e8f555f4aed673a786c60",
+      "bytes": 2321,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/signal.h",
+      "expected": "2bcb2d265bb5d0c3d9033c6ff7c83612d60ad4f56fa8da42e5c182e0973e8815",
+      "actual": "2bcb2d265bb5d0c3d9033c6ff7c83612d60ad4f56fa8da42e5c182e0973e8815",
+      "bytes": 11995,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/stat.h",
+      "expected": "3af36c81308f599ec7925c1fe2035f155781aa3674820150929a89b0542d4bb8",
+      "actual": "3af36c81308f599ec7925c1fe2035f155781aa3674820150929a89b0542d4bb8",
+      "bytes": 5541,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/stddef.h",
+      "expected": "45e80e1302342753d2f9e5945248fe3af7cf328a99804d2ec561850bbb550f7d",
+      "actual": "45e80e1302342753d2f9e5945248fe3af7cf328a99804d2ec561850bbb550f7d",
+      "bytes": 12959,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/stdio.h",
+      "expected": "bd987ea6fed5d31d8a4e7d183a7d988e981ecca3cffce76ee482fcb0bf65594b",
+      "actual": "bd987ea6fed5d31d8a4e7d183a7d988e981ecca3cffce76ee482fcb0bf65594b",
+      "bytes": 799,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/string.h",
+      "expected": "b7164ee36ccb0a08bc27c7e381ea417c97d8c3fd3157de62b75d2a6bf7a0a589",
+      "actual": "b7164ee36ccb0a08bc27c7e381ea417c97d8c3fd3157de62b75d2a6bf7a0a589",
+      "bytes": 116,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/syscall.h",
+      "expected": "5d61708a0c8e8e7bcbd6e3e209ed848abbef2681ecce109d4aa780e6f1b8803f",
+      "actual": "5d61708a0c8e8e7bcbd6e3e209ed848abbef2681ecce109d4aa780e6f1b8803f",
+      "bytes": 769,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/syslimits.h",
+      "expected": "46bf581e256a121c62211ebdfcbd17feac1368c6e28052969ef81ce77472238f",
+      "actual": "46bf581e256a121c62211ebdfcbd17feac1368c6e28052969ef81ce77472238f",
+      "bytes": 3211,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/time.h",
+      "expected": "5257d1a6dcc76341939fae314e53081ffa5e517439e2645a959997709b3f926e",
+      "actual": "5257d1a6dcc76341939fae314e53081ffa5e517439e2645a959997709b3f926e",
+      "bytes": 11688,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/timeb.h",
+      "expected": "208f4cf1df8d97e68b4a73c962ff3b0c5e0771bee39321dfaf7541b64dfa616e",
+      "actual": "208f4cf1df8d97e68b4a73c962ff3b0c5e0771bee39321dfaf7541b64dfa616e",
+      "bytes": 800,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/times.h",
+      "expected": "dd5923ee90003492936ee8dcbc996c74246594a459062fb707b4fe17563e05d8",
+      "actual": "dd5923ee90003492936ee8dcbc996c74246594a459062fb707b4fe17563e05d8",
+      "bytes": 663,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/timespec.h",
+      "expected": "c2c2dfdcf9deacccb8919ff633f212afa455e4779a2d12c47b9afa0eff7d73c1",
+      "actual": "c2c2dfdcf9deacccb8919ff633f212afa455e4779a2d12c47b9afa0eff7d73c1",
+      "bytes": 2411,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/tree.h",
+      "expected": "b0f29426e0ac0090382f9a90f6f1ca990ac60377f481d3dbdba1d26a1944d0f5",
+      "actual": "b0f29426e0ac0090382f9a90f6f1ca990ac60377f481d3dbdba1d26a1944d0f5",
+      "bytes": 27563,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/types.h",
+      "expected": "0a9beb981196c25b1992ed65eb25c909d6de4047c498392ee24da069e93abf40",
+      "actual": "0a9beb981196c25b1992ed65eb25c909d6de4047c498392ee24da069e93abf40",
+      "bytes": 5467,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/unistd.h",
+      "expected": "a294d0aa83054482a3bced1125fd783ad352c894f569623da2f0d23a530073c9",
+      "actual": "a294d0aa83054482a3bced1125fd783ad352c894f569623da2f0d23a530073c9",
+      "bytes": 22488,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/utime.h",
+      "expected": "2bcd7d80d018eb7ef8912394fa6c84da8a2212fba9561db9e0b03d9ee8e40d34",
+      "actual": "2bcd7d80d018eb7ef8912394fa6c84da8a2212fba9561db9e0b03d9ee8e40d34",
+      "bytes": 363,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/sys/wait.h",
+      "expected": "6f6974c77254b5f17fa67af13cc609b721bc70a4c32573c404a6fb8b2d5834fc",
+      "actual": "6f6974c77254b5f17fa67af13cc609b721bc70a4c32573c404a6fb8b2d5834fc",
+      "bytes": 989,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/tar.h",
+      "expected": "66008622fce9fe0b5c305e52bebc1dbc3291a5531682d886d575d4c4976f069a",
+      "actual": "66008622fce9fe0b5c305e52bebc1dbc3291a5531682d886d575d4c4976f069a",
+      "bytes": 1389,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/termios.h",
+      "expected": "fc13c1c649a2530491bed09e072743a931822b0faa826efb34e98bafd7373fa8",
+      "actual": "fc13c1c649a2530491bed09e072743a931822b0faa826efb34e98bafd7373fa8",
+      "bytes": 92,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/tgmath.h",
+      "expected": "4cee5f66824b507890fa22a0462ce46d177ca14345280e01d7bee660e01d42c9",
+      "actual": "4cee5f66824b507890fa22a0462ce46d177ca14345280e01d7bee660e01d42c9",
+      "bytes": 8156,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/threads.h",
+      "expected": "7b12eae65db429bc21f7f9480e43b09ecec8e09a14ef17b7a6c3b86739459354",
+      "actual": "7b12eae65db429bc21f7f9480e43b09ecec8e09a14ef17b7a6c3b86739459354",
+      "bytes": 3040,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/time.h",
+      "expected": "32dec98852456877da25c1e7a56f2d6f30f2b0501d2fe499da30c5f9335118cf",
+      "actual": "32dec98852456877da25c1e7a56f2d6f30f2b0501d2fe499da30c5f9335118cf",
+      "bytes": 7846,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/unctrl.h",
+      "expected": "42594bb0f4525b451139feebd38f6d25812974fb00decab791acc421ce7b08d0",
+      "actual": "42594bb0f4525b451139feebd38f6d25812974fb00decab791acc421ce7b08d0",
+      "bytes": 2175,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/unistd.h",
+      "expected": "19f31553182c4d649dd0d6301ffdbb5b4d7903b28373dd070a553798b41f524f",
+      "actual": "19f31553182c4d649dd0d6301ffdbb5b4d7903b28373dd070a553798b41f524f",
+      "bytes": 89,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/utime.h",
+      "expected": "be672799c1b20fc35446ee2bf6b3c800677f2168983a1c99b366cf8036dbc418",
+      "actual": "be672799c1b20fc35446ee2bf6b3c800677f2168983a1c99b366cf8036dbc418",
+      "bytes": 185,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/utmp.h",
+      "expected": "0cf902b1dcfa51852a3127a012ef4e77182510b0c5c89dab89d522656366e237",
+      "actual": "0cf902b1dcfa51852a3127a012ef4e77182510b0c5c89dab89d522656366e237",
+      "bytes": 90,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/wchar.h",
+      "expected": "cdfe4b9e2d1bbad86f8410a7497a5638909c41ebace763cdb1a68cb33a50e435",
+      "actual": "cdfe4b9e2d1bbad86f8410a7497a5638909c41ebace763cdb1a68cb33a50e435",
+      "bytes": 11994,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/wctype.h",
+      "expected": "afdf3415c9a74cfbbc8942d83e25f277528e6638ccd2b18c1239c6d61c579930",
+      "actual": "afdf3415c9a74cfbbc8942d83e25f277528e6638ccd2b18c1239c6d61c579930",
+      "bytes": 1770,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/Compiler/WINDOWS/sh-elf/include/wordexp.h",
+      "expected": "cb95592bd02595459a64ce2caab45c67564fa67b0110164aa00e38747b1448ee",
+      "actual": "cb95592bd02595459a64ce2caab45c67564fa67b0110164aa00e38747b1448ee",
+      "bytes": 1526,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/3d.c",
+      "expected": "9f514c2b26bba7a340a079e1c5223686d78be30a42db661f8605b9025130d372",
+      "actual": "9f514c2b26bba7a340a079e1c5223686d78be30a42db661f8605b9025130d372",
+      "bytes": 475109,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/Jo Engine.cbp",
+      "expected": "c24e1628b1c5b5b8de023a28cda1f835ce231eb61c7fe20c3d3c58bb50b8a47d",
+      "actual": "c24e1628b1c5b5b8de023a28cda1f835ce231eb61c7fe20c3d3c58bb50b8a47d",
+      "bytes": 5704,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/Jo Engine.cppcheck",
+      "expected": "2b2f4b6032a6ac88d3bf0e809abe04c6b0a86f323c6c0e898b3f5ab9a7a0883b",
+      "actual": "2b2f4b6032a6ac88d3bf0e809abe04c6b0a86f323c6c0e898b3f5ab9a7a0883b",
+      "bytes": 345,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/audio.c",
+      "expected": "e28b3298f326337f2f7f725f6c339ca8d7b4b4623689d12f0ddaeaa21a59f1ac",
+      "actual": "e28b3298f326337f2f7f725f6c339ca8d7b4b4623689d12f0ddaeaa21a59f1ac",
+      "bytes": 105612,
+      "symlink": false,
+      "r07_patch": true,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/audio_driver_68k.h",
+      "expected": "54b1ce4ca07c2c59e5bfe4370bc74d3c5dafed8a518cc92edeae6c54b14529e6",
+      "actual": "54b1ce4ca07c2c59e5bfe4370bc74d3c5dafed8a518cc92edeae6c54b14529e6",
+      "bytes": 6306,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/backup.c",
+      "expected": "0c308ff4b52abc5fa0add72e6aac97c10a5aa3325f7ee79f96ac556caa73ef55",
+      "actual": "0c308ff4b52abc5fa0add72e6aac97c10a5aa3325f7ee79f96ac556caa73ef55",
+      "bytes": 32259,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/cell.c",
+      "expected": "d7ed89fed645b084e5a8cbd2f64bb65bc44a0bce436fd9ea0d60c7d57edfb3fe",
+      "actual": "d7ed89fed645b084e5a8cbd2f64bb65bc44a0bce436fd9ea0d60c7d57edfb3fe",
+      "bytes": 105664,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/console.c",
+      "expected": "dbe7dbb84f45a15e21e4a172de4fa729be5accac684d13cfab190f321c2b6789",
+      "actual": "dbe7dbb84f45a15e21e4a172de4fa729be5accac684d13cfab190f321c2b6789",
+      "bytes": 11646,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/console_builtins.c",
+      "expected": "eb0b9bf4b722fa6c6490c6b42973a253f5614d22c12801065951590edd4a412a",
+      "actual": "eb0b9bf4b722fa6c6490c6b42973a253f5614d22c12801065951590edd4a412a",
+      "bytes": 8167,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/core.c",
+      "expected": "07f9706a3795a67c2aed6955904dbbe4eb4e608722cf1f15f1570d2bb5825bed",
+      "actual": "07f9706a3795a67c2aed6955904dbbe4eb4e608722cf1f15f1570d2bb5825bed",
+      "bytes": 55349,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/dsp.c",
+      "expected": "f3a9f314df5ee258be6c59e7f48ade704d582feab14fc6f86b76890d5879e001",
+      "actual": "f3a9f314df5ee258be6c59e7f48ade704d582feab14fc6f86b76890d5879e001",
+      "bytes": 2865,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/dsp/reverb.scsp",
+      "expected": "e7e96f3d18e2233e6b91cb30baacf2f396267e83f374eafea8a4e699500cd512",
+      "actual": "e7e96f3d18e2233e6b91cb30baacf2f396267e83f374eafea8a4e699500cd512",
+      "bytes": 3831,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/dsp/xform.dsp",
+      "expected": "ec831337a16fed1e9a75b47a43ffcc0e10f3d98be93a7c51809e55bc2c0c8e3c",
+      "actual": "ec831337a16fed1e9a75b47a43ffcc0e10f3d98be93a7c51809e55bc2c0c8e3c",
+      "bytes": 1190,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/dsp_xform.h",
+      "expected": "122faca98709e2056e82d258690e415d599d4e08db0415a9ad5af92fcce9945d",
+      "actual": "122faca98709e2056e82d258690e415d599d4e08db0415a9ad5af92fcce9945d",
+      "bytes": 726,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/effects.c",
+      "expected": "d8e26b5f9259cd2bb0316580da678163e3aa110b5112599811796572782a1e2c",
+      "actual": "d8e26b5f9259cd2bb0316580da678163e3aa110b5112599811796572782a1e2c",
+      "bytes": 15392,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/entity.c",
+      "expected": "5dfb3f787056bff6f9cbc6987fa6156c3d06e3561651a3400aa458cc4dd68d39",
+      "actual": "5dfb3f787056bff6f9cbc6987fa6156c3d06e3561651a3400aa458cc4dd68d39",
+      "bytes": 89511,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/font.c",
+      "expected": "2fa9e096e4d5a7d4cf116666ceb01d1c940aab6f68156887d2a4360bed96aa98",
+      "actual": "2fa9e096e4d5a7d4cf116666ceb01d1c940aab6f68156887d2a4360bed96aa98",
+      "bytes": 8832,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/fs.c",
+      "expected": "62629c337218125fce7c50ee154b0d89a79f635e5b2d5b7365baaee842b6c47b",
+      "actual": "62629c337218125fce7c50ee154b0d89a79f635e5b2d5b7365baaee842b6c47b",
+      "bytes": 73760,
+      "symlink": false,
+      "r07_patch": true,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/glow.c",
+      "expected": "120af5dc7a172b4ccebdd163879852409fb2f2817d3777188bf14a1b095ef75a",
+      "actual": "120af5dc7a172b4ccebdd163879852409fb2f2817d3777188bf14a1b095ef75a",
+      "bytes": 95819,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/image.c",
+      "expected": "4e18515759c650c1a39f0f7761cb00810a099463451569e59d8e1620f2070f9a",
+      "actual": "4e18515759c650c1a39f0f7761cb00810a099463451569e59d8e1620f2070f9a",
+      "bytes": 14033,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/input.c",
+      "expected": "f2b2780870b24e978f93d264ec5056cffe33d0be3110b383cb63d70974176774",
+      "actual": "f2b2780870b24e978f93d264ec5056cffe33d0be3110b383cb63d70974176774",
+      "bytes": 12450,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/internal/3d.h",
+      "expected": "8cf0ef7cd9f53fd6ac0949e398fea4b173d2c943cef9ca646e8b8a5601f444a7",
+      "actual": "8cf0ef7cd9f53fd6ac0949e398fea4b173d2c943cef9ca646e8b8a5601f444a7",
+      "bytes": 6039,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/internal/audio.h",
+      "expected": "aa102fcd22bff3c67dc5364b1f9f9e07b14806b628ee097226f4274bf696e891",
+      "actual": "aa102fcd22bff3c67dc5364b1f9f9e07b14806b628ee097226f4274bf696e891",
+      "bytes": 2944,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/internal/console_builtins.h",
+      "expected": "512b0741a31f55dd96d3440d62171915baaa5655531e2943e263de82c3fd68c0",
+      "actual": "512b0741a31f55dd96d3440d62171915baaa5655531e2943e263de82c3fd68c0",
+      "bytes": 3013,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/internal/core.h",
+      "expected": "e40189676b1555eaf2ac31f4cafffafb6ccb38659884c78ede83dba51b9aca31",
+      "actual": "e40189676b1555eaf2ac31f4cafffafb6ccb38659884c78ede83dba51b9aca31",
+      "bytes": 9049,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/internal/fs.h",
+      "expected": "98ea33c690ba49905ce83cda29e368e99ddea87ca9b36d43cb8d8213f4450b4f",
+      "actual": "98ea33c690ba49905ce83cda29e368e99ddea87ca9b36d43cb8d8213f4450b4f",
+      "bytes": 7315,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/internal/model.h",
+      "expected": "659ed208d74d160e5daa81eca1cb7478c4705376985e38c02d9aece99ac19a22",
+      "actual": "659ed208d74d160e5daa81eca1cb7478c4705376985e38c02d9aece99ac19a22",
+      "bytes": 3372,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/internal/profile.h",
+      "expected": "0ed45a5ac70cf7fb0f863a4a9d8a36c82ef998fc8f5e531701b9f65dbf11d077",
+      "actual": "0ed45a5ac70cf7fb0f863a4a9d8a36c82ef998fc8f5e531701b9f65dbf11d077",
+      "bytes": 3082,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/internal/sega_saturn.h",
+      "expected": "9a37a45bf88394817854ee3a8e3931dd4cfb893e9b57928120f364f99f52b345",
+      "actual": "9a37a45bf88394817854ee3a8e3931dd4cfb893e9b57928120f364f99f52b345",
+      "bytes": 3015,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/internal/smpc.h",
+      "expected": "936cfff1e24c4b10c3442aa9a3c9e25a7ca3daf93534e4277493a9d40d83799e",
+      "actual": "936cfff1e24c4b10c3442aa9a3c9e25a7ca3daf93534e4277493a9d40d83799e",
+      "bytes": 2392,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/internal/sprites.h",
+      "expected": "3a4c765e66854f69adca3a63dbf3d70e6fa4815689d35f8492ec819d00e349d2",
+      "actual": "3a4c765e66854f69adca3a63dbf3d70e6fa4815689d35f8492ec819d00e349d2",
+      "bytes": 7194,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/internal/tools.h",
+      "expected": "183412972b0b0257e81d190eb971447f589396cc619c89a40b29921f8af96aea",
+      "actual": "183412972b0b0257e81d190eb971447f589396cc619c89a40b29921f8af96aea",
+      "bytes": 2691,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/internal/vdp1_command_pipeline.h",
+      "expected": "85821eda1d71ca755d71b0365b40d6ebfb37344c55a0ac5a2f4f360c29e5467b",
+      "actual": "85821eda1d71ca755d71b0365b40d6ebfb37344c55a0ac5a2f4f360c29e5467b",
+      "bytes": 10795,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/internal/vdp2.h",
+      "expected": "6586078364bdc0b274fa3178f9e603429de6f2e5cd0d56fc92bd135cef7a6ff0",
+      "actual": "6586078364bdc0b274fa3178f9e603429de6f2e5cd0d56fc92bd135cef7a6ff0",
+      "bytes": 5708,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/internal/vdp2_malloc.h",
+      "expected": "0b9553e056e4a8858b0ccd5bc6e8d491b7f2e09416afd847a012ef8b6fa916d6",
+      "actual": "0b9553e056e4a8858b0ccd5bc6e8d491b7f2e09416afd847a012ef8b6fa916d6",
+      "bytes": 3286,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/internal/vehicle.h",
+      "expected": "6951788f42b9c107b3befccbb0893b4fa637a4fc1901b98cf630b2d6c8d0275b",
+      "actual": "6951788f42b9c107b3befccbb0893b4fa637a4fc1901b98cf630b2d6c8d0275b",
+      "bytes": 2313,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/internal/water.h",
+      "expected": "4937a54dae51ddff94e044561616e522d936da9abab9407494ab6630e77f5099",
+      "actual": "4937a54dae51ddff94e044561616e522d936da9abab9407494ab6630e77f5099",
+      "bytes": 3648,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/3d.h",
+      "expected": "d370f90d1a5722e9248cfe7850af5d11608c87d82fa29dec1ccad2c9b693b995",
+      "actual": "d370f90d1a5722e9248cfe7850af5d11608c87d82fa29dec1ccad2c9b693b995",
+      "bytes": 114588,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/audio.h",
+      "expected": "a8ecb1b62de4c3d9c2b0b2373d4ba1e09a5431d060c797e980f6625564522e79",
+      "actual": "a8ecb1b62de4c3d9c2b0b2373d4ba1e09a5431d060c797e980f6625564522e79",
+      "bytes": 18389,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/background.h",
+      "expected": "f02423b28b0341a4601fc552bc135cb5ca2db2c7a39d2cb8e2cf2730cab68355",
+      "actual": "f02423b28b0341a4601fc552bc135cb5ca2db2c7a39d2cb8e2cf2730cab68355",
+      "bytes": 19041,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/backup.h",
+      "expected": "9373412520455c37febde686066e05ccf340578c1fd0c10cc5510e425e3a2855",
+      "actual": "9373412520455c37febde686066e05ccf340578c1fd0c10cc5510e425e3a2855",
+      "bytes": 9472,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/cell.h",
+      "expected": "7c28c6f9f1da855466d6e63311586e74f88648acb7b383cd9f0d5c00d2c2111c",
+      "actual": "7c28c6f9f1da855466d6e63311586e74f88648acb7b383cd9f0d5c00d2c2111c",
+      "bytes": 22203,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/colors.h",
+      "expected": "7f78758223034123feeb54f905346fef78d2e7ef0c3cd6a63193533ea2b6c407",
+      "actual": "7f78758223034123feeb54f905346fef78d2e7ef0c3cd6a63193533ea2b6c407",
+      "bytes": 6830,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/conf.h",
+      "expected": "38426dbad281f058b3099e05f3a23c7a95e4e28b810c78b7be14830d0cc91c6a",
+      "actual": "38426dbad281f058b3099e05f3a23c7a95e4e28b810c78b7be14830d0cc91c6a",
+      "bytes": 7593,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/console.h",
+      "expected": "e9263ecac4bc4cdaf52b2d568c6870249e62ee11dcca06c977c8e19c35726ebb",
+      "actual": "e9263ecac4bc4cdaf52b2d568c6870249e62ee11dcca06c977c8e19c35726ebb",
+      "bytes": 3062,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/core.h",
+      "expected": "ae72b9938f65a2e5fcbf045ef90bdd749d88ba0149ce79e122e4afe4b0f41c69",
+      "actual": "ae72b9938f65a2e5fcbf045ef90bdd749d88ba0149ce79e122e4afe4b0f41c69",
+      "bytes": 19457,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/dsp.h",
+      "expected": "f6ed817138f4248ecdc845c78a8128ca9d15a6e13d15a3f6a186d541557073fb",
+      "actual": "f6ed817138f4248ecdc845c78a8128ca9d15a6e13d15a3f6a186d541557073fb",
+      "bytes": 5053,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/effects.h",
+      "expected": "01f7f58f261e244bdcc581491a6296f287cca607b1f18eacb026b18300a94abe",
+      "actual": "01f7f58f261e244bdcc581491a6296f287cca607b1f18eacb026b18300a94abe",
+      "bytes": 9607,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/entity.h",
+      "expected": "f32f6c41d0ed2408df34735c32f09d1de27f35579db09a7f33bb008e67102a45",
+      "actual": "f32f6c41d0ed2408df34735c32f09d1de27f35579db09a7f33bb008e67102a45",
+      "bytes": 29358,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/font.h",
+      "expected": "ae9154f9581781f9df0513c32928b5c250825da0c4650e6bcce8930d4dbd9d9e",
+      "actual": "ae9154f9581781f9df0513c32928b5c250825da0c4650e6bcce8930d4dbd9d9e",
+      "bytes": 4959,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/fs.h",
+      "expected": "a7a2592c22d0460fda669eb05f398a7628647b27948ad5ffdd355db6062d4315",
+      "actual": "a7a2592c22d0460fda669eb05f398a7628647b27948ad5ffdd355db6062d4315",
+      "bytes": 10859,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/glow.h",
+      "expected": "27bde939f4e3a22612256e0accb4a2b7e0b97841f5f7e7d8bb1f710c810d84a8",
+      "actual": "27bde939f4e3a22612256e0accb4a2b7e0b97841f5f7e7d8bb1f710c810d84a8",
+      "bytes": 11034,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/hitbox.h",
+      "expected": "a4a34d60c71f85f9917558c024d0ed6561f9a76efd6bea1a5acc7bc52dd503e3",
+      "actual": "a4a34d60c71f85f9917558c024d0ed6561f9a76efd6bea1a5acc7bc52dd503e3",
+      "bytes": 4174,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/image.h",
+      "expected": "54b7bb6d923e6cc49c5dc159d16c2b5529088025ba898815876b4542c4cbb5c7",
+      "actual": "54b7bb6d923e6cc49c5dc159d16c2b5529088025ba898815876b4542c4cbb5c7",
+      "bytes": 6201,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/input.h",
+      "expected": "119a7280e99819576352e1dac6df410114b10590750ff58e4a758fa787ceee13",
+      "actual": "119a7280e99819576352e1dac6df410114b10590750ff58e4a758fa787ceee13",
+      "bytes": 14357,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/jo.h",
+      "expected": "849be80b9efab74799ad4d390b3a3210f74f63cccfec56aa2bd9121908483bd8",
+      "actual": "849be80b9efab74799ad4d390b3a3210f74f63cccfec56aa2bd9121908483bd8",
+      "bytes": 2966,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/keyboard.h",
+      "expected": "23655721b6ede8db490137655f6d9fb929a324f20fe80d4d9ee6e18ac02d72e2",
+      "actual": "23655721b6ede8db490137655f6d9fb929a324f20fe80d4d9ee6e18ac02d72e2",
+      "bytes": 4760,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/level.h",
+      "expected": "d94cfcf942b5970a72bdcdee5a6ce02528d04ba0b1bc47b8399fa11a10c0a348",
+      "actual": "d94cfcf942b5970a72bdcdee5a6ce02528d04ba0b1bc47b8399fa11a10c0a348",
+      "bytes": 11713,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/level_format.h",
+      "expected": "6b10c692e12082d85763a13571e1728317f4c526b6644083465ee313c2490396",
+      "actual": "6b10c692e12082d85763a13571e1728317f4c526b6644083465ee313c2490396",
+      "bytes": 25939,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/light.h",
+      "expected": "be870d80fba1d6205b412d15efcf5ecb7004f853add3530bd1988fc59fa2fcf6",
+      "actual": "be870d80fba1d6205b412d15efcf5ecb7004f853add3530bd1988fc59fa2fcf6",
+      "bytes": 10028,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/list.h",
+      "expected": "49c85d18eaee70713016bcf52c4d12800bd9083e3e2cb418f35e9718b629367e",
+      "actual": "49c85d18eaee70713016bcf52c4d12800bd9083e3e2cb418f35e9718b629367e",
+      "bytes": 8983,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/malloc.h",
+      "expected": "19c49971061709400e454ba4e9dc263cfe37a3e91c2cebbf0abe14d526496925",
+      "actual": "19c49971061709400e454ba4e9dc263cfe37a3e91c2cebbf0abe14d526496925",
+      "bytes": 5688,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/map.h",
+      "expected": "083004af55da8a64377fa12c38e7b1dd11cf1a6bb88924c19e0994e12abfd571",
+      "actual": "083004af55da8a64377fa12c38e7b1dd11cf1a6bb88924c19e0994e12abfd571",
+      "bytes": 10272,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/math.h",
+      "expected": "b77fc9879b7b0e2361d7b280c28606cfba2ed10feb6fd1ed279b73b02d081439",
+      "actual": "b77fc9879b7b0e2361d7b280c28606cfba2ed10feb6fd1ed279b73b02d081439",
+      "bytes": 92546,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/mode7.h",
+      "expected": "659dc2ee655edd61d0efae0f9471e8a79543b4f469f75f314ae66d4026d5598a",
+      "actual": "659dc2ee655edd61d0efae0f9471e8a79543b4f469f75f314ae66d4026d5598a",
+      "bytes": 4565,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/model.h",
+      "expected": "439368cf5095d62c5a6a6ac2a41af3de8ed4c2958f9d02cc2015fa75fd9eb919",
+      "actual": "439368cf5095d62c5a6a6ac2a41af3de8ed4c2958f9d02cc2015fa75fd9eb919",
+      "bytes": 42595,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/palette.h",
+      "expected": "20eabdecd7f6cf3da3c1f155bc8c63048e007c205c98950ce2f1edc9aa3b7626",
+      "actual": "20eabdecd7f6cf3da3c1f155bc8c63048e007c205c98950ce2f1edc9aa3b7626",
+      "bytes": 6474,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/physics.h",
+      "expected": "824802f9eeb24b393a4498c4d4e88882c3572255795fda686b731342786b9111",
+      "actual": "824802f9eeb24b393a4498c4d4e88882c3572255795fda686b731342786b9111",
+      "bytes": 7762,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/profile.h",
+      "expected": "ce4c14121e75c58555b1f85d45b2b8d0fd11ba540798660a872ddb11fcce6147",
+      "actual": "ce4c14121e75c58555b1f85d45b2b8d0fd11ba540798660a872ddb11fcce6147",
+      "bytes": 13578,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/sega_saturn.h",
+      "expected": "80e5f0cb0f6aa0230939c75bccc055ef38ca04d6c4cada98927685c9c026a7d2",
+      "actual": "80e5f0cb0f6aa0230939c75bccc055ef38ca04d6c4cada98927685c9c026a7d2",
+      "bytes": 56023,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/serial.h",
+      "expected": "028401fef77b274dd711f14f72ae686842af27f6035e4cab49d767f28ab445c0",
+      "actual": "028401fef77b274dd711f14f72ae686842af27f6035e4cab49d767f28ab445c0",
+      "bytes": 3160,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/smpc.h",
+      "expected": "65a97c72845c201a1a1769c1a483bb448add6411379b7861e595fe06ac0623fd",
+      "actual": "65a97c72845c201a1a1769c1a483bb448add6411379b7861e595fe06ac0623fd",
+      "bytes": 13055,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/software_renderer.h",
+      "expected": "58c76ef334d34ec23cce306a8955b0afb85c3f77da98a020e2e08b842d3d990a",
+      "actual": "58c76ef334d34ec23cce306a8955b0afb85c3f77da98a020e2e08b842d3d990a",
+      "bytes": 14053,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/sprite_animator.h",
+      "expected": "4503d79072f32ffdf70edd946dfbfb906c3265e58cc6f0f8fc0b59ea5af04ce9",
+      "actual": "4503d79072f32ffdf70edd946dfbfb906c3265e58cc6f0f8fc0b59ea5af04ce9",
+      "bytes": 9480,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/sprites.h",
+      "expected": "3e4c391b70bad3f220c86cf43b9895fb6940546b2fc9b4075fab8f6bd2f9ee21",
+      "actual": "3e4c391b70bad3f220c86cf43b9895fb6940546b2fc9b4075fab8f6bd2f9ee21",
+      "bytes": 45629,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/storyboard.h",
+      "expected": "05ca8914f2554f488cf5deff663fe1c97cd0ea267a46559384011510ed8955ea",
+      "actual": "05ca8914f2554f488cf5deff663fe1c97cd0ea267a46559384011510ed8955ea",
+      "bytes": 16730,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/sun.h",
+      "expected": "151f978564875020ac60867eb954bd5d41d811c2eb0886a4ade65ef15f6b3c01",
+      "actual": "151f978564875020ac60867eb954bd5d41d811c2eb0886a4ade65ef15f6b3c01",
+      "bytes": 7503,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/tga.h",
+      "expected": "40ecadcb5b3194c8eeb1bc85f844532cc0813978311d4abe64e5bb83585a2d14",
+      "actual": "40ecadcb5b3194c8eeb1bc85f844532cc0813978311d4abe64e5bb83585a2d14",
+      "bytes": 11213,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/time.h",
+      "expected": "cc6cf14279825ca19948bb024653ada8dc891aca249d2c029573c7d3b3ae7568",
+      "actual": "cc6cf14279825ca19948bb024653ada8dc891aca249d2c029573c7d3b3ae7568",
+      "bytes": 7755,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/tools.h",
+      "expected": "0fd25f5f07bde3c589a978f95f444ab31a3f6bc625b00eb698c21ab5e3bf6156",
+      "actual": "0fd25f5f07bde3c589a978f95f444ab31a3f6bc625b00eb698c21ab5e3bf6156",
+      "bytes": 18121,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/transparency.h",
+      "expected": "08556c1c23b3a260635a8de233393b2ef0baf547d5a8f0cbb97db845d77bfbe7",
+      "actual": "08556c1c23b3a260635a8de233393b2ef0baf547d5a8f0cbb97db845d77bfbe7",
+      "bytes": 11398,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/types.h",
+      "expected": "333c53455a0f86f620bb43e57b3c35434567ec8102dc206b7605613418c91ad6",
+      "actual": "333c53455a0f86f620bb43e57b3c35434567ec8102dc206b7605613418c91ad6",
+      "bytes": 10306,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/vcd_card.h",
+      "expected": "99474fe0ac9cdf4a6990980eb16e6cc1bd7390853576dbb23c22f3946da0c9b2",
+      "actual": "99474fe0ac9cdf4a6990980eb16e6cc1bd7390853576dbb23c22f3946da0c9b2",
+      "bytes": 2775,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/vdp1_command_pipeline.h",
+      "expected": "648403be484acabcb08a874374f09cbf6334b5c20f4da4523deffc77a2b3cc59",
+      "actual": "648403be484acabcb08a874374f09cbf6334b5c20f4da4523deffc77a2b3cc59",
+      "bytes": 20071,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/vdp2.h",
+      "expected": "2102419947fc62479dc941d1bc331d1bb96ed52705abe92d20cf42df310d4759",
+      "actual": "2102419947fc62479dc941d1bc331d1bb96ed52705abe92d20cf42df310d4759",
+      "bytes": 55566,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/vdp2_malloc.h",
+      "expected": "616e4f8a5a74cab41cd2d1622f6dc963e62956955de371cc3c9a6a932f483355",
+      "actual": "616e4f8a5a74cab41cd2d1622f6dc963e62956955de371cc3c9a6a932f483355",
+      "bytes": 4686,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/vehicle.h",
+      "expected": "7a45baf47dd4cf89249ee53cd69ae49f1b3aaf127dcd58be4876d0efb136a05b",
+      "actual": "7a45baf47dd4cf89249ee53cd69ae49f1b3aaf127dcd58be4876d0efb136a05b",
+      "bytes": 6838,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/video.h",
+      "expected": "7bd17ddb28adad1ee27621b2ae764dacdd05cda0eba0bea7577f11ac969dde9c",
+      "actual": "7bd17ddb28adad1ee27621b2ae764dacdd05cda0eba0bea7577f11ac969dde9c",
+      "bytes": 4066,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/voxel.h",
+      "expected": "b6a060e9df7014f841267e0fce5ff7620e15eac33953be45943a8cf7f0ff1081",
+      "actual": "b6a060e9df7014f841267e0fce5ff7620e15eac33953be45943a8cf7f0ff1081",
+      "bytes": 10157,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/water.h",
+      "expected": "0acb0a7793a801cb6e8b9d0ad8b7b22401e05c7a489c84afcddd89c94e2cc654",
+      "actual": "0acb0a7793a801cb6e8b9d0ad8b7b22401e05c7a489c84afcddd89c94e2cc654",
+      "bytes": 40041,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo/weapon.h",
+      "expected": "dfb8242cefef35dfcc8ccb4529e54c8ec7408c3f4f5de282f0093dd161ca1de1",
+      "actual": "dfb8242cefef35dfcc8ccb4529e54c8ec7408c3f4f5de282f0093dd161ca1de1",
+      "bytes": 7471,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/jo_options.txt",
+      "expected": "a92bdcd2a19d4644d3539651aaf0b51e67e855bf8bd531e7e7baad8fdf4f7f5f",
+      "actual": "a92bdcd2a19d4644d3539651aaf0b51e67e855bf8bd531e7e7baad8fdf4f7f5f",
+      "bytes": 900,
+      "symlink": false,
+      "r07_patch": true,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/keyboard.c",
+      "expected": "0106f1657c5d8edfc51d108d04a49bf143f70f2de3f7395d7918b157ddb694ac",
+      "actual": "0106f1657c5d8edfc51d108d04a49bf143f70f2de3f7395d7918b157ddb694ac",
+      "bytes": 6318,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/level.c",
+      "expected": "988b51fba84e484e5ea26551268c110df7a57cc3290a3a386eb00580514ec05d",
+      "actual": "988b51fba84e484e5ea26551268c110df7a57cc3290a3a386eb00580514ec05d",
+      "bytes": 21570,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/light.c",
+      "expected": "e3330e1313974f815b5eda47fe8c8eee826ba25d26e0f2d64b539cdfbd6faf3a",
+      "actual": "e3330e1313974f815b5eda47fe8c8eee826ba25d26e0f2d64b539cdfbd6faf3a",
+      "bytes": 46498,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/link_warnings.S",
+      "expected": "99f90a02ecfa00d99cbc538328e221be55f88eea6c7b33f8dbdfb9eff3dd1fe3",
+      "actual": "99f90a02ecfa00d99cbc538328e221be55f88eea6c7b33f8dbdfb9eff3dd1fe3",
+      "bytes": 3665,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/list.c",
+      "expected": "0a70f460310b94f365fc8b0e6c0204772e479784e17ab8fb64aef882f5037df4",
+      "actual": "0a70f460310b94f365fc8b0e6c0204772e479784e17ab8fb64aef882f5037df4",
+      "bytes": 5850,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/malloc.c",
+      "expected": "8abbdb79a1631e720a3eed7480526a7e6e0db794ea5985a86cbb3f6a4188f1fa",
+      "actual": "8abbdb79a1631e720a3eed7480526a7e6e0db794ea5985a86cbb3f6a4188f1fa",
+      "bytes": 13938,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/map.c",
+      "expected": "6c8f9349b26fb316baa1291c060b11d8a64ddb845e818bc8d1bcae703d9200e6",
+      "actual": "6c8f9349b26fb316baa1291c060b11d8a64ddb845e818bc8d1bcae703d9200e6",
+      "bytes": 36172,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/math.c",
+      "expected": "2eb4a658c177ca8090ac4030c5778bd04ad789acfb582c676c38d375cf50353b",
+      "actual": "2eb4a658c177ca8090ac4030c5778bd04ad789acfb582c676c38d375cf50353b",
+      "bytes": 58200,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/mode7.c",
+      "expected": "7818d00c560fb042e6c29819709d627cf3674b89cae9de7d9299e6780bb949fb",
+      "actual": "7818d00c560fb042e6c29819709d627cf3674b89cae9de7d9299e6780bb949fb",
+      "bytes": 9063,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/model.c",
+      "expected": "95165115f0c824977a338637833eb35240cecb3ec198a13e3248b36b5bd4711b",
+      "actual": "95165115f0c824977a338637833eb35240cecb3ec198a13e3248b36b5bd4711b",
+      "bytes": 109795,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/palette.c",
+      "expected": "a2ad322d08061718aae651d656e6a21847728496e92f41a3dc62c66aac4685ed",
+      "actual": "a2ad322d08061718aae651d656e6a21847728496e92f41a3dc62c66aac4685ed",
+      "bytes": 4653,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/physics.c",
+      "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/profile.c",
+      "expected": "b6e6882044ee18eb0a3b39068a5ce2151cd148c0ff60f921765090b136b8c74e",
+      "actual": "b6e6882044ee18eb0a3b39068a5ce2151cd148c0ff60f921765090b136b8c74e",
+      "bytes": 18969,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/scsp_dsp_reverb.h",
+      "expected": "88d1fd8361b7de410bfc4c259beca14c428b727efb460ac8456739de3ed2193a",
+      "actual": "88d1fd8361b7de410bfc4c259beca14c428b727efb460ac8456739de3ed2193a",
+      "bytes": 5914,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/serial.c",
+      "expected": "52ad5354a114d8ab1360607aa83716d02526168027315e3fea0cd592c97721e7",
+      "actual": "52ad5354a114d8ab1360607aa83716d02526168027315e3fea0cd592c97721e7",
+      "bytes": 3674,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/slave.c",
+      "expected": "b17bf18a9d5bfd203c89e12b9b6fb7e60bca9f7f29f264bd676945bb3cdc23e4",
+      "actual": "b17bf18a9d5bfd203c89e12b9b6fb7e60bca9f7f29f264bd676945bb3cdc23e4",
+      "bytes": 20825,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/smpc.c",
+      "expected": "ea17b0c35ba2b6bcf14d7322e707e120e08f43d4bd94dce6aaf6a62ff742e2f7",
+      "actual": "ea17b0c35ba2b6bcf14d7322e707e120e08f43d4bd94dce6aaf6a62ff742e2f7",
+      "bytes": 29978,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/software_renderer.c",
+      "expected": "605b0c9531ed94d48c003c545a3278ce2410637f1c5276981e58b344e88dac43",
+      "actual": "605b0c9531ed94d48c003c545a3278ce2410637f1c5276981e58b344e88dac43",
+      "bytes": 49348,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/sound_driver/build.sh",
+      "expected": "5bdcaa3bb4ee6fb8fc8428cf8e42ee535db123b3635b2b490c4229d741f79913",
+      "actual": "5bdcaa3bb4ee6fb8fc8428cf8e42ee535db123b3635b2b490c4229d741f79913",
+      "bytes": 1304,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/sound_driver/crt0.S",
+      "expected": "7405331039f4d0bd2d10651d36af3d05bdf3554c246c7684591a2a1ca9d47cd9",
+      "actual": "7405331039f4d0bd2d10651d36af3d05bdf3554c246c7684591a2a1ca9d47cd9",
+      "bytes": 503,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/sound_driver/driver.c",
+      "expected": "99be9449833da0142d9aed0ef770992e01b2e4d558ff01725d4b14e84628f238",
+      "actual": "99be9449833da0142d9aed0ef770992e01b2e4d558ff01725d4b14e84628f238",
+      "bytes": 7881,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/sound_driver/driver.ld",
+      "expected": "8cc9a5df4e3d717af1b56218e90543695a620f7faca2df44e5241a772a19e24c",
+      "actual": "8cc9a5df4e3d717af1b56218e90543695a620f7faca2df44e5241a772a19e24c",
+      "bytes": 600,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/sound_driver/protocol.h",
+      "expected": "3fdbc4826268ea2fe82025338abf9267312ab33b79b9fcd2ad0e4b0246f391a7",
+      "actual": "3fdbc4826268ea2fe82025338abf9267312ab33b79b9fcd2ad0e4b0246f391a7",
+      "bytes": 5081,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/sprite_animator.c",
+      "expected": "25a26abaff2d8962ce4598ea2c8505063130d3ae3e38eba53136bef9b627e55d",
+      "actual": "25a26abaff2d8962ce4598ea2c8505063130d3ae3e38eba53136bef9b627e55d",
+      "bytes": 7656,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/sprites.c",
+      "expected": "d6278fb072a9a9c2ad1e1c8baaedfd990453374a4ad69d8b055a895741082b86",
+      "actual": "d6278fb072a9a9c2ad1e1c8baaedfd990453374a4ad69d8b055a895741082b86",
+      "bytes": 28961,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/start.S",
+      "expected": "6d4ff8ebeb632ef55448168472b71315846fda14190f58f7f2dc0e1bb864fa9b",
+      "actual": "6d4ff8ebeb632ef55448168472b71315846fda14190f58f7f2dc0e1bb864fa9b",
+      "bytes": 4081,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/storyboard.c",
+      "expected": "6bec6bd2d2536277228f2c27ec03b83fe56e629428151bd7be95b57802fb4d10",
+      "actual": "6bec6bd2d2536277228f2c27ec03b83fe56e629428151bd7be95b57802fb4d10",
+      "bytes": 9389,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/sun.c",
+      "expected": "798df841ea14ce65abddeabcdacb8ad04abaeccc2b5e11142a7065c979c7f2ba",
+      "actual": "798df841ea14ce65abddeabcdacb8ad04abaeccc2b5e11142a7065c979c7f2ba",
+      "bytes": 8024,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/tga.c",
+      "expected": "b25ad5a02248cef4c6d8265d14d0c406650e7c3810eb8519a25ab4edd9b92747",
+      "actual": "b25ad5a02248cef4c6d8265d14d0c406650e7c3810eb8519a25ab4edd9b92747",
+      "bytes": 30531,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/time.c",
+      "expected": "c81581cbb18576c631797346a3225af9b78b22a9e64c2d81736dc2caeffd5b69",
+      "actual": "c81581cbb18576c631797346a3225af9b78b22a9e64c2d81736dc2caeffd5b69",
+      "bytes": 6342,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/tools.c",
+      "expected": "02798c20749945a5a97406439ce137b5746e769e01e5fa51cbf480357b5fffa0",
+      "actual": "02798c20749945a5a97406439ce137b5746e769e01e5fa51cbf480357b5fffa0",
+      "bytes": 29989,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/transparency.c",
+      "expected": "6af35340415bd577478eac71ab8bdd9431c9947c571542207b0b665539473723",
+      "actual": "6af35340415bd577478eac71ab8bdd9431c9947c571542207b0b665539473723",
+      "bytes": 32233,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/vcd_card.c",
+      "expected": "5d93c924e0169187ceafb524d8c1545fcb1559bfc349993ceaef8bf35eb2bde1",
+      "actual": "5d93c924e0169187ceafb524d8c1545fcb1559bfc349993ceaef8bf35eb2bde1",
+      "bytes": 3439,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/vdp1_command_pipeline.c",
+      "expected": "5e30756fe916d98bf0145193277c5d71196f3ec6e6ef86c13809af64002d9cdf",
+      "actual": "5e30756fe916d98bf0145193277c5d71196f3ec6e6ef86c13809af64002d9cdf",
+      "bytes": 106360,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/vdp2.c",
+      "expected": "92cc949b861e6fb36685c3bd539c58817b0e313d9a072c0b040ff024c03a83a2",
+      "actual": "92cc949b861e6fb36685c3bd539c58817b0e313d9a072c0b040ff024c03a83a2",
+      "bytes": 200709,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/vdp2_malloc.c",
+      "expected": "0d0dfe924327d41def2ad8b2544c6595f0c5520a2e61a0193d432a63cc0f55e6",
+      "actual": "0d0dfe924327d41def2ad8b2544c6595f0c5520a2e61a0193d432a63cc0f55e6",
+      "bytes": 20422,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/vehicle.c",
+      "expected": "2d69d1c02130b020a39801f5934be2079fd1c9286ec2524fbc8e30c4e5c8a2f1",
+      "actual": "2d69d1c02130b020a39801f5934be2079fd1c9286ec2524fbc8e30c4e5c8a2f1",
+      "bytes": 18020,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/video.c",
+      "expected": "a860ae61070437b7c18b9227bc97fe26eb0f8ae48772634278d877e51ec3d016",
+      "actual": "a860ae61070437b7c18b9227bc97fe26eb0f8ae48772634278d877e51ec3d016",
+      "bytes": 47903,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/voxel.c",
+      "expected": "387ccc1c2b2edc0a88abf13a11886e3e4d7f2aa75feb881f947f5c5e506c5e56",
+      "actual": "387ccc1c2b2edc0a88abf13a11886e3e4d7f2aa75feb881f947f5c5e506c5e56",
+      "bytes": 15452,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/water.c",
+      "expected": "a51c72aabf97a2ca40f9735b2a9d9b74022b8a46dabe9bdfc6abf81a5328fa49",
+      "actual": "a51c72aabf97a2ca40f9735b2a9d9b74022b8a46dabe9bdfc6abf81a5328fa49",
+      "bytes": 123368,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/water_objects.c",
+      "expected": "db2c43867a54e63698168f3e2277b111c4ddbf1bf455a907b8454b1c355abd89",
+      "actual": "db2c43867a54e63698168f3e2277b111c4ddbf1bf455a907b8454b1c355abd89",
+      "bytes": 35162,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/water_patterns.h",
+      "expected": "5aae59e19efab885fcb5ee2a2452de938576b2cc17703bca7b6a8f2e4b51aa3c",
+      "actual": "5aae59e19efab885fcb5ee2a2452de938576b2cc17703bca7b6a8f2e4b51aa3c",
+      "bytes": 106693,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    },
+    {
+      "path": "sdk/jo_engine/weapon.c",
+      "expected": "bc2d23dadf93ea31f1fbb1349e9e1f739f5bb82524209de8e948967a0c20ee48",
+      "actual": "bc2d23dadf93ea31f1fbb1349e9e1f739f5bb82524209de8e948967a0c20ee48",
+      "bytes": 13393,
+      "symlink": false,
+      "r07_patch": false,
+      "passed": true
+    }
+  ],
+  "r07_sdk_patches": {
+    "sdk/jo_engine/audio.c": "e28b3298f326337f2f7f725f6c339ca8d7b4b4623689d12f0ddaeaa21a59f1ac",
+    "sdk/jo_engine/fs.c": "62629c337218125fce7c50ee154b0d89a79f635e5b2d5b7365baaee842b6c47b",
+    "sdk/jo_engine/jo_options.txt": "a92bdcd2a19d4644d3539651aaf0b51e67e855bf8bd531e7e7baad8fdf4f7f5f"
+  },
+  "runtime_receipt": "/workspace/scratch/5ff592c17efa/performance_recovery/runtime/recovery_manifest.json",
+  "runtime_receipt_sha256": "8c74735d33d76260ba4291bbaae77ae663af969fb2dc99bef50e5fcfd7798f24",
+  "runtime_files": [
+    {
+      "name": "extracted_gcc",
+      "bytes": 1220992,
+      "path": "/workspace/scratch/5ff592c17efa/performance_recovery/toolchain/joengine-2026.3/Compiler/LINUX/bin/sh-none-elf-gcc-8.2.0",
+      "sha256": "02e24e5ebc1bed33b47138f51491812156c4fc66fd10b85ccd37485de48d75f1",
+      "actual": "02e24e5ebc1bed33b47138f51491812156c4fc66fd10b85ccd37485de48d75f1",
+      "passed": true
+    },
+    {
+      "name": "host_keys_library",
+      "bytes": 16336,
+      "path": "/workspace/scratch/5ff592c17efa/performance_recovery/runtime/probes/transport_smoke/host_keys.so",
+      "sha256": "35fd187ba5aa45bfe1f41aa3a910c62758ed29766924703fb1248f27ad5e86c2",
+      "actual": "35fd187ba5aa45bfe1f41aa3a910c62758ed29766924703fb1248f27ad5e86c2",
+      "passed": true
+    },
+    {
+      "name": "joengine_attachment",
+      "bytes": 141364905,
+      "path": "/workspace/scratch/5ff592c17efa/project_sources/02-joengine-2026.3.zip",
+      "sha256": "341209b0216f2e2247f26946a192cfe295d69a38df99c6639c86ee524eed5383",
+      "actual": "341209b0216f2e2247f26946a192cfe295d69a38df99c6639c86ee524eed5383",
+      "passed": true
+    },
+    {
+      "name": "mednafen_attachment",
+      "bytes": 24208213,
+      "path": "/workspace/scratch/5ff592c17efa/project_sources/03-Mednafen_Emulator-1.32.1-anylinux-x86_64.AppImage",
+      "sha256": "954e3b0038b5cc7bd1ca1dd0717075d07e0f0f2f97e82c693f728925589069c1",
+      "actual": "954e3b0038b5cc7bd1ca1dd0717075d07e0f0f2f97e82c693f728925589069c1",
+      "passed": true
+    },
+    {
+      "name": "mednafen_backend",
+      "bytes": 20591816,
+      "path": "/workspace/scratch/5ff592c17efa/performance_recovery/runtime/AppDir/shared/bin/mednafen",
+      "sha256": "2a2df36c3a4231b0f9d61c8ebf2ea9fe339fe326ab20a67477170fa4ed8b3242",
+      "actual": "2a2df36c3a4231b0f9d61c8ebf2ea9fe339fe326ab20a67477170fa4ed8b3242",
+      "passed": true
+    },
+    {
+      "name": "mednafen_wrapper",
+      "bytes": 312080,
+      "path": "/workspace/scratch/5ff592c17efa/performance_recovery/runtime/AppDir/bin/mednafen",
+      "sha256": "b943527d09894d9e41da18d5d8b37ed4bdc1379ea1cb7f745853106aa61a3d25",
+      "actual": "b943527d09894d9e41da18d5d8b37ed4bdc1379ea1cb7f745853106aa61a3d25",
+      "passed": true
+    },
+    {
+      "name": "original_host_keys",
+      "bytes": 3059,
+      "path": "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/tools/phase567_native/originals/host_keys.c",
+      "sha256": "a02cdeeec5d916cb0e6f583621718320fabe870d3d0806e604ae6cb9fdb5c53e",
+      "actual": "a02cdeeec5d916cb0e6f583621718320fabe870d3d0806e604ae6cb9fdb5c53e",
+      "passed": true
+    },
+    {
+      "name": "pinned_gcc",
+      "bytes": 1220992,
+      "path": "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/sdk/Compiler/LINUX/bin/sh-none-elf-gcc-8.2.0",
+      "sha256": "02e24e5ebc1bed33b47138f51491812156c4fc66fd10b85ccd37485de48d75f1",
+      "actual": "02e24e5ebc1bed33b47138f51491812156c4fc66fd10b85ccd37485de48d75f1",
+      "passed": true
+    },
+    {
+      "name": "pinned_iso_tool",
+      "bytes": 646320,
+      "path": "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/tools/iso/usr/bin/genisoimage",
+      "sha256": "fd29f111c051f915d74fe3481fc12f3de1fc6ce09c1a6f7ff3e2dad60ffd177a",
+      "actual": "fd29f111c051f915d74fe3481fc12f3de1fc6ce09c1a6f7ff3e2dad60ffd177a",
+      "passed": true
+    },
+    {
+      "name": "pinned_objcopy",
+      "bytes": 1493960,
+      "path": "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/sdk/Compiler/LINUX/bin/sh-none-elf-objcopy",
+      "sha256": "63856f30ea7fc230f3eda28a71549c460166feecfa87701ce0df9beef1ffe6a9",
+      "actual": "63856f30ea7fc230f3eda28a71549c460166feecfa87701ce0df9beef1ffe6a9",
+      "passed": true
+    },
+    {
+      "name": "runtime_loader",
+      "bytes": 263056,
+      "path": "/workspace/scratch/5ff592c17efa/performance_recovery/runtime/AppDir/lib/ld-linux-x86-64.so.2",
+      "sha256": "1ac7242dd9bd550db46d1a042fe567d23f67fa88a40d664c66bde073b9883824",
+      "actual": "1ac7242dd9bd550db46d1a042fe567d23f67fa88a40d664c66bde073b9883824",
+      "passed": true
+    },
+    {
+      "name": "runtime_sdl2",
+      "bytes": 397824,
+      "path": "/workspace/scratch/5ff592c17efa/performance_recovery/runtime/AppDir/lib/libSDL2-2.0.so.0",
+      "sha256": "e80d16f280777b03987a8ef56d1e52b48ec1f37018c8eb8e3c284a90675329d4",
+      "actual": "e80d16f280777b03987a8ef56d1e52b48ec1f37018c8eb8e3c284a90675329d4",
+      "passed": true
+    },
+    {
+      "name": "runtime_sdl3",
+      "bytes": 3299416,
+      "path": "/workspace/scratch/5ff592c17efa/performance_recovery/runtime/AppDir/lib/libSDL3.so.0",
+      "sha256": "3e6d5e6c7fded02a9b97d0736d8e74445d24ac95fed423afd032e854eebe2b6e",
+      "actual": "3e6d5e6c7fded02a9b97d0736d8e74445d24ac95fed423afd032e854eebe2b6e",
+      "passed": true
+    },
+    {
+      "name": "saturn_bios_attachment",
+      "bytes": 524288,
+      "path": "/workspace/scratch/5ff592c17efa/project_sources/04-mpr-17933.bin",
+      "sha256": "96e106f740ab448cf89f0dd49dfbac7fe5391cb6bd6e14ad5e3061c13330266f",
+      "actual": "96e106f740ab448cf89f0dd49dfbac7fe5391cb6bd6e14ad5e3061c13330266f",
+      "passed": true
+    },
+    {
+      "name": "sdl_probe_executable",
+      "bytes": 16448,
+      "path": "/workspace/scratch/5ff592c17efa/performance_recovery/runtime/probes/sdl_environment_probe",
+      "sha256": "d29c11047641ced5571da39a7fad7359dbaa6d17d122d1ad7469573cde56d55b",
+      "actual": "d29c11047641ced5571da39a7fad7359dbaa6d17d122d1ad7469573cde56d55b",
+      "passed": true
+    },
+    {
+      "name": "sdl_probe_source",
+      "bytes": 2978,
+      "path": "/workspace/scratch/5ff592c17efa/performance_recovery/runtime/probes/sdl_environment_probe.c",
+      "sha256": "20c109b8c8dc1cdb5deb0ed79a51f06ce80bb62143ecbe8a2d10f016656d9061",
+      "actual": "20c109b8c8dc1cdb5deb0ed79a51f06ce80bb62143ecbe8a2d10f016656d9061",
+      "passed": true
+    },
+    {
+      "name": "sh2_smoke_elf",
+      "bytes": 596,
+      "path": "/workspace/scratch/5ff592c17efa/performance_recovery/toolchain/probes/sh2_smoke.elf",
+      "sha256": "f0df9f27818ed45455c11181e9e128981c125c90ae5f9c09240113e64c15761f",
+      "actual": "f0df9f27818ed45455c11181e9e128981c125c90ae5f9c09240113e64c15761f",
+      "passed": true
+    },
+    {
+      "name": "sh2_smoke_raw",
+      "bytes": 44,
+      "path": "/workspace/scratch/5ff592c17efa/performance_recovery/toolchain/probes/sh2_smoke.bin",
+      "sha256": "e7ce7781aacd8de8429a64d81f10d8ebb92c006c5e492728bffa0602defb8a05",
+      "actual": "e7ce7781aacd8de8429a64d81f10d8ebb92c006c5e492728bffa0602defb8a05",
+      "passed": true
+    }
+  ],
+  "active_tools_and_bios": {
+    "/workspace/scratch/8193d2d3004a/source/sdk/Compiler/LINUX/bin/sh-none-elf-gcc-8.2.0": "02e24e5ebc1bed33b47138f51491812156c4fc66fd10b85ccd37485de48d75f1",
+    "/workspace/scratch/8193d2d3004a/source/sdk/Compiler/LINUX/bin/sh-none-elf-objcopy": "63856f30ea7fc230f3eda28a71549c460166feecfa87701ce0df9beef1ffe6a9",
+    "/workspace/scratch/8193d2d3004a/source/tools/iso/usr/bin/genisoimage": "fd29f111c051f915d74fe3481fc12f3de1fc6ce09c1a6f7ff3e2dad60ffd177a",
+    "/workspace/scratch/8193d2d3004a/project_sources/04-mpr-17933.bin": "96e106f740ab448cf89f0dd49dfbac7fe5391cb6bd6e14ad5e3061c13330266f"
+  },
+  "all_sdk_pins_passed": true,
+  "all_runtime_pins_passed": true,
+  "new_execution_performed": false
+}

@@ -1,0 +1,8 @@
+{
+  "rom_sha256": "899cda0a02f78a2adca384162d868a86c0523e904f99f68b64bcdab308538ffe",
+  "region_sha256": "20734cc7cca1849e841ad5560f180ef40f253234c664e178e63055bafd827c82",
+  "nonempty_legacy_buckets": [
+    "0x2f10"
+  ],
+  "instructions": 485
+}

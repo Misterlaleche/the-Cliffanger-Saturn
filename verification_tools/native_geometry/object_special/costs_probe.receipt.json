@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/dev/shm/cliffanger_r08_8193/object_special/red_r07_scope/oracle",
+    "costs"
+  ],
+  "cwd": "/workspace/scratch/8193d2d3004a/source",
+  "returncode": 0,
+  "stdout_file": "original_instruction_costs.csv",
+  "stdout_sha256": "d7c62e3ee0d7f6d9b4dadf1faa16b35b2fd31094037a206b9699a9f593774d9a",
+  "binary_sha256": "d292466267ca9e723ab179b8d799327f8e7641f831122c7131ab5704185d698c",
+  "build_receipt": "/dev/shm/cliffanger_r08_8193/object_special/red_r07_scope/receipt.json",
+  "build_receipt_sha256": "e4ef29b9f37c1a061ffc05519a6f6a2f93bf208514cc60ccf925125ab406b5fe",
+  "note": "Executed before candidate generation; per-instruction costs from the pinned original decoder. Individual branch tests use supplied SR; path aggregate charges are checked by the differential matrices."
+}
