@@ -1,0 +1,43 @@
+{
+  "source_sha256": {
+    "captures.jsonl.gz": "363d8eb33b5f4e417de54ad788794a9ec10f33288d79b6ed18b440a2211b5847",
+    "observations.jsonl.gz": "cacc5e34622896d638fd0ea174f893305a3dfe94c4fa1b353314f755dcc8f77a"
+  },
+  "captures": 6028,
+  "f5_captures": 6009,
+  "last_completed_host_seconds": 3408.2376836030016,
+  "latest_observed_tick": 43299,
+  "median_f5_protocol_duration_ms": 367.6503979950212,
+  "sum_f5_protocol_seconds": 2350.302881820695,
+  "phase_groups": {
+    "1": {
+      "f5_captures": 563,
+      "first_host_seconds": 26.693392839006265,
+      "last_host_seconds": 325.1622517670039,
+      "median_f5_protocol_duration_ms": 353.5443649889203,
+      "sum_f5_protocol_seconds": 204.29850938489835
+    },
+    "2": {
+      "f5_captures": 2728,
+      "first_host_seconds": 325.3240099599934,
+      "last_host_seconds": 1928.9069047619996,
+      "median_f5_protocol_duration_ms": 377.75848449382465,
+      "sum_f5_protocol_seconds": 1126.5535414230399
+    },
+    "3": {
+      "f5_captures": 1630,
+      "first_host_seconds": 1929.1128274170042,
+      "last_host_seconds": 2836.0766009740037,
+      "median_f5_protocol_duration_ms": 365.3631960041821,
+      "sum_f5_protocol_seconds": 619.1948037436814
+    },
+    "4": {
+      "f5_captures": 1038,
+      "first_host_seconds": 2836.2329481390043,
+      "last_host_seconds": 3407.6932894549973,
+      "median_f5_protocol_duration_ms": 363.3059924977715,
+      "sum_f5_protocol_seconds": 388.2491244381672
+    }
+  },
+  "scope": "Captured F5 protocol duration includes dispatch/serialization, file observation, parsing and release; it is not an isolated Mednafen compression benchmark."
+}

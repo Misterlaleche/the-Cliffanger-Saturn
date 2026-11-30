@@ -1,0 +1,26 @@
+{
+  "allocated_regular_bytes": 886751232,
+  "allowed_temporary_removal": "/tmp/cliffhanger-space-audit/mame_container_verification",
+  "allowed_workspace_removal": "/workspace/scratch/d265bae3c191/research/audio_work/AppDir",
+  "archive": "/workspace/scratch/d265bae3c191/research/audio_work/MAME-0.289-1-anylinux-x86_64.AppImage",
+  "archive_sha256_before": "740cba5db0b37580a9a0df5b766c69d9e09f4d11e42a4a882ee81b315e4e0d04",
+  "authorization": "Root explicitly authorized removal of the exact audited AppDir only, keeping the archive and receipts; staging cleanup separately authorized.",
+  "candidate_root": "/workspace/scratch/d265bae3c191/research/audio_work/AppDir",
+  "candidate_root_identity": [
+    65040,
+    526613
+  ],
+  "compact_audit_sha256": "e81e0215e4dbf09da79c66a9ca1c4af9ef25484d7a193a2487dfcb178b9eb59b",
+  "external_hardlinks": 0,
+  "full_manifest_sha256": "555d9a7857bbdc66932eedab91a45e48bfc98017e6fa4851ebf7bcb6327e1964",
+  "no_game_or_emulator_execution": true,
+  "prepared_utc": "2026-11-30T00:16:33.741980+00:00",
+  "protected_inode_count": 17734,
+  "protected_inode_matches": 0,
+  "regular_paths_rehashed": 7216,
+  "schema": "cliffhanger-storage-recovery-v1",
+  "status": "PREPARED",
+  "symlinks_revalidated": 433,
+  "unique_regular_inodes": 7214,
+  "workspace_free_before_bytes": 86585344
+}

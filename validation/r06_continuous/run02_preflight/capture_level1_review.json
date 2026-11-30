@@ -1,0 +1,39 @@
+{
+  "byte_identical_files": {
+    "continuity.py": "2257884f742a8912e2508ad2ea14ec847130938338b9c220395057c3f204d13b",
+    "run_continuity.py": "39a1fc88da91d68acce7335a024e229df39de95d8fd23d68bf3837f6521bded8",
+    "runtime/controller.py": "eb12ecb8b601d12e219741539960886eb389cf7d444d472299aa868299822d92",
+    "runtime/native_reader.py": "0bfe17953ea06dfdbbbcdc45d2c9b57a5a76cd09759bdec0c1a6096c740f6569",
+    "runtime/originals/host_keys.c": "10239aa85627b789ab9a366c10d5e155d4eb0780f9ab8e6454069acf588a7a37",
+    "runtime/originals/inspect_edrandy_state.py": "88668c2dbc7732d3a6b2921f453a417fafcb366fbfce71eb3caff6f81b7013ee",
+    "runtime/transport.py": "0e3e1e31c749819175e794948a1efaf26099db3ada4cd3b031ab90497f9012f9"
+  },
+  "candidate": "/tmp/continuity_tools_fast_capture",
+  "compiler_jobs": 0,
+  "emulator_run": false,
+  "existing_auxiliary_budget_contract_mib": [
+    16,
+    512
+  ],
+  "github_actions": false,
+  "infrastructure_sha256": "e27a4a1f9a10bb14f5ad823df193c384037629738c000a8a3547a76774ead000",
+  "material_findings": [],
+  "measurement_limit": "Compression timings are host/Python measurements of two F5 payloads; no claim of native speedup or explanation of executor reset.",
+  "previous": "/workspace/scratch/5ff592c17efa/native_recovery/continuity_tools",
+  "requested_auxiliary_budget_mib": 32,
+  "runtime_run_route_sha256": "76e7f30d3c7fd0bb3b3d5345638b48535d8a31d47f7cc410d525e65b4943348f",
+  "schema": "cliffhanger-capture-level-independent-review-v1",
+  "sole_effective_runtime_change": "Mednafen filesys.state_comp_level 6 -> 1",
+  "source_edits": false,
+  "test_command": "ER_CONTINUITY_SOURCE_ROOT=/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/work python -B -m unittest -v test_continuity test_driver test_fast_capture",
+  "tests": {
+    "count": 31,
+    "failed": 0,
+    "independently_executed": true,
+    "passed": 31,
+    "seconds": 0.467
+  },
+  "utc": "2026-11-30T00:18:51.654680+00:00",
+  "verdict": "READY_FOR_FRESH_NATIVE_RUN",
+  "verified_reader_check": "Original inspector returns equal fields and RAM for gzip levels 1 and 6 using a real prior F5 payload."
+}

@@ -1,0 +1,76 @@
+{
+  "attempt": "run02",
+  "baseline_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "bin_identity_basis": "Original build receipt, verified persistent-copy receipt and run02 launch input binding; not a new publisher rehash.",
+  "bin_is_new_build_identity": true,
+  "capture_compression_level_from_native_command": 1,
+  "cause_of_bin_difference": "Not established; no timestamp-only explanation asserted.",
+  "checkpoint_budget_mib_from_recorded_launcher_argv": 32,
+  "compiled_source_identity_entries": 103,
+  "compiled_source_identity_equal": true,
+  "continuity_stitched_with_run01": false,
+  "cue_identical_to_run01": true,
+  "elf_identical_to_run01": true,
+  "final_acceptance": "PENDING",
+  "launch_recorded_after_launch": true,
+  "publisher_rehashed_current_artifacts": [
+    "game.elf",
+    "game.cue"
+  ],
+  "raw_game_code_identical_to_run01": true,
+  "run01_artifacts": {
+    "game.bin": {
+      "bytes": 280774704,
+      "sha256": "d17b31fc50f4ab00d5dcb4d5341cb474569f67450f8bfd18d64ad4848b421651"
+    },
+    "game.cue": {
+      "bytes": 576,
+      "sha256": "7a6d8c46894c12d04769760bc51e227414a533df49e231a493e4e05601f56afd"
+    },
+    "game.elf": {
+      "bytes": 551896,
+      "sha256": "c1b3628492ea217d7492116c9bd8d3c1f7c12e1bead0709e6a9b5ab54334b914"
+    },
+    "game.map": {
+      "bytes": 187482,
+      "sha256": "305eb5014bce16c2d8f7e00c5703f41c184f0075627f8766e98a6d9ae08709f3"
+    },
+    "game.raw": {
+      "bytes": 473992,
+      "sha256": "3d5f4bf1ae0dee004c2c3fbfd64c18b4d439af194d896b93f69b85116d42a3fc"
+    }
+  },
+  "run01_receipt_previously_published": "validation/r06_continuous/build_evidence/rebuild_receipt.json",
+  "run01_receipt_sha256": "84f6987827ef448448d61f8c2b44bbccc54797ef4223bac860f0e04675f95589",
+  "run02_artifacts": {
+    "game.bin": {
+      "bytes": 280774704,
+      "sha256": "b096f515d76fe3f140b7515e0e104e91cce6ae9ad4fe2563fc9ab6641332b07d"
+    },
+    "game.cue": {
+      "bytes": 576,
+      "sha256": "7a6d8c46894c12d04769760bc51e227414a533df49e231a493e4e05601f56afd"
+    },
+    "game.elf": {
+      "bytes": 551896,
+      "sha256": "c1b3628492ea217d7492116c9bd8d3c1f7c12e1bead0709e6a9b5ab54334b914"
+    },
+    "game.map": {
+      "bytes": 192648,
+      "sha256": "86a9e7bdd6278571885224c59278044ec3f2fdc65d3adb6b83c7b78d2f637fc2"
+    },
+    "game.raw": {
+      "bytes": 473992,
+      "sha256": "3d5f4bf1ae0dee004c2c3fbfd64c18b4d439af194d896b93f69b85116d42a3fc"
+    }
+  },
+  "run02_receipt_sha256": "f8b336faa7eb8ce4d35bf24ea49c1c6f604c2dd1cc92525c598fde72074ecffb",
+  "run_status": "RUNNING",
+  "schema": "r06-run02-build-identity-comparison-v1",
+  "snapshot_utc": "2026-11-30T00:26:08.489678+00:00",
+  "source_check_before": {
+    "all_match": true,
+    "bytes": 1556412246,
+    "files": 17594
+  }
+}

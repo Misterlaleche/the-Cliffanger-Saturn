@@ -10,8 +10,16 @@ At 2026-11-30 00:05:36 UTC the execution environment was found missing, and atte
 
 The cause of the environment replacement has not been established. No game defect, fixed host lifetime, or out-of-memory cause is asserted.
 
-## Next attempt
+## Attempt run02: RUNNING / final acceptance PENDING
 
-Prepare another ordinary cold boot on the same R06 game sources. Recover persistent disk space from a separately verified reproducible tool extraction, preserve the production disc and outputs there, and measure a lower-cost native F5 compression setting. Any complete acceptance must come from that new single process; run01 and later sessions will not be joined into a continuity claim.
+Preflight snapshot: `2026-11-30T00:26:08.489678+00:00`. Run02 is a new ordinary cold boot in one native Mednafen process on the exact R06 game source baseline. Its ELF SHA-256 `c1b3628492ea217d7492116c9bd8d3c1f7c12e1bead0709e6a9b5ab54334b914` matches the ELF recorded for run01. It uses a newly built, separately identified BIN (`b096f515d76fe3f140b7515e0e104e91cce6ae9ad4fe2563fc9ab6641332b07d`); no timestamp-only explanation for the BIN difference is claimed.
 
-The original R06 game code and `main` are unchanged by this status checkpoint. See `run01_interrupted/interruption_receipt.json` for the explicit interruption record.
+The frozen observer's only effective code change is the native F5 compression level from 6 to 1. The operator selected the existing 32 MiB auxiliary-checkpoint budget. The production disc and outputs now reside in the persistent workspace. The unchanged controller, monitor and reader remain subject to the full continuous-route gate.
+
+Preparation and independent review passed 31 Python tests. Host compression measurements on two prior F4 saves are documented separately; they do not establish native FPS, a completed campaign or the cause of the earlier environment replacement.
+
+Any acceptance must come entirely from run02's new process. Run01 and run02 will not be stitched into a continuity claim. F7, presented original credits, FINISHED/menu and a new active F1 must all be verified before marking the campaign complete.
+
+See `run02_preflight/README.md`, `run02/plan.json`, `run02/native/command.json` and `production_run02/identity_comparison.json` for the preserved preflight. The original run01 interruption report remains at `run01_interrupted/interruption_receipt.json`.
+
+The original R06 game code and `main` are unchanged by this checkpoint.

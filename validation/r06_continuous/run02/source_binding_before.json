@@ -1,0 +1,84 @@
+{
+  "baseline_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "build_receipt": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/production_r06_run02/rebuild_receipt.json",
+  "build_receipt_sha256": "f8b336faa7eb8ce4d35bf24ea49c1c6f604c2dd1cc92525c598fde72074ecffb",
+  "derivation": {
+    "changes": {
+      "controller.py": [
+        {
+          "after": "self.next_id=1000000000",
+          "before": "self.next_id=100000"
+        }
+      ],
+      "originals/host_keys.c": [
+        {
+          "after": "/* Python owns the bounded host timeout and audited SDL_QUIT. */",
+          "before": "add(3665.0,0x100,0);"
+        }
+      ],
+      "run_route.py": [
+        {
+          "after": "10239aa85627b789ab9a366c10d5e155d4eb0780f9ab8e6454069acf588a7a37",
+          "before": "a02cdeeec5d916cb0e6f583621718320fabe870d3d0806e604ae6cb9fdb5c53e"
+        },
+        {
+          "after": "30 <= args.maximum_host_seconds <= 14400",
+          "before": "30 <= args.maximum_host_seconds <= 3605"
+        },
+        {
+          "after": "Host timeout must be 30..14400 s",
+          "before": "Host timeout must be 30..3605 s"
+        },
+        {
+          "after": "command[command.index('-sound')+1]='1'",
+          "before": "command[command.index('-sound')+1]='0'"
+        },
+        {
+          "after": "'-filesys.state_comp_level','1'",
+          "before": "'-filesys.state_comp_level','6'"
+        },
+        {
+          "after": "if ack['id'] >= 1000000000:",
+          "before": "if ack['id'] >= 100000:"
+        },
+        {
+          "after": "last_screenshot_tick=latest['board_ticks']\n                        controller.screenshot_done(active['artifact'],latest)",
+          "before": "last_screenshot_tick=latest['board_ticks']"
+        },
+        {
+          "after": "                    if terminal_stage is None and controller.screenshot_pending:\n                        kind='f9'\n                    if terminal_stage in ('f9','f5') or elapsed >= next_capture or controller.screenshot_pending:",
+          "before": "                    if terminal_stage in ('f9','f5') or elapsed >= next_capture:"
+        }
+      ]
+    },
+    "derived_sha256": {
+      "controller.py": "eb12ecb8b601d12e219741539960886eb389cf7d444d472299aa868299822d92",
+      "native_reader.py": "0bfe17953ea06dfdbbbcdc45d2c9b57a5a76cd09759bdec0c1a6096c740f6569",
+      "originals/host_keys.c": "10239aa85627b789ab9a366c10d5e155d4eb0780f9ab8e6454069acf588a7a37",
+      "originals/inspect_edrandy_state.py": "88668c2dbc7732d3a6b2921f453a417fafcb366fbfce71eb3caff6f81b7013ee",
+      "run_route.py": "76e7f30d3c7fd0bb3b3d5345638b48535d8a31d47f7cc410d525e65b4943348f",
+      "transport.py": "0e3e1e31c749819175e794948a1efaf26099db3ada4cd3b031ab90497f9012f9"
+    },
+    "exact_inverse_verified": true,
+    "format": "edrandy-continuity-host-derivation-1",
+    "game_source_changes": false,
+    "original_sha256": {
+      "controller.py": "c278896065c249dce5efc19fff5ba6ce167d2f63e1a1487f5ac234b96c6ac564",
+      "native_reader.py": "0bfe17953ea06dfdbbbcdc45d2c9b57a5a76cd09759bdec0c1a6096c740f6569",
+      "originals/host_keys.c": "a02cdeeec5d916cb0e6f583621718320fabe870d3d0806e604ae6cb9fdb5c53e",
+      "originals/inspect_edrandy_state.py": "88668c2dbc7732d3a6b2921f453a417fafcb366fbfce71eb3caff6f81b7013ee",
+      "run_route.py": "7d38d1425ff24a152ae2ebab278b33ea6772fed6c9e7e990d1be9399b7ac9720",
+      "transport.py": "0e3e1e31c749819175e794948a1efaf26099db3ada4cd3b031ab90497f9012f9"
+    },
+    "state_load_support_enabled": false
+  },
+  "inventory": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/source_receipt/source_code_baseline_sha256.json.gz",
+  "inventory_sha256": "ba760e49fd7103843fd0117afd3097b659adcbb0c57cbaf701b2cd9912a40e41",
+  "source_check_before": {
+    "all_match": true,
+    "bytes": 1556412246,
+    "files": 17594
+  },
+  "source_receipt": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/source_receipt/r06_reconstruction_receipt.json",
+  "source_receipt_sha256": "775b12fed48a592df40ebc6e2f89156729be2864ffee76760dd3f001d1ec1ba2"
+}

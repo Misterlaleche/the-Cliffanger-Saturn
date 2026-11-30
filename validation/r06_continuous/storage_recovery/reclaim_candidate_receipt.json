@@ -1,0 +1,135 @@
+{
+  "allocated_MiB": 845.671875,
+  "allocated_regular_bytes_unique": 886751232,
+  "candidate_root": "/workspace/scratch/d265bae3c191/research/audio_work/AppDir",
+  "deletion_performed": false,
+  "differences": [],
+  "directories": 797,
+  "external_hardlinks": [],
+  "extraction_command": [
+    "/workspace/scratch/d265bae3c191/research/audio_work/MAME-0.289-1-anylinux-x86_64.AppImage",
+    "--appimage-extract"
+  ],
+  "extraction_returncode": 0,
+  "extraction_root": "/tmp/cliffhanger-space-audit/mame_container_verification/AppDir",
+  "full_equal": true,
+  "full_manifest": "/tmp/cliffhanger-space-audit/mame_appdir_exact_reconstruction.json",
+  "full_manifest_sha256": "555d9a7857bbdc66932eedab91a45e48bfc98017e6fa4851ebf7bcb6327e1964",
+  "largest_files": [
+    {
+      "allocated_bytes": 343977984,
+      "archive_mode": 493,
+      "bytes": 343971104,
+      "device": 65040,
+      "extraction_sha256": "ae5f74daa2646528ad7b6505cc136c5cecc20d936c9361bbd24d6a027108d84d",
+      "inode": 535035,
+      "nlink": 1,
+      "path": "/workspace/scratch/d265bae3c191/research/audio_work/AppDir/shared/bin/mame",
+      "relative_path": "shared/bin/mame",
+      "sha256": "ae5f74daa2646528ad7b6505cc136c5cecc20d936c9361bbd24d6a027108d84d",
+      "source_mode": 493
+    },
+    {
+      "allocated_bytes": 172666880,
+      "archive_mode": 493,
+      "bytes": 172661792,
+      "device": 65040,
+      "extraction_sha256": "ec263ac1eb6c72249326a5cd0e59870fa938f2da62db0d390361e50d61b79722",
+      "inode": 530250,
+      "nlink": 1,
+      "path": "/workspace/scratch/d265bae3c191/research/audio_work/AppDir/lib/libLLVM.so.23.1",
+      "relative_path": "lib/libLLVM.so.23.1",
+      "sha256": "ec263ac1eb6c72249326a5cd0e59870fa938f2da62db0d390361e50d61b79722",
+      "source_mode": 493
+    },
+    {
+      "allocated_bytes": 55275520,
+      "archive_mode": 493,
+      "bytes": 55269456,
+      "device": 65040,
+      "extraction_sha256": "320297661918a1cf1bf28f0640778d89ed34132f057b65e5b4429914386a9170",
+      "inode": 530312,
+      "nlink": 1,
+      "path": "/workspace/scratch/d265bae3c191/research/audio_work/AppDir/lib/libgallium-26.2.6-arch1.1.so",
+      "relative_path": "lib/libgallium-26.2.6-arch1.1.so",
+      "sha256": "320297661918a1cf1bf28f0640778d89ed34132f057b65e5b4429914386a9170",
+      "source_mode": 493
+    },
+    {
+      "allocated_bytes": 33116160,
+      "archive_mode": 493,
+      "bytes": 33112920,
+      "device": 65040,
+      "extraction_sha256": "d72003b08760852bee4c80cff32c1e6248ae6b1fda5bd313482733a4d5e70dc9",
+      "inode": 530324,
+      "nlink": 1,
+      "path": "/workspace/scratch/d265bae3c191/research/audio_work/AppDir/lib/libicudata.so.78.3",
+      "relative_path": "lib/libicudata.so.78.3",
+      "sha256": "d72003b08760852bee4c80cff32c1e6248ae6b1fda5bd313482733a4d5e70dc9",
+      "source_mode": 493
+    },
+    {
+      "allocated_bytes": 19972096,
+      "archive_mode": 420,
+      "bytes": 19970196,
+      "device": 65040,
+      "extraction_sha256": "61bfa8546cd34be1ac24cf2087c150c0b1af5cbc94219398b459ff10e73a4a08",
+      "inode": 529919,
+      "nlink": 1,
+      "path": "/workspace/scratch/d265bae3c191/research/audio_work/AppDir/bin/hash/vgmplay.xml",
+      "relative_path": "bin/hash/vgmplay.xml",
+      "sha256": "61bfa8546cd34be1ac24cf2087c150c0b1af5cbc94219398b459ff10e73a4a08",
+      "source_mode": 420
+    }
+  ],
+  "logical_bytes_unique": 867271390,
+  "mame_executed": false,
+  "other_findings": [
+    {
+      "bytes": 162132768,
+      "disposition": "Not proposed: equal size to release BIN but different hash; no exact duplicate proof.",
+      "path": "/workspace/scratch/d265bae3c191/phase34_build04/game.bin",
+      "sha256": "22385aead8ae9c239dfab68c26d57bd2fd6bfd5c1f82c6d9a2c69842618caed4"
+    },
+    {
+      "bytes": 162132768,
+      "disposition": "Preserve unique delivered BIN.",
+      "path": "/workspace/scratch/d265bae3c191/release_r02/Edward_Randy_Fases_3_4_R02_BIN_CUE/game.bin",
+      "sha256": "a47a79cf109b784dc7640e7b93b33a362c84639f04e25c7cbf74b30773387805"
+    },
+    {
+      "disposition": "Excluded: already shares protected R04 inodes; no reclamation claim.",
+      "path": "/workspace/scratch/d265bae3c191/saturn_all_stages_r03/evidence",
+      "shared_inode_bytes_with_protected_R04": 826991392
+    },
+    {
+      "disposition": "Preserve R05/R06 incremental ZIPs.",
+      "path": "/workspace/scratch/dc8b8c2799bc/deliverables"
+    },
+    {
+      "disposition": "Preserve reconstructed immutable roots, source recovery, and retained run01 evidence; no useful large expendable output.",
+      "path": "/workspace/scratch/5ff592c17efa/native_recovery"
+    }
+  ],
+  "protected_inode_count": 17734,
+  "protected_inode_matches": [],
+  "protected_roots": [
+    "/workspace/scratch/d265bae3c191/saturn_late_perf_r04",
+    "/workspace/scratch/5ff592c17efa/native_recovery/work",
+    "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/work"
+  ],
+  "recovery_procedure": "In an empty staging directory, invoke the retained AppImage with --appimage-extract; it recreates AppDir. This operation was performed successfully for this audit without invoking AppRun/MAME.",
+  "regular_paths": 7216,
+  "retained_archive": {
+    "bytes": 202947142,
+    "path": "/workspace/scratch/d265bae3c191/research/audio_work/MAME-0.289-1-anylinux-x86_64.AppImage",
+    "sha256": "740cba5db0b37580a9a0df5b766c69d9e09f4d11e42a4a882ee81b315e4e0d04"
+  },
+  "retained_archive_must_not_be_removed": true,
+  "schema": "cliffhanger-passive-container-space-audit-v1",
+  "status": "EXACT_RECONSTRUCTIBLE_CANDIDATE_NO_DELETION",
+  "symlinks": 433,
+  "unique_regular_inodes": 7214,
+  "utc": "2026-11-30T00:13:04.555794+00:00",
+  "workspace_writes": false
+}
