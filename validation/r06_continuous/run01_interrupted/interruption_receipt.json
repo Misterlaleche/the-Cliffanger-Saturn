@@ -1,0 +1,41 @@
+{
+  "format": "edrandy-r06-continuity-interruption-1",
+  "attempt": "run01",
+  "status": "INTERRUPTED_EXECUTOR_LOST",
+  "passed": false,
+  "continuous_cycle_closed": false,
+  "first_detection_utc": "2026-11-30T00:05:36Z",
+  "transport_error": "Unified exec process failed: exec-server transport disconnected; failed to resume exec-server session: exec-server protocol error: executor key changed during session recovery",
+  "lost": [
+    "Mednafen session11919",
+    "/tmp/cliffhanger-continuity",
+    "/dev/shm/cliffhanger-continuity"
+  ],
+  "last_successfully_reported_observation": {
+    "source": "Tool output from functions.wait cell134, not a recovered native file",
+    "host_seconds": 5434.898535057,
+    "game_phase": 6,
+    "board_ticks": 70489,
+    "coin_pulses": 428,
+    "screen": "play",
+    "controller_phase": "HOLD"
+  },
+  "last_durable_github_snapshot": {
+    "commit": "9129d041d8bb6871206ab9515d57e09e4939a6f1",
+    "board_ticks": 63510,
+    "observed_stages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "acceptance": "PENDING"
+  },
+  "surviving_local_evidence": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/run01_live",
+  "source_and_tools_preserved": true,
+  "known_game_failure": false,
+  "root_cause": "Not established; environment loss observed. No claim of timeout, OOM, or a game defect.",
+  "next_attempt_contract": "New uninterrupted cold boot; no state loading, no stitching of run01 and run02."
+}
