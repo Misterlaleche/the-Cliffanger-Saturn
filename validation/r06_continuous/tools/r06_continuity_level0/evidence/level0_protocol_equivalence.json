@@ -1,0 +1,68 @@
+{
+  "cadence_configuration_unchanged": true,
+  "effective_runtime_diff_from_frozen_level6": {
+    "after": "'-filesys.state_comp_level','0'",
+    "all_other_effective_runtime_bytes_identical": true,
+    "before": "'-filesys.state_comp_level','6'"
+  },
+  "effective_runtime_diff_from_level1": {
+    "after": "'-filesys.state_comp_level','0'",
+    "all_other_runtime_bytes_identical": true,
+    "before": "'-filesys.state_comp_level','1'",
+    "file": "runtime/run_route.py"
+  },
+  "event_policy_unchanged": true,
+  "format": "continuity-level0-protocol-equivalence-1",
+  "game_modified": false,
+  "generator_inverse_manifest": "../runtime/derivation.json",
+  "inputs_emitted": false,
+  "limitation": "The observation serialization duration and resulting sampled guest ticks may differ in a future run; unchanged rules do not assert identical input timestamps or native FPS.",
+  "run03_started": false,
+  "unchanged_files": {
+    "continuity.py": {
+      "bytes": 11013,
+      "equal_to_frozen_level1": true,
+      "sha256": "2257884f742a8912e2508ad2ea14ec847130938338b9c220395057c3f204d13b"
+    },
+    "run_continuity.py": {
+      "bytes": 15417,
+      "equal_to_frozen_level1": true,
+      "sha256": "39a1fc88da91d68acce7335a024e229df39de95d8fd23d68bf3837f6521bded8"
+    },
+    "runtime/controller.py": {
+      "bytes": 11631,
+      "equal_to_frozen_level1": true,
+      "sha256": "eb12ecb8b601d12e219741539960886eb389cf7d444d472299aa868299822d92"
+    },
+    "runtime/native_reader.py": {
+      "bytes": 4567,
+      "equal_to_frozen_level1": true,
+      "sha256": "0bfe17953ea06dfdbbbcdc45d2c9b57a5a76cd09759bdec0c1a6096c740f6569"
+    },
+    "runtime/originals/host_keys.c": {
+      "bytes": 3103,
+      "equal_to_frozen_level1": true,
+      "sha256": "10239aa85627b789ab9a366c10d5e155d4eb0780f9ab8e6454069acf588a7a37"
+    },
+    "runtime/originals/inspect_edrandy_state.py": {
+      "bytes": 5489,
+      "equal_to_frozen_level1": true,
+      "sha256": "88668c2dbc7732d3a6b2921f453a417fafcb366fbfce71eb3caff6f81b7013ee"
+    },
+    "runtime/transport.py": {
+      "bytes": 3714,
+      "equal_to_frozen_level1": true,
+      "sha256": "0e3e1e31c749819175e794948a1efaf26099db3ada4cd3b031ab90497f9012f9"
+    },
+    "test_continuity.py": {
+      "bytes": 13481,
+      "equal_to_frozen_level1": true,
+      "sha256": "ebad3c23c80c57b488a3d1179deec72834dc20a27fff4e8b105f043d783b4983"
+    },
+    "test_driver.py": {
+      "bytes": 6931,
+      "equal_to_frozen_level1": true,
+      "sha256": "6c6c8691f98a5906e972fecafac69c5e5b72798eb82f9ca42b3db2ced1a20b77"
+    }
+  }
+}

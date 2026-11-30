@@ -1,0 +1,157 @@
+{
+  "actions": "Read-only diagnosis; wrote only this new audit directory under /dev/shm; no modifications or deletion in run02, game, harness or Git.",
+  "attribution_limit": "The explicit immediate failure is state-file ENOSPC. This audit did not attribute the global filesystem consumption to a particular other process, nor establish TTL/OOM.",
+  "campaign_complete": false,
+  "child_incremental_journals": {
+    "auditor": "/root/architecture_audit/native_generator_audit",
+    "gameplay_keys_after_clear": "START/A released and acknowledged; B/Y already released; no subsequent keydown on40/89/90/93 in prefix",
+    "live_events_prefix": {
+      "added_delivered": 9608,
+      "added_intent": 9608,
+      "added_submitted": 9608,
+      "bytes": 26700064,
+      "delta_bytes": 8263229,
+      "issues": [],
+      "pending_ack": 0,
+      "pending_submit": 0,
+      "scheduled_delivery": 1,
+      "sequence_first_added": 21470,
+      "sequence_last": 31077,
+      "sha256": "e2e05474e81436487e92a65088246516638156a9deb149e723506dd6fc9bb42b",
+      "total_each": 31076
+    },
+    "observations_prefix": {
+      "added_rows": 3343,
+      "added_rows_all_qualified": true,
+      "bytes": 28478578,
+      "delta_bytes": 8872124,
+      "qualified_rows": 10776,
+      "regressions": [],
+      "sha256": "2d1b1157ead5e57f76fd176e199c26079b145293e25dbb093f8285849e429c96",
+      "total_rows": 10794
+    },
+    "terminal_sequence_not_observed": [
+      "scene0x78",
+      "FINISHED",
+      "restart"
+    ]
+  },
+  "failed_audit_artifact": {
+    "bytes": 0,
+    "path": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/audit_run02/incremental_ending_raw_checks.json",
+    "reason": "ENOSPC during metadata write; original provisional audit files remain separate.",
+    "valid_receipt": false
+  },
+  "first_explicit_storage_failure": {
+    "file": "native/run.log",
+    "line": 31152,
+    "message": "No space left on device",
+    "operation": "Mednafen State 0 save to native/mcs/checkpoint.mc0",
+    "preceding_f5_down_host_seconds": 4500.567973,
+    "preceding_f5_down_id": 21681
+  },
+  "format": "edrandy-run02-enospc-independent-diagnosis-1",
+  "last_completed_capture": {
+    "completed_host_seconds": 4500.393656977991,
+    "down": 21679,
+    "sha256": "6fce77bf0ab3145bfcf8878ce9b9533c982536d01d7395e82c2fb29f15c45667",
+    "started": 4500.1559711309965,
+    "up": 21680
+  },
+  "last_verified_observation": {
+    "board_ticks": 87752,
+    "completed_scene": {
+      "mode": 20,
+      "ordinal4": 28,
+      "phase_key": 108,
+      "selector": 24
+    },
+    "confirmed_clear": 1,
+    "displayed_tick": 87750,
+    "game_phase": 7,
+    "host_seconds": 4500.296453653995,
+    "screen": 4,
+    "sha256": "6fce77bf0ab3145bfcf8878ce9b9533c982536d01d7395e82c2fb29f15c45667",
+    "video_clock": 255206
+  },
+  "prior_prefixes": {
+    "live_events.jsonl": {
+      "bytes": 18436835,
+      "sha256": "512dda29bc6e5734cafb68cb09582d97730f6acf629d351493f47631c8bc4e6c",
+      "verified_still_exact_by_child": true
+    },
+    "observations.jsonl": {
+      "bytes": 19606454,
+      "sha256": "3581f7d773d94c55617e937b9ff0892ab27bd0e88f4cd5f1218a46259075be0b",
+      "verified_still_exact_by_child": true
+    }
+  },
+  "recorded_file_identities": {
+    "captures.jsonl": {
+      "bytes": 2641480,
+      "sha256": "540b6704811830d1660efaed32e3ae01649d773ea9e3e403e51edf11927eb312"
+    },
+    "continuity_progress.json": {
+      "bytes": 5959,
+      "sha256": "ad1cbdbcd928547eadf9bce4df09af18aaff235a6944c3779336351560bda746"
+    },
+    "controller_result.json": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "live_events.jsonl": {
+      "bytes": 26706101,
+      "sha256": "e5a8d5fed6bc197319480de5e3f3589e87eaf1b50fddb9376160fad35a9ccf93"
+    },
+    "native/checkpoints/latest_verified.mc0": {
+      "bytes": 2278359,
+      "sha256": "6fce77bf0ab3145bfcf8878ce9b9533c982536d01d7395e82c2fb29f15c45667"
+    },
+    "native/mcs/checkpoint.mc0": {
+      "bytes": 2277257,
+      "sha256": "b1d7f62bb5d2bab3810d510832ceb0e361cb0450c89c6b46f7ff3d6e40bb96df"
+    },
+    "native/run.log": {
+      "bytes": 2974698,
+      "sha256": "f6a4331433f2052fcfbb7a736230a7e7f83585b24683d554fa177393a36d9cf7"
+    },
+    "observations.jsonl": {
+      "bytes": 28478578,
+      "sha256": "2d1b1157ead5e57f76fd176e199c26079b145293e25dbb093f8285849e429c96"
+    },
+    "progress.json": {
+      "bytes": 139,
+      "sha256": "390ae956b04c08b235028d4e74063fe628a03f0432ee7e353b5ad0d3550dab5d"
+    }
+  },
+  "run": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/run02",
+  "run_storage_read": {
+    "checkpoint_regular_bytes": 27539116,
+    "logical_bytes": 137766419,
+    "milestone_regular_bytes": 45262265,
+    "note": "Directory entries and symlink allocations are not included. Hardlinked ordinary files are counted once in the inode total.",
+    "regular_file_paths": 114,
+    "symlinks": 35,
+    "unique_regular_inode_allocated_bytes": 135725056
+  },
+  "state_integrity": {
+    "latest_verified_gzip_valid": true,
+    "latest_verified_raw_bytes": 5001500,
+    "latest_verified_raw_sha256": "248acb0d78b808498967297fdf2f1ee568edd7e8aa53ca45a75e3333f9ca6465",
+    "mcs_gzip_valid_when_read": true,
+    "mcs_is_completed_observer_capture": false,
+    "mcs_raw_bytes": 5001500,
+    "mcs_raw_sha256": "afb0e9a3061097988cde94bd61884d143cec0f1c5ac5e215cbec2f662b11c241",
+    "note": "A decodable mcs file does not replace the last capture accepted by the observer."
+  },
+  "status": "INTERRUPTED_INCOMPLETE_ENOSPC",
+  "subsequent_shutdown": {
+    "continuity_result_exists": false,
+    "controller_result_bytes": 0,
+    "first_release_host_seconds": 4520.56769,
+    "mednafen_cfg_write_errors": 2,
+    "quit_host_seconds": 4520.567923,
+    "quit_id": 21689
+  },
+  "written_at_utc": "2026-11-30T01:41:29.407086+00:00"
+}

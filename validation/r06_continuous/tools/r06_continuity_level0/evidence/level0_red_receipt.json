@@ -1,0 +1,10 @@
+{
+  "before_runtime_sha256": "76e7f30d3c7fd0bb3b3d5345638b48535d8a31d47f7cc410d525e65b4943348f",
+  "observed_assertion_failures": 1,
+  "observed_exit_code": 1,
+  "observed_test_count": 1,
+  "reason": "Copied level-one runtime differs from required original-derived level-zero runtime at only the compression setting.",
+  "scope": "Actual prior tool invocation in this session, before changing infrastructure.py or runtime/run_route.py; no emulator game was launched.",
+  "status": "EXPECTED_RED_OBSERVED",
+  "test": "test_fast_capture.FastCaptureTests.test_single_mednafen_setting_is_the_only_effective_runtime_difference"
+}

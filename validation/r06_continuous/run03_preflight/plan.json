@@ -1,0 +1,132 @@
+{
+  "backend_library_sha256": "25b5acbf2769bffa748c56270301199f66d9f7496725a655d45c87fcaee59250",
+  "cache_mode": "full",
+  "continuation": null,
+  "continuity_contract": "normal-R06-seven-stages-credits-menu-new-game-1",
+  "controller": "all-stages-ordinary-v1",
+  "diagnostic_initialization": false,
+  "emulated_memory_writes": false,
+  "full_audio_recording": false,
+  "input_sha256": {
+    "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/continuity.py": "2257884f742a8912e2508ad2ea14ec847130938338b9c220395057c3f204d13b",
+    "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/infrastructure.py": "a0d3f1bf7c7e5fbd349aeddeec0899f6e808070f432cac9e7285ee6cf58792cc",
+    "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/run_continuity.py": "39a1fc88da91d68acce7335a024e229df39de95d8fd23d68bf3837f6521bded8",
+    "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/runtime/controller.py": "eb12ecb8b601d12e219741539960886eb389cf7d444d472299aa868299822d92",
+    "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/runtime/derivation.json": "4fc2b50b7a3a5d4b21ad523be7e828f6e5e20d5877d8cc7627b8c772d91ab95c",
+    "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/runtime/native_reader.py": "0bfe17953ea06dfdbbbcdc45d2c9b57a5a76cd09759bdec0c1a6096c740f6569",
+    "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/runtime/originals/host_keys.c": "10239aa85627b789ab9a366c10d5e155d4eb0780f9ab8e6454069acf588a7a37",
+    "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/runtime/originals/inspect_edrandy_state.py": "88668c2dbc7732d3a6b2921f453a417fafcb366fbfce71eb3caff6f81b7013ee",
+    "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/runtime/run_route.py": "55da7ad7b1232c341c35ec3452aa6a9c68f26ce47ceeaf38847046e1f5223737",
+    "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/runtime/transport.py": "0e3e1e31c749819175e794948a1efaf26099db3ada4cd3b031ab90497f9012f9",
+    "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/test_continuity.py": "ebad3c23c80c57b488a3d1179deec72834dc20a27fff4e8b105f043d783b4983",
+    "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/test_driver.py": "6c6c8691f98a5906e972fecafac69c5e5b72798eb82f9ca42b3db2ced1a20b77",
+    "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/production_r06_run02/game.bin": "b096f515d76fe3f140b7515e0e104e91cce6ae9ad4fe2563fc9ab6641332b07d",
+    "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/production_r06_run02/game.cue": "7a6d8c46894c12d04769760bc51e227414a533df49e231a493e4e05601f56afd",
+    "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/production_r06_run02/game.elf": "c1b3628492ea217d7492116c9bd8d3c1f7c12e1bead0709e6a9b5ab54334b914",
+    "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/production_r06_run02/rebuild_receipt.json": "f8b336faa7eb8ce4d35bf24ea49c1c6f604c2dd1cc92525c598fde72074ecffb",
+    "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/source_receipt/r06_reconstruction_receipt.json": "775b12fed48a592df40ebc6e2f89156729be2864ffee76760dd3f001d1ec1ba2",
+    "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/source_receipt/source_code_baseline_sha256.json.gz": "ba760e49fd7103843fd0117afd3097b659adcbb0c57cbaf701b2cd9912a40e41",
+    "/workspace/scratch/5ff592c17efa/project_sources/04-mpr-17933.bin": "96e106f740ab448cf89f0dd49dfbac7fe5391cb6bd6e14ad5e3061c13330266f",
+    "/workspace/scratch/d265bae3c191/runtime_mednafen/AppDir/bin/mednafen": "b943527d09894d9e41da18d5d8b37ed4bdc1379ea1cb7f745853106aa61a3d25",
+    "/workspace/scratch/d265bae3c191/runtime_mednafen/AppDir/shared/bin/mednafen": "2a2df36c3a4231b0f9d61c8ebf2ea9fe339fe326ab20a67477170fa4ed8b3242"
+  },
+  "maximum_host_seconds": 14400.0,
+  "sound_enabled": true,
+  "source_provenance": {
+    "baseline_commit": "9d0293255f759e2ef538429827c405714d16f093",
+    "build_receipt": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/production_r06_run02/rebuild_receipt.json",
+    "build_receipt_sha256": "f8b336faa7eb8ce4d35bf24ea49c1c6f604c2dd1cc92525c598fde72074ecffb",
+    "derivation": {
+      "changes": {
+        "controller.py": [
+          {
+            "after": "self.next_id=1000000000",
+            "before": "self.next_id=100000"
+          }
+        ],
+        "originals/host_keys.c": [
+          {
+            "after": "/* Python owns the bounded host timeout and audited SDL_QUIT. */",
+            "before": "add(3665.0,0x100,0);"
+          }
+        ],
+        "run_route.py": [
+          {
+            "after": "10239aa85627b789ab9a366c10d5e155d4eb0780f9ab8e6454069acf588a7a37",
+            "before": "a02cdeeec5d916cb0e6f583621718320fabe870d3d0806e604ae6cb9fdb5c53e"
+          },
+          {
+            "after": "30 <= args.maximum_host_seconds <= 14400",
+            "before": "30 <= args.maximum_host_seconds <= 3605"
+          },
+          {
+            "after": "Host timeout must be 30..14400 s",
+            "before": "Host timeout must be 30..3605 s"
+          },
+          {
+            "after": "command[command.index('-sound')+1]='1'",
+            "before": "command[command.index('-sound')+1]='0'"
+          },
+          {
+            "after": "'-filesys.state_comp_level','0'",
+            "before": "'-filesys.state_comp_level','6'"
+          },
+          {
+            "after": "if ack['id'] >= 1000000000:",
+            "before": "if ack['id'] >= 100000:"
+          },
+          {
+            "after": "last_screenshot_tick=latest['board_ticks']\n                        controller.screenshot_done(active['artifact'],latest)",
+            "before": "last_screenshot_tick=latest['board_ticks']"
+          },
+          {
+            "after": "                    if terminal_stage is None and controller.screenshot_pending:\n                        kind='f9'\n                    if terminal_stage in ('f9','f5') or elapsed >= next_capture or controller.screenshot_pending:",
+            "before": "                    if terminal_stage in ('f9','f5') or elapsed >= next_capture:"
+          }
+        ]
+      },
+      "derived_sha256": {
+        "controller.py": "eb12ecb8b601d12e219741539960886eb389cf7d444d472299aa868299822d92",
+        "native_reader.py": "0bfe17953ea06dfdbbbcdc45d2c9b57a5a76cd09759bdec0c1a6096c740f6569",
+        "originals/host_keys.c": "10239aa85627b789ab9a366c10d5e155d4eb0780f9ab8e6454069acf588a7a37",
+        "originals/inspect_edrandy_state.py": "88668c2dbc7732d3a6b2921f453a417fafcb366fbfce71eb3caff6f81b7013ee",
+        "run_route.py": "55da7ad7b1232c341c35ec3452aa6a9c68f26ce47ceeaf38847046e1f5223737",
+        "transport.py": "0e3e1e31c749819175e794948a1efaf26099db3ada4cd3b031ab90497f9012f9"
+      },
+      "exact_inverse_verified": true,
+      "format": "edrandy-continuity-host-derivation-1",
+      "game_source_changes": false,
+      "original_sha256": {
+        "controller.py": "c278896065c249dce5efc19fff5ba6ce167d2f63e1a1487f5ac234b96c6ac564",
+        "native_reader.py": "0bfe17953ea06dfdbbbcdc45d2c9b57a5a76cd09759bdec0c1a6096c740f6569",
+        "originals/host_keys.c": "a02cdeeec5d916cb0e6f583621718320fabe870d3d0806e604ae6cb9fdb5c53e",
+        "originals/inspect_edrandy_state.py": "88668c2dbc7732d3a6b2921f453a417fafcb366fbfce71eb3caff6f81b7013ee",
+        "run_route.py": "7d38d1425ff24a152ae2ebab278b33ea6772fed6c9e7e990d1be9399b7ac9720",
+        "transport.py": "0e3e1e31c749819175e794948a1efaf26099db3ada4cd3b031ab90497f9012f9"
+      },
+      "state_load_support_enabled": false
+    },
+    "inventory": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/source_receipt/source_code_baseline_sha256.json.gz",
+    "inventory_sha256": "ba760e49fd7103843fd0117afd3097b659adcbb0c57cbaf701b2cd9912a40e41",
+    "source_check_before": {
+      "all_match": true,
+      "bytes": 1556412246,
+      "files": 17594
+    },
+    "source_receipt": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/source_receipt/r06_reconstruction_receipt.json",
+    "source_receipt_sha256": "775b12fed48a592df40ebc6e2f89156729be2864ffee76760dd3f001d1ec1ba2"
+  },
+  "source_sha256": {
+    "controller.py": "eb12ecb8b601d12e219741539960886eb389cf7d444d472299aa868299822d92",
+    "native_reader.py": "0bfe17953ea06dfdbbbcdc45d2c9b57a5a76cd09759bdec0c1a6096c740f6569",
+    "originals/host_keys.c": "10239aa85627b789ab9a366c10d5e155d4eb0780f9ab8e6454069acf588a7a37",
+    "originals/inspect_edrandy_state.py": "88668c2dbc7732d3a6b2921f453a417fafcb366fbfce71eb3caff6f81b7013ee",
+    "run_route.py": "55da7ad7b1232c341c35ec3452aa6a9c68f26ce47ceeaf38847046e1f5223737",
+    "transport.py": "0e3e1e31c749819175e794948a1efaf26099db3ada4cd3b031ab90497f9012f9"
+  },
+  "state_bytes_modified": false,
+  "state_loads": false,
+  "stop_after_phase": null,
+  "stop_after_tick": null,
+  "verify_restart": true
+}

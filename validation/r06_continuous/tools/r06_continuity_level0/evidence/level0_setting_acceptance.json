@@ -1,0 +1,44 @@
+{
+  "default": 6,
+  "definition_excerpt": [
+    "filesys.state_comp_level",
+    "",
+    "Save state file compression level.",
+    "gzip/deflate compression level for save states saved to files.  -1 will disable gzip compression and wrapping entirely.",
+    "MDFNST_INT",
+    "6",
+    "-1",
+    "9",
+    "0",
+    "0"
+  ],
+  "definition_full_bytes": 1332281,
+  "definition_full_sha256": "588d35188b000c6e1248ab5189d15b58dde34737d012850c0df50ab41e40fc7b",
+  "earlier_help_attempt": "Without SDL dummy, SDL reported no available video device; repeated help with SDL_VIDEODRIVER=dummy and SDL_AUDIODRIVER=dummy. Neither invocation supplied a game.",
+  "environment": {
+    "MEDNAFEN_HOME": "/dev/shm/cliffhanger-continuity/setting_probe",
+    "SDL_AUDIODRIVER": "dummy",
+    "SDL_VIDEODRIVER": "dummy",
+    "TMPDIR": "/dev/shm/cliffhanger-continuity/tmp_uncompressed"
+  },
+  "exit_qualification": "Help/settings-definition option invocation with no game; acceptance is established by emitted setting definition and saved level-zero configuration, not by treating exit 255 as a gameplay success.",
+  "game_argument_supplied": false,
+  "game_loaded": false,
+  "inspection_arguments": [
+    "-filesys.state_comp_level",
+    "0",
+    "-dump_settings_def",
+    "/dev/shm/cliffhanger-continuity/setting_probe/settings.def"
+  ],
+  "maximum": 9,
+  "meaning": "gzip wrapper with DEFLATE compression level zero; -1 is the separately documented option that disables both compression and wrapping.",
+  "minimum": -1,
+  "native_level0_state_file_generated": false,
+  "process_exit_code": 255,
+  "program": "/workspace/scratch/d265bae3c191/runtime_mednafen/AppDir/bin/mednafen",
+  "saved_config_sha256": "e648a34717b8bb0f4f02897450e1f447038cac5609d4713a2dc85c3258dee120",
+  "selected": 0,
+  "setting_type": "MDFNST_INT",
+  "status": "LEVEL_ZERO_ACCEPTED_WITHOUT_GAME",
+  "version_observed": "1.32.1"
+}

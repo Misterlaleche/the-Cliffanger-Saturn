@@ -1,0 +1,18 @@
+{
+  "c_compiler_launched": false,
+  "errors": 0,
+  "failures": 0,
+  "fixture": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/run02/native/checkpoints/latest_verified.mc0",
+  "game_or_emulator_launched": false,
+  "log_sha256": "541c90efd8d3d56b5362c15391d48ce303746fba201a3c2ef4d205bfd861fb02",
+  "skipped": 0,
+  "source_root": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/work",
+  "status": "PASS",
+  "test_modules": [
+    "test_driver",
+    "test_continuity",
+    "test_fast_capture"
+  ],
+  "tests": 32,
+  "tmpdir": "/dev/shm/cliffhanger-continuity/tmp_uncompressed"
+}

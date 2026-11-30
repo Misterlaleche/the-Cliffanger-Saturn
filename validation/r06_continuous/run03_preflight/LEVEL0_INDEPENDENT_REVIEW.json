@@ -1,0 +1,122 @@
+{
+  "all_manifest_payload_hashes_match": true,
+  "approved_output": "/dev/shm/cliffhanger-continuity/run03",
+  "approved_tmpdir": "/dev/shm/cliffhanger-continuity/run03_tmp",
+  "candidate_delivery": {
+    "bytes": 5448,
+    "file": "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/delivery.json",
+    "sha256": "ebe359f4266290babca441535d7a0c3c1dad3e12097d9fd21c9403c87bfd20e8"
+  },
+  "dev_shm_executable_verified": true,
+  "format": "edrandy-level0-independent-review-1",
+  "format_review": {
+    "container": "gzip with DEFLATE level zero; wrapper retained",
+    "fixture_sha256": "6fce77bf0ab3145bfcf8878ce9b9533c982536d01d7395e82c2fb29f15c45667",
+    "gzip_level0_fixture_bytes": 5001903,
+    "native_runtime_embedded_description_checked_by_reviewer": true,
+    "new_native_level0_save_generated_by_this_review": false,
+    "raw_bytes": 5001500,
+    "raw_sha256": "248acb0d78b808498967297fdf2f1ee568edd7e8aa53ca45a75e3333f9ca6465",
+    "reader_unchanged": true,
+    "selected_level": 0,
+    "test_fixture_is_reencoding_of_existing_run02_capture": true,
+    "verified_author_evidence_fields": 776,
+    "verified_author_evidence_sections": 18,
+    "workramh_bytes": 1048576,
+    "wrapper_removal_is_separate_level": -1
+  },
+  "generator_identity": {
+    "bytes": 3946,
+    "file": "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/infrastructure.py",
+    "sha256": "a0d3f1bf7c7e5fbd349aeddeec0899f6e808070f432cac9e7285ee6cf58792cc"
+  },
+  "independent_checks": {
+    "all_regenerated_bytes_match": true,
+    "cadence_controller_inputs_and_acceptance_rules_unchanged": true,
+    "effective_runtime_difference_from_run02": "filesys.state_comp_level 1 -> 0 only",
+    "exact_inverse_proof_and_checked_in_derivation_match": true,
+    "generator_regenerated_from_original_r06_pins": true,
+    "regenerated_source_count": 6,
+    "unchanged_runtime_components": [
+      "run_continuity.py",
+      "continuity.py",
+      "runtime/controller.py",
+      "runtime/native_reader.py",
+      "runtime/transport.py",
+      "runtime/originals/host_keys.c",
+      "runtime/originals/inspect_edrandy_state.py"
+    ]
+  },
+  "launch_plan": {
+    "bytes": 1784,
+    "file": "/dev/shm/cliffhanger-continuity/run03_launch.json",
+    "sha256": "57b10e07f846d9c881a1829a195770eb47081289ec84237d7437d25d09f28723"
+  },
+  "launcher_identity": {
+    "bytes": 15417,
+    "file": "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/run_continuity.py",
+    "sha256": "39a1fc88da91d68acce7335a024e229df39de95d8fd23d68bf3837f6521bded8"
+  },
+  "manifest_payload_files_verified": 32,
+  "other_evidence": {
+    "level0_format_equivalence.json": {
+      "bytes": 2078,
+      "file": "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/evidence/level0_format_equivalence.json",
+      "sha256": "96b5adebe41ac68b82c998577a8739d451f2c439957e7b1f318c6abc36f4ff21"
+    },
+    "level0_protocol_equivalence.json": {
+      "bytes": 2562,
+      "file": "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/evidence/level0_protocol_equivalence.json",
+      "sha256": "981fdc7fdc5d349233276315ba50168d0d0a39bd35ae8980b5481edc834bd350"
+    },
+    "level0_red_receipt.json": {
+      "bytes": 625,
+      "file": "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/evidence/level0_red_receipt.json",
+      "sha256": "5d19a8b17e75cfcfa0de869284e90deb039b97ba1b36284965d18d6b273ed337"
+    },
+    "level0_setting_acceptance.json": {
+      "bytes": 1883,
+      "file": "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/evidence/level0_setting_acceptance.json",
+      "sha256": "e381839841b75e3a3c9ac0d013e9af18fff0e86faba11b7db62e7adf66845b3c"
+    }
+  },
+  "remaining_native_gate": "A new uninterrupted cold run must still satisfy the unchanged seven-stage, original credits0x78, FINISHED, menu and new-F1 contract. This approval does not constitute native campaign PASS.",
+  "reviewer": "/root/architecture_audit",
+  "runtime_identity": {
+    "bytes": 22636,
+    "file": "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/runtime/run_route.py",
+    "sha256": "55da7ad7b1232c341c35ec3452aa6a9c68f26ce47ceeaf38847046e1f5223737"
+  },
+  "scope": {
+    "compiler_launched_by_reviewer": false,
+    "controller_or_monitor_modified": false,
+    "emulator_launched_by_reviewer": false,
+    "exact_input_timestamps_between_attempts_claim": false,
+    "game_modified": false,
+    "native_campaign_result": "NOT_ASSESSED_BY_THIS_REVIEW",
+    "performance_or_duration_claim": false,
+    "run_outputs_modified_by_reviewer": false
+  },
+  "status": "APPROVED_FOR_NEW_COLD_RUN",
+  "tests": {
+    "author_fresh_result": {
+      "bytes": 607,
+      "file": "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/evidence/level0_tests.json",
+      "sha256": "185282aa324b0fc84d4febdb804588e9bc6d75897578cb3952ba2f701d4bdb12"
+    },
+    "count": 32,
+    "errors": 0,
+    "failures": 0,
+    "log": {
+      "bytes": 4968,
+      "file": "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/evidence/level0_tests.log",
+      "sha256": "541c90efd8d3d56b5362c15391d48ce303746fba201a3c2ef4d205bfd861fb02"
+    },
+    "reason_not_repeated": "Parent requested avoiding duplication of the already closed lightweight suite; reviewer performed independent byte comparison and generator inversion instead.",
+    "skipped": 0,
+    "status": "PASS",
+    "suite_reexecuted_by_reviewer": false,
+    "test_source_log_receipt_and_manifest_reviewed": true
+  },
+  "written_at_utc": "2026-11-30T01:49:45.827763+00:00"
+}

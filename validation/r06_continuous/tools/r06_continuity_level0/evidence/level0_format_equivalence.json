@@ -1,0 +1,50 @@
+{
+  "all_raw_bytes_all_section_fields_and_workramh_equal": true,
+  "compared_fields": 776,
+  "compared_sections": 18,
+  "format": "F5-format-equivalence-1",
+  "formats": [
+    {
+      "bytes": 5001500,
+      "decoded_sha256": "248acb0d78b808498967297fdf2f1ee568edd7e8aa53ca45a75e3333f9ca6465",
+      "name": "raw",
+      "origin": "test fixture re-encoding, not native format capture",
+      "sha256": "248acb0d78b808498967297fdf2f1ee568edd7e8aa53ca45a75e3333f9ca6465"
+    },
+    {
+      "bytes": 5001903,
+      "decoded_sha256": "248acb0d78b808498967297fdf2f1ee568edd7e8aa53ca45a75e3333f9ca6465",
+      "name": "gzip0",
+      "origin": "test fixture re-encoding, not native format capture",
+      "sha256": "c1ececa5e80a066804b78c9d1f55abdce5bb69c44cc42a6f5f7998dd0da921a7"
+    },
+    {
+      "bytes": 2278359,
+      "decoded_sha256": "248acb0d78b808498967297fdf2f1ee568edd7e8aa53ca45a75e3333f9ca6465",
+      "name": "gzip1",
+      "origin": "test fixture re-encoding, not native format capture",
+      "sha256": "6fce77bf0ab3145bfcf8878ce9b9533c982536d01d7395e82c2fb29f15c45667"
+    },
+    {
+      "bytes": 2170645,
+      "decoded_sha256": "248acb0d78b808498967297fdf2f1ee568edd7e8aa53ca45a75e3333f9ca6465",
+      "name": "gzip6",
+      "origin": "test fixture re-encoding, not native format capture",
+      "sha256": "727475e5896be046ec3e38dfbd09724dfac115f55ae10091cc0a6448d1956014"
+    }
+  ],
+  "fresh_test_result": "level0_tests.json",
+  "original_reader_sha256": "88668c2dbc7732d3a6b2921f453a417fafcb366fbfce71eb3caff6f81b7013ee",
+  "raw": {
+    "bytes": 5001500,
+    "sha256": "248acb0d78b808498967297fdf2f1ee568edd7e8aa53ca45a75e3333f9ca6465",
+    "signature": "MDFNSVST"
+  },
+  "sample": {
+    "bytes": 2278359,
+    "path": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/run02/native/checkpoints/latest_verified.mc0",
+    "sha256": "6fce77bf0ab3145bfcf8878ce9b9533c982536d01d7395e82c2fb29f15c45667"
+  },
+  "scope": "Existing immutable native F5, synthetic re-encoding fixtures only; no emulator game or new native save",
+  "workramh_bytes": 1048576
+}
