@@ -1,0 +1,300 @@
+{
+  "artifacts": {
+    "game.bin": {
+      "bytes": 280774704,
+      "file": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/production_r06_run02/game.bin",
+      "sha256": "b096f515d76fe3f140b7515e0e104e91cce6ae9ad4fe2563fc9ab6641332b07d"
+    },
+    "game.cue": {
+      "bytes": 576,
+      "file": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/production_r06_run02/game.cue",
+      "sha256": "7a6d8c46894c12d04769760bc51e227414a533df49e231a493e4e05601f56afd"
+    },
+    "game.elf": {
+      "bytes": 551896,
+      "file": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/production_r06_run02/game.elf",
+      "sha256": "c1b3628492ea217d7492116c9bd8d3c1f7c12e1bead0709e6a9b5ab54334b914"
+    }
+  },
+  "baseline_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "effective_flags": {
+    "-autosave": "0",
+    "-command.load_state": "",
+    "-ffspeed": "10.0",
+    "-filesys.state_comp_level": "0",
+    "-sound": "1",
+    "-ss.dbg_cem": "full"
+  },
+  "format": "edrandy-run03-final-identity-check-1",
+  "host_backend": {
+    "bytes": 16296,
+    "file": "/dev/shm/cliffhanger-continuity/run03/native/host_keys.so",
+    "sha256": "25b5acbf2769bffa748c56270301199f66d9f7496725a655d45c87fcaee59250"
+  },
+  "host_backend_source": {
+    "bytes": 3103,
+    "file": "/dev/shm/cliffhanger-continuity/run03/native/host_keys.c",
+    "sha256": "10239aa85627b789ab9a366c10d5e155d4eb0780f9ab8e6454069acf588a7a37"
+  },
+  "initial_records_unchanged": [
+    {
+      "bytes": 8873,
+      "file": "plan.json",
+      "sha256": "d739781f00e1badc8d6fe8061dd942a6e12ddd2b7a1af25878d1b05db6a99d47"
+    },
+    {
+      "bytes": 10605,
+      "file": "native/command.json",
+      "sha256": "738dc481003ff7dabb64d9b09d3b3b9989ffd3b36f445ce662934cee7d894e51"
+    },
+    {
+      "bytes": 4094,
+      "file": "source_binding_before.json",
+      "sha256": "6fc570950f40f35e05785d45b458e11967e0f195fd92d1ddfa07d6915781d20a"
+    }
+  ],
+  "input_checks": [
+    {
+      "actual_sha256": "2257884f742a8912e2508ad2ea14ec847130938338b9c220395057c3f204d13b",
+      "bytes": 11013,
+      "expected_sha256": "2257884f742a8912e2508ad2ea14ec847130938338b9c220395057c3f204d13b",
+      "file": "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/continuity.py"
+    },
+    {
+      "actual_sha256": "a0d3f1bf7c7e5fbd349aeddeec0899f6e808070f432cac9e7285ee6cf58792cc",
+      "bytes": 3946,
+      "expected_sha256": "a0d3f1bf7c7e5fbd349aeddeec0899f6e808070f432cac9e7285ee6cf58792cc",
+      "file": "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/infrastructure.py"
+    },
+    {
+      "actual_sha256": "39a1fc88da91d68acce7335a024e229df39de95d8fd23d68bf3837f6521bded8",
+      "bytes": 15417,
+      "expected_sha256": "39a1fc88da91d68acce7335a024e229df39de95d8fd23d68bf3837f6521bded8",
+      "file": "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/run_continuity.py"
+    },
+    {
+      "actual_sha256": "eb12ecb8b601d12e219741539960886eb389cf7d444d472299aa868299822d92",
+      "bytes": 11631,
+      "expected_sha256": "eb12ecb8b601d12e219741539960886eb389cf7d444d472299aa868299822d92",
+      "file": "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/runtime/controller.py"
+    },
+    {
+      "actual_sha256": "4fc2b50b7a3a5d4b21ad523be7e828f6e5e20d5877d8cc7627b8c772d91ab95c",
+      "bytes": 3101,
+      "expected_sha256": "4fc2b50b7a3a5d4b21ad523be7e828f6e5e20d5877d8cc7627b8c772d91ab95c",
+      "file": "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/runtime/derivation.json"
+    },
+    {
+      "actual_sha256": "0bfe17953ea06dfdbbbcdc45d2c9b57a5a76cd09759bdec0c1a6096c740f6569",
+      "bytes": 4567,
+      "expected_sha256": "0bfe17953ea06dfdbbbcdc45d2c9b57a5a76cd09759bdec0c1a6096c740f6569",
+      "file": "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/runtime/native_reader.py"
+    },
+    {
+      "actual_sha256": "10239aa85627b789ab9a366c10d5e155d4eb0780f9ab8e6454069acf588a7a37",
+      "bytes": 3103,
+      "expected_sha256": "10239aa85627b789ab9a366c10d5e155d4eb0780f9ab8e6454069acf588a7a37",
+      "file": "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/runtime/originals/host_keys.c"
+    },
+    {
+      "actual_sha256": "88668c2dbc7732d3a6b2921f453a417fafcb366fbfce71eb3caff6f81b7013ee",
+      "bytes": 5489,
+      "expected_sha256": "88668c2dbc7732d3a6b2921f453a417fafcb366fbfce71eb3caff6f81b7013ee",
+      "file": "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/runtime/originals/inspect_edrandy_state.py"
+    },
+    {
+      "actual_sha256": "55da7ad7b1232c341c35ec3452aa6a9c68f26ce47ceeaf38847046e1f5223737",
+      "bytes": 22636,
+      "expected_sha256": "55da7ad7b1232c341c35ec3452aa6a9c68f26ce47ceeaf38847046e1f5223737",
+      "file": "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/runtime/run_route.py"
+    },
+    {
+      "actual_sha256": "0e3e1e31c749819175e794948a1efaf26099db3ada4cd3b031ab90497f9012f9",
+      "bytes": 3714,
+      "expected_sha256": "0e3e1e31c749819175e794948a1efaf26099db3ada4cd3b031ab90497f9012f9",
+      "file": "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/runtime/transport.py"
+    },
+    {
+      "actual_sha256": "ebad3c23c80c57b488a3d1179deec72834dc20a27fff4e8b105f043d783b4983",
+      "bytes": 13481,
+      "expected_sha256": "ebad3c23c80c57b488a3d1179deec72834dc20a27fff4e8b105f043d783b4983",
+      "file": "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/test_continuity.py"
+    },
+    {
+      "actual_sha256": "6c6c8691f98a5906e972fecafac69c5e5b72798eb82f9ca42b3db2ced1a20b77",
+      "bytes": 6931,
+      "expected_sha256": "6c6c8691f98a5906e972fecafac69c5e5b72798eb82f9ca42b3db2ced1a20b77",
+      "file": "/dev/shm/cliffhanger-continuity/continuity_tools_uncompressed/test_driver.py"
+    },
+    {
+      "actual_sha256": "b096f515d76fe3f140b7515e0e104e91cce6ae9ad4fe2563fc9ab6641332b07d",
+      "bytes": 280774704,
+      "expected_sha256": "b096f515d76fe3f140b7515e0e104e91cce6ae9ad4fe2563fc9ab6641332b07d",
+      "file": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/production_r06_run02/game.bin"
+    },
+    {
+      "actual_sha256": "7a6d8c46894c12d04769760bc51e227414a533df49e231a493e4e05601f56afd",
+      "bytes": 576,
+      "expected_sha256": "7a6d8c46894c12d04769760bc51e227414a533df49e231a493e4e05601f56afd",
+      "file": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/production_r06_run02/game.cue"
+    },
+    {
+      "actual_sha256": "c1b3628492ea217d7492116c9bd8d3c1f7c12e1bead0709e6a9b5ab54334b914",
+      "bytes": 551896,
+      "expected_sha256": "c1b3628492ea217d7492116c9bd8d3c1f7c12e1bead0709e6a9b5ab54334b914",
+      "file": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/production_r06_run02/game.elf"
+    },
+    {
+      "actual_sha256": "f8b336faa7eb8ce4d35bf24ea49c1c6f604c2dd1cc92525c598fde72074ecffb",
+      "bytes": 160639,
+      "expected_sha256": "f8b336faa7eb8ce4d35bf24ea49c1c6f604c2dd1cc92525c598fde72074ecffb",
+      "file": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/production_r06_run02/rebuild_receipt.json"
+    },
+    {
+      "actual_sha256": "775b12fed48a592df40ebc6e2f89156729be2864ffee76760dd3f001d1ec1ba2",
+      "bytes": 2875,
+      "expected_sha256": "775b12fed48a592df40ebc6e2f89156729be2864ffee76760dd3f001d1ec1ba2",
+      "file": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/source_receipt/r06_reconstruction_receipt.json"
+    },
+    {
+      "actual_sha256": "ba760e49fd7103843fd0117afd3097b659adcbb0c57cbaf701b2cd9912a40e41",
+      "bytes": 639757,
+      "expected_sha256": "ba760e49fd7103843fd0117afd3097b659adcbb0c57cbaf701b2cd9912a40e41",
+      "file": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/source_receipt/source_code_baseline_sha256.json.gz"
+    },
+    {
+      "actual_sha256": "96e106f740ab448cf89f0dd49dfbac7fe5391cb6bd6e14ad5e3061c13330266f",
+      "bytes": 524288,
+      "expected_sha256": "96e106f740ab448cf89f0dd49dfbac7fe5391cb6bd6e14ad5e3061c13330266f",
+      "file": "/workspace/scratch/5ff592c17efa/project_sources/04-mpr-17933.bin"
+    },
+    {
+      "actual_sha256": "b943527d09894d9e41da18d5d8b37ed4bdc1379ea1cb7f745853106aa61a3d25",
+      "bytes": 312080,
+      "expected_sha256": "b943527d09894d9e41da18d5d8b37ed4bdc1379ea1cb7f745853106aa61a3d25",
+      "file": "/workspace/scratch/d265bae3c191/runtime_mednafen/AppDir/bin/mednafen"
+    },
+    {
+      "actual_sha256": "2a2df36c3a4231b0f9d61c8ebf2ea9fe339fe326ab20a67477170fa4ed8b3242",
+      "bytes": 20591816,
+      "expected_sha256": "2a2df36c3a4231b0f9d61c8ebf2ea9fe339fe326ab20a67477170fa4ed8b3242",
+      "file": "/workspace/scratch/d265bae3c191/runtime_mednafen/AppDir/shared/bin/mednafen"
+    }
+  ],
+  "issue_count": 0,
+  "issues": [],
+  "prior_identity_receipt": {
+    "bytes": 9209,
+    "file": "/dev/shm/cliffhanger-continuity/audit_run03/identity_prefix.json",
+    "sha256": "825d05ded6d69a9148138f570ea836c3bc8df8bb09adddce843dae44594b3863"
+  },
+  "result_records": {
+    "continuity_result.json": {
+      "bytes": 8247,
+      "file": "/dev/shm/cliffhanger-continuity/run03/continuity_result.json",
+      "sha256": "7fa605d75fc949d7adf42e5391b66e2e30400424a0617babef4b0fd5e348d81e"
+    },
+    "controller_result.json": {
+      "bytes": 4804927,
+      "file": "/dev/shm/cliffhanger-continuity/run03/controller_result.json",
+      "sha256": "8bb20cd7ac7db62cf603f7fc74c79a85c52c2da78a792a8f8ade1d148f920850"
+    }
+  },
+  "result_summary": {
+    "backend_exit_code": 0,
+    "bounded": false,
+    "cache_mode": "Full",
+    "checkpoint_count": 12013,
+    "completed": true,
+    "continuity_identical_between_results": true,
+    "diagnostic_initialization": false,
+    "failure_fields_both_null": true,
+    "host_seconds": 3650.4621558250074,
+    "inputs_unchanged": true,
+    "observed_stages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "passed_fields_both_true": true,
+    "quit_acknowledged": true
+  },
+  "run_root": "/dev/shm/cliffhanger-continuity/run03",
+  "scope": "Identity/result component only; overall independent campaign decision awaits raw terminal and journal audit.",
+  "source_binding_exactly_equal_across_plan_command_initial_and_result": true,
+  "source_check_after": {
+    "all_match": true,
+    "bytes": 1556412246,
+    "files": 17594
+  },
+  "source_check_before": {
+    "all_match": true,
+    "bytes": 1556412246,
+    "files": 17594
+  },
+  "source_check_method": "The unchanged frozen wrapper verify_sources function compares every inventory file size and SHA before and after the run. Those matching17594-file receipts, their pinned inventory, and runtime source copies were bound and checked here; auditor does not claim a second complete tree hash.",
+  "source_copies": [
+    {
+      "actual_sha256": "eb12ecb8b601d12e219741539960886eb389cf7d444d472299aa868299822d92",
+      "expected_sha256": "eb12ecb8b601d12e219741539960886eb389cf7d444d472299aa868299822d92",
+      "file": "/dev/shm/cliffhanger-continuity/run03/sources/controller.py"
+    },
+    {
+      "actual_sha256": "0bfe17953ea06dfdbbbcdc45d2c9b57a5a76cd09759bdec0c1a6096c740f6569",
+      "expected_sha256": "0bfe17953ea06dfdbbbcdc45d2c9b57a5a76cd09759bdec0c1a6096c740f6569",
+      "file": "/dev/shm/cliffhanger-continuity/run03/sources/native_reader.py"
+    },
+    {
+      "actual_sha256": "10239aa85627b789ab9a366c10d5e155d4eb0780f9ab8e6454069acf588a7a37",
+      "expected_sha256": "10239aa85627b789ab9a366c10d5e155d4eb0780f9ab8e6454069acf588a7a37",
+      "file": "/dev/shm/cliffhanger-continuity/run03/sources/originals/host_keys.c"
+    },
+    {
+      "actual_sha256": "88668c2dbc7732d3a6b2921f453a417fafcb366fbfce71eb3caff6f81b7013ee",
+      "expected_sha256": "88668c2dbc7732d3a6b2921f453a417fafcb366fbfce71eb3caff6f81b7013ee",
+      "file": "/dev/shm/cliffhanger-continuity/run03/sources/originals/inspect_edrandy_state.py"
+    },
+    {
+      "actual_sha256": "55da7ad7b1232c341c35ec3452aa6a9c68f26ce47ceeaf38847046e1f5223737",
+      "expected_sha256": "55da7ad7b1232c341c35ec3452aa6a9c68f26ce47ceeaf38847046e1f5223737",
+      "file": "/dev/shm/cliffhanger-continuity/run03/sources/run_route.py"
+    },
+    {
+      "actual_sha256": "0e3e1e31c749819175e794948a1efaf26099db3ada4cd3b031ab90497f9012f9",
+      "expected_sha256": "0e3e1e31c749819175e794948a1efaf26099db3ada4cd3b031ab90497f9012f9",
+      "file": "/dev/shm/cliffhanger-continuity/run03/sources/transport.py"
+    },
+    {
+      "actual_sha256": "2257884f742a8912e2508ad2ea14ec847130938338b9c220395057c3f204d13b",
+      "expected_sha256": "2257884f742a8912e2508ad2ea14ec847130938338b9c220395057c3f204d13b",
+      "file": "/dev/shm/cliffhanger-continuity/run03/continuity_sources/continuity.py"
+    },
+    {
+      "actual_sha256": "a0d3f1bf7c7e5fbd349aeddeec0899f6e808070f432cac9e7285ee6cf58792cc",
+      "expected_sha256": "a0d3f1bf7c7e5fbd349aeddeec0899f6e808070f432cac9e7285ee6cf58792cc",
+      "file": "/dev/shm/cliffhanger-continuity/run03/continuity_sources/infrastructure.py"
+    },
+    {
+      "actual_sha256": "39a1fc88da91d68acce7335a024e229df39de95d8fd23d68bf3837f6521bded8",
+      "expected_sha256": "39a1fc88da91d68acce7335a024e229df39de95d8fd23d68bf3837f6521bded8",
+      "file": "/dev/shm/cliffhanger-continuity/run03/continuity_sources/run_continuity.py"
+    },
+    {
+      "actual_sha256": "ebad3c23c80c57b488a3d1179deec72834dc20a27fff4e8b105f043d783b4983",
+      "expected_sha256": "ebad3c23c80c57b488a3d1179deec72834dc20a27fff4e8b105f043d783b4983",
+      "file": "/dev/shm/cliffhanger-continuity/run03/continuity_sources/test_continuity.py"
+    },
+    {
+      "actual_sha256": "6c6c8691f98a5906e972fecafac69c5e5b72798eb82f9ca42b3db2ced1a20b77",
+      "expected_sha256": "6c6c8691f98a5906e972fecafac69c5e5b72798eb82f9ca42b3db2ced1a20b77",
+      "file": "/dev/shm/cliffhanger-continuity/run03/continuity_sources/test_driver.py"
+    }
+  ],
+  "source_tree_rehashed_by_auditor": false,
+  "status": "FINAL_COMPONENT_CHECK_COMPLETE",
+  "written_at_utc": "2026-11-30T02:52:14.058406+00:00"
+}

@@ -1,0 +1,196 @@
+{
+  "final_audit_sha256": "3eb8751d4e56c6aa0225501ae4b2ca2f50f4b830a21aee9b83f7f50d5fcd75f9",
+  "images": [
+    {
+      "after_f5": {
+        "bytes": 5002278,
+        "file": "/dev/shm/cliffhanger-continuity/run03/native/milestones/after_image_0045.mc0",
+        "sha256": "60a55d67e6d7ad00dda2df40e942316b6ae380244a1a313a9543b3c99a0a1ed6"
+      },
+      "after_observation": {
+        "board_ticks": 88386,
+        "completed_scene": {
+          "mode": 20,
+          "ordinal4": 28,
+          "phase_key": 88,
+          "script": 2690,
+          "selector": 24
+        },
+        "displayed_tick": 88383,
+        "game_phase": 7,
+        "host_seconds": 3594.5607786580076,
+        "screen": 4,
+        "sha256": "60a55d67e6d7ad00dda2df40e942316b6ae380244a1a313a9543b3c99a0a1ed6"
+      },
+      "before_observation": {
+        "board_ticks": 88328,
+        "completed_scene": {
+          "mode": 20,
+          "ordinal4": 28,
+          "phase_key": 84,
+          "script": 2631,
+          "selector": 24
+        },
+        "displayed_tick": 88325,
+        "game_phase": 7,
+        "host_seconds": 3593.808572406997,
+        "screen": 4,
+        "sha256": "fc44faefeb1eeefe124b1c72f93be46bbcad76b38c65ac85d582c5f7fa100ad5"
+      },
+      "bytes": 6007,
+      "destination": "images/original_credits.png",
+      "pixel_equivalence_claim": false,
+      "requested_milestones": [],
+      "sha256": "9247e2db468f043b9219bba33975ca2b3fe3ee1418fc1afb1254cfebf04e20a1",
+      "source_file": "/dev/shm/cliffhanger-continuity/run03/native/snaps/game-0045.png",
+      "viewed_by": "/root/architecture_audit/native_generator_audit",
+      "visual_observation": "Créditos originales visibles: GRAPHIC DESIGNER."
+    },
+    {
+      "after_f5": {
+        "bytes": 5002278,
+        "file": "/dev/shm/cliffhanger-continuity/run03/native/milestones/after_image_0049.mc0",
+        "sha256": "6b94fdd6800f5ee86327132af110ab726e75b37b0446343a233a26a9f33d8b1c"
+      },
+      "after_observation": {
+        "board_ticks": 90785,
+        "completed_scene": {
+          "mode": 20,
+          "ordinal4": 28,
+          "phase_key": 120,
+          "script": 4839,
+          "selector": 24
+        },
+        "displayed_tick": 90783,
+        "game_phase": 7,
+        "host_seconds": 3623.8841210880055,
+        "screen": 4,
+        "sha256": "6b94fdd6800f5ee86327132af110ab726e75b37b0446343a233a26a9f33d8b1c"
+      },
+      "before_observation": {
+        "board_ticks": 90716,
+        "completed_scene": {
+          "mode": 20,
+          "ordinal4": 28,
+          "phase_key": 120,
+          "script": 4839,
+          "selector": 24
+        },
+        "displayed_tick": 90714,
+        "game_phase": 7,
+        "host_seconds": 3623.4208623980085,
+        "screen": 4,
+        "sha256": "59f32cef7e23518fa07a047bbc4f2fe6409bb54ed03c7310b9b8d847f8cfda8d"
+      },
+      "bytes": 1178,
+      "destination": "images/credits_scene_78.png",
+      "pixel_equivalence_claim": false,
+      "requested_milestones": [
+        "presented_credits"
+      ],
+      "sha256": "72fdba5acca1f2c9e4a7dcd08b4768f4ae45c279978cc2d42fd7f3550cf72f15",
+      "source_file": "/dev/shm/cliffhanger-continuity/run03/native/snaps/game-0049.png",
+      "viewed_by": "/root/architecture_audit/native_generator_audit",
+      "visual_observation": "Fin en pantalla negra; escena completada0x78."
+    },
+    {
+      "after_f5": {
+        "bytes": 5002278,
+        "file": "/dev/shm/cliffhanger-continuity/run03/native/milestones/after_image_0052.mc0",
+        "sha256": "0edd496f919743b1430616060db5e69515a53670862d58ccec1e9771fecb1d8b"
+      },
+      "after_observation": {
+        "board_ticks": 92112,
+        "completed_scene": {
+          "mode": 0,
+          "ordinal4": 0,
+          "phase_key": 0,
+          "script": 0,
+          "selector": 0
+        },
+        "displayed_tick": 92111,
+        "game_phase": 7,
+        "host_seconds": 3637.786882244007,
+        "screen": 5,
+        "sha256": "0edd496f919743b1430616060db5e69515a53670862d58ccec1e9771fecb1d8b"
+      },
+      "before_observation": {
+        "board_ticks": 92112,
+        "completed_scene": {
+          "mode": 0,
+          "ordinal4": 0,
+          "phase_key": 0,
+          "script": 0,
+          "selector": 0
+        },
+        "displayed_tick": 92111,
+        "game_phase": 7,
+        "host_seconds": 3637.5621429320017,
+        "screen": 5,
+        "sha256": "c63e695e1728bb5d25c09c5292a3b19335fd38db63b4f4f9f44adfc11f5c7808"
+      },
+      "bytes": 1045,
+      "destination": "images/finished.png",
+      "pixel_equivalence_claim": false,
+      "requested_milestones": [
+        "finished"
+      ],
+      "sha256": "2d722d94ff2af3007f3037916b40c37ae6139b87f469fb1f6956274e4628fedc",
+      "source_file": "/dev/shm/cliffhanger-continuity/run03/native/snaps/game-0052.png",
+      "viewed_by": "/root/architecture_audit/native_generator_audit",
+      "visual_observation": "LAS 7 FASES SUPERADAS; PULSA START."
+    },
+    {
+      "after_f5": {
+        "bytes": 5002278,
+        "file": "/dev/shm/cliffhanger-continuity/run03/native/milestones/after_image_0055.mc0",
+        "sha256": "8e304ff9783b6fba83ab472be3780a6ab3c0afa77c361219f5508a8c87a685e2"
+      },
+      "after_observation": {
+        "board_ticks": 341,
+        "completed_scene": {
+          "mode": 8,
+          "ordinal4": 0,
+          "phase_key": 0,
+          "script": 0,
+          "selector": 8
+        },
+        "displayed_tick": 338,
+        "game_phase": 1,
+        "host_seconds": 3649.4391396120045,
+        "screen": 4,
+        "sha256": "8e304ff9783b6fba83ab472be3780a6ab3c0afa77c361219f5508a8c87a685e2"
+      },
+      "before_observation": {
+        "board_ticks": 318,
+        "completed_scene": {
+          "mode": 8,
+          "ordinal4": 0,
+          "phase_key": 0,
+          "script": 0,
+          "selector": 8
+        },
+        "displayed_tick": 315,
+        "game_phase": 1,
+        "host_seconds": 3649.0926472080027,
+        "screen": 4,
+        "sha256": "88321b7555874af0f45b959c175b0211fb4115b0ac5c7c736efc63e16644bb19"
+      },
+      "bytes": 31909,
+      "destination": "images/new_game_f1.png",
+      "pixel_equivalence_claim": false,
+      "requested_milestones": [
+        "restart_phase_one"
+      ],
+      "sha256": "3107dd22a80136383c669ba5caca38cd5df624a99b7732c3b4325645e8034a65",
+      "source_file": "/dev/shm/cliffhanger-continuity/run03/native/snaps/game-0055.png",
+      "viewed_by": "/root/architecture_audit/native_generator_audit",
+      "visual_observation": "STAGE 1 en una nueva partida."
+    }
+  ],
+  "images_edited": false,
+  "root_and_publisher_visual_review": true,
+  "scope": "Useful native screenshots linked to before/after F5 observations; no exhaustive pixel or audio equivalence claim.",
+  "selected_line_bytes_preserved": true,
+  "status": "SELECTED_AND_VERIFIED_AFTER_GLOBAL_ACCEPTANCE"
+}

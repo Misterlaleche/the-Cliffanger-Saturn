@@ -1,0 +1,31 @@
+{
+  "controller_summary": {
+    "event_count": 10758,
+    "exact_original_publicly_copied": false,
+    "gate_and_audit_used_original": true,
+    "omitted": [
+      "protocol.events"
+    ],
+    "original_bytes": 4804927,
+    "original_sha256": "8bb20cd7ac7db62cf603f7fc74c79a85c52c2da78a792a8f8ade1d148f920850",
+    "remaining_fields_compared_exactly_to_original": true,
+    "source": "controller_result.json"
+  },
+  "format": "edrandy-run03-public-derivations-1",
+  "new_game_or_harness_modification": false,
+  "report_and_status": {
+    "derived_from_actual_terminal_records": true,
+    "publication_base_commit": "6cbd269ce356f749fc1825d024bc61d5dc0a885f",
+    "publication_base_tree": "93f6dad9f7f5055b404500c6f7699268a1360dc9",
+    "run01_run02_sections_preserved": true
+  },
+  "selected_visual_journals": {
+    "selected_images": 4,
+    "selected_lines_preserved_byte_for_byte": true,
+    "source_records_complete": true
+  },
+  "size_limit_guard": {
+    "change": "Only controller_result read cap2MiB to8MiB; all predicates unchanged",
+    "receipt": "verification_tools/SIZE_LIMIT_REVISION.json"
+  }
+}

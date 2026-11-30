@@ -1,0 +1,751 @@
+{
+  "checks": [
+    {
+      "checkpoint": {
+        "bytes": 5002278,
+        "file": "/dev/shm/cliffhanger-continuity/run03/native/milestones/000_fresh_title.mc0",
+        "sha256": "cc4d424218af8cda1e267c18f3d69da53209b813efa406a47d5eb73ae048877c"
+      },
+      "decoded_differences": [],
+      "encoding": {
+        "container": "gzip",
+        "native_signature": "MDFNSVST",
+        "raw_bytes": 5001500,
+        "raw_sha256": "6519282af5edeaadd299ede4cab3ae2a3fd03b05d469b035689f9dd2e40da356"
+      },
+      "first_observed_board_tick": null,
+      "images": [
+        {
+          "after": {
+            "board_ticks": 0,
+            "completed_scene": null,
+            "displayed_tick": 0,
+            "original_scene": {
+              "ending_scene": 0,
+              "f5_key": 0,
+              "f67_key": 0,
+              "mode": 0,
+              "ordinal4": 0,
+              "script": 0,
+              "selector": 0
+            },
+            "video_clock": 69
+          },
+          "after_decoded_differences": [],
+          "after_f5": {
+            "bytes": 5002278,
+            "file": "/dev/shm/cliffhanger-continuity/run03/native/milestones/after_image_0000.mc0",
+            "sha256": "8c9a5a4d9bb011a4558efde64e5c5ef58c0ea691f450f31c4f5a2596f0d01763"
+          },
+          "after_ordinary": true,
+          "after_sha_match": true,
+          "after_size_match": true,
+          "before": {
+            "board_ticks": 0,
+            "displayed_tick": 0,
+            "video_clock": 38
+          },
+          "png_sha_match": true,
+          "screenshot": {
+            "file": "/dev/shm/cliffhanger-continuity/run03/native/snaps/game-0000.png",
+            "sha256": "01be8d318adb44db714724024db77e134a0aacbce0e9cefa74b0fcb2b8a71fbf"
+          }
+        }
+      ],
+      "milestone": "fresh_title",
+      "observation": {
+        "application_state_valid": true,
+        "asset_phase": 1,
+        "bank_hidden": 0,
+        "board_ticks": 0,
+        "code_loaded": true,
+        "completed_scene": null,
+        "confirmed_clear": 0,
+        "displayed_tick": 0,
+        "game_phase": 1,
+        "incomplete_bank": 0,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 0,
+          "f67_key": 0,
+          "mode": 0,
+          "ordinal4": 0,
+          "script": 0,
+          "selector": 0
+        },
+        "resident_phase": 0,
+        "screen": 0,
+        "video_clock": 38
+      },
+      "ordinary": true,
+      "phase": null,
+      "raw_frame": {
+        "pointer": "0x0"
+      },
+      "sha_match": true,
+      "shown_view": {
+        "index": 1,
+        "shown_tag": 37,
+        "source_tick": 0,
+        "valid": 0
+      },
+      "size_match": true
+    },
+    {
+      "checkpoint": {
+        "bytes": 5002278,
+        "file": "/dev/shm/cliffhanger-continuity/run03/native/milestones/001_selection.mc0",
+        "sha256": "8c9a5a4d9bb011a4558efde64e5c5ef58c0ea691f450f31c4f5a2596f0d01763"
+      },
+      "decoded_differences": [],
+      "encoding": {
+        "container": "gzip",
+        "native_signature": "MDFNSVST",
+        "raw_bytes": 5001500,
+        "raw_sha256": "4c89c9001a66e2da72d249aea9d10def334d68cb0930e1adfcc39ebbd40de681"
+      },
+      "first_observed_board_tick": null,
+      "images": [
+        {
+          "after": {
+            "board_ticks": 0,
+            "completed_scene": null,
+            "displayed_tick": 0,
+            "original_scene": {
+              "ending_scene": 0,
+              "f5_key": 0,
+              "f67_key": 0,
+              "mode": 0,
+              "ordinal4": 0,
+              "script": 0,
+              "selector": 0
+            },
+            "video_clock": 103
+          },
+          "after_decoded_differences": [],
+          "after_f5": {
+            "bytes": 5002278,
+            "file": "/dev/shm/cliffhanger-continuity/run03/native/milestones/after_image_0001.mc0",
+            "sha256": "22402fc440ffea2e5d4ed6c08f55586ae4ab263d9e3f92210a85cdcb183b8547"
+          },
+          "after_ordinary": true,
+          "after_sha_match": true,
+          "after_size_match": true,
+          "before": {
+            "board_ticks": 0,
+            "displayed_tick": 0,
+            "video_clock": 69
+          },
+          "png_sha_match": true,
+          "screenshot": {
+            "file": "/dev/shm/cliffhanger-continuity/run03/native/snaps/game-0001.png",
+            "sha256": "101d09d4284f6b1d22bde66392370b2b1463697f0ff1218ff9a701e93f6d650a"
+          }
+        }
+      ],
+      "milestone": "selection",
+      "observation": {
+        "application_state_valid": true,
+        "asset_phase": 1,
+        "bank_hidden": 0,
+        "board_ticks": 0,
+        "code_loaded": true,
+        "completed_scene": null,
+        "confirmed_clear": 0,
+        "displayed_tick": 0,
+        "game_phase": 1,
+        "incomplete_bank": 0,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 0,
+          "f67_key": 0,
+          "mode": 0,
+          "ordinal4": 0,
+          "script": 0,
+          "selector": 0
+        },
+        "resident_phase": 0,
+        "screen": 1,
+        "video_clock": 69
+      },
+      "ordinary": true,
+      "phase": null,
+      "raw_frame": {
+        "pointer": "0x0"
+      },
+      "sha_match": true,
+      "shown_view": {
+        "index": 0,
+        "shown_tag": 68,
+        "source_tick": 0,
+        "valid": 0
+      },
+      "size_match": true
+    },
+    {
+      "checkpoint": {
+        "bytes": 5002278,
+        "file": "/dev/shm/cliffhanger-continuity/run03/native/milestones/002_active_phase_phase_1.mc0",
+        "sha256": "a59e82797691b33fb0bebe75af71021afd5b8d852c3f8786cac5c857b3eda154"
+      },
+      "decoded_differences": [],
+      "encoding": {
+        "container": "gzip",
+        "native_signature": "MDFNSVST",
+        "raw_bytes": 5001500,
+        "raw_sha256": "e2ab53be06d8f0be0f52fd7efb3fe1ce566d97311d7a249fc59a69c1bdf9e800"
+      },
+      "first_observed_board_tick": 175,
+      "images": [
+        {
+          "after": {
+            "board_ticks": 230,
+            "completed_scene": {
+              "mode": 8,
+              "ordinal4": 0,
+              "phase_key": 0,
+              "script": 0,
+              "selector": 8
+            },
+            "displayed_tick": 228,
+            "original_scene": {
+              "ending_scene": 0,
+              "f5_key": 0,
+              "f67_key": 0,
+              "mode": 8,
+              "ordinal4": 0,
+              "script": 0,
+              "selector": 8
+            },
+            "video_clock": 871
+          },
+          "after_decoded_differences": [],
+          "after_f5": {
+            "bytes": 5002278,
+            "file": "/dev/shm/cliffhanger-continuity/run03/native/milestones/after_image_0002.mc0",
+            "sha256": "55d44427708b6011522cf2aa13ea3b68f7b600c79168852a1f5b4edfc282ecec"
+          },
+          "after_ordinary": true,
+          "after_sha_match": true,
+          "after_size_match": true,
+          "before": {
+            "board_ticks": 198,
+            "displayed_tick": 196,
+            "video_clock": 839
+          },
+          "png_sha_match": true,
+          "screenshot": {
+            "file": "/dev/shm/cliffhanger-continuity/run03/native/snaps/game-0002.png",
+            "sha256": "e36cd9a64ad54272a28eea5922a11692d5141e851be9a20e7b1c02dec82f0224"
+          }
+        }
+      ],
+      "milestone": "active_phase",
+      "observation": {
+        "application_state_valid": true,
+        "asset_phase": 1,
+        "bank_hidden": 0,
+        "board_ticks": 198,
+        "code_loaded": true,
+        "completed_scene": {
+          "mode": 8,
+          "ordinal4": 0,
+          "phase_key": 0,
+          "script": 0,
+          "selector": 8
+        },
+        "confirmed_clear": 0,
+        "displayed_tick": 196,
+        "game_phase": 1,
+        "incomplete_bank": 0,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 0,
+          "f67_key": 0,
+          "mode": 8,
+          "ordinal4": 0,
+          "script": 0,
+          "selector": 8
+        },
+        "resident_phase": 0,
+        "screen": 4,
+        "video_clock": 839
+      },
+      "ordinary": true,
+      "phase": 1,
+      "raw_frame": {
+        "mode": 8,
+        "ordinal4": 0,
+        "phase_key": 0,
+        "pointer": "0x60f39b8",
+        "selector": 8,
+        "ticks": 198,
+        "valid": 1
+      },
+      "sha_match": true,
+      "shown_view": {
+        "index": 0,
+        "shown_tag": 204,
+        "source_tick": 196,
+        "valid": 1
+      },
+      "size_match": true
+    },
+    {
+      "checkpoint": {
+        "bytes": 5002278,
+        "file": "/dev/shm/cliffhanger-continuity/run03/native/milestones/003_active_phase_phase_2.mc0",
+        "sha256": "c8faa7b29ad9f172c9a926cd90bab5fa5a3b96ea6df40327ee142e056dc9fa55"
+      },
+      "decoded_differences": [],
+      "encoding": {
+        "container": "gzip",
+        "native_signature": "MDFNSVST",
+        "raw_bytes": 5001500,
+        "raw_sha256": "2647e28d458e92138e73ccec4c8ed909e2ade73dd6736740a56f86002089a658"
+      },
+      "first_observed_board_tick": 11790,
+      "images": [
+        {
+          "after": {
+            "board_ticks": 11813,
+            "completed_scene": {
+              "mode": 8,
+              "ordinal4": 4,
+              "phase_key": 0,
+              "script": 0,
+              "selector": 12
+            },
+            "displayed_tick": 11813,
+            "original_scene": {
+              "ending_scene": 0,
+              "f5_key": 0,
+              "f67_key": 0,
+              "mode": 8,
+              "ordinal4": 4,
+              "script": 0,
+              "selector": 12
+            },
+            "video_clock": 14355
+          },
+          "after_decoded_differences": [],
+          "after_f5": {
+            "bytes": 5002278,
+            "file": "/dev/shm/cliffhanger-continuity/run03/native/milestones/after_image_0004.mc0",
+            "sha256": "e4c509b29a13332066ef7dfba2c2b0ac8fac36d3a7ed8e5d2d7972c27fa321f0"
+          },
+          "after_ordinary": true,
+          "after_sha_match": true,
+          "after_size_match": true,
+          "before": {
+            "board_ticks": 11804,
+            "displayed_tick": 11803,
+            "video_clock": 14326
+          },
+          "png_sha_match": true,
+          "screenshot": {
+            "file": "/dev/shm/cliffhanger-continuity/run03/native/snaps/game-0004.png",
+            "sha256": "6e5e356d5201d3cca3e5b27c0075a6d807f4698696532d7fe957d3c98a8b5516"
+          }
+        }
+      ],
+      "milestone": "active_phase",
+      "observation": {
+        "application_state_valid": true,
+        "asset_phase": 2,
+        "bank_hidden": 0,
+        "board_ticks": 11804,
+        "code_loaded": true,
+        "completed_scene": {
+          "mode": 8,
+          "ordinal4": 4,
+          "phase_key": 0,
+          "script": 0,
+          "selector": 12
+        },
+        "confirmed_clear": 0,
+        "displayed_tick": 11803,
+        "game_phase": 2,
+        "incomplete_bank": 0,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 0,
+          "f67_key": 0,
+          "mode": 8,
+          "ordinal4": 4,
+          "script": 0,
+          "selector": 12
+        },
+        "resident_phase": 0,
+        "screen": 4,
+        "video_clock": 14326
+      },
+      "ordinary": true,
+      "phase": 2,
+      "raw_frame": {
+        "mode": 8,
+        "ordinal4": 4,
+        "phase_key": 0,
+        "pointer": "0x60f39b8",
+        "selector": 12,
+        "ticks": 11804,
+        "valid": 1
+      },
+      "sha_match": true,
+      "shown_view": {
+        "index": 1,
+        "shown_tag": 11837,
+        "source_tick": 11803,
+        "valid": 1
+      },
+      "size_match": true
+    },
+    {
+      "checkpoint": {
+        "bytes": 5002278,
+        "file": "/dev/shm/cliffhanger-continuity/run03/native/milestones/004_active_phase_phase_3.mc0",
+        "sha256": "522a3fdb986890f940941a7e5e434ff1c5db53e0fe92c0495248967772062292"
+      },
+      "decoded_differences": [],
+      "encoding": {
+        "container": "gzip",
+        "native_signature": "MDFNSVST",
+        "raw_bytes": 5001500,
+        "raw_sha256": "8d266338ec0324a5a6f7693b7d85d71a846765c8db9ead2df955cbff61219a33"
+      },
+      "first_observed_board_tick": 27396,
+      "images": [
+        {
+          "after": {
+            "board_ticks": 27414,
+            "completed_scene": {
+              "mode": 8,
+              "ordinal4": 8,
+              "phase_key": 0,
+              "script": 1,
+              "selector": 16
+            },
+            "displayed_tick": 27413,
+            "original_scene": {
+              "ending_scene": 0,
+              "f5_key": 8,
+              "f67_key": 25,
+              "mode": 8,
+              "ordinal4": 8,
+              "script": 1,
+              "selector": 16
+            },
+            "video_clock": 74185
+          },
+          "after_decoded_differences": [],
+          "after_f5": {
+            "bytes": 5002278,
+            "file": "/dev/shm/cliffhanger-continuity/run03/native/milestones/after_image_0011.mc0",
+            "sha256": "8a8508b312072ca2556fc9c3c3dfb85ec395197326b1ee6ee5573fc772506fa6"
+          },
+          "after_ordinary": true,
+          "after_sha_match": true,
+          "after_size_match": true,
+          "before": {
+            "board_ticks": 27404,
+            "displayed_tick": 27403,
+            "video_clock": 74155
+          },
+          "png_sha_match": true,
+          "screenshot": {
+            "file": "/dev/shm/cliffhanger-continuity/run03/native/snaps/game-0011.png",
+            "sha256": "8a0ebc4d248429e7dc1f9f095b06bae135962f79e43c047cdb9c0657b994d402"
+          }
+        }
+      ],
+      "milestone": "active_phase",
+      "observation": {
+        "application_state_valid": true,
+        "asset_phase": 3,
+        "bank_hidden": 0,
+        "board_ticks": 27404,
+        "code_loaded": true,
+        "completed_scene": {
+          "mode": 8,
+          "ordinal4": 8,
+          "phase_key": 0,
+          "script": 1,
+          "selector": 16
+        },
+        "confirmed_clear": 0,
+        "displayed_tick": 27403,
+        "game_phase": 3,
+        "incomplete_bank": 0,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 8,
+          "f67_key": 25,
+          "mode": 8,
+          "ordinal4": 8,
+          "script": 1,
+          "selector": 16
+        },
+        "resident_phase": 3,
+        "screen": 4,
+        "video_clock": 74155
+      },
+      "ordinary": true,
+      "phase": 3,
+      "raw_frame": {
+        "mode": 8,
+        "ordinal4": 8,
+        "phase_key": 0,
+        "pointer": "0x60f39b8",
+        "selector": 16,
+        "ticks": 27404,
+        "valid": 1
+      },
+      "sha_match": true,
+      "shown_view": {
+        "index": 2,
+        "shown_tag": 27438,
+        "source_tick": 27403,
+        "valid": 1
+      },
+      "size_match": true
+    },
+    {
+      "checkpoint": {
+        "bytes": 5002278,
+        "file": "/dev/shm/cliffhanger-continuity/run03/native/milestones/005_active_phase_phase_4.mc0",
+        "sha256": "4d97e1cc2773d212db2ecb1b3dfdce0197b0d27dea5339be06442fd25e4016bb"
+      },
+      "decoded_differences": [],
+      "encoding": {
+        "container": "gzip",
+        "native_signature": "MDFNSVST",
+        "raw_bytes": 5001500,
+        "raw_sha256": "a5301519a6905f91be9e9d49fb270fd74ec5db7de5da0032698e73a3500f68f7"
+      },
+      "first_observed_board_tick": 37582,
+      "images": [
+        {
+          "after": {
+            "board_ticks": 37597,
+            "completed_scene": {
+              "mode": 8,
+              "ordinal4": 12,
+              "phase_key": 0,
+              "script": 0,
+              "selector": 20
+            },
+            "displayed_tick": 37596,
+            "original_scene": {
+              "ending_scene": 0,
+              "f5_key": 10172,
+              "f67_key": 256,
+              "mode": 8,
+              "ordinal4": 12,
+              "script": 0,
+              "selector": 20
+            },
+            "video_clock": 111781
+          },
+          "after_decoded_differences": [],
+          "after_f5": {
+            "bytes": 5002278,
+            "file": "/dev/shm/cliffhanger-continuity/run03/native/milestones/after_image_0016.mc0",
+            "sha256": "2fa9eaa1ba49ae34a5e75ffa1b2e6ab43b5bcd41a77cd22eac384910255a7bb0"
+          },
+          "after_ordinary": true,
+          "after_sha_match": true,
+          "after_size_match": true,
+          "before": {
+            "board_ticks": 37589,
+            "displayed_tick": 37588,
+            "video_clock": 111752
+          },
+          "png_sha_match": true,
+          "screenshot": {
+            "file": "/dev/shm/cliffhanger-continuity/run03/native/snaps/game-0016.png",
+            "sha256": "b1819cfacd3c8b8f50f1c0bf1fb53492cf6fbb279e71da2cf1eaf9a9388d708a"
+          }
+        }
+      ],
+      "milestone": "active_phase",
+      "observation": {
+        "application_state_valid": true,
+        "asset_phase": 4,
+        "bank_hidden": 0,
+        "board_ticks": 37589,
+        "code_loaded": true,
+        "completed_scene": {
+          "mode": 8,
+          "ordinal4": 12,
+          "phase_key": 0,
+          "script": 0,
+          "selector": 20
+        },
+        "confirmed_clear": 0,
+        "displayed_tick": 37588,
+        "game_phase": 4,
+        "incomplete_bank": 0,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 10172,
+          "f67_key": 256,
+          "mode": 8,
+          "ordinal4": 12,
+          "script": 0,
+          "selector": 20
+        },
+        "resident_phase": 4,
+        "screen": 4,
+        "video_clock": 111752
+      },
+      "ordinary": true,
+      "phase": 4,
+      "raw_frame": {
+        "mode": 8,
+        "ordinal4": 12,
+        "phase_key": 0,
+        "pointer": "0x60f39b8",
+        "selector": 20,
+        "ticks": 37589,
+        "valid": 1
+      },
+      "sha_match": true,
+      "shown_view": {
+        "index": 0,
+        "shown_tag": 37624,
+        "source_tick": 37588,
+        "valid": 1
+      },
+      "size_match": true
+    },
+    {
+      "checkpoint": {
+        "bytes": 5002278,
+        "file": "/dev/shm/cliffhanger-continuity/run03/native/milestones/006_active_phase_phase_5.mc0",
+        "sha256": "831819755f6d7ec34132cf210de70e0daf50401a4457c8a4a47173abc5f82dc8"
+      },
+      "decoded_differences": [],
+      "encoding": {
+        "container": "gzip",
+        "native_signature": "MDFNSVST",
+        "raw_bytes": 5001500,
+        "raw_sha256": "2fdc1a976c59481bedc828cc0afa406868633e40d9f664ca67516b531843ea91"
+      },
+      "first_observed_board_tick": 54084,
+      "images": [
+        {
+          "after": {
+            "board_ticks": 54109,
+            "completed_scene": {
+              "mode": 8,
+              "ordinal4": 16,
+              "phase_key": 45758,
+              "script": 0,
+              "selector": 0
+            },
+            "displayed_tick": 54108,
+            "original_scene": {
+              "ending_scene": 0,
+              "f5_key": 45758,
+              "f67_key": 0,
+              "mode": 8,
+              "ordinal4": 16,
+              "script": 0,
+              "selector": 0
+            },
+            "video_clock": 166126
+          },
+          "after_decoded_differences": [],
+          "after_f5": {
+            "bytes": 5002278,
+            "file": "/dev/shm/cliffhanger-continuity/run03/native/milestones/after_image_0023.mc0",
+            "sha256": "9a6c8c1b879b1d7addbd73b7bb182c9c0c521a7c42ba459b8aa186b882064316"
+          },
+          "after_ordinary": true,
+          "after_sha_match": true,
+          "after_size_match": true,
+          "before": {
+            "board_ticks": 54096,
+            "displayed_tick": 54095,
+            "video_clock": 166096
+          },
+          "png_sha_match": true,
+          "screenshot": {
+            "file": "/dev/shm/cliffhanger-continuity/run03/native/snaps/game-0023.png",
+            "sha256": "d57bb94d29da7204d22f0bbcb7ea9f9ffe8bad37257c3f3bd2a735ed9bdb375d"
+          }
+        }
+      ],
+      "milestone": "active_phase",
+      "observation": {
+        "application_state_valid": true,
+        "asset_phase": 5,
+        "bank_hidden": 0,
+        "board_ticks": 54096,
+        "code_loaded": true,
+        "completed_scene": {
+          "mode": 8,
+          "ordinal4": 16,
+          "phase_key": 45758,
+          "script": 0,
+          "selector": 0
+        },
+        "confirmed_clear": 0,
+        "displayed_tick": 54095,
+        "game_phase": 5,
+        "incomplete_bank": 0,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 45758,
+          "f67_key": 0,
+          "mode": 8,
+          "ordinal4": 16,
+          "script": 0,
+          "selector": 0
+        },
+        "resident_phase": 5,
+        "screen": 4,
+        "video_clock": 166096
+      },
+      "ordinary": true,
+      "phase": 5,
+      "raw_frame": {
+        "mode": 8,
+        "ordinal4": 16,
+        "phase_key": 45758,
+        "pointer": "0x60f39b8",
+        "selector": 0,
+        "ticks": 54096,
+        "valid": 1
+      },
+      "sha_match": true,
+      "shown_view": {
+        "index": 0,
+        "shown_tag": 54132,
+        "source_tick": 54095,
+        "valid": 1
+      },
+      "size_match": true
+    }
+  ],
+  "elf_sha256": "c1b3628492ea217d7492116c9bd8d3c1f7c12e1bead0709e6a9b5ab54334b914",
+  "format": "edrandy-run03-provisional-raw-capture-checks-1",
+  "issues": [],
+  "manifest_prefixes": {
+    "continuity_milestones.jsonl": {
+      "bytes": 20270,
+      "sha256": "72c56cd2b1423604ba0052e818710533fd1e1a9cb82cce2933a318e1833ce318"
+    },
+    "visual_brackets.jsonl": {
+      "bytes": 150326,
+      "sha256": "850a58617f94cf22caad7b2ec602be0850781ceedc59d8187a32f971dea3592a"
+    }
+  },
+  "no_emulation_or_inputs_or_game_writes": true,
+  "primary_count": 7,
+  "reader_sha256": "0bfe17953ea06dfdbbbcdc45d2c9b57a5a76cd09759bdec0c1a6096c740f6569",
+  "run_root": "/dev/shm/cliffhanger-continuity/run03",
+  "status": "PROVISIONAL_PENDING_TERMINAL",
+  "terminal_result_exists_when_read": false,
+  "written_at_utc": "2026-11-30T02:30:14.917185+00:00"
+}

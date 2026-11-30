@@ -1,0 +1,724 @@
+{
+  "auditor": "/root/architecture_audit/native_generator_audit",
+  "events": {
+    "allowed_key_scans": {
+      "40": "START",
+      "43": "fast_forward_TAB",
+      "62": "save_F5",
+      "66": "screenshot_F9",
+      "89": "pad_A",
+      "90": "pad_B",
+      "93": "pad_Y"
+    },
+    "complete_triplets": 24653,
+    "controller_id_count": 7637,
+    "controller_id_first": 1000000000,
+    "controller_id_last": 1000007636,
+    "controller_ids_contiguous": true,
+    "delivered_type_scan_counts": [
+      {
+        "count": 2,
+        "scan": 40,
+        "type": 768
+      },
+      {
+        "count": 1,
+        "scan": 43,
+        "type": 768
+      },
+      {
+        "count": 8481,
+        "scan": 62,
+        "type": 768
+      },
+      {
+        "count": 27,
+        "scan": 66,
+        "type": 768
+      },
+      {
+        "count": 3084,
+        "scan": 89,
+        "type": 768
+      },
+      {
+        "count": 358,
+        "scan": 90,
+        "type": 768
+      },
+      {
+        "count": 375,
+        "scan": 93,
+        "type": 768
+      },
+      {
+        "count": 1,
+        "scan": 40,
+        "type": 769
+      },
+      {
+        "count": 8481,
+        "scan": 62,
+        "type": 769
+      },
+      {
+        "count": 27,
+        "scan": 66,
+        "type": 769
+      },
+      {
+        "count": 3083,
+        "scan": 89,
+        "type": 769
+      },
+      {
+        "count": 358,
+        "scan": 90,
+        "type": 769
+      },
+      {
+        "count": 375,
+        "scan": 93,
+        "type": 769
+      }
+    ],
+    "held_keys_at_live_cut": [
+      "START",
+      "fast_forward_TAB",
+      "pad_A"
+    ],
+    "kind_counts": {
+      "delivered": 24653,
+      "intent": 24654,
+      "scheduled_delivery": 1,
+      "submitted": 24653
+    },
+    "low_id_count": 17017,
+    "low_id_first": 1,
+    "low_id_last": 17017,
+    "low_ids_contiguous": true,
+    "native_host_regressions": [],
+    "observed_host_regressions": [],
+    "pending_ack": [],
+    "pending_submission": [
+      {
+        "event": {
+          "id": 17017,
+          "kind": "intent",
+          "observed_host_seconds": 2564.3964930889924,
+          "reason": "Request original F5",
+          "scan": 62,
+          "trigger_f5_file": null,
+          "trigger_f5_sha256": "995627e022f8c33bf078bd5b865bd7b9e82b7803bf9c520152e1bb03f23ea9e1",
+          "type": 768
+        },
+        "id": 17017
+      }
+    ],
+    "repeated_keydowns": [],
+    "scheduled_deliveries": [
+      {
+        "host_seconds": 0.500526,
+        "id": 0,
+        "kind": "scheduled_delivery",
+        "observed_host_seconds": 0.6050110920041334,
+        "scan": 0,
+        "sequence": 1,
+        "type": 512
+      }
+    ],
+    "sequence_contiguous": true,
+    "sequence_first": 1,
+    "sequence_last": 24654,
+    "terminal_quit_observed": false,
+    "triggered_intents": 24653,
+    "triggers_beyond_observation_cut": [],
+    "unique_request_ids": 24654,
+    "whitelist_source": "Frozen runtime/transport.py:27-28: SDL keydown/keyup scans40,43,89,90,93,62,66; quit256/0. State-load scan64 is absent from all observed events. Scheduled event0 is the sole512/0 window event."
+  },
+  "format": "edrandy-run03-journal-prefix-audit-1",
+  "issue_count": 0,
+  "issues": [],
+  "live_tail_followup": {
+    "end_byte_exclusive": 21595216,
+    "file": "live_events.jsonl",
+    "matched_records": [
+      {
+        "id": 17017,
+        "kind": "submitted",
+        "observed_host_seconds": 2564.4166660939954,
+        "reason": "Request original F5",
+        "scan": 62,
+        "trigger_f5_file": null,
+        "trigger_f5_sha256": "995627e022f8c33bf078bd5b865bd7b9e82b7803bf9c520152e1bb03f23ea9e1",
+        "type": 768
+      },
+      {
+        "host_seconds": 2564.328132,
+        "id": 17017,
+        "kind": "delivered",
+        "observed_host_seconds": 2564.4381495699927,
+        "scan": 62,
+        "sequence": 24655,
+        "trigger_f5_sha256": "995627e022f8c33bf078bd5b865bd7b9e82b7803bf9c520152e1bb03f23ea9e1",
+        "type": 768
+      }
+    ],
+    "pending_request_id": 17017,
+    "recorded_utc": "2026-11-30T02:32:18.859910+00:00",
+    "resolution": "Submitted and acknowledged normally immediately after the original cut.",
+    "scope": "Separate finite follow-up, not included in the primary audited prefix counts or SHA values.",
+    "sha256": "9ba7d5fb0a299ddffe3f8b0ed1778cf38536d29cb2a7042bb6aba19e554929e8",
+    "start_byte": 21215143
+  },
+  "native_log": {
+    "cache_modes": [
+      "CPU Cache Emulation Mode: Full"
+    ],
+    "deliveries_beyond_journal_cut": [],
+    "delivery_records": 24654,
+    "disc_loads": [
+      {
+        "line": 13,
+        "text": " Loading \"/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/production_r06_run02/game.cue\"..."
+      }
+    ],
+    "exact_common_deliveries": 24654,
+    "journal_deliveries_beyond_log_cut": [],
+    "last_delivery_sequence": 24654,
+    "non_delivery_warning_lines": [
+      {
+        "line": 15,
+        "text": "   Error: Error opening file \"/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/production_r06_run02/game.sbi\" for reading: No such file or directory"
+      },
+      {
+        "line": 38,
+        "text": "   Failed: Error opening file \"/dev/shm/cliffhanger-continuity/run03/native/ss.cfg\" for reading: No such file or directory"
+      },
+      {
+        "line": 40,
+        "text": "   Failed: Error opening file \"/dev/shm/cliffhanger-continuity/run03/native/pgconfig/game.ss.cfg\" for reading: No such file or directory"
+      },
+      {
+        "line": 57,
+        "text": " Loading cheats from \"/dev/shm/cliffhanger-continuity/run03/native/cheats/ss.cht\"..."
+      },
+      {
+        "line": 58,
+        "text": "  Error opening file \"/dev/shm/cliffhanger-continuity/run03/native/cheats/ss.cht\" for reading: No such file or directory"
+      }
+    ],
+    "serious_runtime_messages": [],
+    "start_banner_count": 1,
+    "startup_warning_classification": "The five warning-related lines report absent optional game.sbi, override settings, and cheats file; no state-save failure, ENOSPC, reset or load-state message appears in the audited prefix."
+  },
+  "observations": {
+    "active_phase_order": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "all_host_regressions": [],
+    "clock_regressions": {
+      "board_ticks": [],
+      "displayed_tick": [],
+      "host_seconds": [],
+      "video_clock": []
+    },
+    "first_active_phase_observations": [
+      {
+        "board_ticks": 175,
+        "completed_scene": {
+          "mode": 8,
+          "ordinal4": 0,
+          "phase_key": 0,
+          "script": 0,
+          "selector": 8
+        },
+        "displayed_tick": 173,
+        "game_phase": 1,
+        "host_seconds": 23.069445929999347,
+        "line": 54,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 0,
+          "f67_key": 0,
+          "mode": 8,
+          "ordinal4": 0,
+          "script": 0,
+          "selector": 8
+        },
+        "screen": 4,
+        "screen_name": "play",
+        "sha256": "870f6e2ac17881c11706b220fe816849634feed89dbb716cb77e433329c7ee4b",
+        "video_clock": 816
+      },
+      {
+        "board_ticks": 11790,
+        "completed_scene": {
+          "mode": 8,
+          "ordinal4": 4,
+          "phase_key": 0,
+          "script": 0,
+          "selector": 12
+        },
+        "displayed_tick": 11789,
+        "game_phase": 2,
+        "host_seconds": 199.4527151430084,
+        "line": 656,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 0,
+          "f67_key": 0,
+          "mode": 8,
+          "ordinal4": 4,
+          "script": 0,
+          "selector": 12
+        },
+        "screen": 4,
+        "screen_name": "play",
+        "sha256": "05bca2f6ba40503a561f2de9bd21312b43d69bcdc24448305053f3c9acdca114",
+        "video_clock": 14286
+      },
+      {
+        "board_ticks": 27396,
+        "completed_scene": {
+          "mode": 8,
+          "ordinal4": 8,
+          "phase_key": 0,
+          "script": 1,
+          "selector": 16
+        },
+        "displayed_tick": 27396,
+        "game_phase": 3,
+        "host_seconds": 993.9610726109968,
+        "line": 3302,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 8,
+          "f67_key": 25,
+          "mode": 8,
+          "ordinal4": 8,
+          "script": 1,
+          "selector": 16
+        },
+        "screen": 4,
+        "screen_name": "play",
+        "sha256": "22b65778d858a74d2bbbe1e99c2320ea8d271c97c8176401f053a36a31a54da9",
+        "video_clock": 74132
+      },
+      {
+        "board_ticks": 37582,
+        "completed_scene": {
+          "mode": 8,
+          "ordinal4": 12,
+          "phase_key": 0,
+          "script": 0,
+          "selector": 20
+        },
+        "displayed_tick": 37581,
+        "game_phase": 4,
+        "host_seconds": 1502.7268853880087,
+        "line": 4987,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 10172,
+          "f67_key": 256,
+          "mode": 8,
+          "ordinal4": 12,
+          "script": 0,
+          "selector": 20
+        },
+        "screen": 4,
+        "screen_name": "play",
+        "sha256": "c9bc7896d3f7d4092c341ffe5511127a7618f8353beddbe70cbefc57cdac45f0",
+        "video_clock": 111727
+      },
+      {
+        "board_ticks": 54084,
+        "completed_scene": {
+          "mode": 8,
+          "ordinal4": 16,
+          "phase_key": 45758,
+          "script": 0,
+          "selector": 0
+        },
+        "displayed_tick": 54083,
+        "game_phase": 5,
+        "host_seconds": 2227.193793163009,
+        "line": 7367,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 45758,
+          "f67_key": 0,
+          "mode": 8,
+          "ordinal4": 16,
+          "script": 0,
+          "selector": 0
+        },
+        "screen": 4,
+        "screen_name": "play",
+        "sha256": "d99bcafad2e0234d5962e07e37b3c3f5ea9af8905a55888081b587f0ac558ca8",
+        "video_clock": 166070
+      }
+    ],
+    "first_valid": {
+      "board_ticks": 0,
+      "completed_scene": null,
+      "displayed_tick": 0,
+      "game_phase": 0,
+      "host_seconds": 8.717627336998703,
+      "original_scene": {
+        "ending_scene": 0,
+        "f5_key": 0,
+        "f67_key": 0,
+        "mode": 0,
+        "ordinal4": 0,
+        "script": 0,
+        "selector": 0
+      },
+      "screen": 0,
+      "screen_name": "title",
+      "sha256": "3ed997696959878641624d8cecf2c4f10a18c146a016784a3c0c8753605ec6d6",
+      "video_clock": 0
+    },
+    "first_valid_line": 18,
+    "ignored_preboot_rows": 17,
+    "invalid_after_boot": [],
+    "last_observation": {
+      "board_ticks": 61588,
+      "completed_scene": {
+        "mode": 8,
+        "ordinal4": 16,
+        "phase_key": 46644,
+        "script": 0,
+        "selector": 0
+      },
+      "displayed_tick": 61588,
+      "game_phase": 5,
+      "host_seconds": 2564.1806242470047,
+      "original_scene": {
+        "ending_scene": 0,
+        "f5_key": 46644,
+        "f67_key": 0,
+        "mode": 8,
+        "ordinal4": 16,
+        "script": 0,
+        "selector": 0
+      },
+      "screen": 4,
+      "screen_name": "play",
+      "sha256": "995627e022f8c33bf078bd5b865bd7b9e82b7803bf9c520152e1bb03f23ea9e1",
+      "video_clock": 190836
+    },
+    "last_valid": {
+      "board_ticks": 61588,
+      "completed_scene": {
+        "mode": 8,
+        "ordinal4": 16,
+        "phase_key": 46644,
+        "script": 0,
+        "selector": 0
+      },
+      "displayed_tick": 61588,
+      "game_phase": 5,
+      "host_seconds": 2564.1806242470047,
+      "original_scene": {
+        "ending_scene": 0,
+        "f5_key": 46644,
+        "f67_key": 0,
+        "mode": 8,
+        "ordinal4": 16,
+        "script": 0,
+        "selector": 0
+      },
+      "screen": 4,
+      "screen_name": "play",
+      "sha256": "995627e022f8c33bf078bd5b865bd7b9e82b7803bf9c520152e1bb03f23ea9e1",
+      "video_clock": 190836
+    },
+    "phase_transitions": [
+      {
+        "board_ticks": 0,
+        "completed_scene": null,
+        "displayed_tick": 0,
+        "game_phase": 0,
+        "host_seconds": 8.717627336998703,
+        "line": 18,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 0,
+          "f67_key": 0,
+          "mode": 0,
+          "ordinal4": 0,
+          "script": 0,
+          "selector": 0
+        },
+        "screen": 0,
+        "screen_name": "title",
+        "sha256": "3ed997696959878641624d8cecf2c4f10a18c146a016784a3c0c8753605ec6d6",
+        "video_clock": 0
+      },
+      {
+        "board_ticks": 0,
+        "completed_scene": null,
+        "displayed_tick": 0,
+        "game_phase": 1,
+        "host_seconds": 9.10502061501029,
+        "line": 19,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 0,
+          "f67_key": 0,
+          "mode": 0,
+          "ordinal4": 0,
+          "script": 0,
+          "selector": 0
+        },
+        "screen": 0,
+        "screen_name": "title",
+        "sha256": "065c252d6f8d88a9b51124a62622bc2f0b34beee5a7dc3fdf44588056768061d",
+        "video_clock": 0
+      },
+      {
+        "board_ticks": 11790,
+        "completed_scene": {
+          "mode": 8,
+          "ordinal4": 4,
+          "phase_key": 0,
+          "script": 0,
+          "selector": 12
+        },
+        "displayed_tick": 11789,
+        "game_phase": 2,
+        "host_seconds": 199.4527151430084,
+        "line": 656,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 0,
+          "f67_key": 0,
+          "mode": 8,
+          "ordinal4": 4,
+          "script": 0,
+          "selector": 12
+        },
+        "screen": 4,
+        "screen_name": "play",
+        "sha256": "05bca2f6ba40503a561f2de9bd21312b43d69bcdc24448305053f3c9acdca114",
+        "video_clock": 14286
+      },
+      {
+        "board_ticks": 27396,
+        "completed_scene": {
+          "mode": 8,
+          "ordinal4": 8,
+          "phase_key": 0,
+          "script": 1,
+          "selector": 16
+        },
+        "displayed_tick": 27396,
+        "game_phase": 3,
+        "host_seconds": 993.9610726109968,
+        "line": 3302,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 8,
+          "f67_key": 25,
+          "mode": 8,
+          "ordinal4": 8,
+          "script": 1,
+          "selector": 16
+        },
+        "screen": 4,
+        "screen_name": "play",
+        "sha256": "22b65778d858a74d2bbbe1e99c2320ea8d271c97c8176401f053a36a31a54da9",
+        "video_clock": 74132
+      },
+      {
+        "board_ticks": 37582,
+        "completed_scene": {
+          "mode": 8,
+          "ordinal4": 12,
+          "phase_key": 0,
+          "script": 0,
+          "selector": 20
+        },
+        "displayed_tick": 37581,
+        "game_phase": 4,
+        "host_seconds": 1502.7268853880087,
+        "line": 4987,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 10172,
+          "f67_key": 256,
+          "mode": 8,
+          "ordinal4": 12,
+          "script": 0,
+          "selector": 20
+        },
+        "screen": 4,
+        "screen_name": "play",
+        "sha256": "c9bc7896d3f7d4092c341ffe5511127a7618f8353beddbe70cbefc57cdac45f0",
+        "video_clock": 111727
+      },
+      {
+        "board_ticks": 54084,
+        "completed_scene": {
+          "mode": 8,
+          "ordinal4": 16,
+          "phase_key": 45758,
+          "script": 0,
+          "selector": 0
+        },
+        "displayed_tick": 54083,
+        "game_phase": 5,
+        "host_seconds": 2227.193793163009,
+        "line": 7367,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 45758,
+          "f67_key": 0,
+          "mode": 8,
+          "ordinal4": 16,
+          "script": 0,
+          "selector": 0
+        },
+        "screen": 4,
+        "screen_name": "play",
+        "sha256": "d99bcafad2e0234d5962e07e37b3c3f5ea9af8905a55888081b587f0ac558ca8",
+        "video_clock": 166070
+      }
+    ],
+    "rows": 8481,
+    "screen_transitions": [
+      {
+        "board_ticks": 0,
+        "completed_scene": null,
+        "displayed_tick": 0,
+        "game_phase": 0,
+        "host_seconds": 8.717627336998703,
+        "line": 18,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 0,
+          "f67_key": 0,
+          "mode": 0,
+          "ordinal4": 0,
+          "script": 0,
+          "selector": 0
+        },
+        "screen": 0,
+        "screen_name": "title",
+        "sha256": "3ed997696959878641624d8cecf2c4f10a18c146a016784a3c0c8753605ec6d6",
+        "video_clock": 0
+      },
+      {
+        "board_ticks": 0,
+        "completed_scene": null,
+        "displayed_tick": 0,
+        "game_phase": 1,
+        "host_seconds": 11.88826286100084,
+        "line": 26,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 0,
+          "f67_key": 0,
+          "mode": 0,
+          "ordinal4": 0,
+          "script": 0,
+          "selector": 0
+        },
+        "screen": 1,
+        "screen_name": "select",
+        "sha256": "8c9a5a4d9bb011a4558efde64e5c5ef58c0ea691f450f31c4f5a2596f0d01763",
+        "video_clock": 69
+      },
+      {
+        "board_ticks": 0,
+        "completed_scene": null,
+        "displayed_tick": 0,
+        "game_phase": 1,
+        "host_seconds": 13.168861209996976,
+        "line": 29,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 0,
+          "f67_key": 0,
+          "mode": 0,
+          "ordinal4": 0,
+          "script": 0,
+          "selector": 0
+        },
+        "screen": 3,
+        "screen_name": "starting",
+        "sha256": "e03bd4ad14c664597b54bae8adbbd26b9cc7b41bf831f5d7cf0d24b6ac145f1a",
+        "video_clock": 156
+      },
+      {
+        "board_ticks": 175,
+        "completed_scene": {
+          "mode": 8,
+          "ordinal4": 0,
+          "phase_key": 0,
+          "script": 0,
+          "selector": 8
+        },
+        "displayed_tick": 173,
+        "game_phase": 1,
+        "host_seconds": 23.069445929999347,
+        "line": 54,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 0,
+          "f67_key": 0,
+          "mode": 8,
+          "ordinal4": 0,
+          "script": 0,
+          "selector": 8
+        },
+        "screen": 4,
+        "screen_name": "play",
+        "sha256": "870f6e2ac17881c11706b220fe816849634feed89dbb716cb77e433329c7ee4b",
+        "video_clock": 816
+      }
+    ],
+    "valid_rows": 8464
+  },
+  "prefixes": {
+    "live_events.jsonl": {
+      "captured_size": 21215143,
+      "complete_lines": 73961,
+      "complete_prefix_bytes": 21215143,
+      "omitted_incomplete_tail_bytes": 0,
+      "sha256": "17f08567b26d23d7f3a479d29f99412af2aa3fbdb9f0588a27109108a55aee2d"
+    },
+    "native/run.log": {
+      "captured_size": 2351314,
+      "complete_lines": 24728,
+      "complete_prefix_bytes": 2351314,
+      "omitted_incomplete_tail_bytes": 0,
+      "sha256": "eac8d4b7b091c46e5b9a872e4b0ec9deb667a67ce359a38f50f15ce1b7d7d282"
+    },
+    "observations.jsonl": {
+      "captured_size": 22315888,
+      "complete_lines": 8481,
+      "complete_prefix_bytes": 22315888,
+      "omitted_incomplete_tail_bytes": 0,
+      "sha256": "dbb10ca2d5be2260e983620ec2cab981cedd51217e8296c8877ec907a1895569"
+    }
+  },
+  "read_protocol": "Sizes captured before reading; finite complete-line prefixes only; incomplete last lines omitted; no files in run03 modified.",
+  "recorded_utc": "2026-11-30T02:30:59.086658+00:00",
+  "run_root": "/dev/shm/cliffhanger-continuity/run03",
+  "scope_limits": [
+    "Provisional finite-prefix audit of run03 only; no terminal result or campaign PASS.",
+    "No state-load/reset/debugger/memory-write actions appeared in the observed input interface; this does not independently inspect emulator memory or replace the source audit.",
+    "Cold-start evidence is one native startup, one disc load and advancing title followed by ordinary selection/start; no process stitching.",
+    "Preboot undecoded memory is ignored only before first valid loaded application state.",
+    "Held keys or trailing unmatched events may be normal while the process remains active; terminal cleanup is not yet assessed.",
+    "Displayed tick may reset during the original F1-to-F2 renderer transition; Board and video monotonicity are assessed separately."
+  ],
+  "status": "PROVISIONAL_PENDING_TERMINAL"
+}

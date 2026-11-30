@@ -1,0 +1,1057 @@
+{
+  "auditor": "/root/architecture_audit/native_generator_audit",
+  "continuation_state": {
+    "active_phase_order": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "controller_id_last": 1000010748,
+    "cumulative_complete_triplets": 34526,
+    "cumulative_event_counts": {
+      "delivered": 34526,
+      "intent": 34527,
+      "scheduled_delivery": 1,
+      "submitted": 34527
+    },
+    "cumulative_observation_rows": 11845,
+    "cumulative_valid_observation_rows": 11828,
+    "held_key_scans": [
+      43,
+      62
+    ],
+    "last_delivery_sequence": 34527,
+    "last_event_observed_host_seconds": 3581.918984463002,
+    "last_log_delivery_host_seconds": 3581.830206,
+    "last_log_delivery_sequence": 34528,
+    "last_native_delivery_host_seconds": 3581.736599,
+    "last_observation_complete_row": {
+      "__jo_cd_play_end_fad": 0,
+      "__jo_cd_play_next_fad": 0,
+      "__jo_cd_stream_owner": 0,
+      "active_track": 13,
+      "age": 87254,
+      "application_state_valid": true,
+      "asset_phase": 7,
+      "bank_hidden": 0,
+      "board_pad": 65535,
+      "board_system": 65527,
+      "board_ticks": 87377,
+      "capture_key_id": 23777,
+      "cdb": {
+        "CDDABuf_Count": 465,
+        "CurPlayEnd": 8508435,
+        "CurPlayRepeat": 0,
+        "CurPlayStart": 8491109,
+        "CurPosInfo.fad": 106444,
+        "CurPosInfo.is_cdrom": 0,
+        "CurPosInfo.rel_fad": 3943,
+        "CurPosInfo.repcount": 0,
+        "CurPosInfo.status": 3,
+        "CurPosInfo.tno": 13,
+        "CurSector": 106444,
+        "DT.Active": 0,
+        "DrivePhase": 1,
+        "PauseCounter": 4294967295,
+        "PlayCmdRepCnt": 0,
+        "PlayEndIRQType": 16,
+        "PlayRepeatCounter": 0,
+        "status_name": "play"
+      },
+      "checkpoint_retained": false,
+      "code_loaded": true,
+      "completed_scene": {
+        "mode": 20,
+        "ordinal4": 28,
+        "phase_key": 72,
+        "script": 1678,
+        "selector": 24
+      },
+      "confirmed_clear": 1,
+      "cursor": 0,
+      "demo": 0,
+      "diagnostic_panel": 0,
+      "displayed_tick": 87375,
+      "extra_credits_a": 0,
+      "extra_credits_b": 0,
+      "file": null,
+      "game_phase": 7,
+      "host_seconds": 3581.8806348579965,
+      "incomplete_bank": 0,
+      "jo_audio_cd_words": [
+        11,
+        26451,
+        4,
+        4,
+        0
+      ],
+      "logic_clock_valid": 1,
+      "logic_elapsed_frt": 11335,
+      "logic_field_span": 0,
+      "logic_timer_invalid": 0,
+      "logic_timer_wraps": 2,
+      "losing": 0,
+      "misses": 11,
+      "omitted_states": 0,
+      "original_scene": {
+        "ending_scene": 72,
+        "f5_key": 24576,
+        "f67_key": 14584,
+        "mode": 20,
+        "ordinal4": 28,
+        "script": 1678,
+        "selector": 24
+      },
+      "paused": 0,
+      "perf": {
+        "base_logic": 87356,
+        "base_presented": 75566,
+        "base_vblank": 263723,
+        "cache_drops": 0,
+        "cd": {
+          "count": 202,
+          "last_ms": 327,
+          "max_ms": 337,
+          "total_ms": 32305
+        },
+        "cd_last_id": 2951,
+        "cd_last_kind": 1,
+        "cd_last_tick": 82100,
+        "cd_peak_id": 3353,
+        "cd_peak_kind": 1,
+        "cd_peak_tick": 64891,
+        "last_ms": 4408786,
+        "logic": {
+          "count": 75588,
+          "last_ms": 13,
+          "max_ms": 479,
+          "total_ms": 4006582
+        },
+        "logic_tenths": 599,
+        "maps": {
+          "count": 75594,
+          "last_ms": 0,
+          "max_ms": 38,
+          "total_ms": 21978
+        },
+        "max_gap_ms": 5698,
+        "presented_tenths": 599,
+        "slave": {
+          "count": 75594,
+          "last_ms": 3,
+          "max_ms": 7,
+          "total_ms": 187340
+        },
+        "sound": {
+          "count": 151183,
+          "last_ms": 0,
+          "max_ms": 5372,
+          "total_ms": 54375
+        },
+        "sprites": {
+          "count": 75594,
+          "last_ms": 6,
+          "max_ms": 1206,
+          "total_ms": 266015
+        },
+        "vram": {
+          "count": 0,
+          "last_ms": 0,
+          "max_ms": 0,
+          "total_ms": 0
+        }
+      },
+      "player_x": 144,
+      "player_y": 159,
+      "presented_states": 75587,
+      "resident_phase": 7,
+      "resident_section": 0,
+      "resources": 1,
+      "rom_cache_slots": 48,
+      "rom_extra": 101155480,
+      "screen": 4,
+      "screen_name": "play",
+      "setup_time": 70,
+      "sha256": "9717da93740c5f7d98f32b71c697d71f7fa2c491d175f2f1dcadbb75c205365d",
+      "timing": 699362645,
+      "track_started": 1,
+      "victim_slot": 1712,
+      "video_clock": 263744,
+      "working_logic": 1
+    },
+    "last_valid_complete_row": {
+      "__jo_cd_play_end_fad": 0,
+      "__jo_cd_play_next_fad": 0,
+      "__jo_cd_stream_owner": 0,
+      "active_track": 13,
+      "age": 87254,
+      "application_state_valid": true,
+      "asset_phase": 7,
+      "bank_hidden": 0,
+      "board_pad": 65535,
+      "board_system": 65527,
+      "board_ticks": 87377,
+      "capture_key_id": 23777,
+      "cdb": {
+        "CDDABuf_Count": 465,
+        "CurPlayEnd": 8508435,
+        "CurPlayRepeat": 0,
+        "CurPlayStart": 8491109,
+        "CurPosInfo.fad": 106444,
+        "CurPosInfo.is_cdrom": 0,
+        "CurPosInfo.rel_fad": 3943,
+        "CurPosInfo.repcount": 0,
+        "CurPosInfo.status": 3,
+        "CurPosInfo.tno": 13,
+        "CurSector": 106444,
+        "DT.Active": 0,
+        "DrivePhase": 1,
+        "PauseCounter": 4294967295,
+        "PlayCmdRepCnt": 0,
+        "PlayEndIRQType": 16,
+        "PlayRepeatCounter": 0,
+        "status_name": "play"
+      },
+      "checkpoint_retained": false,
+      "code_loaded": true,
+      "completed_scene": {
+        "mode": 20,
+        "ordinal4": 28,
+        "phase_key": 72,
+        "script": 1678,
+        "selector": 24
+      },
+      "confirmed_clear": 1,
+      "cursor": 0,
+      "demo": 0,
+      "diagnostic_panel": 0,
+      "displayed_tick": 87375,
+      "extra_credits_a": 0,
+      "extra_credits_b": 0,
+      "file": null,
+      "game_phase": 7,
+      "host_seconds": 3581.8806348579965,
+      "incomplete_bank": 0,
+      "jo_audio_cd_words": [
+        11,
+        26451,
+        4,
+        4,
+        0
+      ],
+      "logic_clock_valid": 1,
+      "logic_elapsed_frt": 11335,
+      "logic_field_span": 0,
+      "logic_timer_invalid": 0,
+      "logic_timer_wraps": 2,
+      "losing": 0,
+      "misses": 11,
+      "omitted_states": 0,
+      "original_scene": {
+        "ending_scene": 72,
+        "f5_key": 24576,
+        "f67_key": 14584,
+        "mode": 20,
+        "ordinal4": 28,
+        "script": 1678,
+        "selector": 24
+      },
+      "paused": 0,
+      "perf": {
+        "base_logic": 87356,
+        "base_presented": 75566,
+        "base_vblank": 263723,
+        "cache_drops": 0,
+        "cd": {
+          "count": 202,
+          "last_ms": 327,
+          "max_ms": 337,
+          "total_ms": 32305
+        },
+        "cd_last_id": 2951,
+        "cd_last_kind": 1,
+        "cd_last_tick": 82100,
+        "cd_peak_id": 3353,
+        "cd_peak_kind": 1,
+        "cd_peak_tick": 64891,
+        "last_ms": 4408786,
+        "logic": {
+          "count": 75588,
+          "last_ms": 13,
+          "max_ms": 479,
+          "total_ms": 4006582
+        },
+        "logic_tenths": 599,
+        "maps": {
+          "count": 75594,
+          "last_ms": 0,
+          "max_ms": 38,
+          "total_ms": 21978
+        },
+        "max_gap_ms": 5698,
+        "presented_tenths": 599,
+        "slave": {
+          "count": 75594,
+          "last_ms": 3,
+          "max_ms": 7,
+          "total_ms": 187340
+        },
+        "sound": {
+          "count": 151183,
+          "last_ms": 0,
+          "max_ms": 5372,
+          "total_ms": 54375
+        },
+        "sprites": {
+          "count": 75594,
+          "last_ms": 6,
+          "max_ms": 1206,
+          "total_ms": 266015
+        },
+        "vram": {
+          "count": 0,
+          "last_ms": 0,
+          "max_ms": 0,
+          "total_ms": 0
+        }
+      },
+      "player_x": 144,
+      "player_y": 159,
+      "presented_states": 75587,
+      "resident_phase": 7,
+      "resident_section": 0,
+      "resources": 1,
+      "rom_cache_slots": 48,
+      "rom_extra": 101155480,
+      "screen": 4,
+      "screen_name": "play",
+      "setup_time": 70,
+      "sha256": "9717da93740c5f7d98f32b71c697d71f7fa2c491d175f2f1dcadbb75c205365d",
+      "timing": 699362645,
+      "track_started": 1,
+      "victim_slot": 1712,
+      "video_clock": 263744,
+      "working_logic": 1
+    },
+    "low_id_last": 23778,
+    "pending_ack": [
+      {
+        "event": {
+          "id": 23778,
+          "kind": "submitted",
+          "observed_host_seconds": 3581.918984463002,
+          "reason": "Release F5 after complete original checkpoint",
+          "scan": 62,
+          "trigger_f5_file": null,
+          "trigger_f5_sha256": "9717da93740c5f7d98f32b71c697d71f7fa2c491d175f2f1dcadbb75c205365d",
+          "type": 769
+        },
+        "id": 23778,
+        "intent": {
+          "id": 23778,
+          "kind": "intent",
+          "observed_host_seconds": 3581.898384479995,
+          "reason": "Release F5 after complete original checkpoint",
+          "scan": 62,
+          "trigger_f5_file": null,
+          "trigger_f5_sha256": "9717da93740c5f7d98f32b71c697d71f7fa2c491d175f2f1dcadbb75c205365d",
+          "type": 769
+        }
+      }
+    ],
+    "pending_submission": []
+  },
+  "events": {
+    "added_complete_triplets_including_prior_pending": 9873,
+    "added_delivered_type_scan_counts": [
+      {
+        "count": 3364,
+        "scan": 62,
+        "type": 768
+      },
+      {
+        "count": 17,
+        "scan": 66,
+        "type": 768
+      },
+      {
+        "count": 1262,
+        "scan": 89,
+        "type": 768
+      },
+      {
+        "count": 153,
+        "scan": 90,
+        "type": 768
+      },
+      {
+        "count": 140,
+        "scan": 93,
+        "type": 768
+      },
+      {
+        "count": 1,
+        "scan": 40,
+        "type": 769
+      },
+      {
+        "count": 3363,
+        "scan": 62,
+        "type": 769
+      },
+      {
+        "count": 17,
+        "scan": 66,
+        "type": 769
+      },
+      {
+        "count": 1263,
+        "scan": 89,
+        "type": 769
+      },
+      {
+        "count": 153,
+        "scan": 90,
+        "type": 769
+      },
+      {
+        "count": 140,
+        "scan": 93,
+        "type": 769
+      }
+    ],
+    "added_kind_counts": {
+      "delivered": 9873,
+      "intent": 9873,
+      "submitted": 9874
+    },
+    "allowed_key_scans": {
+      "40": "START",
+      "43": "fast_forward_TAB",
+      "62": "save_F5",
+      "66": "screenshot_F9",
+      "89": "pad_A",
+      "90": "pad_B",
+      "93": "pad_Y"
+    },
+    "controller_id_last": 1000010748,
+    "controller_id_previous_last": 1000007636,
+    "cumulative_complete_triplets": 34526,
+    "cumulative_kind_counts": {
+      "delivered": 34526,
+      "intent": 34527,
+      "scheduled_delivery": 1,
+      "submitted": 34527
+    },
+    "event_clock_regressions": [],
+    "first_added_delivery_sequence": 24655,
+    "held_keys_at_cut": [
+      "fast_forward_TAB",
+      "save_F5"
+    ],
+    "last_delivery_sequence": 34527,
+    "last_event_observed_host_seconds": 3581.918984463002,
+    "last_native_delivery_host_seconds": 3581.736599,
+    "low_id_last": 23778,
+    "low_id_previous_last": 17017,
+    "native_clock_regressions": [],
+    "pending_ack": [
+      {
+        "event": {
+          "id": 23778,
+          "kind": "submitted",
+          "observed_host_seconds": 3581.918984463002,
+          "reason": "Release F5 after complete original checkpoint",
+          "scan": 62,
+          "trigger_f5_file": null,
+          "trigger_f5_sha256": "9717da93740c5f7d98f32b71c697d71f7fa2c491d175f2f1dcadbb75c205365d",
+          "type": 769
+        },
+        "id": 23778,
+        "intent": {
+          "id": 23778,
+          "kind": "intent",
+          "observed_host_seconds": 3581.898384479995,
+          "reason": "Release F5 after complete original checkpoint",
+          "scan": 62,
+          "trigger_f5_file": null,
+          "trigger_f5_sha256": "9717da93740c5f7d98f32b71c697d71f7fa2c491d175f2f1dcadbb75c205365d",
+          "type": 769
+        }
+      }
+    ],
+    "pending_submission": [],
+    "previous_last_delivery_sequence": 24654,
+    "previous_pending_resolution": [
+      {
+        "delivered": {
+          "host_seconds": 2564.328132,
+          "id": 17017,
+          "kind": "delivered",
+          "observed_host_seconds": 2564.4381495699927,
+          "scan": 62,
+          "sequence": 24655,
+          "trigger_f5_sha256": "995627e022f8c33bf078bd5b865bd7b9e82b7803bf9c520152e1bb03f23ea9e1",
+          "type": 768
+        },
+        "id": 17017,
+        "submitted": {
+          "id": 17017,
+          "kind": "submitted",
+          "observed_host_seconds": 2564.4166660939954,
+          "reason": "Request original F5",
+          "scan": 62,
+          "trigger_f5_file": null,
+          "trigger_f5_sha256": "995627e022f8c33bf078bd5b865bd7b9e82b7803bf9c520152e1bb03f23ea9e1",
+          "type": 768
+        }
+      }
+    ],
+    "quit_observed_in_suffix": false,
+    "repeated_keydowns": [],
+    "triggered_local_intents_including_prior_pending": 9874,
+    "triggers_beyond_observation_cut": []
+  },
+  "format": "edrandy-run03-journal-f7-suffix-audit-1",
+  "issue_count": 0,
+  "issues": [],
+  "limits": [
+    "Only run03; previous hashes verify append continuity, not continuity between different attempts.",
+    "No terminal acceptance is assessed or inferred; process remains under root supervision.",
+    "Whitelisted ordinary SDL input events only; no observed load/reset/debugger/RAM-write action through this interface. This is not a direct memory-write audit.",
+    "Frame-state validity and actual image contents are audited independently by architecture_audit."
+  ],
+  "native_log": {
+    "added_delivery_records": 9874,
+    "additional_disc_loads": [],
+    "additional_start_banners": [],
+    "cumulative_delivery_records": 34528,
+    "deliveries_beyond_journal_cut": [
+      {
+        "host_seconds": 3581.830206,
+        "id": 23778,
+        "scan": 62,
+        "sequence": 34528,
+        "type": 769
+      }
+    ],
+    "exact_common_added_deliveries": 9873,
+    "journal_deliveries_beyond_log_cut": [],
+    "last_delivery_host_seconds": 3581.830206,
+    "last_delivery_sequence": 34528,
+    "new_warnings_or_state_messages": []
+  },
+  "observations": {
+    "active_phase_order": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "added_rows": 3364,
+    "added_valid_rows": 3364,
+    "clock_regressions": {
+      "board_ticks": [],
+      "displayed_tick": [],
+      "host_seconds": [],
+      "video_clock": []
+    },
+    "completed_mode_changes": [
+      {
+        "board_ticks": 61626,
+        "completed_scene": {
+          "mode": 20,
+          "ordinal4": 20,
+          "phase_key": 46644,
+          "script": 0,
+          "selector": 0
+        },
+        "displayed_tick": 61624,
+        "game_phase": 5,
+        "host_seconds": 2564.7676981100085,
+        "line": 8483,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 46644,
+          "f67_key": 0,
+          "mode": 20,
+          "ordinal4": 20,
+          "script": 0,
+          "selector": 0
+        },
+        "screen": 4,
+        "screen_name": "play",
+        "sha256": "09857406c6f67b468c7053e0bdbddb54149a5ad00c706c96bb72be5962abf420",
+        "video_clock": 190891
+      },
+      {
+        "board_ticks": 61848,
+        "completed_scene": {
+          "mode": 4,
+          "ordinal4": 20,
+          "phase_key": 0,
+          "script": 0,
+          "selector": 4
+        },
+        "displayed_tick": 61848,
+        "game_phase": 5,
+        "host_seconds": 2567.4111892799992,
+        "line": 8492,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 0,
+          "f67_key": 0,
+          "mode": 4,
+          "ordinal4": 20,
+          "script": 0,
+          "selector": 4
+        },
+        "screen": 4,
+        "screen_name": "play",
+        "sha256": "db2fc13de225cfad8b3f48922db35565ab43336b2525a7360670ed6144afdd14",
+        "video_clock": 191135
+      },
+      {
+        "board_ticks": 61849,
+        "completed_scene": {
+          "mode": 8,
+          "ordinal4": 20,
+          "phase_key": 57292,
+          "script": 0,
+          "selector": 4
+        },
+        "displayed_tick": 61848,
+        "game_phase": 5,
+        "host_seconds": 2567.8909790260077,
+        "line": 8494,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 0,
+          "f67_key": 57292,
+          "mode": 8,
+          "ordinal4": 20,
+          "script": 0,
+          "selector": 4
+        },
+        "screen": 4,
+        "screen_name": "play",
+        "sha256": "33a5fab8aa15b661e17b133b3192e82bd8854cb75b7ed14132be4d5a3b06fdf7",
+        "video_clock": 191187
+      },
+      {
+        "board_ticks": 74867,
+        "completed_scene": {
+          "mode": 20,
+          "ordinal4": 24,
+          "phase_key": 58128,
+          "script": 106,
+          "selector": 4
+        },
+        "displayed_tick": 74866,
+        "game_phase": 6,
+        "host_seconds": 3146.877471881002,
+        "line": 10432,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 24576,
+          "f67_key": 58128,
+          "mode": 20,
+          "ordinal4": 24,
+          "script": 106,
+          "selector": 4
+        },
+        "screen": 4,
+        "screen_name": "play",
+        "sha256": "9350758018f505d8703377d7c267389f7b70b66027b0d5bbe21b9af50038cd27",
+        "video_clock": 231950
+      },
+      {
+        "board_ticks": 75108,
+        "completed_scene": {
+          "mode": 4,
+          "ordinal4": 24,
+          "phase_key": 0,
+          "script": 0,
+          "selector": 24
+        },
+        "displayed_tick": 75108,
+        "game_phase": 6,
+        "host_seconds": 3150.126912779,
+        "line": 10443,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 0,
+          "f67_key": 0,
+          "mode": 4,
+          "ordinal4": 24,
+          "script": 0,
+          "selector": 24
+        },
+        "screen": 4,
+        "screen_name": "play",
+        "sha256": "b6f0e0738d794e891d102a091eaf943ca8cb7c27ec88543514e3796fd9341ecf",
+        "video_clock": 232208
+      },
+      {
+        "board_ticks": 75109,
+        "completed_scene": {
+          "mode": 8,
+          "ordinal4": 24,
+          "phase_key": 13990,
+          "script": 0,
+          "selector": 24
+        },
+        "displayed_tick": 75108,
+        "game_phase": 6,
+        "host_seconds": 3150.6466893820034,
+        "line": 10445,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 0,
+          "f67_key": 13990,
+          "mode": 8,
+          "ordinal4": 24,
+          "script": 0,
+          "selector": 24
+        },
+        "screen": 4,
+        "screen_name": "play",
+        "sha256": "65cd42832c273d20d32acd492eec1cf7d419f4bd6995b7fabf667cd6f3dbba71",
+        "video_clock": 232278
+      },
+      {
+        "board_ticks": 83996,
+        "completed_scene": {
+          "mode": 20,
+          "ordinal4": 28,
+          "phase_key": 0,
+          "script": 343,
+          "selector": 24
+        },
+        "displayed_tick": 83994,
+        "game_phase": 7,
+        "host_seconds": 3546.7397400920017,
+        "line": 11759,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 24576,
+          "f67_key": 14584,
+          "mode": 20,
+          "ordinal4": 28,
+          "script": 343,
+          "selector": 24
+        },
+        "screen": 4,
+        "screen_name": "play",
+        "sha256": "8c6da50d0cba8d08c4265acaaa73d7f504aaa42c284cd454271cce2609dd9c27",
+        "video_clock": 260335
+      }
+    ],
+    "cumulative_rows": 11845,
+    "cumulative_valid_rows": 11828,
+    "demo_pause_diagnostic_violations": [],
+    "ending_completed_rows_in_suffix": 87,
+    "first_added": {
+      "board_ticks": 61600,
+      "completed_scene": {
+        "mode": 8,
+        "ordinal4": 16,
+        "phase_key": 46644,
+        "script": 0,
+        "selector": 0
+      },
+      "displayed_tick": 61599,
+      "game_phase": 5,
+      "host_seconds": 2564.4763761610084,
+      "original_scene": {
+        "ending_scene": 0,
+        "f5_key": 46644,
+        "f67_key": 0,
+        "mode": 8,
+        "ordinal4": 16,
+        "script": 0,
+        "selector": 0
+      },
+      "screen": 4,
+      "screen_name": "play",
+      "sha256": "3ef64b7c2ec853730aeedc676df20ec49f75609700f64969c3e94d0fdd437698",
+      "video_clock": 190858
+    },
+    "first_ending_row": {
+      "board_ticks": 83996,
+      "completed_scene": {
+        "mode": 20,
+        "ordinal4": 28,
+        "phase_key": 0,
+        "script": 343,
+        "selector": 24
+      },
+      "displayed_tick": 83994,
+      "game_phase": 7,
+      "host_seconds": 3546.7397400920017,
+      "original_scene": {
+        "ending_scene": 0,
+        "f5_key": 24576,
+        "f67_key": 14584,
+        "mode": 20,
+        "ordinal4": 28,
+        "script": 343,
+        "selector": 24
+      },
+      "screen": 4,
+      "screen_name": "play",
+      "sha256": "8c6da50d0cba8d08c4265acaaa73d7f504aaa42c284cd454271cce2609dd9c27",
+      "video_clock": 260335
+    },
+    "first_new_active_phase_observations": [
+      {
+        "board_ticks": 61849,
+        "completed_scene": {
+          "mode": 8,
+          "ordinal4": 20,
+          "phase_key": 57292,
+          "script": 0,
+          "selector": 4
+        },
+        "displayed_tick": 61848,
+        "game_phase": 6,
+        "host_seconds": 2568.888002206004,
+        "line": 8498,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 0,
+          "f67_key": 57292,
+          "mode": 8,
+          "ordinal4": 20,
+          "script": 0,
+          "selector": 4
+        },
+        "screen": 4,
+        "screen_name": "play",
+        "sha256": "5b60221fdb13d31e7fc2ab0dd795dd64b8c2ad6fe30cf35ff8c89b8ee8734aff",
+        "video_clock": 191338
+      },
+      {
+        "board_ticks": 75111,
+        "completed_scene": {
+          "mode": 8,
+          "ordinal4": 24,
+          "phase_key": 14012,
+          "script": 62,
+          "selector": 24
+        },
+        "displayed_tick": 75111,
+        "game_phase": 7,
+        "host_seconds": 3152.2451986009983,
+        "line": 10451,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 24576,
+          "f67_key": 14012,
+          "mode": 8,
+          "ordinal4": 24,
+          "script": 61,
+          "selector": 24
+        },
+        "screen": 4,
+        "screen_name": "play",
+        "sha256": "ce7cd11dadc1aae63893c2cc3d7f77c79da3fca848b410e4db4b725ac8075c00",
+        "video_clock": 232560
+      }
+    ],
+    "invalid_rows_in_suffix": [],
+    "last_ending_row": {
+      "board_ticks": 87377,
+      "completed_scene": {
+        "mode": 20,
+        "ordinal4": 28,
+        "phase_key": 72,
+        "script": 1678,
+        "selector": 24
+      },
+      "displayed_tick": 87375,
+      "game_phase": 7,
+      "host_seconds": 3581.8806348579965,
+      "original_scene": {
+        "ending_scene": 72,
+        "f5_key": 24576,
+        "f67_key": 14584,
+        "mode": 20,
+        "ordinal4": 28,
+        "script": 1678,
+        "selector": 24
+      },
+      "screen": 4,
+      "screen_name": "play",
+      "sha256": "9717da93740c5f7d98f32b71c697d71f7fa2c491d175f2f1dcadbb75c205365d",
+      "video_clock": 263744
+    },
+    "last_observation": {
+      "board_ticks": 87377,
+      "completed_scene": {
+        "mode": 20,
+        "ordinal4": 28,
+        "phase_key": 72,
+        "script": 1678,
+        "selector": 24
+      },
+      "displayed_tick": 87375,
+      "game_phase": 7,
+      "host_seconds": 3581.8806348579965,
+      "original_scene": {
+        "ending_scene": 72,
+        "f5_key": 24576,
+        "f67_key": 14584,
+        "mode": 20,
+        "ordinal4": 28,
+        "script": 1678,
+        "selector": 24
+      },
+      "screen": 4,
+      "screen_name": "play",
+      "sha256": "9717da93740c5f7d98f32b71c697d71f7fa2c491d175f2f1dcadbb75c205365d",
+      "video_clock": 263744
+    },
+    "last_valid": {
+      "board_ticks": 87377,
+      "completed_scene": {
+        "mode": 20,
+        "ordinal4": 28,
+        "phase_key": 72,
+        "script": 1678,
+        "selector": 24
+      },
+      "displayed_tick": 87375,
+      "game_phase": 7,
+      "host_seconds": 3581.8806348579965,
+      "original_scene": {
+        "ending_scene": 72,
+        "f5_key": 24576,
+        "f67_key": 14584,
+        "mode": 20,
+        "ordinal4": 28,
+        "script": 1678,
+        "selector": 24
+      },
+      "screen": 4,
+      "screen_name": "play",
+      "sha256": "9717da93740c5f7d98f32b71c697d71f7fa2c491d175f2f1dcadbb75c205365d",
+      "video_clock": 263744
+    },
+    "phase_changes": [
+      {
+        "board_ticks": 61849,
+        "completed_scene": {
+          "mode": 8,
+          "ordinal4": 20,
+          "phase_key": 57292,
+          "script": 0,
+          "selector": 4
+        },
+        "displayed_tick": 61848,
+        "game_phase": 6,
+        "host_seconds": 2568.888002206004,
+        "line": 8498,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 0,
+          "f67_key": 57292,
+          "mode": 8,
+          "ordinal4": 20,
+          "script": 0,
+          "selector": 4
+        },
+        "screen": 4,
+        "screen_name": "play",
+        "sha256": "5b60221fdb13d31e7fc2ab0dd795dd64b8c2ad6fe30cf35ff8c89b8ee8734aff",
+        "video_clock": 191338
+      },
+      {
+        "board_ticks": 75111,
+        "completed_scene": {
+          "mode": 8,
+          "ordinal4": 24,
+          "phase_key": 14012,
+          "script": 62,
+          "selector": 24
+        },
+        "displayed_tick": 75111,
+        "game_phase": 7,
+        "host_seconds": 3152.2451986009983,
+        "line": 10451,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 24576,
+          "f67_key": 14012,
+          "mode": 8,
+          "ordinal4": 24,
+          "script": 61,
+          "selector": 24
+        },
+        "screen": 4,
+        "screen_name": "play",
+        "sha256": "ce7cd11dadc1aae63893c2cc3d7f77c79da3fca848b410e4db4b725ac8075c00",
+        "video_clock": 232560
+      }
+    ],
+    "preboot_rows_ignored_in_original_prefix": 17,
+    "screen_changes": []
+  },
+  "prefixes": {
+    "live_events.jsonl": {
+      "added_complete_bytes": 8538657,
+      "added_complete_lines": 29620,
+      "captured_size": 29753800,
+      "complete_prefix_bytes": 29753800,
+      "cumulative_complete_lines": 103581,
+      "omitted_incomplete_tail_bytes": 0,
+      "previous_complete_prefix_bytes": 21215143,
+      "previous_prefix_preserved": true,
+      "previous_sha256": "17f08567b26d23d7f3a479d29f99412af2aa3fbdb9f0588a27109108a55aee2d",
+      "sha256": "5637e9c77f291f625f53fd9fdeef72cd14b71c3ffdb6082959c08d2c813578e7",
+      "suffix_sha256": "31073c09f7b566fa9be011e0fceb082757e44e8d9bb71e8c4b4fbc438a8551ee"
+    },
+    "native/run.log": {
+      "added_complete_bytes": 953590,
+      "added_complete_lines": 9874,
+      "captured_size": 3304904,
+      "complete_prefix_bytes": 3304904,
+      "cumulative_complete_lines": 34602,
+      "omitted_incomplete_tail_bytes": 0,
+      "previous_complete_prefix_bytes": 2351314,
+      "previous_prefix_preserved": true,
+      "previous_sha256": "eac8d4b7b091c46e5b9a872e4b0ec9deb667a67ce359a38f50f15ce1b7d7d282",
+      "sha256": "aa7bd4ac7cf9843b3d84726d6f0a76755d4139043c3caef51463a849b9e6248a",
+      "suffix_sha256": "a804f08eab1dd82ed4eaa88f28d81955c4b8a7cae89c57d4cec10c7d81498a30"
+    },
+    "observations.jsonl": {
+      "added_complete_bytes": 8927971,
+      "added_complete_lines": 3364,
+      "captured_size": 31243859,
+      "complete_prefix_bytes": 31243859,
+      "cumulative_complete_lines": 11845,
+      "omitted_incomplete_tail_bytes": 0,
+      "previous_complete_prefix_bytes": 22315888,
+      "previous_prefix_preserved": true,
+      "previous_sha256": "dbb10ca2d5be2260e983620ec2cab981cedd51217e8296c8877ec907a1895569",
+      "sha256": "913b26b1bbe2d23b11e533645eed1c26c369b7b87b40c00091a10972037e284e",
+      "suffix_sha256": "4d928287e8ff9c751d00853689215c3669cfe83a8b0de93b0f83a2ac4dd4d98d"
+    }
+  },
+  "previous_receipt": {
+    "bytes": 20295,
+    "path": "/dev/shm/cliffhanger-continuity/audit_run03/journal_prefix.json",
+    "sha256": "817d3c90489487330e35aa871eab63e6991a654527130edeb82ba9f5ed58e332"
+  },
+  "read_protocol": "Rehashed the exact previous complete prefixes without reparsing them; audited only complete suffix lines. Read at most64KiB of prior tail to seed boundary clocks. Sizes were fixed before reading; no run files changed.",
+  "recorded_utc": "2026-11-30T02:47:55.416919+00:00",
+  "run_root": "/dev/shm/cliffhanger-continuity/run03",
+  "status": "PROVISIONAL_PENDING_TERMINAL"
+}

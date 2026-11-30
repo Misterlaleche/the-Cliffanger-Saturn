@@ -1,6 +1,6 @@
 # Continuous R06 campaign — current status
 
-The complete cold-boot → F1–F7 → original credits → menu → new F1 gate remains **PENDING**.
+Run03 completed the cold-boot → F1–F7 → original credits → FINISHED → menu → new F1 gate. The native result and independent final audit are **ACCEPTED**.
 
 ## Attempt run01: interrupted environment
 
@@ -22,16 +22,14 @@ The frozen game was exact R06. BIN SHA-256: b096f515d76fe3f140b7515e0e104e91cce6
 
 See run02_interrupted/interruption_receipt.json and the preserved terminal progress and milestone journal. The earlier preflight remains under run02_preflight and run02. Run01 and run02 remain independent incomplete attempts.
 
-## Attempt run03: cold run started — RUNNING, final acceptance PENDING
+## Attempt run03: complete continuous campaign — ACCEPTED
 
-Run03 began as a new cold native process, using the exact same R06 game BIN and ELF as run02. Its entire output and temporary files are on the separate executable `/dev/shm` tmpfs volume. The launch receipt records 5,146,226,688 free bytes before launch. This separates the new run's output from the workspace filesystem that filled during run02.
+Run03 completed in one ordinary native Mednafen process using the same exact R06 BIN and ELF as run02. It observed all seven phases, the original credits and presented scene 0x78, FINISHED, SELECT, STARTING and a new active F1 beyond the 300-tick gate. Both original terminal results passed; the independent final audit accepted this exact run and their hashes. Native exit code was 0 after 3650.4621558250074 host seconds.
 
-The frozen level-0 observer changes only the native F5 serialization option from level 1 to level 0 relative to run02. Level 0 retains the gzip container and uses DEFLATE without compression; it does not select raw unwrapped saves (the separate level -1 option). The game, ordinary controller inputs, capture cadence and acceptance gates are unchanged. No performance or identical input-timing claim follows from this change.
+There were 12,013 observations, 34,899 complete input triplets and ACKs through 34900. No pending input or held key remained before SDL_QUIT. New F1 qualified at Board 318 / display 315 and continued to the last observation at Board 341 / display 338. The audit explicitly distinguishes the in-progress producer snapshots at 318/341 from the valid displayed Views 315/338, anchored by a valid new-F1 snapshot at 160.
 
-The author recorded 32 focused Python tests with no failures, errors or skips. The independent reviewer checked that exact log and its pinned sources, regenerated the six derived sources and verified their inverse transformation; the reviewer did not repeat the test suite. The review approves a new cold attempt, not campaign completion.
+The frozen observer used level 0 gzip/DEFLATE without compression, retaining the wrapper. Its complete output used the separate executable /dev/shm volume. The game, controller, capture cadence and native acceptance gates were unchanged. Source checks before and after matched 17,594 files. No state loads, diagnostic initialization, RAM writes by the observer, or joining of earlier attempts occurred.
 
-The preserved first native F1 capture receipt verifies a fresh title followed by phase 1 at board tick 198 and displayed tick 196. The native gzip file contains 5,002,278 bytes and decodes to 5,001,500 bytes beginning with MDFNSVST; its SHA-256 is a59e82797691b33fb0bebe75af71021afd5b8d852c3f8786cac5c857b3eda154. Only the receipt is published here, not the state file.
+Read the Spanish [final report](run03_final/REPORT.md), [independent audit](run03_final/audit/FINAL_AUDIT_RECEIPT.json), native screenshots and [payload manifest](run03_final/CONTENTS_SHA256.json). The public controller_summary.json is an explicitly derived compact record; the complete original controller_result.json remains preserved for audit/private evidence. The preflight and its frozen package remain under run03_preflight and tools/r06_continuity_level0.
 
-See `run03_preflight/README.md`, its plan, native command, source binding, launch record, independent review and first-capture receipt. The immutable observer package is under `tools/r06_continuity_level0/`. Its historical delivery record remains PREPARED_TESTED_NOT_RUN; the later external review and launch record document the subsequent steps without rewriting that frozen record. The detailed run02 storage diagnosis is preserved under `run02_interrupted/RUN02_ENOSPC_DIAGNOSIS.json` and `.md`.
-
-This is a RUNNING preflight checkpoint. The complete single-process cold boot → F1–F7 → original credits including scene 0x78 → FINISHED → SELECT → new active F1 for at least 300 ticks gate remains PENDING. Run01 and run02 remain independent incomplete attempts; their observations are not joined to run03. No physical-Saturn, audiovisual-parity or FPS result is claimed. Game code and main are unchanged by this publication.
+Run01 and run02 remain independent incomplete attempts, unchanged above. Acceptance covers this Mednafen route, not physical Saturn, target FPS or exhaustive arcade audiovisual parity. This closure adds verification evidence and harness materials; no game-source change was required.

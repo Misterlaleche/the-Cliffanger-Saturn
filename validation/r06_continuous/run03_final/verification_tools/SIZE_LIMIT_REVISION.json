@@ -1,0 +1,16 @@
+{
+  "actual_controller_result": {
+    "bytes": 4804927,
+    "passed": true,
+    "sha256": "8bb20cd7ac7db62cf603f7fc74c79a85c52c2da78a792a8f8ade1d148f920850"
+  },
+  "authorized_change": "Root authorized raising controller_result.json reading cap only from2MiB to8MiB after actual original result measured4804927B; all acceptance predicates unchanged.",
+  "exact_inverse_matches": true,
+  "format": "edrandy-final-ready-size-limit-revision-1",
+  "game_or_harness_changed": false,
+  "new_checker_sha256": "40089ab0a5dbad908b9661144c99edbd57bf81d0835fe893b7a6164cae55f56b",
+  "old_checker_sha256": "61692fc3225b416c541f112db5dc590e1e5308da827056728ac3751f96159dc6",
+  "result_bytes_changed": false,
+  "syntax_parsed": true,
+  "tests_reexecuted": false
+}

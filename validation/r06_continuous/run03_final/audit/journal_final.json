@@ -1,0 +1,585 @@
+{
+  "auditor": "/root/architecture_audit/native_generator_audit",
+  "complete_journal_files": {
+    "live_events.jsonl": {
+      "added_bytes": 292375,
+      "added_lines": 1117,
+      "bytes": 30046175,
+      "lines": 104698,
+      "previous_prefix_bytes": 29753800,
+      "previous_prefix_preserved": true,
+      "previous_prefix_sha256": "5637e9c77f291f625f53fd9fdeef72cd14b71c3ffdb6082959c08d2c813578e7",
+      "sha256": "b20c05b91513f87b8851ecf1d23702aaa4a9a8c697b7e74a99af45e0b8f23ad5",
+      "stable_during_read": true,
+      "suffix_sha256": "690c288a509288bd74e156216f5e1f81997e8bb8fafafe149b2b917c11e591d0"
+    },
+    "native/run.log": {
+      "added_bytes": 35384,
+      "added_lines": 372,
+      "bytes": 3340288,
+      "lines": 34974,
+      "previous_prefix_bytes": 3304904,
+      "previous_prefix_preserved": true,
+      "previous_prefix_sha256": "aa7bd4ac7cf9843b3d84726d6f0a76755d4139043c3caef51463a849b9e6248a",
+      "sha256": "bc1260cab51b99b5cacef3111151e2b1a64e72f31a95697fd0cc974b8aa601d0",
+      "stable_during_read": true,
+      "suffix_sha256": "f4e8754a882df75f6c0237e9abc1d5eca6c953ea1a9691e59fe1b3a106d87701"
+    },
+    "observations.jsonl": {
+      "added_bytes": 446941,
+      "added_lines": 168,
+      "bytes": 31690800,
+      "lines": 12013,
+      "previous_prefix_bytes": 31243859,
+      "previous_prefix_preserved": true,
+      "previous_prefix_sha256": "913b26b1bbe2d23b11e533645eed1c26c369b7b87b40c00091a10972037e284e",
+      "sha256": "9aa426babe6f9127696e43c28e74d1644fb316dfa6ea7805aa59f9f70ac2ed3c",
+      "stable_during_read": true,
+      "suffix_sha256": "aa12ae666b9bdda99263c1d76e61212587870ec06402de72edc92aabb0c8bbf8"
+    }
+  },
+  "event_reconciliation": {
+    "additional_raw_log_deliveries": 372,
+    "all_keys_released": true,
+    "allowed_scans": {
+      "40": "START",
+      "43": "fast_forward_TAB",
+      "62": "save_F5",
+      "66": "screenshot_F9",
+      "89": "pad_A",
+      "90": "pad_B",
+      "93": "pad_Y"
+    },
+    "controller_event_count": 10758,
+    "final_complete_triplets": 34899,
+    "final_controller_id": 1000010757,
+    "final_kind_counts": {
+      "delivered": 34899,
+      "intent": 34899,
+      "scheduled_delivery": 1,
+      "submitted": 34899
+    },
+    "final_low_id": 24141,
+    "final_sequence": 34900,
+    "held_key_scans": [],
+    "last_controller_release_deliveries": [
+      {
+        "host_seconds": 3637.539348,
+        "id": 1000010749,
+        "kind": "delivered",
+        "observed_host_seconds": 3637.6503482900007,
+        "scan": 43,
+        "sequence": 34821,
+        "trigger_f5_sha256": "c63e695e1728bb5d25c09c5292a3b19335fd38db63b4f4f9f44adfc11f5c7808",
+        "type": 769
+      },
+      {
+        "host_seconds": 3638.23654,
+        "id": 1000010751,
+        "kind": "delivered",
+        "observed_host_seconds": 3638.348556899,
+        "scan": 40,
+        "sequence": 34829,
+        "trigger_f5_sha256": "048990d3d65960a66bc63507a78c7881cbbe4b560e3c56b2cb6386c1cab2c384",
+        "type": 769
+      },
+      {
+        "host_seconds": 3649.055071,
+        "id": 1000010755,
+        "kind": "delivered",
+        "observed_host_seconds": 3649.1448471460026,
+        "scan": 40,
+        "sequence": 34891,
+        "trigger_f5_sha256": "88321b7555874af0f45b959c175b0211fb4115b0ac5c7c736efc63e16644bb19",
+        "type": 769
+      },
+      {
+        "host_seconds": 3649.056159,
+        "id": 1000010756,
+        "kind": "delivered",
+        "observed_host_seconds": 3649.167488655992,
+        "scan": 89,
+        "sequence": 34892,
+        "trigger_f5_sha256": "88321b7555874af0f45b959c175b0211fb4115b0ac5c7c736efc63e16644bb19",
+        "type": 769
+      },
+      {
+        "host_seconds": 3649.056166,
+        "id": 1000010757,
+        "kind": "delivered",
+        "observed_host_seconds": 3649.1675443569984,
+        "scan": 90,
+        "sequence": 34893,
+        "trigger_f5_sha256": "88321b7555874af0f45b959c175b0211fb4115b0ac5c7c736efc63e16644bb19",
+        "type": 769
+      }
+    ],
+    "native_log_final_sequence": 34900,
+    "native_log_previous_pending_ack_used": [
+      {
+        "host_seconds": 3581.830206,
+        "id": 23778,
+        "scan": 62,
+        "sequence": 34528,
+        "type": 769
+      }
+    ],
+    "pending_events": [],
+    "quit_deliveries": [
+      {
+        "host_seconds": 3649.444327,
+        "id": 24141,
+        "kind": "delivered",
+        "observed_host_seconds": 3649.5552114869934,
+        "scan": 0,
+        "sequence": 34900,
+        "trigger_f5_sha256": "8e304ff9783b6fba83ab472be3780a6ab3c0afa77c361219f5508a8c87a685e2",
+        "type": 256
+      }
+    ],
+    "suffix_deliveries_checked_against_native": 373,
+    "suffix_kind_counts": {
+      "delivered": 373,
+      "intent": 372,
+      "submitted": 372
+    },
+    "unexpected_event_or_memory_command_seen": false
+  },
+  "format": "edrandy-run03-terminal-journal-audit-1",
+  "issue_count": 0,
+  "issues": [],
+  "limits": [
+    "Global final acceptance belongs to architecture_audit and must also cover native primary F5 validity, identities and actual images.",
+    "No state load, reset hotkey or memory-write command appeared through the observed ordinary SDL input interface; no claim of a separate direct memory-write tracer.",
+    "Allowed Board/display resets occurred only after original FINISHED and SELECT/STARTING; host and video clocks remained monotonic.",
+    "All evidence is from run03; no stitching from run01 or run02."
+  ],
+  "native_process": {
+    "additional_disc_loads": 0,
+    "additional_start_banners": 0,
+    "backend_exit_code": 0,
+    "cpu_cache_mode_active": "Full",
+    "host_seconds": 3650.4621558250074,
+    "inputs_unchanged_reported": true,
+    "new_log_warnings_or_state_messages": [],
+    "original_disc_load_count_from_preserved_prefix": 1,
+    "original_start_banner_count_from_preserved_prefix": 1,
+    "quit_acknowledged": true
+  },
+  "observations": {
+    "complete_rows": 12013,
+    "complete_valid_rows": 11996,
+    "completed_original_phases": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "demo_pause_diagnostic_violations": [],
+    "finished_original_reset": {
+      "board_ticks": 92112,
+      "completed_scene": {
+        "mode": 0,
+        "ordinal4": 0,
+        "phase_key": 0,
+        "script": 0,
+        "selector": 0
+      },
+      "confirmed_clear": 1,
+      "displayed_tick": 92111,
+      "game_phase": 7,
+      "host_seconds": 3637.5621429320017,
+      "original_scene": {
+        "ending_scene": 0,
+        "f5_key": 0,
+        "f67_key": 0,
+        "mode": 0,
+        "ordinal4": 0,
+        "script": 0,
+        "selector": 0
+      },
+      "screen": 5,
+      "screen_name": "finished",
+      "sha256": "c63e695e1728bb5d25c09c5292a3b19335fd38db63b4f4f9f44adfc11f5c7808",
+      "video_clock": 268581
+    },
+    "host_video_clock_regressions": [],
+    "invalid_final_rows": [],
+    "last_observation": {
+      "board_ticks": 341,
+      "completed_scene": {
+        "mode": 8,
+        "ordinal4": 0,
+        "phase_key": 0,
+        "script": 0,
+        "selector": 8
+      },
+      "confirmed_clear": 0,
+      "displayed_tick": 338,
+      "game_phase": 1,
+      "host_seconds": 3649.4391396120045,
+      "original_scene": {
+        "ending_scene": 0,
+        "f5_key": 0,
+        "f67_key": 0,
+        "mode": 8,
+        "ordinal4": 0,
+        "script": 0,
+        "selector": 8
+      },
+      "screen": 4,
+      "screen_name": "play",
+      "sha256": "8e304ff9783b6fba83ab472be3780a6ab3c0afa77c361219f5508a8c87a685e2",
+      "video_clock": 269407
+    },
+    "new_f1_first_active": {
+      "board_ticks": 160,
+      "completed_scene": {
+        "mode": 8,
+        "ordinal4": 0,
+        "phase_key": 0,
+        "script": 0,
+        "selector": 8
+      },
+      "confirmed_clear": 0,
+      "displayed_tick": 158,
+      "game_phase": 1,
+      "host_seconds": 3646.745844450008,
+      "original_scene": {
+        "ending_scene": 0,
+        "f5_key": 0,
+        "f67_key": 0,
+        "mode": 8,
+        "ordinal4": 0,
+        "script": 0,
+        "selector": 8
+      },
+      "screen": 4,
+      "screen_name": "play",
+      "sha256": "9a5588963528e8273a9c5683ed7c0fbf64325f3abaebea342eb205d0e815f7f6",
+      "video_clock": 269223
+    },
+    "new_f1_qualified_300_ticks": {
+      "board_ticks": 318,
+      "completed_scene": {
+        "mode": 8,
+        "ordinal4": 0,
+        "phase_key": 0,
+        "script": 0,
+        "selector": 8
+      },
+      "confirmed_clear": 0,
+      "displayed_tick": 315,
+      "game_phase": 1,
+      "host_seconds": 3649.0926472080027,
+      "original_scene": {
+        "ending_scene": 0,
+        "f5_key": 0,
+        "f67_key": 0,
+        "mode": 8,
+        "ordinal4": 0,
+        "script": 0,
+        "selector": 8
+      },
+      "screen": 4,
+      "screen_name": "play",
+      "sha256": "88321b7555874af0f45b959c175b0211fb4115b0ac5c7c736efc63e16644bb19",
+      "video_clock": 269383
+    },
+    "permitted_restart_resets": [
+      {
+        "after": 85,
+        "before": 92112,
+        "field": "board_ticks",
+        "game_phase": 7,
+        "line": 11992,
+        "permitted": true,
+        "screen": 3
+      },
+      {
+        "after": 158,
+        "before": 92111,
+        "field": "displayed_tick",
+        "game_phase": 1,
+        "line": 12006,
+        "permitted": true,
+        "screen": 4
+      }
+    ],
+    "preboot_rows_ignored_before_first_loaded_state": 17,
+    "restart_selection": {
+      "board_ticks": 92112,
+      "completed_scene": {
+        "mode": 0,
+        "ordinal4": 0,
+        "phase_key": 0,
+        "script": 0,
+        "selector": 0
+      },
+      "confirmed_clear": 1,
+      "displayed_tick": 92111,
+      "game_phase": 7,
+      "host_seconds": 3638.191587579,
+      "original_scene": {
+        "ending_scene": 0,
+        "f5_key": 0,
+        "f67_key": 0,
+        "mode": 0,
+        "ordinal4": 0,
+        "script": 0,
+        "selector": 0
+      },
+      "screen": 1,
+      "screen_name": "select",
+      "sha256": "048990d3d65960a66bc63507a78c7881cbbe4b560e3c56b2cb6386c1cab2c384",
+      "video_clock": 268641
+    },
+    "restart_starting": {
+      "board_ticks": 92112,
+      "completed_scene": {
+        "mode": 0,
+        "ordinal4": 0,
+        "phase_key": 0,
+        "script": 0,
+        "selector": 0
+      },
+      "confirmed_clear": 1,
+      "displayed_tick": 92111,
+      "game_phase": 7,
+      "host_seconds": 3639.5427149290044,
+      "original_scene": {
+        "ending_scene": 0,
+        "f5_key": 0,
+        "f67_key": 0,
+        "mode": 0,
+        "ordinal4": 0,
+        "script": 0,
+        "selector": 0
+      },
+      "screen": 3,
+      "screen_name": "starting",
+      "sha256": "43fcb96fc77a54cfcddc5a93dccdc28d3ba759003bc14be9d6d2c01d9ea1d80a",
+      "video_clock": 268733
+    },
+    "scene78_first": {
+      "board_ticks": 90662,
+      "completed_scene": {
+        "mode": 20,
+        "ordinal4": 28,
+        "phase_key": 120,
+        "script": 4839,
+        "selector": 24
+      },
+      "confirmed_clear": 1,
+      "displayed_tick": 90660,
+      "game_phase": 7,
+      "host_seconds": 3623.051209683006,
+      "original_scene": {
+        "ending_scene": 120,
+        "f5_key": 24576,
+        "f67_key": 14584,
+        "mode": 20,
+        "ordinal4": 28,
+        "script": 4839,
+        "selector": 24
+      },
+      "screen": 4,
+      "screen_name": "play",
+      "sha256": "aedce29e06e8ef26e31d6e8fd550e7b996035781c25a98937801c0d017154a2e",
+      "video_clock": 267034
+    },
+    "scene78_first_presented_crossing": {
+      "board_ticks": 90716,
+      "completed_scene": {
+        "mode": 20,
+        "ordinal4": 28,
+        "phase_key": 120,
+        "script": 4839,
+        "selector": 24
+      },
+      "confirmed_clear": 1,
+      "displayed_tick": 90714,
+      "game_phase": 7,
+      "host_seconds": 3623.4208623980085,
+      "original_scene": {
+        "ending_scene": 120,
+        "f5_key": 24576,
+        "f67_key": 14584,
+        "mode": 20,
+        "ordinal4": 28,
+        "script": 4839,
+        "selector": 24
+      },
+      "screen": 4,
+      "screen_name": "play",
+      "sha256": "59f32cef7e23518fa07a047bbc4f2fe6409bb54ed03c7310b9b8d847f8cfda8d",
+      "video_clock": 267088
+    },
+    "scene78_last": {
+      "board_ticks": 92087,
+      "completed_scene": {
+        "mode": 20,
+        "ordinal4": 28,
+        "phase_key": 120,
+        "script": 4839,
+        "selector": 24
+      },
+      "confirmed_clear": 1,
+      "displayed_tick": 92085,
+      "game_phase": 7,
+      "host_seconds": 3636.7683430870093,
+      "original_scene": {
+        "ending_scene": 120,
+        "f5_key": 24576,
+        "f67_key": 14584,
+        "mode": 20,
+        "ordinal4": 28,
+        "script": 4839,
+        "selector": 24
+      },
+      "screen": 4,
+      "screen_name": "play",
+      "sha256": "cb29ee2d747a591a1d701937e78033f57731346e4e16bcc5ad04d4c4175364b9",
+      "video_clock": 268459
+    },
+    "scene78_rows": 35,
+    "screen_changes": [
+      {
+        "board_ticks": 92112,
+        "completed_scene": {
+          "mode": 0,
+          "ordinal4": 0,
+          "phase_key": 0,
+          "script": 0,
+          "selector": 0
+        },
+        "confirmed_clear": 1,
+        "displayed_tick": 92111,
+        "game_phase": 7,
+        "host_seconds": 3637.5621429320017,
+        "line": 11983,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 0,
+          "f67_key": 0,
+          "mode": 0,
+          "ordinal4": 0,
+          "script": 0,
+          "selector": 0
+        },
+        "screen": 5,
+        "screen_name": "finished",
+        "sha256": "c63e695e1728bb5d25c09c5292a3b19335fd38db63b4f4f9f44adfc11f5c7808",
+        "video_clock": 268581
+      },
+      {
+        "board_ticks": 92112,
+        "completed_scene": {
+          "mode": 0,
+          "ordinal4": 0,
+          "phase_key": 0,
+          "script": 0,
+          "selector": 0
+        },
+        "confirmed_clear": 1,
+        "displayed_tick": 92111,
+        "game_phase": 7,
+        "host_seconds": 3638.191587579,
+        "line": 11985,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 0,
+          "f67_key": 0,
+          "mode": 0,
+          "ordinal4": 0,
+          "script": 0,
+          "selector": 0
+        },
+        "screen": 1,
+        "screen_name": "select",
+        "sha256": "048990d3d65960a66bc63507a78c7881cbbe4b560e3c56b2cb6386c1cab2c384",
+        "video_clock": 268641
+      },
+      {
+        "board_ticks": 92112,
+        "completed_scene": {
+          "mode": 0,
+          "ordinal4": 0,
+          "phase_key": 0,
+          "script": 0,
+          "selector": 0
+        },
+        "confirmed_clear": 1,
+        "displayed_tick": 92111,
+        "game_phase": 7,
+        "host_seconds": 3639.5427149290044,
+        "line": 11988,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 0,
+          "f67_key": 0,
+          "mode": 0,
+          "ordinal4": 0,
+          "script": 0,
+          "selector": 0
+        },
+        "screen": 3,
+        "screen_name": "starting",
+        "sha256": "43fcb96fc77a54cfcddc5a93dccdc28d3ba759003bc14be9d6d2c01d9ea1d80a",
+        "video_clock": 268733
+      },
+      {
+        "board_ticks": 160,
+        "completed_scene": {
+          "mode": 8,
+          "ordinal4": 0,
+          "phase_key": 0,
+          "script": 0,
+          "selector": 8
+        },
+        "confirmed_clear": 0,
+        "displayed_tick": 158,
+        "game_phase": 1,
+        "host_seconds": 3646.745844450008,
+        "line": 12006,
+        "original_scene": {
+          "ending_scene": 0,
+          "f5_key": 0,
+          "f67_key": 0,
+          "mode": 8,
+          "ordinal4": 0,
+          "script": 0,
+          "selector": 8
+        },
+        "screen": 4,
+        "screen_name": "play",
+        "sha256": "9a5588963528e8273a9c5683ed7c0fbf64325f3abaebea342eb205d0e815f7f6",
+        "video_clock": 269223
+      }
+    ],
+    "suffix_rows": 168
+  },
+  "passed": true,
+  "prior_receipt": {
+    "bytes": 28880,
+    "path": "/dev/shm/cliffhanger-continuity/audit_run03/journal_f7_suffix.json",
+    "sha256": "efecd47648a97e522be326a81d58cb0f36c0688a1f191a2a19506063ae4279d6"
+  },
+  "recorded_utc": "2026-11-30T02:54:38.789617+00:00",
+  "run_root": "/dev/shm/cliffhanger-continuity/run03",
+  "scope": "Terminal journals and ordinary input/observation continuity only; this is not the global independent final audit.",
+  "status": "JOURNAL_SUBREVIEW_ACCEPTED",
+  "terminal_result_files": {
+    "continuity_result.json": {
+      "bytes": 8247,
+      "sha256": "7fa605d75fc949d7adf42e5391b66e2e30400424a0617babef4b0fd5e348d81e"
+    },
+    "controller_result.json": {
+      "bytes": 4804927,
+      "sha256": "8bb20cd7ac7db62cf603f7fc74c79a85c52c2da78a792a8f8ade1d148f920850"
+    }
+  }
+}

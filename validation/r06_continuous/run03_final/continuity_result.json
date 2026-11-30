@@ -1,0 +1,239 @@
+{
+  "checkpoint_cleanup": {
+    "accounted_auxiliary_bytes": 360164016,
+    "deleted_auxiliary_files": 72
+  },
+  "continuity": {
+    "completed": true,
+    "credits_seen": true,
+    "credits_started": true,
+    "failed": false,
+    "finished_seen": true,
+    "milestones": [
+      {
+        "board_ticks": 0,
+        "displayed_tick": 0,
+        "milestone": "fresh_title",
+        "video_clock": 38
+      },
+      {
+        "board_ticks": 0,
+        "displayed_tick": 0,
+        "milestone": "selection",
+        "video_clock": 69
+      },
+      {
+        "board_ticks": 198,
+        "displayed_tick": 196,
+        "first_observed_board_tick": 175,
+        "milestone": "active_phase",
+        "phase": 1,
+        "video_clock": 839
+      },
+      {
+        "board_ticks": 11804,
+        "displayed_tick": 11803,
+        "first_observed_board_tick": 11790,
+        "milestone": "active_phase",
+        "phase": 2,
+        "video_clock": 14326
+      },
+      {
+        "board_ticks": 27404,
+        "displayed_tick": 27403,
+        "first_observed_board_tick": 27396,
+        "milestone": "active_phase",
+        "phase": 3,
+        "video_clock": 74155
+      },
+      {
+        "board_ticks": 37589,
+        "displayed_tick": 37588,
+        "first_observed_board_tick": 37582,
+        "milestone": "active_phase",
+        "phase": 4,
+        "video_clock": 111752
+      },
+      {
+        "board_ticks": 54096,
+        "displayed_tick": 54095,
+        "first_observed_board_tick": 54084,
+        "milestone": "active_phase",
+        "phase": 5,
+        "video_clock": 166096
+      },
+      {
+        "board_ticks": 61864,
+        "displayed_tick": 61863,
+        "first_observed_board_tick": 61853,
+        "milestone": "active_phase",
+        "phase": 6,
+        "video_clock": 191604
+      },
+      {
+        "board_ticks": 75117,
+        "displayed_tick": 75117,
+        "first_observed_board_tick": 75111,
+        "milestone": "active_phase",
+        "phase": 7,
+        "video_clock": 232582
+      },
+      {
+        "board_ticks": 84047,
+        "displayed_tick": 84045,
+        "first_observed_board_tick": 83996,
+        "milestone": "credits_started",
+        "phase": 7,
+        "video_clock": 260389
+      },
+      {
+        "board_ticks": 90716,
+        "displayed_tick": 90714,
+        "first_observed_board_tick": 90662,
+        "milestone": "presented_credits",
+        "phase": 7,
+        "video_clock": 267088
+      },
+      {
+        "board_ticks": 92112,
+        "displayed_tick": 92111,
+        "milestone": "finished",
+        "video_clock": 268581
+      },
+      {
+        "board_ticks": 92112,
+        "displayed_tick": 92111,
+        "milestone": "restart_selection",
+        "video_clock": 268641
+      },
+      {
+        "board_ticks": 92112,
+        "displayed_tick": 92111,
+        "milestone": "restart_starting",
+        "video_clock": 268733
+      },
+      {
+        "board_ticks": 318,
+        "displayed_tick": 315,
+        "first_observed_board_tick": 160,
+        "milestone": "restart_phase_one",
+        "phase": 1,
+        "video_clock": 269383
+      }
+    ],
+    "observed_stages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "restart_reset": true,
+    "restart_starting_seen": true,
+    "state": "COMPLETE",
+    "title_verified": true
+  },
+  "emulated_memory_writes": false,
+  "failure": null,
+  "format": "edrandy-r06-continuous-native-1",
+  "full_audio_recording": false,
+  "native_route_result_sha256": "8bb20cd7ac7db62cf603f7fc74c79a85c52c2da78a792a8f8ade1d148f920850",
+  "passed": true,
+  "physical_saturn_tested": false,
+  "scope": "Observed normal Saturn-emulator execution, all stages, original credits, menu and new F1; no full visual/audio equivalence claim",
+  "sound_enabled": true,
+  "source_check_after": {
+    "all_match": true,
+    "bytes": 1556412246,
+    "files": 17594
+  },
+  "source_provenance": {
+    "baseline_commit": "9d0293255f759e2ef538429827c405714d16f093",
+    "build_receipt": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/production_r06_run02/rebuild_receipt.json",
+    "build_receipt_sha256": "f8b336faa7eb8ce4d35bf24ea49c1c6f604c2dd1cc92525c598fde72074ecffb",
+    "derivation": {
+      "changes": {
+        "controller.py": [
+          {
+            "after": "self.next_id=1000000000",
+            "before": "self.next_id=100000"
+          }
+        ],
+        "originals/host_keys.c": [
+          {
+            "after": "/* Python owns the bounded host timeout and audited SDL_QUIT. */",
+            "before": "add(3665.0,0x100,0);"
+          }
+        ],
+        "run_route.py": [
+          {
+            "after": "10239aa85627b789ab9a366c10d5e155d4eb0780f9ab8e6454069acf588a7a37",
+            "before": "a02cdeeec5d916cb0e6f583621718320fabe870d3d0806e604ae6cb9fdb5c53e"
+          },
+          {
+            "after": "30 <= args.maximum_host_seconds <= 14400",
+            "before": "30 <= args.maximum_host_seconds <= 3605"
+          },
+          {
+            "after": "Host timeout must be 30..14400 s",
+            "before": "Host timeout must be 30..3605 s"
+          },
+          {
+            "after": "command[command.index('-sound')+1]='1'",
+            "before": "command[command.index('-sound')+1]='0'"
+          },
+          {
+            "after": "'-filesys.state_comp_level','0'",
+            "before": "'-filesys.state_comp_level','6'"
+          },
+          {
+            "after": "if ack['id'] >= 1000000000:",
+            "before": "if ack['id'] >= 100000:"
+          },
+          {
+            "after": "last_screenshot_tick=latest['board_ticks']\n                        controller.screenshot_done(active['artifact'],latest)",
+            "before": "last_screenshot_tick=latest['board_ticks']"
+          },
+          {
+            "after": "                    if terminal_stage is None and controller.screenshot_pending:\n                        kind='f9'\n                    if terminal_stage in ('f9','f5') or elapsed >= next_capture or controller.screenshot_pending:",
+            "before": "                    if terminal_stage in ('f9','f5') or elapsed >= next_capture:"
+          }
+        ]
+      },
+      "derived_sha256": {
+        "controller.py": "eb12ecb8b601d12e219741539960886eb389cf7d444d472299aa868299822d92",
+        "native_reader.py": "0bfe17953ea06dfdbbbcdc45d2c9b57a5a76cd09759bdec0c1a6096c740f6569",
+        "originals/host_keys.c": "10239aa85627b789ab9a366c10d5e155d4eb0780f9ab8e6454069acf588a7a37",
+        "originals/inspect_edrandy_state.py": "88668c2dbc7732d3a6b2921f453a417fafcb366fbfce71eb3caff6f81b7013ee",
+        "run_route.py": "55da7ad7b1232c341c35ec3452aa6a9c68f26ce47ceeaf38847046e1f5223737",
+        "transport.py": "0e3e1e31c749819175e794948a1efaf26099db3ada4cd3b031ab90497f9012f9"
+      },
+      "exact_inverse_verified": true,
+      "format": "edrandy-continuity-host-derivation-1",
+      "game_source_changes": false,
+      "original_sha256": {
+        "controller.py": "c278896065c249dce5efc19fff5ba6ce167d2f63e1a1487f5ac234b96c6ac564",
+        "native_reader.py": "0bfe17953ea06dfdbbbcdc45d2c9b57a5a76cd09759bdec0c1a6096c740f6569",
+        "originals/host_keys.c": "a02cdeeec5d916cb0e6f583621718320fabe870d3d0806e604ae6cb9fdb5c53e",
+        "originals/inspect_edrandy_state.py": "88668c2dbc7732d3a6b2921f453a417fafcb366fbfce71eb3caff6f81b7013ee",
+        "run_route.py": "7d38d1425ff24a152ae2ebab278b33ea6772fed6c9e7e990d1be9399b7ac9720",
+        "transport.py": "0e3e1e31c749819175e794948a1efaf26099db3ada4cd3b031ab90497f9012f9"
+      },
+      "state_load_support_enabled": false
+    },
+    "inventory": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/source_receipt/source_code_baseline_sha256.json.gz",
+    "inventory_sha256": "ba760e49fd7103843fd0117afd3097b659adcbb0c57cbaf701b2cd9912a40e41",
+    "source_check_before": {
+      "all_match": true,
+      "bytes": 1556412246,
+      "files": 17594
+    },
+    "source_receipt": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/source_receipt/r06_reconstruction_receipt.json",
+    "source_receipt_sha256": "775b12fed48a592df40ebc6e2f89156729be2864ffee76760dd3f001d1ec1ba2"
+  },
+  "state_bytes_modified": false,
+  "state_loads": false,
+  "uninterrupted_single_process": true
+}

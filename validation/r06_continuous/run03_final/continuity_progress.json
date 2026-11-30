@@ -1,0 +1,290 @@
+{
+  "controller_phase": "RESTARTED",
+  "last_observation": {
+    "__jo_cd_play_end_fad": 0,
+    "__jo_cd_play_next_fad": 0,
+    "__jo_cd_stream_owner": 0,
+    "active_track": 2,
+    "age": 190,
+    "application_state_valid": true,
+    "asset_phase": 1,
+    "bank_hidden": 0,
+    "board_pad": 65535,
+    "board_system": 65527,
+    "board_ticks": 341,
+    "capture_key_id": 24139,
+    "cdb": {
+      "CDDABuf_Count": 386,
+      "CurPlayEnd": 611,
+      "CurPlayRepeat": 15,
+      "CurPlayStart": 513,
+      "CurPosInfo.fad": 18018,
+      "CurPosInfo.is_cdrom": 0,
+      "CurPosInfo.rel_fad": 228,
+      "CurPosInfo.repcount": 0,
+      "CurPosInfo.status": 3,
+      "CurPosInfo.tno": 2,
+      "CurSector": 18018,
+      "DT.Active": 0,
+      "DrivePhase": 1,
+      "PauseCounter": 4294967295,
+      "PlayCmdRepCnt": 15,
+      "PlayEndIRQType": 16,
+      "PlayRepeatCounter": 0,
+      "status_name": "play"
+    },
+    "checkpoint_retained": true,
+    "code_loaded": true,
+    "completed_scene": {
+      "mode": 8,
+      "ordinal4": 0,
+      "phase_key": 0,
+      "script": 0,
+      "selector": 8
+    },
+    "confirmed_clear": 0,
+    "cursor": 0,
+    "demo": 0,
+    "diagnostic_panel": 0,
+    "displayed_tick": 338,
+    "extra_credits_a": 0,
+    "extra_credits_b": 0,
+    "file": "/dev/shm/cliffhanger-continuity/run03/native/checkpoints/12012_3649.439.mc0",
+    "game_phase": 1,
+    "host_seconds": 3649.4391396120045,
+    "incomplete_bank": 0,
+    "jo_audio_cd_words": [
+      11,
+      26451,
+      2,
+      2,
+      251658240
+    ],
+    "logic_clock_valid": 1,
+    "logic_elapsed_frt": 13007,
+    "logic_field_span": 0,
+    "logic_timer_invalid": 0,
+    "logic_timer_wraps": 0,
+    "losing": 0,
+    "misses": 0,
+    "omitted_states": 0,
+    "original_scene": {
+      "ending_scene": 0,
+      "f5_key": 0,
+      "f67_key": 0,
+      "mode": 8,
+      "ordinal4": 0,
+      "script": 0,
+      "selector": 8
+    },
+    "paused": 0,
+    "perf": {
+      "base_logic": 330,
+      "base_presented": 173,
+      "base_vblank": 269395,
+      "cache_drops": 0,
+      "cd": {
+        "count": 0,
+        "last_ms": 0,
+        "max_ms": 0,
+        "total_ms": 0
+      },
+      "cd_last_id": 0,
+      "cd_last_kind": 0,
+      "cd_last_tick": 0,
+      "cd_peak_id": 0,
+      "cd_peak_kind": 0,
+      "cd_peak_tick": 0,
+      "last_ms": 4503400,
+      "logic": {
+        "count": 186,
+        "last_ms": 16,
+        "max_ms": 18,
+        "total_ms": 2731
+      },
+      "logic_tenths": 589,
+      "maps": {
+        "count": 191,
+        "last_ms": 0,
+        "max_ms": 34,
+        "total_ms": 44
+      },
+      "max_gap_ms": 44,
+      "presented_tenths": 589,
+      "slave": {
+        "count": 191,
+        "last_ms": 1,
+        "max_ms": 3,
+        "total_ms": 170
+      },
+      "sound": {
+        "count": 376,
+        "last_ms": 0,
+        "max_ms": 1,
+        "total_ms": 8
+      },
+      "sprites": {
+        "count": 191,
+        "last_ms": 1,
+        "max_ms": 13,
+        "total_ms": 272
+      },
+      "vram": {
+        "count": 2,
+        "last_ms": 1,
+        "max_ms": 1,
+        "total_ms": 2
+      }
+    },
+    "player_x": 120,
+    "player_y": 173,
+    "presented_states": 184,
+    "resident_phase": 0,
+    "resident_section": 0,
+    "resources": 1,
+    "rom_cache_slots": 16,
+    "rom_extra": 0,
+    "screen": 4,
+    "screen_name": "play",
+    "setup_time": 70,
+    "sha256": "8e304ff9783b6fba83ab472be3780a6ab3c0afa77c361219f5508a8c87a685e2",
+    "timing": 35004,
+    "track_started": 1,
+    "victim_slot": 1718,
+    "video_clock": 269407,
+    "working_logic": 0
+  },
+  "monitor": {
+    "completed": true,
+    "credits_seen": true,
+    "credits_started": true,
+    "failed": false,
+    "finished_seen": true,
+    "milestones": [
+      {
+        "board_ticks": 0,
+        "displayed_tick": 0,
+        "milestone": "fresh_title",
+        "video_clock": 38
+      },
+      {
+        "board_ticks": 0,
+        "displayed_tick": 0,
+        "milestone": "selection",
+        "video_clock": 69
+      },
+      {
+        "board_ticks": 198,
+        "displayed_tick": 196,
+        "first_observed_board_tick": 175,
+        "milestone": "active_phase",
+        "phase": 1,
+        "video_clock": 839
+      },
+      {
+        "board_ticks": 11804,
+        "displayed_tick": 11803,
+        "first_observed_board_tick": 11790,
+        "milestone": "active_phase",
+        "phase": 2,
+        "video_clock": 14326
+      },
+      {
+        "board_ticks": 27404,
+        "displayed_tick": 27403,
+        "first_observed_board_tick": 27396,
+        "milestone": "active_phase",
+        "phase": 3,
+        "video_clock": 74155
+      },
+      {
+        "board_ticks": 37589,
+        "displayed_tick": 37588,
+        "first_observed_board_tick": 37582,
+        "milestone": "active_phase",
+        "phase": 4,
+        "video_clock": 111752
+      },
+      {
+        "board_ticks": 54096,
+        "displayed_tick": 54095,
+        "first_observed_board_tick": 54084,
+        "milestone": "active_phase",
+        "phase": 5,
+        "video_clock": 166096
+      },
+      {
+        "board_ticks": 61864,
+        "displayed_tick": 61863,
+        "first_observed_board_tick": 61853,
+        "milestone": "active_phase",
+        "phase": 6,
+        "video_clock": 191604
+      },
+      {
+        "board_ticks": 75117,
+        "displayed_tick": 75117,
+        "first_observed_board_tick": 75111,
+        "milestone": "active_phase",
+        "phase": 7,
+        "video_clock": 232582
+      },
+      {
+        "board_ticks": 84047,
+        "displayed_tick": 84045,
+        "first_observed_board_tick": 83996,
+        "milestone": "credits_started",
+        "phase": 7,
+        "video_clock": 260389
+      },
+      {
+        "board_ticks": 90716,
+        "displayed_tick": 90714,
+        "first_observed_board_tick": 90662,
+        "milestone": "presented_credits",
+        "phase": 7,
+        "video_clock": 267088
+      },
+      {
+        "board_ticks": 92112,
+        "displayed_tick": 92111,
+        "milestone": "finished",
+        "video_clock": 268581
+      },
+      {
+        "board_ticks": 92112,
+        "displayed_tick": 92111,
+        "milestone": "restart_selection",
+        "video_clock": 268641
+      },
+      {
+        "board_ticks": 92112,
+        "displayed_tick": 92111,
+        "milestone": "restart_starting",
+        "video_clock": 268733
+      },
+      {
+        "board_ticks": 318,
+        "displayed_tick": 315,
+        "first_observed_board_tick": 160,
+        "milestone": "restart_phase_one",
+        "phase": 1,
+        "video_clock": 269383
+      }
+    ],
+    "observed_stages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "restart_reset": true,
+    "restart_starting_seen": true,
+    "state": "COMPLETE",
+    "title_verified": true
+  },
+  "pending_milestone_images": 0
+}

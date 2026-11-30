@@ -1,0 +1,421 @@
+{
+  "status": "COPIED_AND_VERIFIED",
+  "utc": "2026-11-30T02:50:34.081022+00:00",
+  "native_passed": true,
+  "independent_audit": "PENDING",
+  "source": "/dev/shm/cliffhanger-continuity/run03",
+  "destination": "/workspace/scratch/5ff592c17efa/native_recovery/continuous_r06/run03_completed_core",
+  "files": [
+    {
+      "file": "continuity_result.json",
+      "bytes": 8247,
+      "sha256": "7fa605d75fc949d7adf42e5391b66e2e30400424a0617babef4b0fd5e348d81e"
+    },
+    {
+      "file": "controller_result.json",
+      "bytes": 4804927,
+      "sha256": "8bb20cd7ac7db62cf603f7fc74c79a85c52c2da78a792a8f8ade1d148f920850"
+    },
+    {
+      "file": "continuity_progress.json",
+      "bytes": 6796,
+      "sha256": "d32dfd055d3287009c972b624fa28e255862c5100ff5535be52bb7ebfaf1aa56"
+    },
+    {
+      "file": "continuity_milestones.jsonl",
+      "bytes": 44461,
+      "sha256": "75c41009f25ea690b6d1bf3667d55df79437aaea7f1e720d3e1fea118fd3a426"
+    },
+    {
+      "file": "plan.json",
+      "bytes": 8873,
+      "sha256": "d739781f00e1badc8d6fe8061dd942a6e12ddd2b7a1af25878d1b05db6a99d47"
+    },
+    {
+      "file": "source_binding_before.json",
+      "bytes": 4094,
+      "sha256": "6fc570950f40f35e05785d45b458e11967e0f195fd92d1ddfa07d6915781d20a"
+    },
+    {
+      "file": "cadence.json",
+      "bytes": 1955,
+      "sha256": "63dd7e0cce8b709c25486875998f0ba26dca932370c8d76f4d5830876a74235b"
+    },
+    {
+      "file": "native/command.json",
+      "bytes": 10605,
+      "sha256": "738dc481003ff7dabb64d9b09d3b3b9989ffd3b36f445ce662934cee7d894e51"
+    },
+    {
+      "file": "visual_brackets.jsonl",
+      "bytes": 332674,
+      "sha256": "2a84430224296fa626fc983c03a398273be7585a34da4b7f9156a648958b163f"
+    },
+    {
+      "file": "visual_captures.jsonl",
+      "bytes": 169754,
+      "sha256": "9a0895fe3efb176f6c62ddef22368fdf4773095b8a8707499d723e4ee8f42b67"
+    },
+    {
+      "file": "native/milestones/000_fresh_title.mc0",
+      "bytes": 5002278,
+      "sha256": "cc4d424218af8cda1e267c18f3d69da53209b813efa406a47d5eb73ae048877c"
+    },
+    {
+      "file": "native/milestones/001_selection.mc0",
+      "bytes": 5002278,
+      "sha256": "8c9a5a4d9bb011a4558efde64e5c5ef58c0ea691f450f31c4f5a2596f0d01763"
+    },
+    {
+      "file": "native/milestones/002_active_phase_phase_1.mc0",
+      "bytes": 5002278,
+      "sha256": "a59e82797691b33fb0bebe75af71021afd5b8d852c3f8786cac5c857b3eda154"
+    },
+    {
+      "file": "native/milestones/003_active_phase_phase_2.mc0",
+      "bytes": 5002278,
+      "sha256": "c8faa7b29ad9f172c9a926cd90bab5fa5a3b96ea6df40327ee142e056dc9fa55"
+    },
+    {
+      "file": "native/milestones/004_active_phase_phase_3.mc0",
+      "bytes": 5002278,
+      "sha256": "522a3fdb986890f940941a7e5e434ff1c5db53e0fe92c0495248967772062292"
+    },
+    {
+      "file": "native/milestones/005_active_phase_phase_4.mc0",
+      "bytes": 5002278,
+      "sha256": "4d97e1cc2773d212db2ecb1b3dfdce0197b0d27dea5339be06442fd25e4016bb"
+    },
+    {
+      "file": "native/milestones/006_active_phase_phase_5.mc0",
+      "bytes": 5002278,
+      "sha256": "831819755f6d7ec34132cf210de70e0daf50401a4457c8a4a47173abc5f82dc8"
+    },
+    {
+      "file": "native/milestones/007_active_phase_phase_6.mc0",
+      "bytes": 5002278,
+      "sha256": "247c76066134bc4fa49d861aeee5230f1358794dfa079f1d255246a1cd73a2be"
+    },
+    {
+      "file": "native/milestones/008_active_phase_phase_7.mc0",
+      "bytes": 5002278,
+      "sha256": "0e3eb0ec60783fe5a62aa58bda089c2f1d9d7c4ce3462b9fc7c7656d6ec3ad46"
+    },
+    {
+      "file": "native/milestones/009_credits_started_phase_7.mc0",
+      "bytes": 5002278,
+      "sha256": "dec092a3186a9f86a41fecc566379fb671c1125b662ea343567fe53d0fee299a"
+    },
+    {
+      "file": "native/milestones/010_presented_credits_phase_7.mc0",
+      "bytes": 5002278,
+      "sha256": "59f32cef7e23518fa07a047bbc4f2fe6409bb54ed03c7310b9b8d847f8cfda8d"
+    },
+    {
+      "file": "native/milestones/011_finished.mc0",
+      "bytes": 5002278,
+      "sha256": "c63e695e1728bb5d25c09c5292a3b19335fd38db63b4f4f9f44adfc11f5c7808"
+    },
+    {
+      "file": "native/milestones/012_restart_selection.mc0",
+      "bytes": 5002278,
+      "sha256": "048990d3d65960a66bc63507a78c7881cbbe4b560e3c56b2cb6386c1cab2c384"
+    },
+    {
+      "file": "native/milestones/013_restart_starting.mc0",
+      "bytes": 5002278,
+      "sha256": "43fcb96fc77a54cfcddc5a93dccdc28d3ba759003bc14be9d6d2c01d9ea1d80a"
+    },
+    {
+      "file": "native/milestones/014_restart_phase_one_phase_1.mc0",
+      "bytes": 5002278,
+      "sha256": "88321b7555874af0f45b959c175b0211fb4115b0ac5c7c736efc63e16644bb19"
+    },
+    {
+      "file": "native/snaps/game-0000.png",
+      "bytes": 2095,
+      "sha256": "01be8d318adb44db714724024db77e134a0aacbce0e9cefa74b0fcb2b8a71fbf"
+    },
+    {
+      "file": "native/snaps/game-0001.png",
+      "bytes": 1620,
+      "sha256": "101d09d4284f6b1d22bde66392370b2b1463697f0ff1218ff9a701e93f6d650a"
+    },
+    {
+      "file": "native/snaps/game-0002.png",
+      "bytes": 34314,
+      "sha256": "e36cd9a64ad54272a28eea5922a11692d5141e851be9a20e7b1c02dec82f0224"
+    },
+    {
+      "file": "native/snaps/game-0003.png",
+      "bytes": 27123,
+      "sha256": "38c6acbe32042a346eb50281da1536dfd9cef3a692de591bdc8b0640f0c7090a"
+    },
+    {
+      "file": "native/snaps/game-0004.png",
+      "bytes": 27331,
+      "sha256": "6e5e356d5201d3cca3e5b27c0075a6d807f4698696532d7fe957d3c98a8b5516"
+    },
+    {
+      "file": "native/snaps/game-0005.png",
+      "bytes": 29925,
+      "sha256": "5abed6a7a5073ee7b1f97dded80e2303b8ffce8008bdcae089cce311428ee78f"
+    },
+    {
+      "file": "native/snaps/game-0006.png",
+      "bytes": 35502,
+      "sha256": "bc49d4d2aa60c6f774c766872cf557c40254d30633d25ffa21465be0a0b98519"
+    },
+    {
+      "file": "native/snaps/game-0007.png",
+      "bytes": 33987,
+      "sha256": "756df1336d9f4666694f519982de0f4c65c2c3f761e5c6683421983ee8b115ce"
+    },
+    {
+      "file": "native/snaps/game-0008.png",
+      "bytes": 40465,
+      "sha256": "fe619a4332b0a3cf38bd9f15215d0d2b67493ceecdfc67e756ffb47c44bc2388"
+    },
+    {
+      "file": "native/snaps/game-0009.png",
+      "bytes": 43518,
+      "sha256": "1d9f58e006174915fc4cc66d303e277884c49807c5154fed4e3a97335c874e3d"
+    },
+    {
+      "file": "native/snaps/game-0010.png",
+      "bytes": 44603,
+      "sha256": "4aabce53a5f647f6d83d2874f9e7471e7cc3e96bd83be5a649bde775c9e9ad91"
+    },
+    {
+      "file": "native/snaps/game-0011.png",
+      "bytes": 35546,
+      "sha256": "8a0ebc4d248429e7dc1f9f095b06bae135962f79e43c047cdb9c0657b994d402"
+    },
+    {
+      "file": "native/snaps/game-0012.png",
+      "bytes": 32423,
+      "sha256": "d73a09f05a0dc8548ec6b34003dd1392ca59dde368d89758d0b4e30b5dc7c09a"
+    },
+    {
+      "file": "native/snaps/game-0013.png",
+      "bytes": 36265,
+      "sha256": "28329e26ba7140eeb0f9464f660b311fef14884be1a12fa463ca853cf8a87b86"
+    },
+    {
+      "file": "native/snaps/game-0014.png",
+      "bytes": 31750,
+      "sha256": "dfe5454f395a8faee09f27d1ce43cdf598d3905b4628401adf621da02f42cef0"
+    },
+    {
+      "file": "native/snaps/game-0015.png",
+      "bytes": 36287,
+      "sha256": "e3d51fd30058653ec1f4ec11bfa7201b1dc2a27f523ed89019003d2752d31bfd"
+    },
+    {
+      "file": "native/snaps/game-0016.png",
+      "bytes": 32001,
+      "sha256": "b1819cfacd3c8b8f50f1c0bf1fb53492cf6fbb279e71da2cf1eaf9a9388d708a"
+    },
+    {
+      "file": "native/snaps/game-0017.png",
+      "bytes": 38082,
+      "sha256": "d965379433c32f1c0e9396785bdc6a33b406b1409439c655fec0cdc2628475b1"
+    },
+    {
+      "file": "native/snaps/game-0018.png",
+      "bytes": 35790,
+      "sha256": "bdf17477a9cae116d5d821081d41c02cee27faa85717d67e226b07d010173eab"
+    },
+    {
+      "file": "native/snaps/game-0019.png",
+      "bytes": 37786,
+      "sha256": "730e842adcda2e82c437aad342c04d4584c7d32d1e656f43717a15ff313f8362"
+    },
+    {
+      "file": "native/snaps/game-0020.png",
+      "bytes": 43207,
+      "sha256": "e0317208b525678f8b36e7c632abd1e6a4eb39aa03f2a9b0d6a90242dfb27e93"
+    },
+    {
+      "file": "native/snaps/game-0021.png",
+      "bytes": 43204,
+      "sha256": "962425071206699b8a3f524049f3bb58837edb999ff6bf2f0e3d43d3c650d599"
+    },
+    {
+      "file": "native/snaps/game-0022.png",
+      "bytes": 41611,
+      "sha256": "4462553f419d7aab675f44eaf907d6d5b30f7f7de9275c84e2c943bf54d95503"
+    },
+    {
+      "file": "native/snaps/game-0023.png",
+      "bytes": 35377,
+      "sha256": "d57bb94d29da7204d22f0bbcb7ea9f9ffe8bad37257c3f3bd2a735ed9bdb375d"
+    },
+    {
+      "file": "native/snaps/game-0024.png",
+      "bytes": 44305,
+      "sha256": "572e8a293681a4c2e59d425d52b7756a0b4da9c7707d51f9d1ede29009a80cb3"
+    },
+    {
+      "file": "native/snaps/game-0025.png",
+      "bytes": 40378,
+      "sha256": "531541a978a0be2399d15ad99fa1186a5353c0b3bc97c54ff9d595b18a72095f"
+    },
+    {
+      "file": "native/snaps/game-0026.png",
+      "bytes": 38239,
+      "sha256": "64f43388f08cb207cc3d651781ebdd9053049be624b0812d2821e0115cbbaea0"
+    },
+    {
+      "file": "native/snaps/game-0027.png",
+      "bytes": 13537,
+      "sha256": "cd172a653d9ffb0de2fc45ec5fcbad84e87c36f85f67464561f26750d98814cf"
+    },
+    {
+      "file": "native/snaps/game-0028.png",
+      "bytes": 17711,
+      "sha256": "c2ae9ae72086d01779d1822352b041b9d2b8b28c9c3ae6c352331dcf767bda20"
+    },
+    {
+      "file": "native/snaps/game-0029.png",
+      "bytes": 23817,
+      "sha256": "4980c4d7adec2ffeb5cb84e02da828b36746441ea46cacdae6d049e56c8d6f6d"
+    },
+    {
+      "file": "native/snaps/game-0030.png",
+      "bytes": 17060,
+      "sha256": "5a93e47971c419569138ae64833aa905e39999d64feaf17e6a71b97e03e09f40"
+    },
+    {
+      "file": "native/snaps/game-0031.png",
+      "bytes": 22814,
+      "sha256": "d3c83890aaf38bdc5edee537886715a430fc124694dca6cb45bf4ff1d9a8eb81"
+    },
+    {
+      "file": "native/snaps/game-0032.png",
+      "bytes": 39341,
+      "sha256": "cea800ba2c8f7aaa40c9eea22728ced326c8fa5ef882279ee957a665d136684d"
+    },
+    {
+      "file": "native/snaps/game-0033.png",
+      "bytes": 18517,
+      "sha256": "e96a8c77293547354a757cc70a57a8206f4a3c9953b123781125d5fa31cd2b7c"
+    },
+    {
+      "file": "native/snaps/game-0034.png",
+      "bytes": 20260,
+      "sha256": "f45ae743f615ee79fc95ea0f6df7d68b43852a42ea26f411f6bd1d2a429566b8"
+    },
+    {
+      "file": "native/snaps/game-0035.png",
+      "bytes": 19624,
+      "sha256": "9ab20bc04d1e758b1142c3a2e091d764f144ccf9585340e1340f2f4ce8553ac8"
+    },
+    {
+      "file": "native/snaps/game-0036.png",
+      "bytes": 30535,
+      "sha256": "7759484f06d00420d4d7fd767ab0b4042e985966d41fe0769e99ee73c0a4817e"
+    },
+    {
+      "file": "native/snaps/game-0037.png",
+      "bytes": 37429,
+      "sha256": "59ac974b0e4dd382d03df4c7b4294dbb25a719e569a964ff99d93a3b595696f7"
+    },
+    {
+      "file": "native/snaps/game-0038.png",
+      "bytes": 28736,
+      "sha256": "7617055725cbd5a46509b0e1c7d1469b1d8cbdda0e79f8733345429aa3ebe494"
+    },
+    {
+      "file": "native/snaps/game-0039.png",
+      "bytes": 7485,
+      "sha256": "b7e47d231b5ffce4978fc1dc6ef8610f1d2e6aa27f6038759bd9f385a4e61ee1"
+    },
+    {
+      "file": "native/snaps/game-0040.png",
+      "bytes": 5469,
+      "sha256": "713be8967639d3a36d02e8a0502e7f9841c888a3ba0bca373f72cc0716a32109"
+    },
+    {
+      "file": "native/snaps/game-0041.png",
+      "bytes": 12360,
+      "sha256": "942b1bfa45ebdbc299cdfbcb56b94b643d948730169df4199f34899489435d4f"
+    },
+    {
+      "file": "native/snaps/game-0042.png",
+      "bytes": 1304,
+      "sha256": "73447d1c0f5142fedc88f7e29582fd0daefa2130b0a2204e3282935748b9b995"
+    },
+    {
+      "file": "native/snaps/game-0043.png",
+      "bytes": 357,
+      "sha256": "d6f5f588ec882e6ecb8bcf65bacf3e7f98540d8fecf350ac49f42c232c5f387e"
+    },
+    {
+      "file": "native/snaps/game-0044.png",
+      "bytes": 1922,
+      "sha256": "48bba4e8b0b876a977bccea7ac87b89ecccb6727b8b208f38e4832a9047a448c"
+    },
+    {
+      "file": "native/snaps/game-0045.png",
+      "bytes": 6007,
+      "sha256": "9247e2db468f043b9219bba33975ca2b3fe3ee1418fc1afb1254cfebf04e20a1"
+    },
+    {
+      "file": "native/snaps/game-0046.png",
+      "bytes": 3108,
+      "sha256": "b36c472820b7d4c298c19bb9338633c0774ea5c83c62d3c5191c6693fe0bdc20"
+    },
+    {
+      "file": "native/snaps/game-0047.png",
+      "bytes": 5228,
+      "sha256": "6c4d25d9819ee46cf154f9b70e3dd00cd9b673de88381668d297c886db0b7582"
+    },
+    {
+      "file": "native/snaps/game-0048.png",
+      "bytes": 1793,
+      "sha256": "6d90af0b2f0c601ecfa56d930d9ec413abcc7085a04b7a39f74dc293a90a8ff0"
+    },
+    {
+      "file": "native/snaps/game-0049.png",
+      "bytes": 1178,
+      "sha256": "72fdba5acca1f2c9e4a7dcd08b4768f4ae45c279978cc2d42fd7f3550cf72f15"
+    },
+    {
+      "file": "native/snaps/game-0050.png",
+      "bytes": 10403,
+      "sha256": "0d93b993b0a3c3bec8b62677c27a6014f029e99ded3e4a9a704961b1bb82132e"
+    },
+    {
+      "file": "native/snaps/game-0051.png",
+      "bytes": 4913,
+      "sha256": "45e69bc22ffa817f8927a4395bcb4883583be45a7e62f62ff2937f1b89fc7e6f"
+    },
+    {
+      "file": "native/snaps/game-0052.png",
+      "bytes": 1045,
+      "sha256": "2d722d94ff2af3007f3037916b40c37ae6139b87f469fb1f6956274e4628fedc"
+    },
+    {
+      "file": "native/snaps/game-0053.png",
+      "bytes": 1620,
+      "sha256": "101d09d4284f6b1d22bde66392370b2b1463697f0ff1218ff9a701e93f6d650a"
+    },
+    {
+      "file": "native/snaps/game-0054.png",
+      "bytes": 564,
+      "sha256": "2c380b68a403c99b672fe59474afcf31f59f6229195c0df70c4fada7dd13b7c7"
+    },
+    {
+      "file": "native/snaps/game-0055.png",
+      "bytes": 31909,
+      "sha256": "3107dd22a80136383c669ba5caca38cd5df624a99b7732c3b4325645e8034a65"
+    },
+    {
+      "file": "native/snaps/game-0056.png",
+      "bytes": 32261,
+      "sha256": "58f5feb4c8a579e34fdc4a215a1c66a7fdb8fec3131b2b7b55f478e2c7951aa7"
+    }
+  ],
+  "errors": []
+}

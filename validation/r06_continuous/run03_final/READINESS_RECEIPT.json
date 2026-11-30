@@ -1,0 +1,34 @@
+{
+  "actual_game_identities": {
+    "game.bin": "b096f515d76fe3f140b7515e0e104e91cce6ae9ad4fe2563fc9ab6641332b07d",
+    "game.elf": "c1b3628492ea217d7492116c9bd8d3c1f7c12e1bead0709e6a9b5ab54334b914"
+  },
+  "audit_sha256": "3eb8751d4e56c6aa0225501ae4b2ca2f50f4b830a21aee9b83f7f50d5fcd75f9",
+  "baseline_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "controller_summary_not_used_for_gate": true,
+  "git_actions_performed": false,
+  "host_seconds": 3650.4621558250074,
+  "native_compression_level": 0,
+  "native_container": "gzip with DEFLATE level zero; wrapper retained",
+  "observed_stages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "result_sha256": {
+    "continuity_result.json": "7fa605d75fc949d7adf42e5391b66e2e30400424a0617babef4b0fd5e348d81e",
+    "controller_result.json": "8bb20cd7ac7db62cf603f7fc74c79a85c52c2da78a792a8f8ade1d148f920850"
+  },
+  "run_root": "/dev/shm/cliffhanger-continuity/run03",
+  "source_check_after": {
+    "all_match": true,
+    "bytes": 1556412246,
+    "files": 17594
+  },
+  "status": "READY_FOR_FINAL_COLLECTION",
+  "verified_using_original_controller_result": true
+}
