@@ -1,0 +1,12 @@
+{
+  "path": "asset_sources/Verificacion/R09/startup/source/provenance.json",
+  "bytes": 3078,
+  "expected_bytes": 3078,
+  "expected_sha256": "5f94bc46f96e4f66b45b4f0bba5ce5eb9da33968a9db09f795ee2033994954a4",
+  "actual_sha256": "5f94bc46f96e4f66b45b4f0bba5ce5eb9da33968a9db09f795ee2033994954a4",
+  "exact_match": true,
+  "origin": "transcribed_from_prior_tool_calls",
+  "integrated": false,
+  "status": "exact_recovered_file",
+  "notice": "Independent hash from original file_inventory.json retained in root conversation; verified during final packaging."
+}

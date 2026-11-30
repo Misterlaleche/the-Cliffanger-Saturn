@@ -1,0 +1,12 @@
+{
+  "path": "project/startup_assets.json",
+  "bytes": 3100,
+  "expected_bytes": 3100,
+  "expected_sha256": "ad56e318870af41ac60d311174eb06baf302703a284b0601c98288916bd28e3b",
+  "actual_sha256": "ad56e318870af41ac60d311174eb06baf302703a284b0601c98288916bd28e3b",
+  "exact_match": true,
+  "origin": "transcribed_from_prior_tool_calls",
+  "integrated": false,
+  "status": "exact_recovered_file",
+  "notice": "Historical pins; two required resources still absent, not a passing build gate"
+}

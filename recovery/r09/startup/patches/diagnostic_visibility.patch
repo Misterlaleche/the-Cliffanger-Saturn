@@ -1,0 +1,137 @@
+--- a/project/render.c
++++ b/project/render.c
+@@ -117,6 +117,11 @@
+ static volatile unsigned int menu_frame_tag;
+ static volatile bool diagnostic_frame_ready;
+ static volatile unsigned int diagnostic_frame_tag;
++#ifdef ER_FLOW_DIAGNOSTICS
++/* BGON/PRISA/PRISB are write-only ports. Freeze the renderer's last
++   programmed values when X opens, before the panel hides those layers. */
++static volatile unsigned short diagnostic_programmed_display[3];
++#endif
+ static void install_bank_layout(void);
+ static void hide_picture(void)
+ {
+@@ -124,6 +129,9 @@
+     Sprite priority zero also hides the old HUD and mixed RGB menu pixels. */
+  menu=true;menu_frame_ready=false;bank_hidden=true;
+  JO_VDP2_BGON=0;JO_VDP2_PRISA=JO_VDP2_PRISB=0;
++#ifdef ER_FLOW_DIAGNOSTICS
++ diagnostic_programmed_display[0]=diagnostic_programmed_display[1]=diagnostic_programmed_display[2]=0;
++#endif
+ }
+ void video_train(bool enabled){train=enabled;}
+ static void release_foreground(void) __attribute__((noinline,optimize("Os")));
+@@ -228,7 +236,12 @@
+  JO_VDP2_SCXIN0=JO_VDP2_SCXIN1=0;
+  JO_VDP2_LSTA0U=JO_VDP2_LSTA1U=1;JO_VDP2_LSTA0L=0;JO_VDP2_LSTA1L=er_video_raster_xy(game_phase)?0x400:0x200;
+  JO_VDP2_SPCTL=0;JO_VDP2_CRAOFA=JO_VDP2_CRAOFB=0;
+- if(!bank_hidden){JO_VDP2_PRISA=0x0406;JO_VDP2_PRISB=0x0702;}
++ if(!bank_hidden){
++  JO_VDP2_PRISA=0x0406;JO_VDP2_PRISB=0x0702;
++#ifdef ER_FLOW_DIAGNOSTICS
++  diagnostic_programmed_display[1]=0x0406;diagnostic_programmed_display[2]=0x0702;
++#endif
++ }
+  JO_VDP2_PRINA=game_phase>=6?0x0503:game_phase!=1?0x0301:0x0501;
+  JO_VDP2_PRINB=game_phase>=6?0x0101:game_phase!=1?0x0505:0x0303;
+ }
+@@ -606,12 +619,23 @@
+  er16_trace_vblank_enter(video_clock,trace_edsr,trace_tvstat);
+  if(diagnostic_panel){
+   JO_VDP2_BGON=0;
++#ifdef ER_FLOW_DIAGNOSTICS
++  diagnostic_programmed_display[0]=0;
++#endif
+   if(bank_hidden || !diagnostic_frame_ready){
+    unsigned tag;
+    if(diagnostic_frame_ready && __jo_vdp1_displayed_frame_changed(&tag) &&
+       tag==diagnostic_frame_tag){
+     JO_VDP2_PRISA=0x0406;JO_VDP2_PRISB=0x0702;bank_hidden=false;
+-   }else JO_VDP2_PRISA=JO_VDP2_PRISB=0;
++#ifdef ER_FLOW_DIAGNOSTICS
++    diagnostic_programmed_display[1]=0x0406;diagnostic_programmed_display[2]=0x0702;
++#endif
++   }else{
++    JO_VDP2_PRISA=JO_VDP2_PRISB=0;
++#ifdef ER_FLOW_DIAGNOSTICS
++    diagnostic_programmed_display[1]=diagnostic_programmed_display[2]=0;
++#endif
++   }
+   }
+   volatile unsigned short *p=(volatile unsigned short *)JO_VDP2_CRAM;
+   p[DIAGNOSTIC_PALETTE]=er_color_soft_contrast(0);
+@@ -622,6 +646,9 @@
+  if(menu){
+   if(bank_hidden && menu_frame_ready && tag==menu_frame_tag){
+    JO_VDP2_PRISA=JO_VDP2_PRISB=0x0606;
++#ifdef ER_FLOW_DIAGNOSTICS
++   diagnostic_programmed_display[1]=diagnostic_programmed_display[2]=0x0606;
++#endif
+    bank_hidden=false;menu_frame_ready=false;
+   }
+   return;
+@@ -635,9 +662,15 @@
+  JO_VDP2_SCYIN0=v->ys[0];JO_VDP2_SCYIN1=v->ys[1];JO_VDP2_SCYN2=JO_VDP2_SCYN3=v->ys[2];
+  JO_VDP2_SCXN2=v->sx[v->bottom];JO_VDP2_SCXN3=v->sx[1-v->bottom];
+  unsigned window_control=0;JO_VDP2_BGON=game_phase>=6?0x0407:0x0107;
++#ifdef ER_FLOW_DIAGNOSTICS
++ diagnostic_programmed_display[0]=game_phase>=6?0x0407:0x0107;
++#endif
+  if(game_phase==1 && !train){JO_VDP2_WPSX0=64;JO_VDP2_WPEX0=574;JO_VDP2_WPSY0=0;JO_VDP2_WPEY0=239;window_control=3;}
+  else if(v->split<240 && v->sx[0]!=v->sx[1]){
+   JO_VDP2_WPSX1=0;JO_VDP2_WPEX1=638;JO_VDP2_WPSY1=0;JO_VDP2_WPEY1=v->split-1;window_control=0x080c;JO_VDP2_BGON=game_phase>=6?0x0c0f:0x010f;
++#ifdef ER_FLOW_DIAGNOSTICS
++  diagnostic_programmed_display[0]=game_phase>=6?0x0c0f:0x010f;
++#endif
+  }
+  if(game_phase==2){
+   /* Only the full-flame View has original edge strips for the new margins.
+@@ -666,7 +699,12 @@
+  volatile unsigned short *cram=(volatile unsigned short *)JO_VDP2_CRAM;
+  if(shown_palette!=v->pal_version)jo_dma_copy(v->color,(void *)cram,sizeof(v->color));
+  shown_palette=v->pal_version;
+- if(bank_hidden){JO_VDP2_PRISA=0x0406;JO_VDP2_PRISB=0x0702;bank_hidden=false;}
++ if(bank_hidden){
++  JO_VDP2_PRISA=0x0406;JO_VDP2_PRISB=0x0702;bank_hidden=false;
++#ifdef ER_FLOW_DIAGNOSTICS
++  diagnostic_programmed_display[1]=0x0406;diagnostic_programmed_display[2]=0x0702;
++#endif
++ }
+  er16_trace_present_pending(v->source_tick,tag,video_clock,JO_VDP2_TVSTAT);
+ }
+ void video_menu(void)
+@@ -765,9 +803,9 @@
+  if(enabled && !diagnostic_panel){
+   er_diagnostic_display[0]=JO_VDP1_EDSR;
+   er_diagnostic_display[1]=JO_VDP2_TVSTAT;
+-  er_diagnostic_display[2]=JO_VDP2_BGON;
+-  er_diagnostic_display[3]=JO_VDP2_PRISA;
+-  er_diagnostic_display[4]=JO_VDP2_PRISB;
++  er_diagnostic_display[2]=diagnostic_programmed_display[0];
++  er_diagnostic_display[3]=diagnostic_programmed_display[1];
++  er_diagnostic_display[4]=diagnostic_programmed_display[2];
+  }
+ #endif
+  if(enabled!=(diagnostic_panel!=0)){
+@@ -777,6 +815,9 @@
+   if(enabled)diagnostic_panel=1;
+   else for(unsigned i=0;i<4;i++)views[i].valid=0;
+   bank_hidden=true;JO_VDP2_BGON=0;JO_VDP2_PRISA=JO_VDP2_PRISB=0;
++#ifdef ER_FLOW_DIAGNOSTICS
++  diagnostic_programmed_display[0]=diagnostic_programmed_display[1]=diagnostic_programmed_display[2]=0;
++#endif
+  }
+  diagnostic_panel=enabled;
+  /* The diagnostic palette must not suppress a game's pending palette DMA. */
+@@ -867,8 +908,8 @@
+  diagnostic_hexrow(110,"CLAVE FASE",frame_state?frame_state->phase_key:0,4);
+  diagnostic_hexrow(124,"VDP1 EDSR",er_diagnostic_display[0],4);
+  diagnostic_hexrow(138,"VDP2 TVSTAT",er_diagnostic_display[1],4);
+- diagnostic_hexrow(152,"VDP2 BGON",er_diagnostic_display[2],4);
+- diagnostic_text(16,166,"PRISA / PRISB");
++ diagnostic_hexrow(152,"BGON ULT. PROGRAMADO",er_diagnostic_display[2],4);
++ diagnostic_text(16,166,"PRISA/B ULT. PROGRAMADO");
+  diagnostic_hex(216,166,er_diagnostic_display[3],4);
+  diagnostic_hex(256,166,er_diagnostic_display[4],4);
+  diagnostic_row(180,"RELOJ INVALIDO",logic_timer_invalid);

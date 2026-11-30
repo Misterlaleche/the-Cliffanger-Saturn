@@ -1,0 +1,11 @@
+{
+  "path": "project/tools/presentation/build_startup.py",
+  "bytes": 22279,
+  "expected_bytes": 22279,
+  "expected_sha256": "2677278317d34d5fb6db84769329df6ac9a50442e1d3c834a08536e3b15cbb77",
+  "actual_sha256": "2677278317d34d5fb6db84769329df6ac9a50442e1d3c834a08536e3b15cbb77",
+  "exact_match": true,
+  "origin": "transcribed_from_prior_tool_calls",
+  "integrated": false,
+  "status": "exact_recovered_file"
+}

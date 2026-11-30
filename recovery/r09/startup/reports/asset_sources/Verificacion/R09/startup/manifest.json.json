@@ -1,0 +1,12 @@
+{
+  "path": "asset_sources/Verificacion/R09/startup/manifest.json",
+  "bytes": 6463,
+  "expected_bytes": 6463,
+  "expected_sha256": "8118b07d1ffee450c79fd03682f9091da202ca47b8d1ea7a01d39e6205a1346f",
+  "actual_sha256": "8118b07d1ffee450c79fd03682f9091da202ca47b8d1ea7a01d39e6205a1346f",
+  "exact_match": true,
+  "origin": "transcribed_from_prior_tool_calls",
+  "integrated": false,
+  "status": "exact_recovered_file",
+  "notice": "Historical verification report transcribed exactly; source captures absent, checks not rerun"
+}

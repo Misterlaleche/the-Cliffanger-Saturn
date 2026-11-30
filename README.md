@@ -1,3 +1,5 @@
+> **Rama de recuperación:** la base ejecutable sigue siendo R08. El material R09 rescatado es parcial y no está integrado. Consulta [el estado y las instrucciones de relevo](recovery/README.md).
+
 # Edward Randy — geometría nativa sobre el motor compacto
 
 El estado actual se describe en [README_NATIVE_GEOMETRY.md](README_NATIVE_GEOMETRY.md).

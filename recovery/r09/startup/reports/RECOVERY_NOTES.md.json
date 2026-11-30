@@ -1,0 +1,12 @@
+{
+  "path": "RECOVERY_NOTES.md",
+  "bytes": 8316,
+  "expected_bytes": null,
+  "expected_sha256": null,
+  "actual_sha256": "0db05207b373934ca4ad2e327df6e9c53f778ec28c07107bb8c522edf1a8cde0",
+  "exact_match": null,
+  "origin": "transcribed_from_prior_tool_calls",
+  "integrated": false,
+  "status": "no_independent_historical_hash",
+  "transcription_kind": "New recovery instructions based on recorded tool results; not an earlier file"
+}

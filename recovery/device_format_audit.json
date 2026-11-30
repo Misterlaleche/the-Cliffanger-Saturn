@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "date": "2026-11-30",
+  "scope": "Format, packaging, embedded boot header and primary-source inspection; no MODE/SAROO physical test and no new performance claim.",
+  "effective_build": "R08",
+  "r09_recovered_or_validated_by_this_audit": false,
+  "input_archive": {
+    "name": "Cliffanger_R08_geometry_disc.zip",
+    "sha256": "27dd3ecd3c52a00199f6565afcc716a78a0fa54e00788fec73a4537e1454f0ce"
+  },
+  "files": {
+    "game.cue": {
+      "bytes": 576,
+      "sha256": "ac3eaafeeb313c9707baf0490ee9762300c2ec0a5429e2038d2fb300554104bb"
+    },
+    "game.elf": {
+      "bytes": 517764,
+      "sha256": "c37a8d16c8eb597d8f2fe71feee7585fd3e71a9a84aa789dd285146c17ba2fa7"
+    },
+    "game.bin": {
+      "bytes": 280753536,
+      "sha256": "d6c04a7e5a2e698df7fab969e56259abdcde81f06f7148920025427d4d3fb925"
+    }
+  },
+  "cue": {
+    "binary_file": "game.bin",
+    "file_type": "BINARY",
+    "tracks": [
+      {
+        "number": 1,
+        "mode": "MODE1/2352"
+      },
+      {
+        "number": 2,
+        "mode": "AUDIO"
+      },
+      {
+        "number": 3,
+        "mode": "AUDIO"
+      },
+      {
+        "number": 4,
+        "mode": "AUDIO"
+      },
+      {
+        "number": 5,
+        "mode": "AUDIO"
+      },
+      {
+        "number": 6,
+        "mode": "AUDIO"
+      },
+      {
+        "number": 7,
+        "mode": "AUDIO"
+      },
+      {
+        "number": 8,
+        "mode": "AUDIO"
+      },
+      {
+        "number": 9,
+        "mode": "AUDIO"
+      },
+      {
+        "number": 10,
+        "mode": "AUDIO"
+      },
+      {
+        "number": 11,
+        "mode": "AUDIO"
+      },
+      {
+        "number": 12,
+        "mode": "AUDIO"
+      },
+      {
+        "number": 13,
+        "mode": "AUDIO"
+      }
+    ],
+    "index01_file_sectors": [
+      0,
+      17331,
+      25071,
+      32361,
+      32772,
+      33254,
+      34694,
+      56337,
+      63162,
+      74021,
+      80300,
+      85696,
+      102042
+    ],
+    "raw_sector_bytes": 2352,
+    "total_raw_sectors": 119368,
+    "data_track_postgap_sectors": 150,
+    "first_audio_pregap_sectors": 150,
+    "modified": false
+  },
+  "embedded_ip": {
+    "hardware_id": "SEGA SEGASATURN ",
+    "maker": "JO-ENGINE",
+    "product_and_version": "ER-SAT-R07V0.070",
+    "date_and_disc": "20261129CD-1/1  ",
+    "regions": "JTUE",
+    "title": "THE CLIFFHANGER EDWARD RANDY R07",
+    "ip_size": 6144,
+    "program_load_address": "0x6004000",
+    "r07_metadata_inherited": true,
+    "external_ip_bin_required": false
+  },
+  "delivery": {
+    "same_bin_and_cue_for_both": true,
+    "mode_package_path": "Saturn/Cliffanger_R08/",
+    "mode_storage_path": "/Saturn/Cliffanger_R08/",
+    "saroo_package_path": "SAROO/ISO/Cliffanger_R08/",
+    "saroo_storage_path": "/SAROO/ISO/Cliffanger_R08/",
+    "payload_files": [
+      "game.bin",
+      "game.cue"
+    ],
+    "gap_patch_applied": false,
+    "game_code_modified": false,
+    "firmware_bundled_or_modified": false,
+    "per_game_config_or_delay_patch": false
+  },
+  "saroo_primary": {
+    "latest_official_release_observed": "v0.9",
+    "release_published_at": "2026-02-12T13:55:10Z",
+    "required_fpga_for_v09": "06",
+    "commit": "c31bf6192eff59533d7268dfdf6c791f11a1f7c9",
+    "cdimg_blob_sha": "2709a5fd4703f5cb5ad6fc9d0372aefcd4ba7f33",
+    "master_cdimg_same_blob_when_checked": true,
+    "pregap_postgap": "Recognized but ignored by parse_cue; INDEX01/file_offset and TOC-relative reads remain consistent.",
+    "urls": {
+      "repository": "https://github.com/tpunix/SAROO",
+      "release": "https://github.com/tpunix/SAROO/releases/tag/v0.9",
+      "cue_parser": "https://github.com/tpunix/SAROO/blob/c31bf6192eff59533d7268dfdf6c791f11a1f7c9/Firm_MCU/Saturn/cdimg.c",
+      "toc_and_reads": "https://github.com/tpunix/SAROO/blob/c31bf6192eff59533d7268dfdf6c791f11a1f7c9/Firm_MCU/Saturn/saturn_main.c",
+      "ip_loader": "https://github.com/tpunix/SAROO/blob/c31bf6192eff59533d7268dfdf6c791f11a1f7c9/Firm_Saturn/game_load.c",
+      "mcu_boot": "https://github.com/tpunix/SAROO/blob/c31bf6192eff59533d7268dfdf6c791f11a1f7c9/Firm_MCU/Main/main.c",
+      "config": "https://github.com/tpunix/SAROO/blob/c31bf6192eff59533d7268dfdf6c791f11a1f7c9/doc/saroocfg.txt"
+    }
+  },
+  "mode_primary": {
+    "manual": "https://downloads.terraonion.com/mode_manual.pdf",
+    "manual_mirror": "https://shop.terraonion.com/media/public/shop/products/manuals/mode_manual.pdf",
+    "pages": [
+      4,
+      23,
+      31
+    ],
+    "product": "https://shop.terraonion.com/shop/product/terraonion-mode-dreamcast-saturn-ode/view",
+    "firmware_version": "No publicly verified numeric minimum for this game; official manual directs registered users to the latest device firmware."
+  },
+  "conclusion": "One unchanged R08 BIN/CUE payload can be packaged for both documented formats. No proven game/image incompatibility requiring a patch was found. Actual boot, audio, all-stage behavior and performance on MODE/SAROO remain untested."
+}

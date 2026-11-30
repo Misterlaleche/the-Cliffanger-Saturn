@@ -1,0 +1,11 @@
+{
+  "path": "patches/INCOMPLETE_CAPTURE_AND_MAIN.txt",
+  "bytes": 3739,
+  "expected_bytes": null,
+  "expected_sha256": null,
+  "actual_sha256": "06ad09d68e586d92b65ee181906fb5ff8be0ff42d56d7b4ea203c64d7cbc8c0b",
+  "exact_match": null,
+  "origin": "transcribed_from_prior_tool_calls",
+  "integrated": false,
+  "status": "not_integrated_partial_context"
+}

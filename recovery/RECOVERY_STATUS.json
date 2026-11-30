@@ -1,0 +1,120 @@
+{
+  "schema": "cliffanger-recovery-handoff-v1",
+  "date": "2026-11-30",
+  "delivered_game_version": "R08",
+  "base_commit": "a687ad396d78c8fc5dd50f3ed2b84970feebbfcc",
+  "checkpoint_commit": "0e29cbf1e24d463e32306595a74fcca2b9defb83",
+  "r09_complete_source_recovered": false,
+  "r09_disc_recovered": false,
+  "r09_original_native_evidence_recovered": false,
+  "r09_current_build_performed": false,
+  "source_is_full_r08_tree": true,
+  "source_cache_exclusions": [
+    "**/__pycache__/**",
+    "**/*.pyc"
+  ],
+  "r08_overlay_pins_verified": 47,
+  "relocated_r08_build_passed": true,
+  "all_60_rebuilt_data_payloads_match_historical_r08": true,
+  "native_runner_prepare_only_passed": true,
+  "new_native_game_execution": false,
+  "physical_mode_tested": false,
+  "physical_saroo_tested": false,
+  "startup_exact_recovered_files": 11,
+  "startup_remaining_missing_files": [
+    {
+      "path": "project/cd/INTRO.BIN",
+      "expected_bytes": 614496,
+      "expected_sha256": "ba148c94673bd1649dc248475c19f6e9c40609ce5bd1a361a2bc40af68f23a8b",
+      "actual_sha256": null,
+      "exact_match": null,
+      "recovered": false
+    },
+    {
+      "path": "project/tracks/13_0F_INTRO.wav",
+      "expected_bytes": 4181900,
+      "expected_sha256": "48b5c83d3defaf2ce05beaf2e3521ad662a592e2132103822605bb09eefa1767",
+      "actual_sha256": null,
+      "exact_match": null,
+      "recovered": false
+    },
+    {
+      "path": "asset_sources/Verificacion/R09/startup/source/startup_states.bin.xz",
+      "expected_bytes": 99728,
+      "expected_sha256": "084a7f4c786fd61747a7c7973459408616ffa63692da39eb8760b902a935970a",
+      "actual_sha256": null,
+      "exact_match": null,
+      "recovered": false
+    },
+    {
+      "path": "asset_sources/Verificacion/R09/startup/source/raster_states.bin.xz",
+      "expected_bytes": 6196,
+      "expected_sha256": "f253cf4cdc7aed74928e31dd0feb751fe175ff8dcb71d9427a5ba1d1ae7ec59d",
+      "actual_sha256": null,
+      "exact_match": null,
+      "recovered": false
+    },
+    {
+      "path": "asset_sources/Verificacion/R09/startup/source/reference_rgb32.bin.xz",
+      "expected_bytes": 2291748,
+      "expected_sha256": "d94b7b03896ecfd14cd1f4f6fd1d3ff6124f55d6ed92c335795154b29ed35824",
+      "actual_sha256": null,
+      "exact_match": null,
+      "recovered": false
+    },
+    {
+      "path": "evidence/r09_startup/original_entrance_audio.wav",
+      "expected_bytes": 7366508,
+      "expected_sha256": "d89c52d8611bd5df245a69c7c92718a03835eee72821447ccc9290651e3ccf5c",
+      "actual_sha256": null,
+      "exact_match": null,
+      "recovered": false
+    },
+    {
+      "path": "asset_sources/Verificacion/R09/startup/source/capture_states_used.lua",
+      "expected_bytes": 3026,
+      "expected_sha256": "196be295b7f2d6820b6aa00104bdaf60b2bf48c3eeb08c42f0e70bb0e526b0dc",
+      "actual_sha256": null,
+      "exact_match": null,
+      "recovered": false
+    },
+    {
+      "path": "asset_sources/Verificacion/R09/startup/source/capture_reference_used.lua",
+      "expected_bytes": 381,
+      "expected_sha256": "211a84f5f80c996136483b307aa84b7a1d5e6c28d0d5ed609834b27671dbf4a0",
+      "actual_sha256": null,
+      "exact_match": null,
+      "recovered": false
+    },
+    {
+      "path": "asset_sources/Verificacion/R09/startup/source/capture_raster_used.lua",
+      "expected_bytes": 1953,
+      "expected_sha256": "029da01d87ff9dc186ef8c61f623ae5a635fe5edb54b7e44d2a155e9910ce216",
+      "actual_sha256": null,
+      "exact_match": null,
+      "recovered": false
+    },
+    {
+      "path": "asset_sources/Verificacion/R09/startup/source/timing.tsv",
+      "expected_bytes": 60498,
+      "expected_sha256": "6b03aac8f2f2eb3d9e1a3009f72715906e5f839d4202a0b251ee78edb9f7b3d9",
+      "actual_sha256": null,
+      "exact_match": null,
+      "recovered": false
+    },
+    {
+      "path": "asset_sources/Verificacion/R09/startup/source/raster.tsv",
+      "expected_bytes": 436,
+      "expected_sha256": "7cea7fe9968cea0f0859eb1a125a583e209063861b7d17107115005735e74016",
+      "actual_sha256": null,
+      "exact_match": null,
+      "recovered": false
+    }
+  ],
+  "graphics_inventory": "recovery_r09/graphics/RECOVERY_SHA256.json",
+  "startup_inventory": "recovery_r09/startup/recovery_manifest.json",
+  "r08_bin_sha256": "d6c04a7e5a2e698df7fab969e56259abdcde81f06f7148920025427d4d3fb925",
+  "r08_cue_sha256": "ac3eaafeeb313c9707baf0490ee9762300c2ec0a5429e2038d2fb300554104bb",
+  "new_portability_evidence": "validation/rebuild_portability.json",
+  "historical_evidence_notice": "Prior R09 results describe the lost build; they are not transferred to R08 or to partial recovered files."
+}

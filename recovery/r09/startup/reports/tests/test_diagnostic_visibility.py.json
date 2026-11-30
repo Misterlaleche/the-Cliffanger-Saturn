@@ -1,0 +1,11 @@
+{
+  "path": "tests/test_diagnostic_visibility.py",
+  "bytes": 7116,
+  "expected_bytes": 7116,
+  "expected_sha256": "c769230e50547f915cf2bb3f31adc74251e03d6da877a404df8edee1e85664a2",
+  "actual_sha256": "c769230e50547f915cf2bb3f31adc74251e03d6da877a404df8edee1e85664a2",
+  "exact_match": true,
+  "origin": "transcribed_from_prior_tool_calls",
+  "integrated": false,
+  "status": "exact_recovered_file"
+}

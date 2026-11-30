@@ -1,0 +1,11 @@
+{
+  "path": "asset_sources/Verificacion/R09/startup/source/capture_audio_used.lua",
+  "bytes": 495,
+  "expected_bytes": 495,
+  "expected_sha256": "7c534d3e18522067ba60303a76853ffa0255f06196f020b851420540da2dbbcf",
+  "actual_sha256": "7c534d3e18522067ba60303a76853ffa0255f06196f020b851420540da2dbbcf",
+  "exact_match": true,
+  "origin": "transcribed_from_prior_tool_calls",
+  "integrated": false,
+  "status": "exact_recovered_file"
+}

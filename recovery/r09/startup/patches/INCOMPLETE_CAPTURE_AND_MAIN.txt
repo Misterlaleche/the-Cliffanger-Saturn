@@ -1,0 +1,66 @@
+RECUPERACION PARCIAL. NO INTEGRADO. NO ES UN SCRIPT EJECUTABLE.
+
+Los siguientes fragmentos y contratos sobreviven en llamadas previas o en sus
+resúmenes. No se ha inventado el cuerpo faltante de ningún archivo.
+
+capture_reference_used.lua (cuerpo completo perdido):
+La llamada correcta conserva solo el primer retorno:
+    local pixels=screen:pixels(); dump:write(pixels)
+No usar dump:write(screen:pixels()), porque añade también los retornos ancho
+y alto como los seis bytes ASCII 256240 a cada cuadro. La referencia histórica
+corregida se repitió desde reset y coincidió. Son 2433 cuadros de 256x240,
+uint32 RGB888 little-endian. El generador omite callback1 y compara callback2
+con el estado1; necesita la paleta del siguiente estado observado.
+
+capture_raster_used.lua (cuerpo completo perdido):
+    local dots=math.floor(103024-screen:time_until_pos(0,0)*6000000+0.5)%103024
+    local vpos,hpos=dots//376,dots%376
+MAME Lua no exponía screen:vpos()/hpos() en esta versión. Se observaba memoria
+ANTES de la primera escritura de control por scanline visible. El driver
+cninja_pf_control_w llama update_partial(vpos) antes de escribir el control.
+Registro: >4I (estado, screen_frame, vpos, hpos), seguido de34848 bytes de
+estado >u2. screen_frame=estado-1. Línea visible raw8..247. El generador usa
+end=min(240,last-7), porque update_partial incluye la línea actual.
+Se observaron27 registros, en estados:
+371,372,629,630,631,868,963,1564,1786,2009,2168,2343.
+En estado629 los latches raw8,47,85,124,174,213 conservan la tabla de récords
+en las primeras78 líneas visibles. No eliminar este caso para forzar igualdad.
+
+capture_states_used.lua (cuerpo completo perdido):
+2432 registros de17424 palabras big-endian (34848 bytes). La disposición
+que consume build_startup.py es:
+  0..15: controles (2x8)
+  16..1039: sprites (256x4)
+  1040..9231: cuatro mapas de2048 palabras
+  9232..13327: cuatro tablas de filas de1024 palabras
+  13328..17423: paleta de4096 palabras
+No hay inputs, escrituras, carga de save-state ni frame skipping.
+El script R08 project/tools/presentation/capture_title.lua sigue disponible
+como referencia de direcciones/lectura. No es el script R09 perdido.
+
+main.c (no se conserva el archivo final completo):
+Añadir #include "startup.h" y agregar INTRO al final de Screen, valor7.
+Bloque literal de arranque conservado:
+    jo_core_init(...); video_menu();
+    if(!load_title_art() || !audio_load_file("INTROFX.BIN") || !load_startup_art())
+        enter(ERROR_SCREEN);
+    else enter(INTRO);
+Los puntos suspensivos son deliberados: no es una sustitución íntegra.
+En INTRO, Start libera startup antes de title_again(SELECT). Fin natural
+libera antes de title_again(TITLE). Error libera, detiene audio y abre ERROR
+tras video_menu(). SELECT es menú Comenzar partida/Opciones.
+En STARTING, dibujar CARGANDO solo en retornos que siguen en STARTING, nunca
+antes del video_world que entra a PLAY en el mismo callback.
+F1->F2 usa audio_stop();video_bank_begin();assets_release_phase(); y llama
+video_menu() antes de ERROR cuando falla carga/instalación F2.
+Los diagnósticos bajo ER_FLOW_DIAGNOSTICS añadían video_diagnostic_reset()
+después de er_perf_reset con Y; izquierda/derecha llamaban
+video_diagnostic_page(-1/+1) antes de draw_diagnostics.
+
+diagnostic_visibility.patch:
+Es el delta literal posterior, sin integrar. Requiere el render.c R09 anterior
+a sombras, SHA cb34b7cdf3a8c12652370c715c6deaae37df110171b97731c12e289a7efff244.
+El resultado histórico esperado es
+b4c7511d64fb7cbb1680fe48e1f942210bb8d692626014175e9f080516bed3d9 (43876 bytes).
+Ese render.c completo NO se ha reconstruido aquí. Los cambios previos de
+barreras, draw_startup_art y diagnósticos son dependencias independientes.

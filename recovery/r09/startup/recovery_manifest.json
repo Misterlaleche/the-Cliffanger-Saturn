@@ -1,0 +1,283 @@
+{
+  "schema": 1,
+  "scope": "Startup R09 recovery, kept outside source; no R09 compilation or integration",
+  "r09_compiled": false,
+  "r09_native_verification_performed": false,
+  "source_tree_modified": false,
+  "files": [
+    {
+      "path": "RECOVERY_NOTES.md",
+      "bytes": 8316,
+      "expected_bytes": null,
+      "expected_sha256": null,
+      "actual_sha256": "0db05207b373934ca4ad2e327df6e9c53f778ec28c07107bb8c522edf1a8cde0",
+      "exact_match": null,
+      "origin": "transcribed_from_prior_tool_calls",
+      "integrated": false,
+      "status": "no_independent_historical_hash",
+      "transcription_kind": "New recovery instructions based on recorded tool results; not an earlier file"
+    },
+    {
+      "path": "asset_sources/Verificacion/R09/startup/manifest.json",
+      "bytes": 6463,
+      "expected_bytes": 6463,
+      "expected_sha256": "8118b07d1ffee450c79fd03682f9091da202ca47b8d1ea7a01d39e6205a1346f",
+      "actual_sha256": "8118b07d1ffee450c79fd03682f9091da202ca47b8d1ea7a01d39e6205a1346f",
+      "exact_match": true,
+      "origin": "transcribed_from_prior_tool_calls",
+      "integrated": false,
+      "status": "exact_recovered_file",
+      "notice": "Historical verification report transcribed exactly; source captures absent, checks not rerun"
+    },
+    {
+      "path": "asset_sources/Verificacion/R09/startup/source/capture_audio_used.lua",
+      "bytes": 495,
+      "expected_bytes": 495,
+      "expected_sha256": "7c534d3e18522067ba60303a76853ffa0255f06196f020b851420540da2dbbcf",
+      "actual_sha256": "7c534d3e18522067ba60303a76853ffa0255f06196f020b851420540da2dbbcf",
+      "exact_match": true,
+      "origin": "transcribed_from_prior_tool_calls",
+      "integrated": false,
+      "status": "exact_recovered_file"
+    },
+    {
+      "path": "asset_sources/Verificacion/R09/startup/source/commands.tsv",
+      "bytes": 523,
+      "expected_bytes": 523,
+      "expected_sha256": "396173e4a8cff1e1998e4438a0a5b3d938180b1d5321d5561873915cfcad7298",
+      "actual_sha256": "396173e4a8cff1e1998e4438a0a5b3d938180b1d5321d5561873915cfcad7298",
+      "exact_match": true,
+      "origin": "transcribed_from_prior_tool_calls",
+      "integrated": false,
+      "status": "exact_recovered_file"
+    },
+    {
+      "path": "asset_sources/Verificacion/R09/startup/source/provenance.json",
+      "bytes": 3078,
+      "expected_bytes": 3078,
+      "expected_sha256": "5f94bc46f96e4f66b45b4f0bba5ce5eb9da33968a9db09f795ee2033994954a4",
+      "actual_sha256": "5f94bc46f96e4f66b45b4f0bba5ce5eb9da33968a9db09f795ee2033994954a4",
+      "exact_match": true,
+      "origin": "transcribed_from_prior_tool_calls",
+      "integrated": false,
+      "status": "exact_recovered_file",
+      "notice": "Independent hash from original file_inventory.json retained in root conversation; verified during final packaging."
+    },
+    {
+      "path": "evidence/r09_startup/introfx_recovery.json",
+      "bytes": 996,
+      "expected_bytes": null,
+      "expected_sha256": null,
+      "actual_sha256": "1793297c0ef58b74d6475c130a31e3f2d1e87981ad6abb21084ad0489b475c0a",
+      "exact_match": null,
+      "origin": "regenerated_from_verified_R08_inputs",
+      "integrated": false,
+      "status": "no_independent_historical_hash"
+    },
+    {
+      "path": "patches/INCOMPLETE_CAPTURE_AND_MAIN.txt",
+      "bytes": 3739,
+      "expected_bytes": null,
+      "expected_sha256": null,
+      "actual_sha256": "06ad09d68e586d92b65ee181906fb5ff8be0ff42d56d7b4ea203c64d7cbc8c0b",
+      "exact_match": null,
+      "origin": "transcribed_from_prior_tool_calls",
+      "integrated": false,
+      "status": "not_integrated_partial_context"
+    },
+    {
+      "path": "patches/diagnostic_visibility.patch",
+      "bytes": 5845,
+      "expected_bytes": null,
+      "expected_sha256": null,
+      "actual_sha256": "7b62332e904793b2f1fe7f8f523c3be2861afd7937f96d2e59b87a64ab31318f",
+      "exact_match": null,
+      "origin": "transcribed_from_prior_tool_calls",
+      "integrated": false,
+      "status": "not_integrated_partial_context"
+    },
+    {
+      "path": "project/cd/INTROFX.BIN",
+      "bytes": 9260,
+      "expected_bytes": 9260,
+      "expected_sha256": "2931a163c056075425272fb05ff359148886ec03f05cc37d039616d9ce540eb0",
+      "actual_sha256": "2931a163c056075425272fb05ff359148886ec03f05cc37d039616d9ce540eb0",
+      "exact_match": true,
+      "origin": "regenerated_from_verified_R08_inputs",
+      "integrated": false,
+      "status": "exact_recovered_file"
+    },
+    {
+      "path": "project/startup.c",
+      "bytes": 8203,
+      "expected_bytes": 8203,
+      "expected_sha256": "cb2532f905b3f9e5586bccca055dfd9b6cd039313d3860a80e8eef9a107b2abe",
+      "actual_sha256": "cb2532f905b3f9e5586bccca055dfd9b6cd039313d3860a80e8eef9a107b2abe",
+      "exact_match": true,
+      "origin": "transcribed_from_prior_tool_calls",
+      "integrated": false,
+      "status": "exact_recovered_file"
+    },
+    {
+      "path": "project/startup.h",
+      "bytes": 1556,
+      "expected_bytes": 1556,
+      "expected_sha256": "ab9643ba2ec5101480dd656d3b860686d49276784815215371afa6eab2b2f3fc",
+      "actual_sha256": "ab9643ba2ec5101480dd656d3b860686d49276784815215371afa6eab2b2f3fc",
+      "exact_match": true,
+      "origin": "transcribed_from_prior_tool_calls",
+      "integrated": false,
+      "status": "exact_recovered_file"
+    },
+    {
+      "path": "project/startup_assets.json",
+      "bytes": 3100,
+      "expected_bytes": 3100,
+      "expected_sha256": "ad56e318870af41ac60d311174eb06baf302703a284b0601c98288916bd28e3b",
+      "actual_sha256": "ad56e318870af41ac60d311174eb06baf302703a284b0601c98288916bd28e3b",
+      "exact_match": true,
+      "origin": "transcribed_from_prior_tool_calls",
+      "integrated": false,
+      "status": "exact_recovered_file",
+      "notice": "Historical pins; two required resources still absent, not a passing build gate"
+    },
+    {
+      "path": "project/tools/presentation/build_startup.py",
+      "bytes": 22279,
+      "expected_bytes": 22279,
+      "expected_sha256": "2677278317d34d5fb6db84769329df6ac9a50442e1d3c834a08536e3b15cbb77",
+      "actual_sha256": "2677278317d34d5fb6db84769329df6ac9a50442e1d3c834a08536e3b15cbb77",
+      "exact_match": true,
+      "origin": "transcribed_from_prior_tool_calls",
+      "integrated": false,
+      "status": "exact_recovered_file"
+    },
+    {
+      "path": "tests/test_diagnostic_visibility.py",
+      "bytes": 7116,
+      "expected_bytes": 7116,
+      "expected_sha256": "c769230e50547f915cf2bb3f31adc74251e03d6da877a404df8edee1e85664a2",
+      "actual_sha256": "c769230e50547f915cf2bb3f31adc74251e03d6da877a404df8edee1e85664a2",
+      "exact_match": true,
+      "origin": "transcribed_from_prior_tool_calls",
+      "integrated": false,
+      "status": "exact_recovered_file"
+    },
+    {
+      "path": "tests/test_startup_presentation.py",
+      "bytes": 14815,
+      "expected_bytes": 14815,
+      "expected_sha256": "2199b205cd6c3a60965a468f07953849e33777a44dfe39d3ee29364e6ff2b756",
+      "actual_sha256": "2199b205cd6c3a60965a468f07953849e33777a44dfe39d3ee29364e6ff2b756",
+      "exact_match": true,
+      "origin": "transcribed_from_prior_tool_calls",
+      "integrated": false,
+      "status": "exact_recovered_file"
+    }
+  ],
+  "exact_recovered_files": 11,
+  "missing_files": [
+    {
+      "path": "project/cd/INTRO.BIN",
+      "expected_bytes": 614496,
+      "expected_sha256": "ba148c94673bd1649dc248475c19f6e9c40609ce5bd1a361a2bc40af68f23a8b",
+      "actual_sha256": null,
+      "exact_match": null,
+      "recovered": false
+    },
+    {
+      "path": "project/tracks/13_0F_INTRO.wav",
+      "expected_bytes": 4181900,
+      "expected_sha256": "48b5c83d3defaf2ce05beaf2e3521ad662a592e2132103822605bb09eefa1767",
+      "actual_sha256": null,
+      "exact_match": null,
+      "recovered": false
+    },
+    {
+      "path": "asset_sources/Verificacion/R09/startup/source/startup_states.bin.xz",
+      "expected_bytes": 99728,
+      "expected_sha256": "084a7f4c786fd61747a7c7973459408616ffa63692da39eb8760b902a935970a",
+      "actual_sha256": null,
+      "exact_match": null,
+      "recovered": false
+    },
+    {
+      "path": "asset_sources/Verificacion/R09/startup/source/raster_states.bin.xz",
+      "expected_bytes": 6196,
+      "expected_sha256": "f253cf4cdc7aed74928e31dd0feb751fe175ff8dcb71d9427a5ba1d1ae7ec59d",
+      "actual_sha256": null,
+      "exact_match": null,
+      "recovered": false
+    },
+    {
+      "path": "asset_sources/Verificacion/R09/startup/source/reference_rgb32.bin.xz",
+      "expected_bytes": 2291748,
+      "expected_sha256": "d94b7b03896ecfd14cd1f4f6fd1d3ff6124f55d6ed92c335795154b29ed35824",
+      "actual_sha256": null,
+      "exact_match": null,
+      "recovered": false
+    },
+    {
+      "path": "evidence/r09_startup/original_entrance_audio.wav",
+      "expected_bytes": 7366508,
+      "expected_sha256": "d89c52d8611bd5df245a69c7c92718a03835eee72821447ccc9290651e3ccf5c",
+      "actual_sha256": null,
+      "exact_match": null,
+      "recovered": false
+    },
+    {
+      "path": "asset_sources/Verificacion/R09/startup/source/capture_states_used.lua",
+      "expected_bytes": 3026,
+      "expected_sha256": "196be295b7f2d6820b6aa00104bdaf60b2bf48c3eeb08c42f0e70bb0e526b0dc",
+      "actual_sha256": null,
+      "exact_match": null,
+      "recovered": false
+    },
+    {
+      "path": "asset_sources/Verificacion/R09/startup/source/capture_reference_used.lua",
+      "expected_bytes": 381,
+      "expected_sha256": "211a84f5f80c996136483b307aa84b7a1d5e6c28d0d5ed609834b27671dbf4a0",
+      "actual_sha256": null,
+      "exact_match": null,
+      "recovered": false
+    },
+    {
+      "path": "asset_sources/Verificacion/R09/startup/source/capture_raster_used.lua",
+      "expected_bytes": 1953,
+      "expected_sha256": "029da01d87ff9dc186ef8c61f623ae5a635fe5edb54b7e44d2a155e9910ce216",
+      "actual_sha256": null,
+      "exact_match": null,
+      "recovered": false
+    },
+    {
+      "path": "asset_sources/Verificacion/R09/startup/source/timing.tsv",
+      "expected_bytes": 60498,
+      "expected_sha256": "6b03aac8f2f2eb3d9e1a3009f72715906e5f839d4202a0b251ee78edb9f7b3d9",
+      "actual_sha256": null,
+      "exact_match": null,
+      "recovered": false
+    },
+    {
+      "path": "asset_sources/Verificacion/R09/startup/source/raster.tsv",
+      "expected_bytes": 436,
+      "expected_sha256": "7cea7fe9968cea0f0859eb1a125a583e209063861b7d17107115005735e74016",
+      "actual_sha256": null,
+      "exact_match": null,
+      "recovered": false
+    }
+  ],
+  "search": {
+    "roots": [
+      "/workspace/scratch/df75d7a58fde",
+      "/workspace/scratch/8193d2d3004a",
+      "/workspace/scratch/5ff592c17efa"
+    ],
+    "filesystem_paths": 89241,
+    "archives_named_entries_checked": 21,
+    "zip_matching_size_members_hashed": 3,
+    "git_blobs_inspected": 2080,
+    "unreachable_commits_checked": 12,
+    "r09_opening_resources_found_in_search": 0,
+    "remote_search_performed": false
+  }
+}

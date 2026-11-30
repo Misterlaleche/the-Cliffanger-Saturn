@@ -1,0 +1,11 @@
+{
+  "path": "project/startup.c",
+  "bytes": 8203,
+  "expected_bytes": 8203,
+  "expected_sha256": "cb2532f905b3f9e5586bccca055dfd9b6cd039313d3860a80e8eef9a107b2abe",
+  "actual_sha256": "cb2532f905b3f9e5586bccca055dfd9b6cd039313d3860a80e8eef9a107b2abe",
+  "exact_match": true,
+  "origin": "transcribed_from_prior_tool_calls",
+  "integrated": false,
+  "status": "exact_recovered_file"
+}

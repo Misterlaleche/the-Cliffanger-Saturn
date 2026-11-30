@@ -1,0 +1,11 @@
+{
+  "path": "patches/diagnostic_visibility.patch",
+  "bytes": 5845,
+  "expected_bytes": null,
+  "expected_sha256": null,
+  "actual_sha256": "7b62332e904793b2f1fe7f8f523c3be2861afd7937f96d2e59b87a64ab31318f",
+  "exact_match": null,
+  "origin": "transcribed_from_prior_tool_calls",
+  "integrated": false,
+  "status": "not_integrated_partial_context"
+}

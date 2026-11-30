@@ -1,0 +1,11 @@
+{
+  "path": "project/startup.h",
+  "bytes": 1556,
+  "expected_bytes": 1556,
+  "expected_sha256": "ab9643ba2ec5101480dd656d3b860686d49276784815215371afa6eab2b2f3fc",
+  "actual_sha256": "ab9643ba2ec5101480dd656d3b860686d49276784815215371afa6eab2b2f3fc",
+  "exact_match": true,
+  "origin": "transcribed_from_prior_tool_calls",
+  "integrated": false,
+  "status": "exact_recovered_file"
+}

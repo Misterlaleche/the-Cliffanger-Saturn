@@ -1,0 +1,11 @@
+{
+  "path": "project/cd/INTROFX.BIN",
+  "bytes": 9260,
+  "expected_bytes": 9260,
+  "expected_sha256": "2931a163c056075425272fb05ff359148886ec03f05cc37d039616d9ce540eb0",
+  "actual_sha256": "2931a163c056075425272fb05ff359148886ec03f05cc37d039616d9ce540eb0",
+  "exact_match": true,
+  "origin": "regenerated_from_verified_R08_inputs",
+  "integrated": false,
+  "status": "exact_recovered_file"
+}

@@ -1,0 +1,11 @@
+{
+  "path": "tests/test_startup_presentation.py",
+  "bytes": 14815,
+  "expected_bytes": 14815,
+  "expected_sha256": "2199b205cd6c3a60965a468f07953849e33777a44dfe39d3ee29364e6ff2b756",
+  "actual_sha256": "2199b205cd6c3a60965a468f07953849e33777a44dfe39d3ee29364e6ff2b756",
+  "exact_match": true,
+  "origin": "transcribed_from_prior_tool_calls",
+  "integrated": false,
+  "status": "exact_recovered_file"
+}

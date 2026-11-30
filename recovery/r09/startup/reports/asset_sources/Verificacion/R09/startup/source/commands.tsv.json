@@ -1,0 +1,11 @@
+{
+  "path": "asset_sources/Verificacion/R09/startup/source/commands.tsv",
+  "bytes": 523,
+  "expected_bytes": 523,
+  "expected_sha256": "396173e4a8cff1e1998e4438a0a5b3d938180b1d5321d5561873915cfcad7298",
+  "actual_sha256": "396173e4a8cff1e1998e4438a0a5b3d938180b1d5321d5561873915cfcad7298",
+  "exact_match": true,
+  "origin": "transcribed_from_prior_tool_calls",
+  "integrated": false,
+  "status": "exact_recovered_file"
+}

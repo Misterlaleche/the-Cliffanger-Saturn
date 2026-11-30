@@ -1,0 +1,179 @@
+--- a/project/render.c
++++ b/project/render.c
+@@ -113,7 +113,16 @@
+ static unsigned int shown_palette;
+ static bool dirty,mirror,train;
+ static volatile bool menu=true,bank_hidden;
++static volatile bool menu_frame_ready;
++static volatile unsigned int menu_frame_tag;
+ static void install_bank_layout(void);
++static void hide_picture(void)
++{
++ /* Stop VBlank from restoring a prior world while its banks are replaced.
++    Sprite priority zero also hides the old HUD and mixed RGB menu pixels. */
++ menu=true;menu_frame_ready=false;bank_hidden=true;
++ JO_VDP2_BGON=0;JO_VDP2_PRISA=JO_VDP2_PRISB=0;
++}
+ void video_train(bool enabled){train=enabled;}
+ static void release_foreground(void) __attribute__((noinline,optimize("Os")));
+ static void release_foreground(void)
+@@ -310,6 +319,15 @@
+  }
+  dirty=false;
+ }
++static void menu_image_emitted(void)
++{
++ if(menu && bank_hidden && !menu_frame_ready){
++  /* Latch the first actual menu image, not each later frame built while
++     VDP1 is still drawing. Its full tag survives the four-View wrap. */
++  menu_frame_tag=__jo_vdp1_frame_tag();
++  __asm__ volatile("" ::: "memory");menu_frame_ready=true;
++ }
++}
+ static void piece(int x,int y,unsigned int width,unsigned int height,unsigned int source,unsigned int color,unsigned int flip,unsigned int pmod)
+ {
+  if(x>=320 || y>=240 || x+(int)width<=0 || y+(int)height<=0)return;
+@@ -325,6 +343,7 @@
+       eight-pixel title columns may span more than one vertical piece. */
+    c->srca=source+(pmod==JO_VDP1_COLOR_MODE_RGB?((offset*width)>>2):((offset*width)>>4));
+    c->size=((width/8)<<8)|h;c->xa=x;c->ya=top;
++   menu_image_emitted();
+   }
+   offset+=h;
+  }
+@@ -483,8 +502,7 @@
+ {
+  /* VBlank can interrupt lengthy CD reads. Prevent both old maps and
+     old VDP1 commands from becoming visible with the replacement bank. */
+- menu=true;bank_hidden=true;
+- JO_VDP2_BGON=0;JO_VDP2_PRISA=JO_VDP2_PRISB=0;
++ hide_picture();
+  if(flame_views)release_foreground();
+ }
+ static void install_bank_layout(void)
+@@ -500,12 +518,12 @@
+ }
+ void video_reset(void)
+ {
+- bank_hidden=false;
++ hide_picture();
+  if(frame_state)frame_state->valid=0;
+  map_dirty[0][0]=map_dirty[0][1]=~0u;
+  hud_count=0;jo_memset(hud_row_counts,0,sizeof(hud_row_counts));
+  displayed_tick=0;presented_states=omitted_states=0;
+- ++pal_generation;shown_palette=pal_generation-1;jo_memset(views,0,sizeof(views));assets_reset_video();dirty=true;menu=false;layout();
++ ++pal_generation;shown_palette=pal_generation-1;jo_memset(views,0,sizeof(views));assets_reset_video();dirty=true;layout();menu=false;
+  diagnostic_panel=0;
+  er_perf_reset(video_clock,board.ticks,presented_states,jo_get_ticks());
+ }
+@@ -588,7 +606,14 @@
+   for(unsigned int i=1;i<16;i++)p[DIAGNOSTIC_PALETTE+i]=er_color_soft_contrast(0x7fff);
+   return;
+  }
+- unsigned int tag;if(menu || !__jo_vdp1_displayed_frame_changed(&tag))return;
++ unsigned int tag;if(!__jo_vdp1_displayed_frame_changed(&tag))return;
++ if(menu){
++  if(bank_hidden && menu_frame_ready && tag==menu_frame_tag){
++   JO_VDP2_PRISA=JO_VDP2_PRISB=0x0606;
++   bank_hidden=false;menu_frame_ready=false;
++  }
++  return;
++ }
+  View *v=&views[tag&3];if(!v->valid)return;
+  commit_foreground(v);
+  if(v->source_tick!=displayed_tick){
+@@ -634,10 +659,10 @@
+ }
+ void video_menu(void)
+ {
+- menu=true;bank_hidden=false;
++ hide_picture();
+  /* VBlank returns while menu is set, before it can consume this cache. */
+  release_foreground();
+- JO_VDP2_BGON=0;JO_VDP2_SPCTL=0x20;JO_VDP2_PRISA=0x0606;JO_VDP2_PRISB=0x0606;
++ JO_VDP2_SPCTL=0x20;
+  volatile unsigned short *p=(volatile unsigned short *)JO_VDP2_CRAM;
+  for(unsigned i=0;i<8;i++){
+   unsigned l=i==1?3:i==0?0:17+2*i;
+@@ -689,9 +714,36 @@
+         ER_PRESENTATION_VRAM/8+c[i].srca,ER_PRESENTATION_PALETTE+c[i].palette*16u,
+         c[i].flip,JO_VDP1_COLOR_MODE_16_BANK);
+ }
++void draw_startup_art(const ErPresentationCommand *slots,unsigned count,
++                     const unsigned short *lookup,unsigned short background)
++ __attribute__((noinline,noclone,optimize("Os")));
++void draw_startup_art(const ErPresentationCommand *slots,unsigned count,
++                     const unsigned short *lookup,unsigned short background)
++{
++ jo_vdp1_command *c=__jo_vdp1_add_command(0);if(!c)return;
++ jo_memset(c,0,sizeof(*c));c->ctrl=8;
++ c->xa=32;c->xc=287;c->yc=239;
++ c=__jo_vdp1_add_command(0);if(!c)return;
++ jo_memset(c,0,sizeof(*c));c->ctrl=4;c->pmod=0xc0;
++ c->colr=er_color_soft_contrast(background)|0x8000u;
++ c->xa=c->xd=32;c->xb=c->xc=287;c->yc=c->yd=239;
++ /* Empty/fading opening frames still own a complete background image. */
++ menu_image_emitted();
++ for(unsigned i=0;i<count;i++){
++  const ErPresentationCommand *s=slots+i;if(!s->size)continue;
++  /* PMOD8 uses16-color VDP1 lookup words. Palette bytes are immutable in
++     their captured bank, so no CRAM update races a pending opening frame. */
++  piece(s->x,s->y,(s->size>>8)*8u,s->size&255u,s->srca,
++        lookup[s->palette],s->flip,8u|0x400u);
++ }
++ /* Later menu prompts retain the ordinary320px user window. */
++ c=__jo_vdp1_add_command(0);if(!c)return;
++ jo_memset(c,0,sizeof(*c));c->ctrl=8;c->xc=319;c->yc=239;
++}
+ void draw_ui(int x,int y,const char *s,int col)
+ {
+- for(;*s;s++,x+=8)if(*s>32 && *s<127)piece(x,y,8,8,0x6d00+(*s-32)*4,col*16,0,JO_VDP1_COLOR_MODE_16_BANK);
++ /* The identical low-VRAM font survives every menu/startup/game bank swap. */
++ for(;*s;s++,x+=8)if(*s>32 && *s<127)piece(x,y,8,8,DIAGNOSTIC_FONT/8+(*s-32)*4,col*16,0,JO_VDP1_COLOR_MODE_16_BANK);
+ }
+ void draw_ui_centered(int y,const char *s,int col){draw_ui(er_ui_center_x(s),y,s,col);}
+ void video_diagnostics(bool enabled)
+--- a/project/render.h
++++ b/project/render.h
+@@ -2,6 +2,7 @@
+ #define ED_RENDER_H
+ #include <jo/jo.h>
+ #include "logic/raster.h"
++#include "presentation.h"
+ typedef struct {
+  unsigned short ctrl[2][8],map[4][2048],row[4][1024],display[1024];
+  unsigned int ticks,map_dirty[4][2],pal_generation;
+@@ -24,12 +25,20 @@
+ void video_menu(void);
+ void draw_ui(int x,int y,const char *text,int color);
+ void draw_title(unsigned int vblanks);
++/* Startup x coordinates already include the native picture's32px margin.
++   Each palette entry is an immutable VDP1 lookup-table address in8-byte units. */
++void draw_startup_art(const ErPresentationCommand *slots,unsigned count,
++                     const unsigned short *lookup,unsigned short background);
+ void draw_ui_centered(int y,const char *text,int color);
+ bool load_title_art(void);
+ void video_train(bool enabled);
+ void video_bank_begin(void);
+ bool video_phase(unsigned int phase);
+ void video_diagnostics(bool enabled);
++#ifdef ER_FLOW_DIAGNOSTICS
++void video_diagnostic_page(int direction);
++void video_diagnostic_reset(void);
++#endif
+ void draw_diagnostics(void);
+ extern volatile unsigned int video_clock, presented_states, diagnostic_panel;
+ #endif
+--- a/tests/test_viewport.py
++++ b/tests/test_viewport.py
+@@ -29,8 +29,8 @@
+ #include <string.h>
+ #include "phase34_graphics.h"
+ static unsigned video_clock,diagnostic_panel,displayed_tick,presented_states,omitted_states,shown_palette;
+-static unsigned game_phase;
+-static bool menu,train,bank_hidden;
++static unsigned game_phase,menu_frame_tag;
++static bool menu,train,bank_hidden,menu_frame_ready;
+ static unsigned char vram[8192];
+ static unsigned short test_cram[2048];
+ #define JO_VDP2_CRAM test_cram

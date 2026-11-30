@@ -1,0 +1,282 @@
+{
+  "format": "EIN1",
+  "version": 1,
+  "first_state": 1,
+  "last_state": 2431,
+  "ticks": 2431,
+  "first_render_callback": 2,
+  "last_render_callback": 2432,
+  "handoff_title_first_state": 2432,
+  "source_handoff_has_no_duplicate_state": true,
+  "arcade_clock": [
+    6000000,
+    103024
+  ],
+  "saturn_tick_ratio": [
+    37609,
+    38634
+  ],
+  "commands_from_read_only_original_observation": true,
+  "texture_pens_from_original_rom": true,
+  "visible_line_latches": 27,
+  "raster_states_sha256": "20df11c91f0035db8f05986882905909b411d6982d3359f82449673884b7921c",
+  "raster_states": [
+    371,
+    372,
+    629,
+    630,
+    631,
+    868,
+    963,
+    1564,
+    1786,
+    2009,
+    2168,
+    2343
+  ],
+  "frame_skip": false,
+  "input_writes": false,
+  "memory_writes": false,
+  "state_load": false,
+  "removed_elements": [
+    "INSERT COIN cabinet text",
+    "Credit-00 cabinet text"
+  ],
+  "preserved_elements": [
+    "Data East logo and original fades",
+    "Max Power Ranking",
+    "original story entrance, panels and dialogue"
+  ],
+  "viewport": [
+    320,
+    240
+  ],
+  "native_artwork": [
+    32,
+    0,
+    256,
+    240
+  ],
+  "scale": "1:1",
+  "slots": 1483,
+  "max_active_commands": 572,
+  "max_vdp1_pieces": 572,
+  "renderer_extra_commands": 3,
+  "texture_shapes": 4017,
+  "texture_bytes": 374144,
+  "lut_count": 420,
+  "lut_bytes": 13440,
+  "contrast_preapplied": false,
+  "vdp1_start": 65536,
+  "vdp1_end": 453120,
+  "font_hole": [
+    223232,
+    226304
+  ],
+  "prefix_bytes": 226912,
+  "stream_bytes": 217104,
+  "file_bytes": 614496,
+  "low_wram_start": 2097152,
+  "low_wram_bytes": 244964,
+  "low_wram_lifetime": "Cold opening only; pointers revoked before assets_init loads PROGRAM",
+  "heap_bytes": 0,
+  "expansion_ram_bytes": 0,
+  "rom_sha256": "59944ff10c07d83e27af3dacdad87f042bc07a98305ef10eefa5c7c415d77914",
+  "states_sha256": "4c5dc3a383e266dbf168efa4d5c83952c99bd3c6f26d5845075df0f5b524ce0f",
+  "intro_sha256": "ba148c94673bd1649dc248475c19f6e9c40609ce5bd1a361a2bc40af68f23a8b",
+  "introfx_sha256": "2931a163c056075425272fb05ff359148886ec03f05cc37d039616d9ce540eb0",
+  "introfx_bytes": 9260,
+  "audio_effect_sources": [
+    {
+      "command": "35",
+      "source": "project/cd/FXBANK.BIN",
+      "source_sha256": "046706567e5d9eb725198e52fa3fd53d561ae17eb2bb0b9b513e9f9ed845c452",
+      "sample_sha256": "18d1a64474edda989217e74986f89698046b42dcf5edbcfec446254817fe3007",
+      "bytes": 4975,
+      "rate": 22050
+    },
+    {
+      "command": "1A",
+      "source": "phase567/generated/audio/F7FX0.BNK",
+      "source_sha256": "19bfe7864be47ba3cde817b0b4bb21d3ead52e31544aa6bd4460ecd056f07829",
+      "sample_sha256": "f5bac77df644da747a17748d0bb3d3ea2a105962b79359aaafa0561f530a0fcd",
+      "bytes": 4254,
+      "rate": 7628
+    }
+  ],
+  "audio_events": [
+    {
+      "state": 1,
+      "commands": [
+        "01"
+      ]
+    },
+    {
+      "state": 371,
+      "commands": [
+        "01"
+      ]
+    },
+    {
+      "state": 665,
+      "commands": [
+        "35"
+      ]
+    },
+    {
+      "state": 669,
+      "commands": [
+        "35"
+      ]
+    },
+    {
+      "state": 673,
+      "commands": [
+        "35"
+      ]
+    },
+    {
+      "state": 677,
+      "commands": [
+        "35"
+      ]
+    },
+    {
+      "state": 681,
+      "commands": [
+        "35"
+      ]
+    },
+    {
+      "state": 685,
+      "commands": [
+        "35"
+      ]
+    },
+    {
+      "state": 689,
+      "commands": [
+        "35"
+      ]
+    },
+    {
+      "state": 693,
+      "commands": [
+        "35"
+      ]
+    },
+    {
+      "state": 697,
+      "commands": [
+        "35"
+      ]
+    },
+    {
+      "state": 701,
+      "commands": [
+        "35"
+      ]
+    },
+    {
+      "state": 705,
+      "commands": [
+        "35"
+      ]
+    },
+    {
+      "state": 709,
+      "commands": [
+        "35"
+      ]
+    },
+    {
+      "state": 713,
+      "commands": [
+        "35"
+      ]
+    },
+    {
+      "state": 717,
+      "commands": [
+        "35"
+      ]
+    },
+    {
+      "state": 721,
+      "commands": [
+        "35"
+      ]
+    },
+    {
+      "state": 725,
+      "commands": [
+        "35"
+      ]
+    },
+    {
+      "state": 963,
+      "commands": [
+        "0F"
+      ]
+    },
+    {
+      "state": 2343,
+      "commands": [
+        "01"
+      ]
+    },
+    {
+      "state": 2344,
+      "commands": [
+        "1A"
+      ]
+    }
+  ],
+  "music": {
+    "original_command": "0F",
+    "physical_track": 14,
+    "file": "project/tracks/13_0F_INTRO.wav",
+    "bytes": 4181900,
+    "sha256": "48b5c83d3defaf2ce05beaf2e3521ad662a592e2132103822605bb09eefa1767",
+    "source": "evidence/r09_startup/original_entrance_audio.wav",
+    "source_sha256": "d89c52d8611bd5df245a69c7c92718a03835eee72821447ccc9290651e3ccf5c",
+    "source_capture_samples": 1841616,
+    "command_log": "asset_sources/Verificacion/R09/startup/source/commands.tsv",
+    "command_log_sha256": "396173e4a8cff1e1998e4438a0a5b3d938180b1d5321d5561873915cfcad7298",
+    "source_start_state": 963,
+    "source_end_state": 2343,
+    "source_start_seconds": "16.537235754180",
+    "source_end_seconds": "40.230942768442",
+    "original_interval_seconds": "23.693707014262",
+    "source_start_sample": 729292,
+    "source_end_sample_exclusive": 1774185,
+    "source_pcm_samples": 1044893,
+    "source_pcm_sha256": "27cbbc8e7231bb4b89c0778f662ad67f382cf804a50c392aa454acb5bdce865f",
+    "rate": 44100,
+    "channels": 2,
+    "sample_bits": 16,
+    "conversion": "None; original little-endian signed stereo PCM copied unchanged",
+    "boundary_rounding": "floor(start*44100), ceil(stop*44100); all overlapping source samples retained",
+    "resampled": false,
+    "normalized": false,
+    "other_commands_in_interval": [],
+    "excluded_effects": [
+      "35 before0F",
+      "1A after stop01"
+    ],
+    "tail_silence_samples": 571,
+    "total_samples": 1045464,
+    "sectors": 1778,
+    "pcm_sha256": "feb5bd9b33c21f09c7963d83bfa0547ba4a640807aa8b5023b48ea7a593e2cdb",
+    "original_twelve_tracks_unchanged": true
+  },
+  "original_pixel_verification": {
+    "checked_frames": 2431,
+    "unequal_pixels": 0,
+    "compared_pixels": 147309358,
+    "excluded_cabinet_glyph_pixels": 2051282,
+    "exclusion": "Only INSERT COIN/Credit glyph footprints in deliberately removed rows; all remaining artwork pixels checked",
+    "rgb555_sha256": "973f4f5763685010b22c7e6f3557a4f874b52e6ee2b2c29bd519a5769554787e",
+    "reference_sha256": "d94b7b03896ecfd14cd1f4f6fd1d3ff6124f55d6ed92c335795154b29ed35824"
+  }
+}

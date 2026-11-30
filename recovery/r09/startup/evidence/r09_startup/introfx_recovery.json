@@ -1,0 +1,27 @@
+{
+  "origin": "regenerated_from_verified_R08_inputs",
+  "expected_sha256": "2931a163c056075425272fb05ff359148886ec03f05cc37d039616d9ce540eb0",
+  "actual_sha256": "2931a163c056075425272fb05ff359148886ec03f05cc37d039616d9ce540eb0",
+  "bytes": 9260,
+  "sources": [
+    {
+      "command": "35",
+      "source": "project/cd/FXBANK.BIN",
+      "source_sha256": "046706567e5d9eb725198e52fa3fd53d561ae17eb2bb0b9b513e9f9ed845c452",
+      "sample_sha256": "18d1a64474edda989217e74986f89698046b42dcf5edbcfec446254817fe3007",
+      "bytes": 4975,
+      "rate": 22050
+    },
+    {
+      "command": "1A",
+      "source": "phase567/generated/audio/F7FX0.BNK",
+      "source_sha256": "19bfe7864be47ba3cde817b0b4bb21d3ead52e31544aa6bd4460ecd056f07829",
+      "sample_sha256": "f5bac77df644da747a17748d0bb3d3ea2a105962b79359aaafa0561f530a0fcd",
+      "bytes": 4254,
+      "rate": 7628
+    }
+  ],
+  "source_root_read_only": "/workspace/scratch/8193d2d3004a/source",
+  "r09_compiled": false,
+  "exact_match": true
+}

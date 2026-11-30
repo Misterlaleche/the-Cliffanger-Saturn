@@ -1,0 +1,109 @@
+{
+  "recovery_kind": "literal partial source recovery; not a final R09 build",
+  "base_source_modified": false,
+  "verification_performed": "SHA-256 byte identity checks only; no historical test results attributed to recovered partial files",
+  "missing_final_main": {
+    "expected_sha256": "cddb02211828c9d7bfff5aff9cc38a3dad090e15df7452fbcfad9792e9f81ef6",
+    "expected_bytes": 19415,
+    "actual_sha256": null,
+    "exact_match": false
+  },
+  "files": [
+    {
+      "path": "README_RECUPERACION.md",
+      "bytes": 4378,
+      "expected_sha256": null,
+      "actual_sha256": "bcb1c407afceaf03bbe3d09eed3e591d41d444d4a94db9297670a1455d2e0e84",
+      "exact_match": null,
+      "scope": "Literal transcription or recovery documentation; no independent final digest available"
+    },
+    {
+      "path": "historical_tests/test_render_transitions_6_cases.py",
+      "bytes": 9948,
+      "expected_sha256": "e118f3e72d60ec8d11c9ba19c467d8209adbb9c7c30156a9a9faa12a035222d3",
+      "actual_sha256": "e118f3e72d60ec8d11c9ba19c467d8209adbb9c7c30156a9a9faa12a035222d3",
+      "exact_match": true,
+      "scope": "Historical6-case ancestor only, not final R09"
+    },
+    {
+      "path": "partial_owned_changes/project/render.c",
+      "bytes": 36568,
+      "expected_sha256": "b4c7511d64fb7cbb1680fe48e1f942210bb8d692626014175e9f080516bed3d9",
+      "actual_sha256": "a0b837840aebdbd2f4020c655a69d399035c8b1cd2844b719ea4551040276f02",
+      "exact_match": false,
+      "scope": "Known final R09; this reconstruction is partial and does not match"
+    },
+    {
+      "path": "partial_owned_changes/project/render.h",
+      "bytes": 1754,
+      "expected_sha256": null,
+      "actual_sha256": "33ee77e4685766a61543263832125406c5cf5cde9fe4f258d1daef036f4c35ea",
+      "exact_match": null,
+      "scope": "Literal transcription or recovery documentation; no independent final digest available"
+    },
+    {
+      "path": "partial_owned_changes/tests/test_viewport.py",
+      "bytes": 6706,
+      "expected_sha256": "8ba217fc417e0b0de09cd131f3490b50b23a05e965e390bfdcfb4c7fc16f6354",
+      "actual_sha256": "8ba217fc417e0b0de09cd131f3490b50b23a05e965e390bfdcfb4c7fc16f6354",
+      "exact_match": true,
+      "scope": "Recovered R09 viewport adapter"
+    },
+    {
+      "path": "patches/owned_renderer_and_viewport.patch",
+      "bytes": 7335,
+      "expected_sha256": null,
+      "actual_sha256": "37701df37e64eee0dc0d4a9067f200a9f0f2bad3fbe2359764e47ada6ac81ece",
+      "exact_match": null,
+      "scope": "Literal transcription or recovery documentation; no independent final digest available"
+    },
+    {
+      "path": "r08_baseline/project/render.c",
+      "bytes": 34420,
+      "expected_sha256": "a5545375e932a5421bfceed424d220690008e46297f12f3a7499ca0c471094ab",
+      "actual_sha256": "a5545375e932a5421bfceed424d220690008e46297f12f3a7499ca0c471094ab",
+      "exact_match": true,
+      "scope": "R08 base"
+    },
+    {
+      "path": "r08_baseline/project/render.h",
+      "bytes": 1308,
+      "expected_sha256": "c22701b5f902e18f34a697726eca794725e16e6ab7094f14461eea2fd838b9f6",
+      "actual_sha256": "c22701b5f902e18f34a697726eca794725e16e6ab7094f14461eea2fd838b9f6",
+      "exact_match": true,
+      "scope": "R08 base"
+    },
+    {
+      "path": "r08_baseline/tests/test_viewport.py",
+      "bytes": 6674,
+      "expected_sha256": "185526bbdbd1d3d769d546f0ed9b8cf38931444060d00241a9964774b8ca6bdc",
+      "actual_sha256": "185526bbdbd1d3d769d546f0ed9b8cf38931444060d00241a9964774b8ca6bdc",
+      "exact_match": true,
+      "scope": "R08 base"
+    },
+    {
+      "path": "recovered/tests/test_render_transitions.py",
+      "bytes": 10399,
+      "expected_sha256": "bd355aca70d0d1b25119e78a1b7339862294e6dcd023398c5270ee77b47568eb",
+      "actual_sha256": "909892b3276923c1e360ea858c5873ccdc90826ac7a2aab97ab4fde49854b7cf",
+      "exact_match": false,
+      "scope": "Known final10-case file; recovered ancestor contains7 cases"
+    },
+    {
+      "path": "recovered/tests/test_startup_render.py",
+      "bytes": 6415,
+      "expected_sha256": "712f4d4b6228e770caa3afc50f95c782309fb83c24a0c5114c882916aedbf97d",
+      "actual_sha256": "712f4d4b6228e770caa3afc50f95c782309fb83c24a0c5114c882916aedbf97d",
+      "exact_match": true,
+      "scope": "Final R09 test identity from original r09_tests_final/summary.json, retained in root conversation; now matched byte for byte."
+    },
+    {
+      "path": "recovered/verification_tools/flow_r09/run_preserved_tests.py",
+      "bytes": 6300,
+      "expected_sha256": null,
+      "actual_sha256": "7a8e5b27a1908f15d58e891bdda4a078136ed692bd744c466a41ef9babb45505",
+      "exact_match": null,
+      "scope": "Literal transcription or recovery documentation; no independent final digest available"
+    }
+  ]
+}

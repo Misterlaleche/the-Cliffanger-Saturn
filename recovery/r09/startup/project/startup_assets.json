@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "files": {
+    "project/cd/INTRO.BIN": {
+      "bytes": 614496,
+      "sha256": "ba148c94673bd1649dc248475c19f6e9c40609ce5bd1a361a2bc40af68f23a8b"
+    },
+    "project/cd/INTROFX.BIN": {
+      "bytes": 9260,
+      "sha256": "2931a163c056075425272fb05ff359148886ec03f05cc37d039616d9ce540eb0"
+    },
+    "project/tracks/13_0F_INTRO.wav": {
+      "bytes": 4181900,
+      "sha256": "48b5c83d3defaf2ce05beaf2e3521ad662a592e2132103822605bb09eefa1767"
+    }
+  },
+  "source_manifest": "asset_sources/Verificacion/R09/startup/manifest.json",
+  "source_manifest_sha256": "8118b07d1ffee450c79fd03682f9091da202ca47b8d1ea7a01d39e6205a1346f",
+  "rom_sha256": "59944ff10c07d83e27af3dacdad87f042bc07a98305ef10eefa5c7c415d77914",
+  "states_sha256": "4c5dc3a383e266dbf168efa4d5c83952c99bd3c6f26d5845075df0f5b524ce0f",
+  "audio_effect_sources": [
+    {
+      "command": "35",
+      "source": "project/cd/FXBANK.BIN",
+      "source_sha256": "046706567e5d9eb725198e52fa3fd53d561ae17eb2bb0b9b513e9f9ed845c452",
+      "sample_sha256": "18d1a64474edda989217e74986f89698046b42dcf5edbcfec446254817fe3007",
+      "bytes": 4975,
+      "rate": 22050
+    },
+    {
+      "command": "1A",
+      "source": "phase567/generated/audio/F7FX0.BNK",
+      "source_sha256": "19bfe7864be47ba3cde817b0b4bb21d3ead52e31544aa6bd4460ecd056f07829",
+      "sample_sha256": "f5bac77df644da747a17748d0bb3d3ea2a105962b79359aaafa0561f530a0fcd",
+      "bytes": 4254,
+      "rate": 7628
+    }
+  ],
+  "music": {
+    "original_command": "0F",
+    "physical_track": 14,
+    "file": "project/tracks/13_0F_INTRO.wav",
+    "bytes": 4181900,
+    "sha256": "48b5c83d3defaf2ce05beaf2e3521ad662a592e2132103822605bb09eefa1767",
+    "source": "evidence/r09_startup/original_entrance_audio.wav",
+    "source_sha256": "d89c52d8611bd5df245a69c7c92718a03835eee72821447ccc9290651e3ccf5c",
+    "source_capture_samples": 1841616,
+    "command_log": "asset_sources/Verificacion/R09/startup/source/commands.tsv",
+    "command_log_sha256": "396173e4a8cff1e1998e4438a0a5b3d938180b1d5321d5561873915cfcad7298",
+    "source_start_state": 963,
+    "source_end_state": 2343,
+    "source_start_seconds": "16.537235754180",
+    "source_end_seconds": "40.230942768442",
+    "original_interval_seconds": "23.693707014262",
+    "source_start_sample": 729292,
+    "source_end_sample_exclusive": 1774185,
+    "source_pcm_samples": 1044893,
+    "source_pcm_sha256": "27cbbc8e7231bb4b89c0778f662ad67f382cf804a50c392aa454acb5bdce865f",
+    "rate": 44100,
+    "channels": 2,
+    "sample_bits": 16,
+    "conversion": "None; original little-endian signed stereo PCM copied unchanged",
+    "boundary_rounding": "floor(start*44100), ceil(stop*44100); all overlapping source samples retained",
+    "resampled": false,
+    "normalized": false,
+    "other_commands_in_interval": [],
+    "excluded_effects": [
+      "35 before0F",
+      "1A after stop01"
+    ],
+    "tail_silence_samples": 571,
+    "total_samples": 1045464,
+    "sectors": 1778,
+    "pcm_sha256": "feb5bd9b33c21f09c7963d83bfa0547ba4a640807aa8b5023b48ea7a593e2cdb",
+    "original_twelve_tracks_unchanged": true
+  }
+}
