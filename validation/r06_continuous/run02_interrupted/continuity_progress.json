@@ -1,0 +1,256 @@
+{
+  "controller_phase": "ENDING",
+  "last_observation": {
+    "__jo_cd_play_end_fad": 0,
+    "__jo_cd_play_next_fad": 0,
+    "__jo_cd_stream_owner": 0,
+    "active_track": 13,
+    "age": 87629,
+    "application_state_valid": true,
+    "asset_phase": 7,
+    "bank_hidden": 0,
+    "board_pad": 65535,
+    "board_system": 65527,
+    "board_ticks": 87752,
+    "capture_key_id": 21679,
+    "cdb": {
+      "CDDABuf_Count": 35,
+      "CurPlayEnd": 8508435,
+      "CurPlayRepeat": 0,
+      "CurPlayStart": 8491109,
+      "CurPosInfo.fad": 109795,
+      "CurPosInfo.is_cdrom": 0,
+      "CurPosInfo.rel_fad": 7294,
+      "CurPosInfo.repcount": 0,
+      "CurPosInfo.status": 3,
+      "CurPosInfo.tno": 13,
+      "CurSector": 109795,
+      "DT.Active": 0,
+      "DrivePhase": 1,
+      "PauseCounter": 4294967295,
+      "PlayCmdRepCnt": 0,
+      "PlayEndIRQType": 16,
+      "PlayRepeatCounter": 0,
+      "status_name": "play"
+    },
+    "checkpoint_retained": false,
+    "code_loaded": true,
+    "completed_scene": {
+      "mode": 20,
+      "ordinal4": 28,
+      "phase_key": 108,
+      "script": 4155,
+      "selector": 24
+    },
+    "confirmed_clear": 1,
+    "cursor": 0,
+    "demo": 0,
+    "diagnostic_panel": 0,
+    "displayed_tick": 87750,
+    "extra_credits_a": 0,
+    "extra_credits_b": 0,
+    "file": null,
+    "game_phase": 7,
+    "host_seconds": 4500.296453653995,
+    "incomplete_bank": 0,
+    "jo_audio_cd_words": [
+      13,
+      28698,
+      4,
+      4,
+      0
+    ],
+    "logic_clock_valid": 1,
+    "logic_elapsed_frt": 11214,
+    "logic_field_span": 0,
+    "logic_timer_invalid": 0,
+    "logic_timer_wraps": 4,
+    "losing": 0,
+    "misses": 16,
+    "omitted_states": 1,
+    "original_scene": {
+      "ending_scene": 108,
+      "f5_key": 24576,
+      "f67_key": 14518,
+      "mode": 20,
+      "ordinal4": 28,
+      "script": 4155,
+      "selector": 24
+    },
+    "paused": 0,
+    "perf": {
+      "base_logic": 87703,
+      "base_presented": 75912,
+      "base_vblank": 255157,
+      "cache_drops": 0,
+      "cd": {
+        "count": 290,
+        "last_ms": 303,
+        "max_ms": 338,
+        "total_ms": 40220
+      },
+      "cd_last_id": 2848,
+      "cd_last_kind": 1,
+      "cd_last_tick": 81287,
+      "cd_peak_id": 3424,
+      "cd_peak_kind": 1,
+      "cd_peak_tick": 63805,
+      "last_ms": 4266076,
+      "logic": {
+        "count": 75963,
+        "last_ms": 13,
+        "max_ms": 478,
+        "total_ms": 3853077
+      },
+      "logic_tenths": 589,
+      "maps": {
+        "count": 75969,
+        "last_ms": 0,
+        "max_ms": 39,
+        "total_ms": 20488
+      },
+      "max_gap_ms": 5698,
+      "presented_tenths": 599,
+      "slave": {
+        "count": 75969,
+        "last_ms": 3,
+        "max_ms": 7,
+        "total_ms": 185211
+      },
+      "sound": {
+        "count": 151933,
+        "last_ms": 0,
+        "max_ms": 5373,
+        "total_ms": 54501
+      },
+      "sprites": {
+        "count": 75969,
+        "last_ms": 6,
+        "max_ms": 1207,
+        "total_ms": 283845
+      },
+      "vram": {
+        "count": 0,
+        "last_ms": 0,
+        "max_ms": 0,
+        "total_ms": 0
+      }
+    },
+    "player_x": 184,
+    "player_y": 149,
+    "presented_states": 75961,
+    "resident_phase": 7,
+    "resident_section": 0,
+    "resources": 1,
+    "rom_cache_slots": 48,
+    "rom_extra": 101155480,
+    "screen": 4,
+    "screen_name": "play",
+    "setup_time": 70,
+    "sha256": "6fce77bf0ab3145bfcf8878ce9b9533c982536d01d7395e82c2fb29f15c45667",
+    "timing": 607279312,
+    "track_started": 1,
+    "victim_slot": 1461,
+    "video_clock": 255206,
+    "working_logic": 1
+  },
+  "monitor": {
+    "completed": false,
+    "credits_seen": false,
+    "credits_started": true,
+    "failed": false,
+    "finished_seen": false,
+    "milestones": [
+      {
+        "board_ticks": 0,
+        "displayed_tick": 0,
+        "milestone": "fresh_title",
+        "video_clock": 45
+      },
+      {
+        "board_ticks": 0,
+        "displayed_tick": 0,
+        "milestone": "selection",
+        "video_clock": 80
+      },
+      {
+        "board_ticks": 201,
+        "displayed_tick": 199,
+        "first_observed_board_tick": 174,
+        "milestone": "active_phase",
+        "phase": 1,
+        "video_clock": 859
+      },
+      {
+        "board_ticks": 11806,
+        "displayed_tick": 11806,
+        "first_observed_board_tick": 11791,
+        "milestone": "active_phase",
+        "phase": 2,
+        "video_clock": 14351
+      },
+      {
+        "board_ticks": 25904,
+        "displayed_tick": 25903,
+        "first_observed_board_tick": 25897,
+        "milestone": "active_phase",
+        "phase": 3,
+        "video_clock": 66487
+      },
+      {
+        "board_ticks": 36097,
+        "displayed_tick": 36097,
+        "first_observed_board_tick": 36090,
+        "milestone": "active_phase",
+        "phase": 4,
+        "video_clock": 103583
+      },
+      {
+        "board_ticks": 52898,
+        "displayed_tick": 52898,
+        "first_observed_board_tick": 52885,
+        "milestone": "active_phase",
+        "phase": 5,
+        "video_clock": 157342
+      },
+      {
+        "board_ticks": 60669,
+        "displayed_tick": 60669,
+        "first_observed_board_tick": 60657,
+        "milestone": "active_phase",
+        "phase": 6,
+        "video_clock": 182933
+      },
+      {
+        "board_ticks": 74155,
+        "displayed_tick": 74155,
+        "first_observed_board_tick": 74148,
+        "milestone": "active_phase",
+        "phase": 7,
+        "video_clock": 225118
+      },
+      {
+        "board_ticks": 81724,
+        "displayed_tick": 81723,
+        "first_observed_board_tick": 81699,
+        "milestone": "credits_started",
+        "phase": 7,
+        "video_clock": 249153
+      }
+    ],
+    "observed_stages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "restart_reset": false,
+    "restart_starting_seen": false,
+    "state": "PLAY",
+    "title_verified": true
+  },
+  "pending_milestone_images": 0
+}

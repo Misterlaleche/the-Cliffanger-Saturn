@@ -10,16 +10,20 @@ At 2026-11-30 00:05:36 UTC the execution environment was found missing, and atte
 
 The cause of the environment replacement has not been established. No game defect, fixed host lifetime, or out-of-memory cause is asserted.
 
-## Attempt run02: RUNNING / final acceptance PENDING
+## Attempt run02: interrupted by storage exhaustion — NOT PASSED
 
-Preflight snapshot: `2026-11-30T00:26:08.489678+00:00`. Run02 is a new ordinary cold boot in one native Mednafen process on the exact R06 game source baseline. Its ELF SHA-256 `c1b3628492ea217d7492116c9bd8d3c1f7c12e1bead0709e6a9b5ab54334b914` matches the ELF recorded for run01. It uses a newly built, separately identified BIN (`b096f515d76fe3f140b7515e0e104e91cce6ae9ad4fe2563fc9ab6641332b07d`); no timestamp-only explanation for the BIN difference is claimed.
+Run02 qualified F1 through F7 and the start of the original ending/credits in one ordinary cold native process. Its last completed observation was tick 87,752 (displayed 87,750), at 4,500.296 host seconds, original ending scene 0x6c. The final credits scene 0x78, FINISHED, menu return and new F1 were not verified.
 
-The frozen observer's only effective code change is the native F5 compression level from 6 to 1. The operator selected the existing 32 MiB auxiliary-checkpoint budget. The production disc and outputs now reside in the persistent workspace. The unchanged controller, monitor and reader remain subject to the full continuous-route gate.
+Mednafen reported ENOSPC while writing the next original F5 capture. The observer then sent ordinary control releases and SDL_QUIT. Writing controller_result.json also failed with ENOSPC, leaving an empty file; no continuity_result.json exists. This is not a passing campaign result and no later state is inferred from an uncompleted capture.
 
-Preparation and independent review passed 31 Python tests. Host compression measurements on two prior F4 saves are documented separately; they do not establish native FPS, a completed campaign or the cause of the earlier environment replacement.
+The disk shared by workspaces was full. The observed growth of this run's journals does not account for the hundreds of MiB of lost free capacity. The evidence supports a host storage failure; no game defect or complete native-cycle success is asserted.
 
-Any acceptance must come entirely from run02's new process. Run01 and run02 will not be stitched into a continuity claim. F7, presented original credits, FINISHED/menu and a new active F1 must all be verified before marking the campaign complete.
+The frozen game was exact R06. BIN SHA-256: b096f515d76fe3f140b7515e0e104e91cce6ae9ad4fe2563fc9ab6641332b07d. ELF SHA-256: c1b3628492ea217d7492116c9bd8d3c1f7c12e1bead0709e6a9b5ab54334b914. The level-1 capture observer and existing 32 MiB auxiliary budget were unchanged during the run.
 
-See `run02_preflight/README.md`, `run02/plan.json`, `run02/native/command.json` and `production_run02/identity_comparison.json` for the preserved preflight. The original run01 interruption report remains at `run01_interrupted/interruption_receipt.json`.
+See run02_interrupted/interruption_receipt.json and the preserved terminal progress and milestone journal. The earlier preflight remains under run02_preflight and run02. Run01 and run02 remain independent incomplete attempts.
 
-The original R06 game code and `main` are unchanged by this checkpoint.
+## Recovery preparation
+
+The next cold attempt is being prepared with its entire output on the separate executable /dev/shm tmpfs volume, which had about 4.8 GiB free at diagnosis. A minimal observer variant will select native uncompressed F5 saves; the original reader already supports native raw state files. The game, controller, observation cadence and acceptance gates remain unchanged. This preparation is not evidence of a completed campaign.
+
+The full cold boot → F1–F7 → original credits → FINISHED/menu → new active F1 gate remains PENDING. The original R06 game code and main are unchanged by this report.
