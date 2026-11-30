@@ -1,0 +1,110 @@
+{
+  "format": "edrandy-portable-component-proofs-1",
+  "passed": true,
+  "files_sha256": {
+    "README.md": "6f9b75eb3f239d41e3db84054777036ba2e3e3282c7239a81eec56a2be6d9195",
+    "actor/actor_adversarial.c": "0e01885ab1510be43845bd45279e7a339dcb012f3dba3d0868c4cea4b0b2702c",
+    "actor/actor_groups_differential.c": "01499c1b2c3380102b869c4b1b02f21b43b3fb57cd5beddcaf446c4517febe83",
+    "actor/execution_receipt.json": "e5892c7c2f62a52d884c658f10305b09f6774040981471ff28fba317befb56a6",
+    "actor/provenance.json": "5f7a8bbfe4a200bd1156ff8dd1f515c79c009445c7570a712b7156f1849b6a06",
+    "actor/run.py": "aa5c9d1b2099fe4ac9e0e5e5158aaac2e213cae71bc4756d2c32c3328a7b1d8c",
+    "run_all.py": "7283ea7b89332ebf37a088b766a5ad1fbca6448e7e32845d2c88470cda58687e",
+    "scroll/README.md": "97e8d26f773b16f60019de27a8bd83fe08652286f1bc9a5a55b5351087020157",
+    "scroll/execution_receipt.json": "d62b18071a13eee13a778aa29b04dd84ee9639c0968a395d10702be4c14a770e",
+    "scroll/matrix_execution_receipt.json": "741675c769cefc342e4e7eb2dba4daa836304f3d43845dbf0bcee1faffb1af6d",
+    "scroll/matrix_pins.json": "c1c3c475a039f8843e763adaf2433d72caf62caa804be1e2244343d82f21dd55",
+    "scroll/page_reentry.c": "4e1eb5833c1ba3e19d285b7595832c0cacf89451cc12ce5da450c15588039602",
+    "scroll/pins.json": "1cafa72554a4098403aacb721126a9a67e77ddd2557eb82c2fbcf9c03da6d85b",
+    "scroll/run_matrices.py": "d1a3fbda6291cef3469f9ed4cf41db0c733a8ef4ba0250a5d04cbb64917787b5",
+    "scroll/run_scroll.py": "ca48b144078b50ebe234d2a9210f4843325d02bcbc84bf4a2ffdf7522be3d93d",
+    "scroll/scroll_bulk_gateway.c": "4ca65c61bb703b2fc33f0a2fd5c230460598733ead1d1c4baf1d1f9b1ac54202",
+    "scroll/scroll_bulk_r06.c": "bb5545bb66d7a4348bb61cc3df9c161a0fbccf97c60b075e1ecb62085636de19",
+    "scroll/scroll_ram_compat_differential.c": "d333a799ee6066aa15fb46ff8c96122b7c717c885f7ab9f7b3e3601fc1919df4",
+    "scroll/scroll_rom_bulk_differential.c": "8e2a0aa063de9015895f08fc98b2897c7955453c2a2bdab6c037b95f990a7cec"
+  },
+  "source_pin": "9d0293255f759e2ef538429827c405714d16f093",
+  "candidate_helpers": {
+    "er_scale_actor.inc": "a0e50def81bc185cc0a3eaffcbe1370019e99efb5533c5d1bad68e3ac717e1f8",
+    "er567_scroll_bulk.c": "9dc302bba48e1c4d2d29eaffe10df9bc2a6abe9d251374e6555cb4bc27902820"
+  },
+  "probe_changes": {
+    "actor_groups_differential.c": "Only two absolute include prefixes removed.",
+    "all_other_C_probes": "Byte-identical to the previously accepted sources."
+  },
+  "actor_reports": [
+    {
+      "review_cases": 45693,
+      "guard_cases": 225,
+      "original_steps": 447733,
+      "failures": 0
+    },
+    {
+      "cases": 66824,
+      "matched": 66295,
+      "safe_declines": 529,
+      "guards": 25,
+      "heads": 77,
+      "original_steps": 1373299,
+      "complete_returns": 2871
+    }
+  ],
+  "scroll_report": {
+    "cases": 292,
+    "hits": 248,
+    "single_group_caps": 48,
+    "warm_reverse_hits": 36,
+    "evicted_reentry_hits": 104,
+    "original_steps": 5544,
+    "failures": 0
+  },
+  "matrix_reports": [
+    {
+      "name": "rom_callbacks",
+      "report": {
+        "rom_matrix_cases": 3120,
+        "admission_cases": 15,
+        "bulk_cases": 3135,
+        "page_cache_cases": 2,
+        "bulk_batches": 800,
+        "bulk_groups": 2826,
+        "page_installs": 10213
+      },
+      "passed": true
+    },
+    {
+      "name": "rom_pages",
+      "report": {
+        "rom_matrix_cases": 3120,
+        "admission_cases": 15,
+        "bulk_cases": 3135,
+        "page_cache_cases": 2,
+        "bulk_batches": 800,
+        "bulk_groups": 2826,
+        "page_installs": 9196
+      },
+      "passed": true
+    },
+    {
+      "name": "ram",
+      "report": {
+        "bulk_cases": 29726,
+        "admission_cases": 22,
+        "alias_cases": 6460,
+        "boundary_cases": 23244,
+        "guard_cases": 39,
+        "positive_phase_pairs": 4,
+        "bulk_batches": 12056,
+        "bulk_groups": 85998
+      },
+      "passed": true
+    }
+  ],
+  "all_inputs_unchanged": true,
+  "all_individual_runners_invoked_from_tmp": true,
+  "binary_execution_outside_baseline_and_candidate": true,
+  "package_contains_binaries": false,
+  "new_cases_or_models": false,
+  "native_or_SH2_runs": false,
+  "aggregate_runner_validation": "CLI and syntax checked; the component runners were individually executed with the supplied arguments.",
+  "scope": "Portable reproduction of accepted component equivalence proofs; integration and native timing are separate."
+}

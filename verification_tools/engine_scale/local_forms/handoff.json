@@ -1,0 +1,250 @@
+{
+  "format": "r06-local-inline-handoff-v1",
+  "base_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "selected": "generated_inline; physical address layout",
+  "selected_sources_sha256": {
+    "er_local_fast.inc": "475359572b3803d99eb4a5b032d48aa3c1d09dd414fecc6d6ed392bac7ef2c2b",
+    "er_local_forms.inc": "9de87e8716123b96435d1d5fce4d4b1a2721d5ea50b1eff9530f16daa7e06eb0",
+    "er_local_board.inc": "0c2fc9fec97b9505f592d8194e6596169b6277242a1c5c3e7be59ced6b76d53a",
+    "er_local_adapter.c": "4af4550d382f58169d384fe6dfafa7592dd338395a90e4d216bcc900e2579c8d",
+    "fast_cpu.diff": "a9a6721013ed23baae05440c33840d68bf277c649dfbc05d5ac7bea7e503be36"
+  },
+  "originals_unchanged": true,
+  "originals_hashed": 53,
+  "whole_primitive_direct": {
+    "passed": true,
+    "cases": 113952,
+    "hits": 86560,
+    "declines": 27392,
+    "failures": 0,
+    "selected_encodings": 272,
+    "boundary_cases": 6800,
+    "unhandled_cases": 65264,
+    "ordered_raw_operand_events": 123469
+  },
+  "local_route_hit_counts": [
+    1232,
+    1376,
+    11008,
+    11264,
+    10880,
+    9856
+  ],
+  "original_oracle": {
+    "passed": true,
+    "implementation_present": true,
+    "cases": 190408,
+    "accepted": 156824,
+    "rejected": 33584,
+    "failures": 0,
+    "required_cases": 75672,
+    "entry_guard_cases": 15,
+    "address_guard_cases": 31,
+    "rejection_ram_reads": 2,
+    "encoding_cases": 114688,
+    "unique_encodings_visited": 57344,
+    "unique_encodings_accepted": 41152,
+    "completed_encoding_sweep": true,
+    "exhaustive_ccr_cross_product": false,
+    "oracle": "preserved_m68k_step",
+    "checks": [
+      "serialized_architecture",
+      "exact_one_instruction",
+      "exact_cycles",
+      "board",
+      "dirty_state",
+      "devices",
+      "ordered_operand_accesses",
+      "rejection_unchanged"
+    ],
+    "family_cases": {
+      "0": {
+        "attempted": 8192,
+        "accepted": 5368,
+        "mismatches": 0
+      },
+      "1": {
+        "attempted": 8192,
+        "accepted": 5978,
+        "mismatches": 0
+      },
+      "2": {
+        "attempted": 8192,
+        "accepted": 6954,
+        "mismatches": 0
+      },
+      "3": {
+        "attempted": 8192,
+        "accepted": 6954,
+        "mismatches": 0
+      },
+      "4": {
+        "attempted": 8192,
+        "accepted": 1850,
+        "mismatches": 0
+      },
+      "5": {
+        "attempted": 8192,
+        "accepted": 7040,
+        "mismatches": 0
+      },
+      "6": {
+        "attempted": 8192,
+        "accepted": 5888,
+        "mismatches": 0
+      },
+      "7": {
+        "attempted": 8192,
+        "accepted": 4096,
+        "mismatches": 0
+      },
+      "8": {
+        "attempted": 8192,
+        "accepted": 4512,
+        "mismatches": 0
+      },
+      "9": {
+        "attempted": 8192,
+        "accepted": 6720,
+        "mismatches": 0
+      },
+      "b": {
+        "attempted": 8192,
+        "accepted": 7104,
+        "mismatches": 0
+      },
+      "c": {
+        "attempted": 8192,
+        "accepted": 4512,
+        "mismatches": 0
+      },
+      "d": {
+        "attempted": 8192,
+        "accepted": 6720,
+        "mismatches": 0
+      },
+      "e": {
+        "attempted": 8192,
+        "accepted": 7456,
+        "mismatches": 0
+      }
+    }
+  },
+  "non_vacuous_red_verified": true,
+  "mutants": {
+    "ccr": {
+      "compiled": true,
+      "semantic_difference_detected": true,
+      "first_cases": 1
+    },
+    "raw_alias": {
+      "compiled": true,
+      "semantic_difference_detected": true,
+      "first_cases": 157
+    }
+  },
+  "generator": {
+    "format": "r06-local-generic-forms-v1",
+    "base_commit": "9d0293255f759e2ef538429827c405714d16f093",
+    "layout": "inline",
+    "address_layout": "physical",
+    "input_sha256": {
+      "project/logic/fast_cpu.inc": "ab418ab892402c73ddccc90231efb0981e5da1e5bd8634c3340a0fd43e82ef1c",
+      "project/logic/board.c": "f86468822b7035cb5c4dc1475b0819a7f745b49332f3b536ea78e770183ff466",
+      "phase567/cpu/er567_board.c": "712728fd82f29de2f8ea1abdbd2f9347b787ee13f4dbcbb28b649a3048bca753"
+    },
+    "original_inverse_exact": true,
+    "opcode_truth_table_cases": 65536,
+    "selected_encodings_per_form": [
+      8,
+      8,
+      64,
+      64,
+      64,
+      64
+    ],
+    "generator_sha256": "2e089e4d63ee90890c716730f1671a2c6dfb938154b9065b173cf5a62e1fe866",
+    "forms_source_sha256": "0e66ea3dad78d1513c7e9dd85a24f4e23fd1b82dcc0fa1f21438e819a3c97319",
+    "shared_finish": true,
+    "global_opcode_gate": false,
+    "second_shape_selector": false,
+    "fallback": "RAM-only specialization; misses leave operand/state unchanged and may repeat immutable extension reads in the original body.",
+    "outputs_sha256": {
+      "er_local_fast.inc": "475359572b3803d99eb4a5b032d48aa3c1d09dd414fecc6d6ed392bac7ef2c2b",
+      "er_local_forms.inc": "9de87e8716123b96435d1d5fce4d4b1a2721d5ea50b1eff9530f16daa7e06eb0",
+      "er_local_board.inc": "0c2fc9fec97b9505f592d8194e6596169b6277242a1c5c3e7be59ced6b76d53a",
+      "er_local_adapter.c": "4af4550d382f58169d384fe6dfafa7592dd338395a90e4d216bcc900e2579c8d",
+      "fast_cpu.diff": "a9a6721013ed23baae05440c33840d68bf277c649dfbc05d5ac7bea7e503be36"
+    }
+  },
+  "replays": {
+    "passed": true,
+    "originals_unchanged": true,
+    "originals_hashed": 53,
+    "phases": [
+      {
+        "phase": 5,
+        "checkpoint": "54382_active",
+        "start": 54382,
+        "end": 55022,
+        "passed": true,
+        "final_erb_sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5"
+      },
+      {
+        "phase": 6,
+        "checkpoint": "68400_sample",
+        "start": 68400,
+        "end": 69040,
+        "passed": true,
+        "final_erb_sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff"
+      },
+      {
+        "phase": 7,
+        "checkpoint": "76201_active",
+        "start": 76201,
+        "end": 76841,
+        "passed": true,
+        "final_erb_sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e"
+      }
+    ]
+  },
+  "assembly": {
+    "original": {
+      "run_bytes": 5508,
+      "run_plus_new_helper_bytes": 5508,
+      "local_stack_reservation_bytes": 96,
+      "saved_registers_plus_pr_bytes": 32,
+      "scope": "Same SH2 compiler/production Board flags/dedup context; -flto omitted solely for comparable assembly and per-function object sizes. No link/emulation/timing."
+    },
+    "global": {
+      "run_bytes": 5576,
+      "run_plus_new_helper_bytes": 6432,
+      "local_stack_reservation_bytes": 92,
+      "saved_registers_plus_pr_bytes": 32,
+      "scope": "Same SH2 compiler/production Board flags/dedup context; -flto omitted solely for comparable assembly and per-function object sizes. No link/emulation/timing."
+    },
+    "inline": {
+      "run_bytes": 6548,
+      "run_plus_new_helper_bytes": 6548,
+      "local_stack_reservation_bytes": 100,
+      "saved_registers_plus_pr_bytes": 32,
+      "scope": "Same SH2 compiler/production Board flags/dedup context; -flto omitted solely for comparable assembly and per-function object sizes. No link/emulation/timing."
+    },
+    "split": {
+      "run_bytes": 6066,
+      "run_plus_new_helper_bytes": 7034,
+      "local_stack_reservation_bytes": 104,
+      "saved_registers_plus_pr_bytes": 32,
+      "scope": "Same SH2 compiler/production Board flags/dedup context; -flto omitted solely for comparable assembly and per-function object sizes. No link/emulation/timing."
+    },
+    "inline_offset": {
+      "run_bytes": 6528,
+      "run_plus_new_helper_bytes": 6528,
+      "local_stack_reservation_bytes": 100,
+      "saved_registers_plus_pr_bytes": 32,
+      "scope": "Same SH2 compiler/production Board flags/dedup context; -flto omitted solely for comparable assembly and per-function object sizes. No link/emulation/timing."
+    }
+  },
+  "adoption": "Root native A/B pending; no performance gain claimed from host counts or assembly sizes.",
+  "scope": "Sources and all writes isolated under generic_profile/local_gate. No emulator, native execution or Git mutation; SH2 compile/assemble only."
+}

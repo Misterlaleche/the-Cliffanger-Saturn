@@ -1,0 +1,220 @@
+{
+  "baseline": "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base",
+  "candidate": "/workspace/scratch/5ff592c17efa/performance_recovery/work",
+  "invocation_cwd": "/tmp",
+  "execution_cwd": "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_runs/actor/runroot",
+  "source_pin": "9d0293255f759e2ef538429827c405714d16f093",
+  "input_sha256": {
+    "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs/actor/actor_adversarial.c": "0e01885ab1510be43845bd45279e7a339dcb012f3dba3d0868c4cea4b0b2702c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs/actor/actor_groups_differential.c": "01499c1b2c3380102b869c4b1b02f21b43b3fb57cd5beddcaf446c4517febe83",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs/actor/provenance.json": "5f7a8bbfe4a200bd1156ff8dd1f515c79c009445c7570a712b7156f1849b6a06",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs/actor/run.py": "aa5c9d1b2099fe4ac9e0e5e5158aaac2e213cae71bc4756d2c32c3328a7b1d8c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_runs/actor/generated/er_scale_actor.inc": "a0e50def81bc185cc0a3eaffcbe1370019e99efb5533c5d1bad68e3ac717e1f8",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_runs/actor/generated/overlay_shim.c": "90ea5301e85f4cf6a422221032b79ecadb035f7e35fad3d073813e08ee2307f3",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/phase567/cpu/er567_actor_full.inc": "fe902f64d96eb5649979f20af7e2713a44f8bf75cba84889bcf8b3a8dcb77b8f",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/phase567/cpu/er567_actor_full_data.inc": "f470cf8b12ac13994bc135dedb67414ac7f4de9ab92eccadaf9ba3b7a5b2928f",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/phase567/cpu/er567_actor_prefix.inc": "7d079f1f8f3214288d4ca3217dc676e6f8a322d8c231307ab218247625902ea8",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/phase567/cpu/er567_board.c": "712728fd82f29de2f8ea1abdbd2f9347b787ee13f4dbcbb28b649a3048bca753",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/phase567/cpu/er567_collision.inc": "9286e401e9762c84a66b64a17b553fe6654b135171f81c6bc7524e45d605cae3",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/phase567/cpu/er567_collision_compact.inc": "faeb38854cc453136b1f5447d6fea3e7785e3d857d56430184d1faa02aac1108",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/phase567/cpu/er567_collision_dispatch.inc": "27f04568870b945899c78e794bea2f9cab6aa8c6f5a30624c9ebbdc0170cd688",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/phase567/cpu/er567_collision_words.inc": "44189d9f81d16112c1f78d433fff7d649a558eb7e8e488c983badbb1e9b4c0a4",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/phase567/cpu/er567_map_continuation.inc": "4e6f4c2639e8c4b8494898a25723bc7cba1bd815455db59c34ae81b4d2a51fa6",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/phase567/cpu/er567_overlay.c": "f3dd16c2df9a1ed526dad3a21effc44480736a6f9bc28e233f2f2487e7d42185",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/phase567/cpu/er567_scroll.inc": "939bf4ab4e467da21aac5f8d0b06478c30ff2eab0eb8a60ef82cb62d7822760d",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/cd/PROGRAM.BIN": "899cda0a02f78a2adca384162d868a86c0523e904f99f68b64bcdab308538ffe",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/board.c": "f86468822b7035cb5c4dc1475b0819a7f745b49332f3b536ea78e770183ff466",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/board.h": "cfbd0bdcaaabdfae5be90e77d34390f68cef53ac7639c2ede3a4d3890ba0cb4f",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/include/m68k.h": "d999c0fb0572185c5689b970d91da719181c40e6852626e545a42b3ef30ccfb9",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/m68k.c": "f6e0f82a46557a3e76198fef51d9a9313cf830ba418780c184e46e992c70378b",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/m68k_internal.h": "90be1b52d99224cbbfd16d33645696758198d3fe0c45e3bc6dba1b1365f5ffd8",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_arith.c": "0a331a6e6fc3778be6ad689f822c0d54420663c693989d37afa3d5cb3404e99e",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_bit.c": "7a0cf826822a9f51727ec4c4660b4f68189c5fbe57c0a7a635896eb3103b33ee",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_control.c": "dfc5efb985ef22d0ef07a645660ee9e4518f84e18eb71df7cf89d384379cbff2",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_logic.c": "1912091e26208ae7fd2151dc24934093f8f2af79fc534a09fd3905aafdecc0bd",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_move.c": "e36c29f4051de06154103dc36c4b1b8b07cad060b3a53d8de4c13b38a7be73f0",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/deco_table.inc": "021deafba994bfb722983b49344aea82dafb2d6fa90478c143e65ae9907d6c03",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/fast_cpu.inc": "ab418ab892402c73ddccc90231efb0981e5da1e5bd8634c3340a0fd43e82ef1c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/fast_fault.inc": "ddb3f41d5f4ef3b04858b18d6501f8509ff736e5644e9d4ea12549d59f640cd8",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/legacy_membership.inc": "8916733fd547c46e2dbca99905eea122598568de62f90a68acf8c3c024902a03",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/overlay_api.h": "934026ca3fd3e8326a88d3229bfa8b0b343b116e30403cfffa4e015b596800ae",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/overlay_assets.inc": "e7ed869f977a61a3458f6cbb618739730fd269801aa43c62b64cd7e3431a07c2",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/overlay_cpu.inc": "59a4ee6a0dd228fe8eadde18ca0fe0a63ce31655ce0d6bfdd086a7549b01af48",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/overlay_loader.h": "4924b39dcf84f76dab330290575183649b3d128e43b75ec647b0a06bb165e119",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/overlay_loader.inc": "245438207413f477f3f35731af96f510bdabfe33192db10a8743d8aaa82784d0",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/overlay_src/flags12.inc": "d6711d30b7e303e786f7cb8b0281c6c52a9f09751a728436970e5fbf8e2f0d92",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/overlay_src/overlay_api.h": "934026ca3fd3e8326a88d3229bfa8b0b343b116e30403cfffa4e015b596800ae",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/overlay_src/overlay_cpu.c": "53c41078405eb363dfc9bb99081ac58a1eabd78050f17d34d74a7719296ea28f",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/overlay_src/partial_fast.inc": "b32ba4365d9f4e3986f6fec0f99963130a195eca9174241e8fb504625362e95b",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/palette.inc": "7849d4ae4d1a30e840c6e3da6964b378da76fce9b4ce2e7bac19a05583ad71b5",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/phase2_cpu.inc": "b0cdf9361ad85d48c567f4e134690588aa61fec01f55476ea716394f2a6b7d99",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/phase34_cpu.inc": "61197c3fa981956ab9d250363b9bd2fe10656835274240db3730e06b54a73efc",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/phase34_gateway.inc": "36bdb811d6b4ad9d527f7c9ddf5810ca25823bd8bb1a3fe2f7b5867204b8073e",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/phase34_overlay.c": "db9dfa037d2d7635e5a3f6c497633096b85906d99945b9943bba6a2266e87468",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/raster.h": "7d3856236ed9a55bf4975154994a0d3fa9428747d7ca59f3040a23b93f6a3b38",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/raster_cpu.inc": "efab60dd443f761c03b360831db5eb0026e62e053e2023e5c384d69218294410",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/rom.h": "ffba22d4476e07f5d81fb8f6d1cd4d70f584f6584fc43c723f3caf93d59ac6b5",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/sprite_chain.inc": "4faf3a07daae208ff93f55cb483e9dc2aa549b220c2ee86370981bbe082e62b3",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/transfer.inc": "cf3ef18b17e7d7ea9982f9e1e13def7ef9e972fa956efebcf0871c4265a4acdb",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/translated.inc": "4d3e95cb1a1c4e35a66b8f76f9a677a7942d2609d3f3c342cca3382329527f4c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/translated_base.inc": "aba42528a7408bffe7746543b58d6f67fd9e73f381181d1e5abd1d902cc57bf1",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/tools/phase567_perf/actor_full_original_pcs.inc": "f56e13f86444834e69281ac9f34e288031523a3db29825d22ccac3ad03558558",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/tools/phase567_perf/differential.c": "0c51f55f32c2f2883e6e4c3e25256f76fdcfdd1c6e5b43b05aa915a14d11838b",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/phase567/cpu/er567_overlay.c": "f3dd16c2df9a1ed526dad3a21effc44480736a6f9bc28e233f2f2487e7d42185",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/work/phase567/cpu/er_scale_actor.inc": "a0e50def81bc185cc0a3eaffcbe1370019e99efb5533c5d1bad68e3ac717e1f8"
+  },
+  "probe_provenance": {
+    "actor_adversarial.c": {
+      "original": "review_scale/actor_adversarial.c",
+      "original_sha256": "0e01885ab1510be43845bd45279e7a339dcb012f3dba3d0868c4cea4b0b2702c",
+      "portable_sha256": "0e01885ab1510be43845bd45279e7a339dcb012f3dba3d0868c4cea4b0b2702c",
+      "changes": []
+    },
+    "actor_groups_differential.c": {
+      "original": "actor_bulk/actor_groups_differential.c",
+      "original_sha256": "ef110b71a5591f9fe6b1317d827f30c64893dd91fb5d5d0cf23ba84604127375",
+      "portable_sha256": "01499c1b2c3380102b869c4b1b02f21b43b3fb57cd5beddcaf446c4517febe83",
+      "changes": [
+        "Two include path prefixes removed; differential.c and actor_full_original_pcs.inc retain their names."
+      ]
+    }
+  },
+  "results": [
+    {
+      "name": "compile_frozen",
+      "command": [
+        "cc",
+        "-O2",
+        "-std=gnu99",
+        "-DER_TRANSLATE",
+        "-DER13_OVERLAY_HOST_TEST",
+        "-DER567_TEST_TRACE",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/include",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/tools/phase567_perf",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/phase567/cpu",
+        "-c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/phase34_overlay.c",
+        "-o",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_runs/actor/frozen.o"
+      ],
+      "cwd": "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_runs/actor/runroot",
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "name": "rename_frozen",
+      "command": [
+        "objcopy",
+        "--redefine-sym",
+        "erov_entry=er567_frozen_overlay",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_runs/actor/frozen.o"
+      ],
+      "cwd": "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_runs/actor/runroot",
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "name": "actor_adversarial_compile",
+      "command": [
+        "cc",
+        "-O2",
+        "-std=gnu99",
+        "-DER_TRANSLATE",
+        "-DER13_OVERLAY_HOST_TEST",
+        "-DER567_TEST_TRACE",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/include",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/tools/phase567_perf",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/phase567/cpu",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs/actor/actor_adversarial.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_runs/actor/generated/overlay_shim.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_runs/actor/frozen.o",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/m68k.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_arith.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_bit.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_control.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_logic.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_move.c",
+        "-o",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_runs/actor/actor_adversarial"
+      ],
+      "cwd": "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_runs/actor/runroot",
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "name": "actor_adversarial",
+      "command": [
+        "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_runs/actor/actor_adversarial"
+      ],
+      "cwd": "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_runs/actor/runroot",
+      "exit": 0,
+      "stdout": "{\"review_cases\":45693,\"guard_cases\":225,\"original_steps\":447733,\"failures\":0}\n",
+      "stderr": "",
+      "coverage": {
+        "review_cases": 45693,
+        "guard_cases": 225,
+        "original_steps": 447733,
+        "failures": 0
+      },
+      "binary_sha256": "19d97551f0895f5d04776352676d247c3ed4b67620c9cc612778fce9fe9e0adb"
+    },
+    {
+      "name": "actor_groups_differential_compile",
+      "command": [
+        "cc",
+        "-O2",
+        "-std=gnu99",
+        "-DER_TRANSLATE",
+        "-DER13_OVERLAY_HOST_TEST",
+        "-DER567_TEST_TRACE",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/include",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/tools/phase567_perf",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/phase567/cpu",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs/actor/actor_groups_differential.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_runs/actor/generated/overlay_shim.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_runs/actor/frozen.o",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/m68k.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_arith.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_bit.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_control.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_logic.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_move.c",
+        "-o",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_runs/actor/actor_groups_differential"
+      ],
+      "cwd": "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_runs/actor/runroot",
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "name": "actor_groups_differential",
+      "command": [
+        "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_runs/actor/actor_groups_differential"
+      ],
+      "cwd": "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_runs/actor/runroot",
+      "exit": 0,
+      "stdout": "{\"cases\":66824,\"matched\":66295,\"safe_declines\":529,\"guards\":25,\"heads\":77,\"original_steps\":1373299,\"complete_returns\":2871}\n",
+      "stderr": "group[0]=3994\ngroup[1]=4728\ngroup[2]=5211\ngroup[3]=5805\ngroup[4]=4789\ngroup[5]=3485\ngroup[6]=3156\ngroup[7]=1750\ngroup[8]=954\ncompact actor groups: 9192\n",
+      "coverage": {
+        "cases": 66824,
+        "matched": 66295,
+        "safe_declines": 529,
+        "guards": 25,
+        "heads": 77,
+        "original_steps": 1373299,
+        "complete_returns": 2871
+      },
+      "binary_sha256": "3f285695a638ae9e659f8c83e4cc1b79edd3e70782382df2156b1066518b1e13"
+    }
+  ],
+  "scope": "The two existing component oracles only; no native timing or integrated gateway claim.",
+  "inputs_unchanged": true,
+  "passed": true
+}

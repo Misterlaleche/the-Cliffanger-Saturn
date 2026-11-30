@@ -1,0 +1,384 @@
+{
+  "format": "r06-exact-membership-guarded-handoff-v1",
+  "base_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "selected": "Exact flat bitmap plus generated_guarded virtual sync and public collision boundary. Both changes required.",
+  "selected_sources_sha256": {
+    "generated/er_exact_legacy_membership.inc": "ae451f00b34c96e279faec8f460f077b5306c6574752457a4a3137befa1bc78e",
+    "generated_guarded/er_exact_fast.inc": "d3413b732db7dba69f22d040d77927f6d9fd87df0e9ec4f83044a451a918c726",
+    "generated_guarded/er_exact_board.c": "6333c80f9dc50cba60ecbdc0962f76c840320b06fa0867fa47829ab1275a1dd5",
+    "generated_guarded/er_exact_adapter.c": "ab766a52aa19a67ff99e94f6e00f41342a52c9452c4911d294c3a8a943880df2",
+    "generated_guarded/fast.diff": "c14fee88ab6cbeeb5336047338f6dc5cf83072632ad98114803b9cdb32f2f6e4"
+  },
+  "originals_unchanged": true,
+  "originals_hashed": 53,
+  "selector_proof": {
+    "format": "r06-exact-legacy-selector-proof-v1",
+    "base_commit": "9d0293255f759e2ef538429827c405714d16f093",
+    "translated_sha256": "4d3e95cb1a1c4e35a66b8f76f9a677a7942d2609d3f3c342cca3382329527f4c",
+    "membership_sha256": "8916733fd547c46e2dbca99905eea122598568de62f90a68acf8c3c024902a03",
+    "page_count": 417,
+    "live_pages": 125,
+    "functions_fully_parsed": 153,
+    "ram_fallback_pairs_with_identical_heads": 28,
+    "real_even_heads": 2141,
+    "coarse_even_candidates": 12520,
+    "removable_false_positive_even_pcs": 10379,
+    "omitted_heads": 0,
+    "unresolved_conservative_pages": [],
+    "logical_bitmap_bytes": 26688
+  },
+  "static_c_exhaustive": {
+    "passed": true,
+    "cases": 524293,
+    "original_even_heads": 2141,
+    "false_positive_even": 0,
+    "false_negative_even": 0,
+    "first_false_positive": 4294967295
+  },
+  "generator_tests": {
+    "passed": true,
+    "deterministic_bytes": true,
+    "all_generated_files_current": true,
+    "source_pin_rejections": [
+      {
+        "changed": "translated.inc",
+        "rejected": true
+      },
+      {
+        "changed": "legacy_membership.inc",
+        "rejected": true
+      }
+    ],
+    "missing_real_head_mutation": {
+      "pc": "009b48",
+      "mutant_sha256": "ebc0046c05ec69a75049169eb5fb006d99bb10d64b46f3b8ccbdd0ad3fdf6376",
+      "test_receipt_sha256": "de893e772e5cb4226a5a674ef7a035ac275e0eeb981a23a8e049b2bcc3a22bda",
+      "result": {
+        "passed": false,
+        "cases": 524293,
+        "original_even_heads": 2141,
+        "false_positive_even": 0,
+        "false_negative_even": 1,
+        "first_false_positive": 4294967295
+      }
+    }
+  },
+  "original_batch_oracle": {
+    "passed": true,
+    "cases": 23318,
+    "failures": 0,
+    "removed_false_positive_pcs_tested": 10379,
+    "cases_with_fewer_batch_calls": 22024,
+    "original_batch_calls": 45868,
+    "candidate_batch_calls": 23844,
+    "priority_cases": 7,
+    "priority_failures": 0,
+    "full_cpu_raw_latches_compared": true,
+    "board_devices_dirty_raster_compared": true,
+    "ordered_operand_accesses_compared": true
+  },
+  "non_vacuous_negative_tests": {
+    "old_coarse": {
+      "passed": false,
+      "cases": 524293,
+      "original_even_heads": 2141,
+      "false_positive_even": 10379,
+      "false_negative_even": 0,
+      "first_false_positive": 256
+    },
+    "omitted_real_entry": {
+      "passed": false,
+      "cases": 524293,
+      "original_even_heads": 2141,
+      "false_positive_even": 0,
+      "false_negative_even": 1,
+      "first_false_positive": 4294967295
+    },
+    "missing_virtual_fault_sync": {
+      "passed": false,
+      "cases": 23318,
+      "failures": 22038,
+      "removed_false_positive_pcs_tested": 10379,
+      "cases_with_fewer_batch_calls": 22038,
+      "original_batch_calls": 45868,
+      "candidate_batch_calls": 23830,
+      "full_cpu_raw_latches_compared": true,
+      "board_devices_dirty_raster_compared": true,
+      "ordered_operand_accesses_compared": true
+    },
+    "missing_public_priority": {
+      "passed": false,
+      "cases": 23318,
+      "failures": 0,
+      "removed_false_positive_pcs_tested": 10379,
+      "cases_with_fewer_batch_calls": 22038,
+      "original_batch_calls": 45868,
+      "candidate_batch_calls": 23830,
+      "priority_cases": 7,
+      "priority_failures": 7,
+      "full_cpu_raw_latches_compared": true,
+      "board_devices_dirty_raster_compared": true,
+      "ordered_operand_accesses_compared": true
+    }
+  },
+  "guarded_generator": {
+    "format": "r06-exact-membership-virtual-boundary-generation-v1",
+    "base_commit": "9d0293255f759e2ef538429827c405714d16f093",
+    "variant": "guarded",
+    "source_pins": {
+      "project/logic/fast_cpu.inc": "ab418ab892402c73ddccc90231efb0981e5da1e5bd8634c3340a0fd43e82ef1c",
+      "project/logic/board.c": "f86468822b7035cb5c4dc1475b0819a7f745b49332f3b536ea78e770183ff466",
+      "phase567/cpu/er567_board.c": "712728fd82f29de2f8ea1abdbd2f9347b787ee13f4dbcbb28b649a3048bca753"
+    },
+    "membership_sha256": "ae451f00b34c96e279faec8f460f077b5306c6574752457a4a3137befa1bc78e",
+    "exact_inverse_restores_original_fast_board_adapter": true,
+    "single_exact_byte_lookup_per_eligible_retirement": true,
+    "original_fault_sync_at_false_positive_boundary": true,
+    "unchanged_hard_boundaries": [
+      "budget",
+      "odd PC",
+      "ROM instruction bound",
+      "phase2 ranges",
+      "raster range",
+      "both polling backedges"
+    ],
+    "public_overlay_priority": {
+      "false_positive_intersection_pcs": [
+        "000db0",
+        "000db2",
+        "000db4",
+        "000db6",
+        "000db8",
+        "000dba",
+        "000dbc"
+      ],
+      "preserved": true,
+      "guard": "pc-0xdb0u<=0xcu, only when legacy byte is nonzero"
+    },
+    "proof": {
+      "passed": true,
+      "all_original_16_byte_buckets_compared": 26688,
+      "nonzero_buckets": 1565,
+      "different_buckets": 0,
+      "old_membership_sha256": "8916733fd547c46e2dbca99905eea122598568de62f90a68acf8c3c024902a03",
+      "exact_membership_sha256": "ae451f00b34c96e279faec8f460f077b5306c6574752457a4a3137befa1bc78e",
+      "predicate": "For every 16-byte block: !!original_coarse(pc) == !!exact_byte(pc>>4). Bit zero remains ignored."
+    },
+    "outputs": {
+      "er_exact_fast.inc": {
+        "bytes": 26787,
+        "sha256": "d3413b732db7dba69f22d040d77927f6d9fd87df0e9ec4f83044a451a918c726"
+      },
+      "er_exact_board.c": {
+        "bytes": 15915,
+        "sha256": "6333c80f9dc50cba60ecbdc0962f76c840320b06fa0867fa47829ab1275a1dd5"
+      },
+      "er_exact_adapter.c": {
+        "bytes": 1050,
+        "sha256": "ab766a52aa19a67ff99e94f6e00f41342a52c9452c4911d294c3a8a943880df2"
+      },
+      "bucket_equivalence.json": {
+        "bytes": 431,
+        "sha256": "e8df53f2eb57d9da521b19a01e8460bf60f8d9cf764b356e0e6f7d58d6f991f4"
+      },
+      "fast.diff": {
+        "bytes": 1666,
+        "sha256": "c14fee88ab6cbeeb5336047338f6dc5cf83072632ad98114803b9cdb32f2f6e4"
+      }
+    }
+  },
+  "replays": [
+    {
+      "phase": 5,
+      "checkpoint": "54382_active",
+      "start": 54382,
+      "end": 55022,
+      "joined_frames_compared_per_role": 640,
+      "different_frames": {
+        "coarse": 0,
+        "exact": 0
+      },
+      "stream_sha256": {
+        "baseline": "cfe336391936c79ed2eaf51416c7763e790e165b0541204a6bf06b1ff2037736",
+        "coarse": "cfe336391936c79ed2eaf51416c7763e790e165b0541204a6bf06b1ff2037736",
+        "exact": "cfe336391936c79ed2eaf51416c7763e790e165b0541204a6bf06b1ff2037736"
+      },
+      "run_info": {
+        "coarse": {
+          "overlay_active_at_end": true,
+          "terminal_tick": 55022,
+          "public_calls_all_640": 295693,
+          "public_calls_measured_600": 279412,
+          "nonrom_calls_measured_600": 0,
+          "distinct_public_heads_measured_600": 1695
+        },
+        "exact": {
+          "overlay_active_at_end": true,
+          "terminal_tick": 55022,
+          "public_calls_all_640": 288231,
+          "public_calls_measured_600": 272365,
+          "nonrom_calls_measured_600": 0,
+          "distinct_public_heads_measured_600": 1626
+        }
+      },
+      "public_dispatches_saved_measured_600": 7047,
+      "public_dispatch_reduction_percent": 2.5220820866677163,
+      "loop_9b40_counts": {
+        "009b40": {
+          "coarse": 0,
+          "exact": 0
+        },
+        "009b42": {
+          "coarse": 0,
+          "exact": 0
+        },
+        "009b44": {
+          "coarse": 0,
+          "exact": 0
+        },
+        "009b46": {
+          "coarse": 0,
+          "exact": 0
+        },
+        "009b48": {
+          "coarse": 0,
+          "exact": 0
+        }
+      },
+      "final_erb_sha256": {
+        "coarse": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+        "exact": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5"
+      },
+      "passed": true
+    },
+    {
+      "phase": 6,
+      "checkpoint": "68400_sample",
+      "start": 68400,
+      "end": 69040,
+      "joined_frames_compared_per_role": 640,
+      "different_frames": {
+        "coarse": 0,
+        "exact": 0
+      },
+      "stream_sha256": {
+        "baseline": "cb01b2d404c61ab9f7721b1211b695e173ac04854132ed809dce0cdb294f941a",
+        "coarse": "cb01b2d404c61ab9f7721b1211b695e173ac04854132ed809dce0cdb294f941a",
+        "exact": "cb01b2d404c61ab9f7721b1211b695e173ac04854132ed809dce0cdb294f941a"
+      },
+      "run_info": {
+        "coarse": {
+          "overlay_active_at_end": true,
+          "terminal_tick": 69040,
+          "public_calls_all_640": 227424,
+          "public_calls_measured_600": 214066,
+          "nonrom_calls_measured_600": 0,
+          "distinct_public_heads_measured_600": 1491
+        },
+        "exact": {
+          "overlay_active_at_end": true,
+          "terminal_tick": 69040,
+          "public_calls_all_640": 217930,
+          "public_calls_measured_600": 205153,
+          "nonrom_calls_measured_600": 0,
+          "distinct_public_heads_measured_600": 1462
+        }
+      },
+      "public_dispatches_saved_measured_600": 8913,
+      "public_dispatch_reduction_percent": 4.163669148767203,
+      "loop_9b40_counts": {
+        "009b40": {
+          "coarse": 0,
+          "exact": 0
+        },
+        "009b42": {
+          "coarse": 0,
+          "exact": 0
+        },
+        "009b44": {
+          "coarse": 0,
+          "exact": 0
+        },
+        "009b46": {
+          "coarse": 0,
+          "exact": 0
+        },
+        "009b48": {
+          "coarse": 0,
+          "exact": 0
+        }
+      },
+      "final_erb_sha256": {
+        "coarse": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+        "exact": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff"
+      },
+      "passed": true
+    },
+    {
+      "phase": 7,
+      "checkpoint": "76201_active",
+      "start": 76201,
+      "end": 76841,
+      "joined_frames_compared_per_role": 640,
+      "different_frames": {
+        "coarse": 0,
+        "exact": 0
+      },
+      "stream_sha256": {
+        "baseline": "eafeb7316fef7196f2b53179c1f245e475ebbfa02680498aeeb523afeddc292e",
+        "coarse": "eafeb7316fef7196f2b53179c1f245e475ebbfa02680498aeeb523afeddc292e",
+        "exact": "eafeb7316fef7196f2b53179c1f245e475ebbfa02680498aeeb523afeddc292e"
+      },
+      "run_info": {
+        "coarse": {
+          "overlay_active_at_end": true,
+          "terminal_tick": 76841,
+          "public_calls_all_640": 326655,
+          "public_calls_measured_600": 304213,
+          "nonrom_calls_measured_600": 0,
+          "distinct_public_heads_measured_600": 2033
+        },
+        "exact": {
+          "overlay_active_at_end": true,
+          "terminal_tick": 76841,
+          "public_calls_all_640": 297684,
+          "public_calls_measured_600": 276701,
+          "nonrom_calls_measured_600": 0,
+          "distinct_public_heads_measured_600": 1987
+        }
+      },
+      "public_dispatches_saved_measured_600": 27512,
+      "public_dispatch_reduction_percent": 9.043663485781344,
+      "loop_9b40_counts": {
+        "009b40": {
+          "coarse": 5400,
+          "exact": 0
+        },
+        "009b42": {
+          "coarse": 5400,
+          "exact": 0
+        },
+        "009b44": {
+          "coarse": 5400,
+          "exact": 0
+        },
+        "009b46": {
+          "coarse": 0,
+          "exact": 0
+        },
+        "009b48": {
+          "coarse": 600,
+          "exact": 600
+        }
+      },
+      "final_erb_sha256": {
+        "coarse": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+        "exact": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e"
+      },
+      "passed": true
+    }
+  ],
+  "native_timing_claim": false,
+  "remaining_gate": "Root must measure native A/B and verify the final combined integration. Larger bitmap/cache tradeoff is not decided by host call counts.",
+  "scope": "All task writes isolated under exact_membership. No native/emulator execution, production source mutation, work mutation or Git mutation."
+}

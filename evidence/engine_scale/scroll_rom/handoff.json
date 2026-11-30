@@ -1,0 +1,119 @@
+{
+  "source_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "helper_sha256": "9dc302bba48e1c4d2d29eaffe10df9bc2a6abe9d251374e6555cb4bc27902820",
+  "sha256": {
+    "phase567/cpu/er567_scroll_bulk.c": "9dc302bba48e1c4d2d29eaffe10df9bc2a6abe9d251374e6555cb4bc27902820",
+    "tools/phase567_perf/scroll_rom_bulk_differential.c": "8e2a0aa063de9015895f08fc98b2897c7955453c2a2bdab6c037b95f990a7cec",
+    "tools/phase567_perf/scroll_ram_compat_differential.c": "d333a799ee6066aa15fb46ff8c96122b7c717c885f7ab9f7b3e3601fc1919df4",
+    "test_rom_matrix.py": "e778c1f8372e54dbb50ee69fa38a0440b013f180de12a0c4d51a38d3d9a9ff26",
+    "tests/test_stage567_scroll_rom_bulk.py": "e8911ed0dcae9fcd1ce739ac9ef606d0b40bcab1ad53c011a74ce31db6502dee",
+    "tests/test_stage567_scroll_bulk.py": "a305c4a813bfd5542432818cdea5ca9fe71ccbe2437dc862a1078a123e2c3422",
+    "replay_three_phases.py": "4a6ef94f83c74196703a047d2484b1a549232d090328623f13ba74de1a1a6cd3",
+    "SCROLL_ROM_BULK.md": "efded67c8d2e2af5b1a887abfd53a3958c406b48cdbb3830a87b7c996002b64e"
+  },
+  "sh2_text_bytes": 1032,
+  "sh2_data_bytes": 0,
+  "sh2_bss_bytes": 0,
+  "sh2_object_sha256": "111ce8830969cb7df7ef570f5fa9c8d87adfd33e1742b3b9252da5976a24d153",
+  "no_native_performance_claim": true,
+  "production_files_changed": [
+    "phase567/cpu/er567_scroll_bulk.c"
+  ],
+  "oracle_fixture_sha256": "939bf4ab4e467da21aac5f8d0b06478c30ff2eab0eb8a60ef82cb62d7822760d",
+  "rom_callback_matrix": {
+    "rom_matrix_cases": 3120,
+    "admission_cases": 15,
+    "bulk_cases": 3135,
+    "page_cache_cases": 2,
+    "bulk_batches": 800,
+    "bulk_groups": 2826,
+    "page_installs": 10213
+  },
+  "rom_page_matrix": {
+    "rom_matrix_cases": 3120,
+    "admission_cases": 15,
+    "bulk_cases": 3135,
+    "page_cache_cases": 2,
+    "bulk_batches": 800,
+    "bulk_groups": 2826,
+    "page_installs": 9196
+  },
+  "ram_matrix": {
+    "bulk_cases": 29726,
+    "admission_cases": 22,
+    "alias_cases": 6460,
+    "boundary_cases": 23244,
+    "guard_cases": 39,
+    "positive_phase_pairs": 4,
+    "bulk_batches": 12056,
+    "bulk_groups": 85998
+  },
+  "replay": [
+    {
+      "phase": 5,
+      "checkpoint": "54382_active",
+      "joined_jobs": 640,
+      "measured_jobs": 600,
+      "passed": true,
+      "whole_stream_sha256": "cfe336391936c79ed2eaf51416c7763e790e165b0541204a6bf06b1ff2037736",
+      "measured_stream_sha256": "c7f367518910c6e5fb782fa1c8ad8d30ae0f3ee7919bc6d47338f45e8f633b5f",
+      "final_erb_sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+      "bulk_measured": {
+        "batches": 0,
+        "groups": 0
+      },
+      "command": [
+        "/workspace/scratch/5ff592c17efa/performance_recovery/scroll_rom_bulk/results/rom_replay/replay",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/evidence/r03/route/54382_active.erb",
+        "54382",
+        "55022",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/scroll_rom_bulk/results/rom_replay/f5/candidate"
+      ],
+      "baseline_report": "/workspace/scratch/5ff592c17efa/performance_recovery/generic_profile/f5/validation.json"
+    },
+    {
+      "phase": 6,
+      "checkpoint": "68400_sample",
+      "joined_jobs": 640,
+      "measured_jobs": 600,
+      "passed": true,
+      "whole_stream_sha256": "cb01b2d404c61ab9f7721b1211b695e173ac04854132ed809dce0cdb294f941a",
+      "measured_stream_sha256": "94a3e3f16bd0b2fde0f711556266b014caf529c73c872ae0604af1affadf99f4",
+      "final_erb_sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+      "bulk_measured": {
+        "batches": 0,
+        "groups": 0
+      },
+      "command": [
+        "/workspace/scratch/5ff592c17efa/performance_recovery/scroll_rom_bulk/results/rom_replay/replay",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/evidence/r03/route/68400_sample.erb",
+        "68400",
+        "69040",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/scroll_rom_bulk/results/rom_replay/f6/candidate"
+      ],
+      "baseline_report": "/workspace/scratch/5ff592c17efa/performance_recovery/generic_profile/f6/validation.json"
+    },
+    {
+      "phase": 7,
+      "checkpoint": "76201_active",
+      "joined_jobs": 640,
+      "measured_jobs": 600,
+      "passed": true,
+      "whole_stream_sha256": "eafeb7316fef7196f2b53179c1f245e475ebbfa02680498aeeb523afeddc292e",
+      "measured_stream_sha256": "2585b1afad2c817f5e1f445f8708e9b81f99a08772ce137ebacace855e0f2eb8",
+      "final_erb_sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+      "bulk_measured": {
+        "batches": 6069,
+        "groups": 67764
+      },
+      "command": [
+        "/workspace/scratch/5ff592c17efa/performance_recovery/scroll_rom_bulk/results/rom_replay/replay",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/evidence/r03/route/76201_active.erb",
+        "76201",
+        "76841",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/scroll_rom_bulk/results/rom_replay/f7/candidate"
+      ],
+      "baseline_report": "/workspace/scratch/5ff592c17efa/performance_recovery/generic_profile/f7/validation.json"
+    }
+  ]
+}

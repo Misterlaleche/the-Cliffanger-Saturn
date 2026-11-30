@@ -1,0 +1,274 @@
+{
+  "format": "r06-portable-local-form-proof-v1",
+  "passed": true,
+  "base_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "source": "/dev/shm/membership_portability_final/input_tree",
+  "output": "/dev/shm/local_forms_publication/run",
+  "source_pins": {
+    "project/logic/MAME_NOTICE.txt": "bf43eaca04ddbb567159eef980d34457dfff737a5590cc16c0c93bd65b457492",
+    "project/logic/board.c": "f86468822b7035cb5c4dc1475b0819a7f745b49332f3b536ea78e770183ff466",
+    "project/logic/board.h": "cfbd0bdcaaabdfae5be90e77d34390f68cef53ac7639c2ede3a4d3890ba0cb4f",
+    "project/logic/core/LICENSE": "dc49155c3d9e9284a51a392dbb130a66d873fe2279c870cce3311c16a8b34330",
+    "project/logic/core/include/m68k.h": "d999c0fb0572185c5689b970d91da719181c40e6852626e545a42b3ef30ccfb9",
+    "project/logic/core/src/m68k/m68k.c": "f6e0f82a46557a3e76198fef51d9a9313cf830ba418780c184e46e992c70378b",
+    "project/logic/core/src/m68k/m68k_internal.h": "90be1b52d99224cbbfd16d33645696758198d3fe0c45e3bc6dba1b1365f5ffd8",
+    "project/logic/core/src/m68k/ops_arith.c": "0a331a6e6fc3778be6ad689f822c0d54420663c693989d37afa3d5cb3404e99e",
+    "project/logic/core/src/m68k/ops_bit.c": "7a0cf826822a9f51727ec4c4660b4f68189c5fbe57c0a7a635896eb3103b33ee",
+    "project/logic/core/src/m68k/ops_control.c": "dfc5efb985ef22d0ef07a645660ee9e4518f84e18eb71df7cf89d384379cbff2",
+    "project/logic/core/src/m68k/ops_logic.c": "1912091e26208ae7fd2151dc24934093f8f2af79fc534a09fd3905aafdecc0bd",
+    "project/logic/core/src/m68k/ops_move.c": "e36c29f4051de06154103dc36c4b1b8b07cad060b3a53d8de4c13b38a7be73f0",
+    "project/logic/cpu_build.json": "9c521ebabc2a641c5baf14e04a392ff250fbad17110b63fcf1925e8b99441f29",
+    "project/logic/deco_table.inc": "021deafba994bfb722983b49344aea82dafb2d6fa90478c143e65ae9907d6c03",
+    "project/logic/fast_cpu.inc": "ab418ab892402c73ddccc90231efb0981e5da1e5bd8634c3340a0fd43e82ef1c",
+    "project/logic/fast_fault.inc": "ddb3f41d5f4ef3b04858b18d6501f8509ff736e5644e9d4ea12549d59f640cd8",
+    "project/logic/legacy_membership.inc": "8916733fd547c46e2dbca99905eea122598568de62f90a68acf8c3c024902a03",
+    "project/logic/overlay_api.h": "934026ca3fd3e8326a88d3229bfa8b0b343b116e30403cfffa4e015b596800ae",
+    "project/logic/overlay_assets.inc": "e7ed869f977a61a3458f6cbb618739730fd269801aa43c62b64cd7e3431a07c2",
+    "project/logic/overlay_cpu.inc": "59a4ee6a0dd228fe8eadde18ca0fe0a63ce31655ce0d6bfdd086a7549b01af48",
+    "project/logic/overlay_loader.h": "4924b39dcf84f76dab330290575183649b3d128e43b75ec647b0a06bb165e119",
+    "project/logic/overlay_loader.inc": "245438207413f477f3f35731af96f510bdabfe33192db10a8743d8aaa82784d0",
+    "project/logic/overlay_src/flags12.inc": "d6711d30b7e303e786f7cb8b0281c6c52a9f09751a728436970e5fbf8e2f0d92",
+    "project/logic/overlay_src/overlay_api.h": "934026ca3fd3e8326a88d3229bfa8b0b343b116e30403cfffa4e015b596800ae",
+    "project/logic/overlay_src/overlay_cpu.c": "53c41078405eb363dfc9bb99081ac58a1eabd78050f17d34d74a7719296ea28f",
+    "project/logic/overlay_src/partial_fast.inc": "b32ba4365d9f4e3986f6fec0f99963130a195eca9174241e8fb504625362e95b",
+    "project/logic/palette.inc": "7849d4ae4d1a30e840c6e3da6964b378da76fce9b4ce2e7bac19a05583ad71b5",
+    "project/logic/phase2_cpu.inc": "b0cdf9361ad85d48c567f4e134690588aa61fec01f55476ea716394f2a6b7d99",
+    "project/logic/phase34_cpu.inc": "61197c3fa981956ab9d250363b9bd2fe10656835274240db3730e06b54a73efc",
+    "project/logic/phase34_gateway.inc": "36bdb811d6b4ad9d527f7c9ddf5810ca25823bd8bb1a3fe2f7b5867204b8073e",
+    "project/logic/phase34_overlay.c": "db9dfa037d2d7635e5a3f6c497633096b85906d99945b9943bba6a2266e87468",
+    "project/logic/raster.h": "7d3856236ed9a55bf4975154994a0d3fa9428747d7ca59f3040a23b93f6a3b38",
+    "project/logic/raster_cpu.inc": "efab60dd443f761c03b360831db5eb0026e62e053e2023e5c384d69218294410",
+    "project/logic/rom.h": "ffba22d4476e07f5d81fb8f6d1cd4d70f584f6584fc43c723f3caf93d59ac6b5",
+    "project/logic/sprite_chain.inc": "4faf3a07daae208ff93f55cb483e9dc2aa549b220c2ee86370981bbe082e62b3",
+    "project/logic/transfer.inc": "cf3ef18b17e7d7ea9982f9e1e13def7ef9e972fa956efebcf0871c4265a4acdb",
+    "project/logic/translated.inc": "4d3e95cb1a1c4e35a66b8f76f9a677a7942d2609d3f3c342cca3382329527f4c",
+    "project/logic/translated_base.inc": "aba42528a7408bffe7746543b58d6f67fd9e73f381181d1e5abd1d902cc57bf1",
+    "phase567/cpu/er567_board.c": "712728fd82f29de2f8ea1abdbd2f9347b787ee13f4dbcbb28b649a3048bca753",
+    "tests/cpu/fast_cpu_differential.c": "4440ff7f0a547fb6732aba0c904c04f166dda6dfa553992a8f1bbc73e857a22f"
+  },
+  "selected_sources_sha256": {
+    "er_local_fast.inc": "475359572b3803d99eb4a5b032d48aa3c1d09dd414fecc6d6ed392bac7ef2c2b",
+    "er_local_forms.inc": "9de87e8716123b96435d1d5fce4d4b1a2721d5ea50b1eff9530f16daa7e06eb0"
+  },
+  "direct": {
+    "passed": true,
+    "cases": 113952,
+    "hits": 86560,
+    "declines": 27392,
+    "failures": 0,
+    "selected_encodings": 272,
+    "boundary_cases": 6800,
+    "unhandled_cases": 65264,
+    "ordered_raw_operand_events": 123469
+  },
+  "local_route_hit_counts": [
+    1232,
+    1376,
+    11008,
+    11264,
+    10880,
+    9856
+  ],
+  "original_oracle": {
+    "passed": true,
+    "implementation_present": true,
+    "cases": 190408,
+    "accepted": 156824,
+    "rejected": 33584,
+    "failures": 0,
+    "required_cases": 75672,
+    "entry_guard_cases": 15,
+    "address_guard_cases": 31,
+    "rejection_ram_reads": 2,
+    "encoding_cases": 114688,
+    "unique_encodings_visited": 57344,
+    "unique_encodings_accepted": 41152,
+    "completed_encoding_sweep": true,
+    "exhaustive_ccr_cross_product": false,
+    "oracle": "preserved_m68k_step",
+    "checks": [
+      "serialized_architecture",
+      "exact_one_instruction",
+      "exact_cycles",
+      "board",
+      "dirty_state",
+      "devices",
+      "ordered_operand_accesses",
+      "rejection_unchanged"
+    ],
+    "family_cases": {
+      "0": {
+        "attempted": 8192,
+        "accepted": 5368,
+        "mismatches": 0
+      },
+      "1": {
+        "attempted": 8192,
+        "accepted": 5978,
+        "mismatches": 0
+      },
+      "2": {
+        "attempted": 8192,
+        "accepted": 6954,
+        "mismatches": 0
+      },
+      "3": {
+        "attempted": 8192,
+        "accepted": 6954,
+        "mismatches": 0
+      },
+      "4": {
+        "attempted": 8192,
+        "accepted": 1850,
+        "mismatches": 0
+      },
+      "5": {
+        "attempted": 8192,
+        "accepted": 7040,
+        "mismatches": 0
+      },
+      "6": {
+        "attempted": 8192,
+        "accepted": 5888,
+        "mismatches": 0
+      },
+      "7": {
+        "attempted": 8192,
+        "accepted": 4096,
+        "mismatches": 0
+      },
+      "8": {
+        "attempted": 8192,
+        "accepted": 4512,
+        "mismatches": 0
+      },
+      "9": {
+        "attempted": 8192,
+        "accepted": 6720,
+        "mismatches": 0
+      },
+      "b": {
+        "attempted": 8192,
+        "accepted": 7104,
+        "mismatches": 0
+      },
+      "c": {
+        "attempted": 8192,
+        "accepted": 4512,
+        "mismatches": 0
+      },
+      "d": {
+        "attempted": 8192,
+        "accepted": 6720,
+        "mismatches": 0
+      },
+      "e": {
+        "attempted": 8192,
+        "accepted": 7456,
+        "mismatches": 0
+      }
+    }
+  },
+  "direct_fixture_byte_identical": true,
+  "oracle_fixture_body_unchanged": true,
+  "original_primitive_inverse_exact": true,
+  "original_sources_changed": false,
+  "native_or_emulator_execution": false,
+  "additional_cases_or_implementation_variants": false,
+  "package_sources_sha256": {
+    "README.md": "540ff00c2352d6045ebe35f9f0425efef04101b08e49a21032e2797c45694488",
+    "direct_fixture.c": "d44663332120c526d10d96b654ec530d7eff7d548e2ec0710d34f9a8ac1c3dbe",
+    "expected_results.json": "41aabd8be1830c43643893c61f8bf7c3dcecd2a7014a181eac24d46d26ebd4c9",
+    "generate_local.py": "2e089e4d63ee90890c716730f1671a2c6dfb938154b9065b173cf5a62e1fe866",
+    "local_forms.py": "0e66ea3dad78d1513c7e9dd85a24f4e23fd1b82dcc0fa1f21438e819a3c97319",
+    "original_inputs_sha256.json": "7d1450c3a254c59b45921ba5cd42f7444b6de51e70020926c0967b8f46b255d6",
+    "prove_local_forms.py": "c974c0937c08354af28aae53aa78ca8c306840ca3dd3fa0ca351c670474d30d2"
+  },
+  "artifacts": {
+    "direct/board.c": {
+      "bytes": 15753,
+      "sha256": "ddb9a622a01a87ea584b04e71f67a619ec2cd6e3a64fdac0bc27e4eb875c12c0"
+    },
+    "direct/compile.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "direct/direct.c": {
+      "bytes": 6095,
+      "sha256": "d44663332120c526d10d96b654ec530d7eff7d548e2ec0710d34f9a8ac1c3dbe"
+    },
+    "direct/original_fixture.inc": {
+      "bytes": 25484,
+      "sha256": "b029c6f251aa1614eb313552143a7edfa846ddae10a96432fd8320a94ae88a0b"
+    },
+    "direct/original_primitive.inc": {
+      "bytes": 11693,
+      "sha256": "0abe0ac46c80192e31102bc68aa8dd81b13945af1186341a2a3826a74e113e56"
+    },
+    "direct/receipt.json": {
+      "bytes": 1456,
+      "sha256": "e496616e91543dabea0932663077205fc3143eb07cfcd581b6ed918c51713687"
+    },
+    "direct/stderr.log": {
+      "bytes": 50,
+      "sha256": "7c46edd710a5cce77fdec8de358d74a02e34f4a3708437b493ab59a121ceb6e2"
+    },
+    "direct/stdout.log": {
+      "bytes": 181,
+      "sha256": "ecbd71d26639571e5e4ce93eadab1344e62bf77d58171c7a430884cd6a9cf746"
+    },
+    "direct/test": {
+      "bytes": 686432,
+      "sha256": "15822091bc3d4eb972daa365ab140bb099786ffb767948c6910b2e4fea821a44"
+    },
+    "generated/er_local_adapter.c": {
+      "bytes": 948,
+      "sha256": "4af4550d382f58169d384fe6dfafa7592dd338395a90e4d216bcc900e2579c8d"
+    },
+    "generated/er_local_board.inc": {
+      "bytes": 15706,
+      "sha256": "0c2fc9fec97b9505f592d8194e6596169b6277242a1c5c3e7be59ced6b76d53a"
+    },
+    "generated/er_local_fast.inc": {
+      "bytes": 29045,
+      "sha256": "475359572b3803d99eb4a5b032d48aa3c1d09dd414fecc6d6ed392bac7ef2c2b"
+    },
+    "generated/er_local_forms.inc": {
+      "bytes": 202,
+      "sha256": "9de87e8716123b96435d1d5fce4d4b1a2721d5ea50b1eff9530f16daa7e06eb0"
+    },
+    "generated/fast_cpu.diff": {
+      "bytes": 4330,
+      "sha256": "a9a6721013ed23baae05440c33840d68bf277c649dfbc05d5ac7bea7e503be36"
+    },
+    "generated/manifest.json": {
+      "bytes": 1546,
+      "sha256": "c8d1a30d4b25064130ed5318785d1d08f041aae090d5f36d552b906c089464cf"
+    },
+    "original_oracle/compile.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "original_oracle/original_differential.c": {
+      "bytes": 25465,
+      "sha256": "827e02e0b68b914372cc568c1e331b9cb6b74aba6b776691395bded344730533"
+    },
+    "original_oracle/receipt.json": {
+      "bytes": 3415,
+      "sha256": "923714bbf5e0ac357c5458341f60fe8df56f4419b62cc791343939347bdb256c"
+    },
+    "original_oracle/stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "original_oracle/stdout.log": {
+      "bytes": 1325,
+      "sha256": "6b7e662c2ec9e096ecc23f4e9298fa1c9bcf265c9d447e8d12897725c6710884"
+    },
+    "original_oracle/test": {
+      "bytes": 653096,
+      "sha256": "4fa94d9d5097fabc0a3cbe76083f5fb19d00fb9a2893be149543c77fd3f3cce6"
+    }
+  },
+  "scope": "Accepted inline/physical six-form primitive only. Final integrated replay and exact-membership proofs are separate."
+}

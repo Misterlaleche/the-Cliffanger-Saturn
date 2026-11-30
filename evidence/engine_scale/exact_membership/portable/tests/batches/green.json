@@ -1,0 +1,21 @@
+{
+  "command": [
+    "/dev/shm/membership_portability_final/output/tests/batches/batches"
+  ],
+  "returncode": 0,
+  "result": {
+    "passed": true,
+    "cases": 23318,
+    "failures": 0,
+    "removed_false_positive_pcs_tested": 10379,
+    "cases_with_fewer_batch_calls": 22024,
+    "original_batch_calls": 45868,
+    "candidate_batch_calls": 23844,
+    "priority_cases": 7,
+    "priority_failures": 0,
+    "full_cpu_raw_latches_compared": true,
+    "board_devices_dirty_raster_compared": true,
+    "ordered_operand_accesses_compared": true
+  },
+  "binary_sha256": "31092f5900414e04a0a1fc7ffc7f146ebb8f1dcfa00234677b939f6202bc3091"
+}

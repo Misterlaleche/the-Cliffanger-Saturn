@@ -1,0 +1,20 @@
+{
+  "command": [
+    "cc",
+    "-O2",
+    "-std=gnu99",
+    "-DER_TRANSLATE",
+    "-I/dev/shm/membership_portability_final/input_tree/project/logic",
+    "-I/dev/shm/membership_portability_final/input_tree/project/logic/core/include",
+    "/dev/shm/membership_portability_final/output/tests/batches/batches.c",
+    "/dev/shm/membership_portability_final/input_tree/project/logic/core/src/m68k/m68k.c",
+    "/dev/shm/membership_portability_final/input_tree/project/logic/core/src/m68k/ops_arith.c",
+    "/dev/shm/membership_portability_final/input_tree/project/logic/core/src/m68k/ops_bit.c",
+    "/dev/shm/membership_portability_final/input_tree/project/logic/core/src/m68k/ops_control.c",
+    "/dev/shm/membership_portability_final/input_tree/project/logic/core/src/m68k/ops_logic.c",
+    "/dev/shm/membership_portability_final/input_tree/project/logic/core/src/m68k/ops_move.c",
+    "-o",
+    "/dev/shm/membership_portability_final/output/tests/batches/batches"
+  ],
+  "returncode": 0
+}

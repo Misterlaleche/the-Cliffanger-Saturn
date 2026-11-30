@@ -1,0 +1,8 @@
+test_differential (test_phase34_cpu.Phase34CPU.test_differential) ... ok
+test_original_instructions (test_phase34_cpu.Phase34CPU.test_original_instructions) ... ok
+test_real_checkpoints (test_phase34_cpu.Phase34CPU.test_real_checkpoints) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 25.990s
+
+OK

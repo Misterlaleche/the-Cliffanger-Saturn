@@ -1,0 +1,34 @@
+{
+  "format": "r06-local-generic-forms-v1",
+  "base_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "layout": "inline",
+  "address_layout": "physical",
+  "input_sha256": {
+    "project/logic/fast_cpu.inc": "ab418ab892402c73ddccc90231efb0981e5da1e5bd8634c3340a0fd43e82ef1c",
+    "project/logic/board.c": "f86468822b7035cb5c4dc1475b0819a7f745b49332f3b536ea78e770183ff466",
+    "phase567/cpu/er567_board.c": "712728fd82f29de2f8ea1abdbd2f9347b787ee13f4dbcbb28b649a3048bca753"
+  },
+  "original_inverse_exact": true,
+  "opcode_truth_table_cases": 65536,
+  "selected_encodings_per_form": [
+    8,
+    8,
+    64,
+    64,
+    64,
+    64
+  ],
+  "generator_sha256": "2e089e4d63ee90890c716730f1671a2c6dfb938154b9065b173cf5a62e1fe866",
+  "forms_source_sha256": "0e66ea3dad78d1513c7e9dd85a24f4e23fd1b82dcc0fa1f21438e819a3c97319",
+  "shared_finish": true,
+  "global_opcode_gate": false,
+  "second_shape_selector": false,
+  "fallback": "RAM-only specialization; misses leave operand/state unchanged and may repeat immutable extension reads in the original body.",
+  "outputs_sha256": {
+    "er_local_fast.inc": "475359572b3803d99eb4a5b032d48aa3c1d09dd414fecc6d6ed392bac7ef2c2b",
+    "er_local_forms.inc": "9de87e8716123b96435d1d5fce4d4b1a2721d5ea50b1eff9530f16daa7e06eb0",
+    "er_local_board.inc": "0c2fc9fec97b9505f592d8194e6596169b6277242a1c5c3e7be59ced6b76d53a",
+    "er_local_adapter.c": "4af4550d382f58169d384fe6dfafa7592dd338395a90e4d216bcc900e2579c8d",
+    "fast_cpu.diff": "a9a6721013ed23baae05440c33840d68bf277c649dfbc05d5ac7bea7e503be36"
+  }
+}

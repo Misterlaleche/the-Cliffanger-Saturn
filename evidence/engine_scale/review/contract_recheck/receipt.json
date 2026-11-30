@@ -1,0 +1,240 @@
+{
+  "passed": true,
+  "source": "/workspace/scratch/5ff592c17efa/performance_recovery/variants/kernels_contract",
+  "original": "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base",
+  "source_inputs_sha256": {
+    "/workspace/scratch/5ff592c17efa/performance_recovery/kernel_contract/contract_probe.c": "c26b9f6c55ca591a6a9027c5cc456cc2bc0be48db76d376bb8fe70293774050f",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/tests/test_stage567_gateway.py": "71a240be7e99a0df8b58ae0ea1803fc89a391f7f6029e516ae45e65f1e72418e",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/tools/phase567_perf/actor_prefix_gateway.c": "96d7be7f031135c53898724c904b3115ed121527ffd831742ec0bafe81e41768",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/m68k.c": "f6e0f82a46557a3e76198fef51d9a9313cf830ba418780c184e46e992c70378b",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_arith.c": "0a331a6e6fc3778be6ad689f822c0d54420663c693989d37afa3d5cb3404e99e",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_bit.c": "7a0cf826822a9f51727ec4c4660b4f68189c5fbe57c0a7a635896eb3103b33ee",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_control.c": "dfc5efb985ef22d0ef07a645660ee9e4518f84e18eb71df7cf89d384379cbff2",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_logic.c": "1912091e26208ae7fd2151dc24934093f8f2af79fc534a09fd3905aafdecc0bd",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_move.c": "e36c29f4051de06154103dc36c4b1b8b07cad060b3a53d8de4c13b38a7be73f0",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/source/phase567/cpu/er567_board.c": "8cf1a97f3afddf08a5d12421017b6062247c862d0b4147ce0725f3182b6c021c",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/source/phase567/cpu/er567_scroll_bulk.c": "9dc302bba48e1c4d2d29eaffe10df9bc2a6abe9d251374e6555cb4bc27902820",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/source/phase567/cpu/er_exact_legacy_membership.inc": "ae451f00b34c96e279faec8f460f077b5306c6574752457a4a3137befa1bc78e",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/source/phase567/cpu/er_local_fast.inc": "9d42686109db83e4fbb3f60816a2896d82785296dcf265134c7ddefba2af579f",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/source/phase567/cpu/er_local_forms.inc": "9de87e8716123b96435d1d5fce4d4b1a2721d5ea50b1eff9530f16daa7e06eb0",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/source/phase567/cpu/er_native_board.inc": "dc5e3a3a8d73e9aa3a4555a85f96697a34a9affd76032aa258ad359903663504",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/source/phase567/cpu/er_native_pages.inc": "3f2000f5c90f225f6d41371a7465914cfed273913bcbedde08fa686e8a5953be",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/source/phase567/cpu/er_scale_actor.inc": "a0e50def81bc185cc0a3eaffcbe1370019e99efb5533c5d1bad68e3ac717e1f8",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/source/phase567/cpu/er_scale_overlay_context.inc": "ed72d0dc1e517475187f37cc187aa62d25ff6a39d637cb1eb98fa8596b1cec25"
+  },
+  "source_inputs_unchanged": true,
+  "original_fixture_expectations_unchanged": true,
+  "records": [
+    {
+      "name": "probe_default",
+      "compile_command": [
+        "cc",
+        "-O1",
+        "-DER_TRANSLATE",
+        "-DER13_OVERLAY_HOST_TEST",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/include",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/source/phase567/cpu",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/kernel_contract/contract_probe.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/m68k.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_arith.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_bit.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_control.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_logic.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_move.c",
+        "-o",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/probe_default"
+      ],
+      "compile_exit": 0,
+      "run_command": [
+        "/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/probe_default"
+      ],
+      "run_exit": 0,
+      "stdout": "{\"cases\":12,\"custom_callback_contract\":true}\n",
+      "stderr": "",
+      "binary_sha256": "0df29669f0991b89d3ab312da08d6dae63bb7a3cd9b154edda7c440d69f000fa"
+    },
+    {
+      "name": "probe_trusted",
+      "compile_command": [
+        "cc",
+        "-O1",
+        "-DER_TRANSLATE",
+        "-DER13_OVERLAY_HOST_TEST",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/include",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/source/phase567/cpu",
+        "-DER_SCALE_RESIDENT_KERNELS",
+        "-DER_TEST_TRUSTED_API",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/kernel_contract/contract_probe.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/m68k.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_arith.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_bit.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_control.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_logic.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_move.c",
+        "-o",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/probe_trusted"
+      ],
+      "compile_exit": 0,
+      "run_command": [
+        "/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/probe_trusted"
+      ],
+      "run_exit": 0,
+      "stdout": "{\"cases\":23,\"custom_callback_contract\":true}\n",
+      "stderr": "",
+      "binary_sha256": "c05d2c6506cbf3b9ae1ddc599bddda6450d3374d716963e6310d79a922b8ad8e"
+    },
+    {
+      "name": "probe_disabled",
+      "compile_command": [
+        "cc",
+        "-O1",
+        "-DER_TRANSLATE",
+        "-DER13_OVERLAY_HOST_TEST",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/include",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/source/phase567/cpu",
+        "-DER_SCALE_RESIDENT_KERNELS",
+        "-DER_TEST_TRUSTED_API",
+        "-DER567_DISABLE_CPU",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/kernel_contract/contract_probe.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/m68k.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_arith.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_bit.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_control.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_logic.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_move.c",
+        "-o",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/probe_disabled"
+      ],
+      "compile_exit": 0,
+      "run_command": [
+        "/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/probe_disabled"
+      ],
+      "run_exit": 0,
+      "stdout": "{\"cases\":23,\"custom_callback_contract\":true}\n",
+      "stderr": "",
+      "binary_sha256": "73bbd74758af11f25d29986114b0b7b95cef62355a29277b9e7a647f4f61c244"
+    },
+    {
+      "name": "gateway_default",
+      "compile_command": [
+        "cc",
+        "-O1",
+        "-DER_TRANSLATE",
+        "-DER13_OVERLAY_HOST_TEST",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/include",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/source/phase567/cpu",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/gateway.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/m68k.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_arith.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_bit.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_control.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_logic.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_move.c",
+        "-o",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/gateway_default"
+      ],
+      "compile_exit": 0,
+      "run_command": [
+        "/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/gateway_default"
+      ],
+      "run_exit": 0,
+      "stdout": "gateway: eight admitted/declined/uninstalled entries; four outside boundaries; frozen precedence and pending routes preserved\n",
+      "stderr": "",
+      "binary_sha256": "036588c26f9dba04237faca995fc6aeea1070b411af33d9a11a99b933b2adfd3"
+    },
+    {
+      "name": "gateway_trusted",
+      "compile_command": [
+        "cc",
+        "-O1",
+        "-DER_TRANSLATE",
+        "-DER13_OVERLAY_HOST_TEST",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/include",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/source/phase567/cpu",
+        "-DER_SCALE_RESIDENT_KERNELS",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/gateway.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/m68k.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_arith.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_bit.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_control.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_logic.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_move.c",
+        "-o",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/gateway_trusted"
+      ],
+      "compile_exit": 0,
+      "run_command": [
+        "/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/gateway_trusted"
+      ],
+      "run_exit": 0,
+      "stdout": "gateway: eight admitted/declined/uninstalled entries; four outside boundaries; frozen precedence and pending routes preserved\n",
+      "stderr": "",
+      "binary_sha256": "2d8e3ddeb81d444b7226b3eff70a1661036070dd91c536ec2e6e4d0a5526be6a"
+    },
+    {
+      "name": "actor_gateway_default",
+      "compile_command": [
+        "cc",
+        "-O1",
+        "-DER_TRANSLATE",
+        "-DER13_OVERLAY_HOST_TEST",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/include",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/source/phase567/cpu",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/tools/phase567_perf/actor_prefix_gateway.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/m68k.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_arith.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_bit.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_control.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_logic.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_move.c",
+        "-o",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/actor_gateway_default"
+      ],
+      "compile_exit": 0,
+      "run_command": [
+        "/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/actor_gateway_default"
+      ],
+      "run_exit": 0,
+      "stdout": "gateway: seventeen admitted/declined/uninstalled entries; six outside boundaries; complete actor range precedence; frozen precedence and pending routes preserved\n",
+      "stderr": "",
+      "binary_sha256": "34c66edb70c9a01cd0671734753b6272cff989b39495726c371cec8c5e956832"
+    },
+    {
+      "name": "actor_gateway_trusted",
+      "compile_command": [
+        "cc",
+        "-O1",
+        "-DER_TRANSLATE",
+        "-DER13_OVERLAY_HOST_TEST",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/include",
+        "-I/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/source/phase567/cpu",
+        "-DER_SCALE_RESIDENT_KERNELS",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/tools/phase567_perf/actor_prefix_gateway.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/m68k.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_arith.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_bit.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_control.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_logic.c",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_move.c",
+        "-o",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/actor_gateway_trusted"
+      ],
+      "compile_exit": 0,
+      "run_command": [
+        "/workspace/scratch/5ff592c17efa/performance_recovery/final_review/contract_recheck/actor_gateway_trusted"
+      ],
+      "run_exit": 0,
+      "stdout": "gateway: seventeen admitted/declined/uninstalled entries; six outside boundaries; complete actor range precedence; frozen precedence and pending routes preserved\n",
+      "stderr": "",
+      "binary_sha256": "6d265aa2ca3603bff308e17e47e9ec7ded97a8fb3c9e44f25a03a2bbfd3f232f"
+    }
+  ],
+  "scope": "Installed callback, trust/revocation and gateway contract; no native timing claim."
+}

@@ -1,0 +1,38 @@
+{
+  "format": "r06-exact-legacy-flat-generation-v1",
+  "base_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "original_translated_sha256": "4d3e95cb1a1c4e35a66b8f76f9a677a7942d2609d3f3c342cca3382329527f4c",
+  "original_membership_sha256": "8916733fd547c46e2dbca99905eea122598568de62f90a68acf8c3c024902a03",
+  "real_even_entry_heads": 2141,
+  "old_bitmap_bytes": 3336,
+  "bitmap_bytes": 26688,
+  "mask_bytes": 8,
+  "data_delta_bytes": 23352,
+  "logical_max_pc_exclusive": 427008,
+  "proof_schema": "r06-exact-legacy-selector-proof-v1",
+  "exact_even_pc_membership": true,
+  "odd_pc_policy": "Bit zero ignored, matching the original filter; exactness proof concerns even instruction PCs.",
+  "unresolved_conservative_pages": [],
+  "outputs": {
+    "er_exact_legacy_membership.inc": {
+      "bytes": 136036,
+      "sha256": "ae451f00b34c96e279faec8f460f077b5306c6574752457a4a3137befa1bc78e"
+    },
+    "selector_proof.json": {
+      "bytes": 88390,
+      "sha256": "8c09c8d1a20586d8c2820efef83cb35e23f0f1cdccddd859b7c2eb22eee5066c"
+    },
+    "original_selector_witness.inc": {
+      "bytes": 77384,
+      "sha256": "4176f8809e6591ffeac6f6999f139f1a09f8c34cb90a996896afd5d37635eb54"
+    },
+    "real_even_heads.tsv": {
+      "bytes": 28904,
+      "sha256": "dfa4665969644adc046381bc21281fa1fa8d92db79dbf37b69850835d95c221a"
+    },
+    "membership.diff": {
+      "bytes": 154811,
+      "sha256": "53b2c0118c3db4893ba5d1f2dc0f4555b82a173a3ee99ed9c7f6fa2d5fe94cde"
+    }
+  }
+}

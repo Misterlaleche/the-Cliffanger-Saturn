@@ -1,0 +1,5 @@
+{
+  "accepted": false,
+  "reason": "ENOSPC in native observer file I/O. Some observations were written, but no final benchmark summary or strict comparison exists; the run is not accepted.",
+  "next": "Fresh run using identical built disc/ELF in kernels_contract_f6_retry."
+}

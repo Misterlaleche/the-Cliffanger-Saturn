@@ -1,0 +1,344 @@
+{
+  "format": "r06-kernels-contract-independent-final-review-v1",
+  "created_utc": "2026-11-30T09:01:39.400497+00:00",
+  "base_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "selected_identity_sha256": "092f64c52a423c7b2bf893b853649c9730a4f35c64ab471cd9df4f9c93187695",
+  "selected_source_sha256": {
+    "build_late_perf.py": "63b2af73e002c76db5fa3bea9144aa446fe608c3173d9a717b6efd21d314f272",
+    "phase567/cpu/er567_board.c": "8cf1a97f3afddf08a5d12421017b6062247c862d0b4147ce0725f3182b6c021c",
+    "phase567/cpu/er567_scroll_bulk.c": "9dc302bba48e1c4d2d29eaffe10df9bc2a6abe9d251374e6555cb4bc27902820",
+    "phase567/cpu/er_exact_legacy_membership.inc": "ae451f00b34c96e279faec8f460f077b5306c6574752457a4a3137befa1bc78e",
+    "phase567/cpu/er_local_fast.inc": "9d42686109db83e4fbb3f60816a2896d82785296dcf265134c7ddefba2af579f",
+    "phase567/cpu/er_local_forms.inc": "9de87e8716123b96435d1d5fce4d4b1a2721d5ea50b1eff9530f16daa7e06eb0",
+    "phase567/cpu/er_native_board.inc": "dc5e3a3a8d73e9aa3a4555a85f96697a34a9affd76032aa258ad359903663504",
+    "phase567/cpu/er_native_pages.inc": "3f2000f5c90f225f6d41371a7465914cfed273913bcbedde08fa686e8a5953be",
+    "phase567/cpu/er_scale_actor.inc": "a0e50def81bc185cc0a3eaffcbe1370019e99efb5533c5d1bad68e3ac717e1f8",
+    "phase567/cpu/er_scale_overlay_context.inc": "ed72d0dc1e517475187f37cc187aa62d25ff6a39d637cb1eb98fa8596b1cec25"
+  },
+  "protected_source_sha256": {
+    "project/logic/overlay_cpu.inc": "59a4ee6a0dd228fe8eadde18ca0fe0a63ce31655ce0d6bfdd086a7549b01af48",
+    "project/logic/overlay_api.h": "934026ca3fd3e8326a88d3229bfa8b0b343b116e30403cfffa4e015b596800ae",
+    "project/logic/overlay_loader.inc": "245438207413f477f3f35731af96f510bdabfe33192db10a8743d8aaa82784d0",
+    "project/logic/overlay_loader.h": "4924b39dcf84f76dab330290575183649b3d128e43b75ec647b0a06bb165e119",
+    "project/logic/overlay_assets.inc": "e7ed869f977a61a3458f6cbb618739730fd269801aa43c62b64cd7e3431a07c2",
+    "project/assets.c": "fd493aea56e5bdec2d4d78a76aac76bbf8d40c8e6461a4d08c3a094871bccf9e",
+    "project/logic/phase34_gateway.inc": "36bdb811d6b4ad9d527f7c9ddf5810ca25823bd8bb1a3fe2f7b5867204b8073e",
+    "tests/test_stage567_gateway.py": "71a240be7e99a0df8b58ae0ea1803fc89a391f7f6029e516ae45e65f1e72418e",
+    "tools/phase567_perf/actor_prefix_gateway.c": "96d7be7f031135c53898724c904b3115ed121527ffd831742ec0bafe81e41768"
+  },
+  "selected_and_work_match": true,
+  "material_code_findings": [],
+  "source_review_verdict": "No material correctness blocker found in the selected ten-file delta.",
+  "dedup_full_inverse_exact": true,
+  "local_and_guarded_boundary_composition_byte_exact": true,
+  "board_only_include_adaptation_and_two_raster_filters": true,
+  "fresh_generator_checks": [
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/generic_profile/exact_membership/generate_virtual.py",
+        "--check",
+        "--variant",
+        "guarded"
+      ],
+      "exit": 0,
+      "stdout": {
+        "passed": true,
+        "checked": true,
+        "outputs": {
+          "er_exact_fast.inc": "d3413b732db7dba69f22d040d77927f6d9fd87df0e9ec4f83044a451a918c726",
+          "er_exact_board.c": "6333c80f9dc50cba60ecbdc0962f76c840320b06fa0867fa47829ab1275a1dd5",
+          "er_exact_adapter.c": "ab766a52aa19a67ff99e94f6e00f41342a52c9452c4911d294c3a8a943880df2",
+          "bucket_equivalence.json": "e8df53f2eb57d9da521b19a01e8460bf60f8d9cf764b356e0e6f7d58d6f991f4",
+          "fast.diff": "c14fee88ab6cbeeb5336047338f6dc5cf83072632ad98114803b9cdb32f2f6e4",
+          "generation.json": "286b49c21ca33359f18934ef00db09d7e6097d9565b15e14ee07f00948aa5a8d"
+        }
+      },
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/generic_profile/local_gate/generate_local.py",
+        "--root",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base",
+        "--output",
+        "/workspace/scratch/5ff592c17efa/performance_recovery/generic_profile/local_gate/generated_inline",
+        "--check"
+      ],
+      "exit": 0,
+      "stdout": {
+        "format": "r06-local-generic-forms-v1",
+        "base_commit": "9d0293255f759e2ef538429827c405714d16f093",
+        "layout": "inline",
+        "address_layout": "physical",
+        "input_sha256": {
+          "project/logic/fast_cpu.inc": "ab418ab892402c73ddccc90231efb0981e5da1e5bd8634c3340a0fd43e82ef1c",
+          "project/logic/board.c": "f86468822b7035cb5c4dc1475b0819a7f745b49332f3b536ea78e770183ff466",
+          "phase567/cpu/er567_board.c": "712728fd82f29de2f8ea1abdbd2f9347b787ee13f4dbcbb28b649a3048bca753"
+        },
+        "original_inverse_exact": true,
+        "opcode_truth_table_cases": 65536,
+        "selected_encodings_per_form": [
+          8,
+          8,
+          64,
+          64,
+          64,
+          64
+        ],
+        "generator_sha256": "2e089e4d63ee90890c716730f1671a2c6dfb938154b9065b173cf5a62e1fe866",
+        "forms_source_sha256": "0e66ea3dad78d1513c7e9dd85a24f4e23fd1b82dcc0fa1f21438e819a3c97319",
+        "shared_finish": true,
+        "global_opcode_gate": false,
+        "second_shape_selector": false,
+        "fallback": "RAM-only specialization; misses leave operand/state unchanged and may repeat immutable extension reads in the original body.",
+        "outputs_sha256": {
+          "er_local_fast.inc": "475359572b3803d99eb4a5b032d48aa3c1d09dd414fecc6d6ed392bac7ef2c2b",
+          "er_local_forms.inc": "9de87e8716123b96435d1d5fce4d4b1a2721d5ea50b1eff9530f16daa7e06eb0",
+          "er_local_board.inc": "0c2fc9fec97b9505f592d8194e6596169b6277242a1c5c3e7be59ced6b76d53a",
+          "er_local_adapter.c": "4af4550d382f58169d384fe6dfafa7592dd338395a90e4d216bcc900e2579c8d",
+          "fast_cpu.diff": "a9a6721013ed23baae05440c33840d68bf277c649dfbc05d5ac7bea7e503be36"
+        }
+      },
+      "stderr": ""
+    }
+  ],
+  "fresh_contract_recheck": {
+    "receipt": "contract_recheck/receipt.json",
+    "passed": true,
+    "records": [
+      {
+        "name": "probe_default",
+        "compile_exit": 0,
+        "run_exit": 0,
+        "stdout": "{\"cases\":12,\"custom_callback_contract\":true}\n",
+        "binary_sha256": "0df29669f0991b89d3ab312da08d6dae63bb7a3cd9b154edda7c440d69f000fa"
+      },
+      {
+        "name": "probe_trusted",
+        "compile_exit": 0,
+        "run_exit": 0,
+        "stdout": "{\"cases\":23,\"custom_callback_contract\":true}\n",
+        "binary_sha256": "c05d2c6506cbf3b9ae1ddc599bddda6450d3374d716963e6310d79a922b8ad8e"
+      },
+      {
+        "name": "probe_disabled",
+        "compile_exit": 0,
+        "run_exit": 0,
+        "stdout": "{\"cases\":23,\"custom_callback_contract\":true}\n",
+        "binary_sha256": "73bbd74758af11f25d29986114b0b7b95cef62355a29277b9e7a647f4f61c244"
+      },
+      {
+        "name": "gateway_default",
+        "compile_exit": 0,
+        "run_exit": 0,
+        "stdout": "gateway: eight admitted/declined/uninstalled entries; four outside boundaries; frozen precedence and pending routes preserved\n",
+        "binary_sha256": "036588c26f9dba04237faca995fc6aeea1070b411af33d9a11a99b933b2adfd3"
+      },
+      {
+        "name": "gateway_trusted",
+        "compile_exit": 0,
+        "run_exit": 0,
+        "stdout": "gateway: eight admitted/declined/uninstalled entries; four outside boundaries; frozen precedence and pending routes preserved\n",
+        "binary_sha256": "2d8e3ddeb81d444b7226b3eff70a1661036070dd91c536ec2e6e4d0a5526be6a"
+      },
+      {
+        "name": "actor_gateway_default",
+        "compile_exit": 0,
+        "run_exit": 0,
+        "stdout": "gateway: seventeen admitted/declined/uninstalled entries; six outside boundaries; complete actor range precedence; frozen precedence and pending routes preserved\n",
+        "binary_sha256": "34c66edb70c9a01cd0671734753b6272cff989b39495726c371cec8c5e956832"
+      },
+      {
+        "name": "actor_gateway_trusted",
+        "compile_exit": 0,
+        "run_exit": 0,
+        "stdout": "gateway: seventeen admitted/declined/uninstalled entries; six outside boundaries; complete actor range precedence; frozen precedence and pending routes preserved\n",
+        "binary_sha256": "6d265aa2ca3603bff308e17e47e9ec7ded97a8fb3c9e44f25a03a2bbfd3f232f"
+      }
+    ]
+  },
+  "original_tests": {
+    "reviewed_modules": 42,
+    "tests": 193,
+    "all_log_hashes_match": true,
+    "all_logs_ok": true,
+    "source_inventory_pins_verified": 307
+  },
+  "combined_host": {
+    "kernels_contract": {
+      "phases": [
+        {
+          "phase": 5,
+          "joined_frames": 640,
+          "different_frames": 0,
+          "final_erb_sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5"
+        },
+        {
+          "phase": 6,
+          "joined_frames": 640,
+          "different_frames": 0,
+          "final_erb_sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff"
+        },
+        {
+          "phase": 7,
+          "joined_frames": 640,
+          "different_frames": 0,
+          "final_erb_sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e"
+        }
+      ],
+      "joined_frames": 1920,
+      "snapshot_pins_verified": 21,
+      "disable_stage567_cpu": false
+    },
+    "kernels_contract_disabled": {
+      "phases": [
+        {
+          "phase": 5,
+          "joined_frames": 640,
+          "different_frames": 0,
+          "final_erb_sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5"
+        },
+        {
+          "phase": 6,
+          "joined_frames": 640,
+          "different_frames": 0,
+          "final_erb_sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff"
+        },
+        {
+          "phase": 7,
+          "joined_frames": 640,
+          "different_frames": 0,
+          "final_erb_sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e"
+        }
+      ],
+      "joined_frames": 1920,
+      "snapshot_pins_verified": 21,
+      "disable_stage567_cpu": true
+    }
+  },
+  "production_memory_admission": {
+    "program_end": "0x60db000",
+    "engine_work_start": "0x60dc000",
+    "engine_work_end": "0x60eb9a8",
+    "middle_bytes": 4096,
+    "auxiliary_bytes": 66128,
+    "trace_allocation_bytes": 0,
+    "snapshot_allocation_bytes": 27300,
+    "diagnostic_phase1_trace_disabled": false,
+    "legacy_phase1_trace_omitted": true,
+    "passed": true,
+    "remaining_middle_auxiliary": [
+      4096,
+      38828
+    ],
+    "scope": "Linked WRAM admission; actual allocation is checked separately in native F5 observations."
+  },
+  "assets_only_trusted_remap": true,
+  "reviewed_evidence_sha256": {
+    "dedup_new/handoff_manifest.json": "6a88714a4fef96d727fd32dadce2450337d5284f40dfab6692de52a95b13ae54",
+    "dedup_new/evidence/source_integrity.json": "96e99a369539f1c61e59d9b536525d62818cc4e3d05f105035ef3b9c945ea7f3",
+    "dedup_new/evidence/page_differential.json": "e870e5b18d9ca530e73fae07f1ec0051e13298185c4e48b87bfa2688d1772be0",
+    "review_scale/actor_layout/pointer_split/validation_receipt.json": "7bdd572c953be21490959d7e2edf1fdc1e965ac7014731be2d147d551cc70737",
+    "review_scale/actor_layout/pointer_split/adversarial/receipt.json": "e1cb915d2515482b92d72be1cb15e91f9fb524e4dc3a0a709ca325951003989c",
+    "review_scale/rom_scroll_review/receipt.json": "94658a1047707d1c80040b15ce25247d892ea842184397e13aea82948f9fdbb4",
+    "generic_profile/exact_membership/handoff.json": "5cc031365cfc0ae1287996d5adfdc355b1294a5ac4922170acd19284cfd1b508",
+    "generic_profile/exact_membership/tests/green_exact/receipt.json": "4e595178a855b29a1ed296100bac79d85edb02e2b393db0b3d0a1ab53fd24519",
+    "generic_profile/exact_membership/tests/green_guarded_batches/receipt.json": "3e8c84de81d11aa385576ef32f59ee9499a1ed9d45b609ee8f66176bedd0357f",
+    "generic_profile/exact_membership/tests/red_table_only_batches/receipt.json": "c20804bc06f5af35b1aab15a83ce27c58452fcc219208f488c83f33db62f743d",
+    "generic_profile/exact_membership/tests/red_virtual_priority/receipt.json": "52be9979c1a4cf88c992cac8e82784f70b4db0e67362f3464d714137228c0da5",
+    "generic_profile/local_gate/handoff.json": "6b8e94a1fadfd5584bbab6701aff5c7c6f8333bfcd2e9ef10ce7ef205887655e",
+    "generic_profile/local_gate/tests/green_inline/receipt.json": "b3771e1ea3332151ac481691eab663df0c2d5c812ea40de606dddd15f8ac08cc",
+    "generic_profile/local_gate/tests/original_oracle/receipt.json": "f20cd9f1a15a33313c5506d36e0773054438378e21ecd3b51a372081f3ac9777",
+    "resident_canonical/kernel_contract_checks/red/receipt.json": "846bcf304d7c39a8d64da758798722c3234993d38ea353b0a831696c93d1f833",
+    "final_review/contract_recheck/receipt.json": "38e412ffcb9ed468611a3fe958f7beda61a36430d9a651663463fa1dd6166d8f",
+    "validation/kernels_contract_original_tests/summary.json": "57f513935328bbfb95df4256a067fe242ab34b33789217a007eb23329d718d43",
+    "builds/kernels_contract_production/rebuild_receipt.json": "5d3b6e21551a706927d0a73ef5d8d96eb2d737982e59bc2bea8625dcd01de4cc"
+  },
+  "native_completed": [
+    {
+      "passed": true,
+      "phase": 5,
+      "completed_jobs": 600,
+      "warmup_jobs": 40,
+      "control_logic_ms": 44.763333333333335,
+      "candidate_logic_ms": 43.74,
+      "logic_reduction_percent": 2.2860972522153578,
+      "control_presented_per_second": 21.914324341934755,
+      "candidate_presented_per_second": 22.42077655970589,
+      "presentation_increase_percent": 2.3110555902560836,
+      "final_erb_sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+      "exact_final_cpu_board_inputs_match": true,
+      "same_diagnostic_sources": true,
+      "same_runtime_and_bios": true,
+      "same_native_observer_and_configuration": true,
+      "physical_saturn_tested": false,
+      "control": "/workspace/scratch/5ff592c17efa/performance_recovery/native/r06_f5",
+      "candidate": "/workspace/scratch/5ff592c17efa/performance_recovery/native/kernels_contract_f5",
+      "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average.",
+      "evidence_directory": "native/kernels_contract_f5"
+    },
+    {
+      "passed": true,
+      "phase": 6,
+      "completed_jobs": 600,
+      "warmup_jobs": 40,
+      "control_logic_ms": 41.775,
+      "candidate_logic_ms": 41.276666666666664,
+      "logic_reduction_percent": 1.192898463993619,
+      "control_presented_per_second": 23.400041246472703,
+      "candidate_presented_per_second": 23.693507110289854,
+      "presentation_increase_percent": 1.2541254125412626,
+      "final_erb_sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+      "exact_final_cpu_board_inputs_match": true,
+      "same_diagnostic_sources": true,
+      "same_runtime_and_bios": true,
+      "same_native_observer_and_configuration": true,
+      "physical_saturn_tested": false,
+      "control": "/workspace/scratch/5ff592c17efa/performance_recovery/native/r06_f6",
+      "candidate": "/workspace/scratch/5ff592c17efa/performance_recovery/native/kernels_contract_f6_retry",
+      "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average.",
+      "evidence_directory": "native/kernels_contract_f6_retry"
+    },
+    {
+      "passed": true,
+      "phase": 7,
+      "completed_jobs": 600,
+      "warmup_jobs": 40,
+      "control_logic_ms": 53.70333333333333,
+      "candidate_logic_ms": 49.29833333333333,
+      "logic_reduction_percent": 8.202470361864567,
+      "control_presented_per_second": 18.314113914331188,
+      "candidate_presented_per_second": 19.930962394274918,
+      "presentation_increase_percent": 8.828428650749576,
+      "final_erb_sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+      "exact_final_cpu_board_inputs_match": true,
+      "same_diagnostic_sources": true,
+      "same_runtime_and_bios": true,
+      "same_native_observer_and_configuration": true,
+      "physical_saturn_tested": false,
+      "control": "/workspace/scratch/5ff592c17efa/performance_recovery/native/r06_f7",
+      "candidate": "/workspace/scratch/5ff592c17efa/performance_recovery/native/kernels_contract_f7",
+      "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average.",
+      "evidence_directory": "native/kernels_contract_f7"
+    }
+  ],
+  "native_pending_phases": [],
+  "excluded_native_attempts": [
+    "native/kernels_contract_f6: first attempt incomplete after ENOSPC, no completed comparison"
+  ],
+  "stale_evidence_note": "actor_layout/pointer_split/group_receipt.json records an earlier exit 2, the fixture ROM-open/read error, without stating its cwd. The later validation_receipt.json records exit 0 from the explicit r06_base cwd; this review uses that receipt.",
+  "limitations": [
+    "No physical Saturn test and no newly completed continuous campaign is claimed.",
+    "Native measurements are fixed 600-state windows after 40 warmup states, not whole-phase averages or statistical confidence intervals.",
+    "Host full-state streams are compared per joined frame; native ERB is a terminal architectural/board witness and does not encode all SH2, live SCSP or prior raster state.",
+    "Trusted private installation assumes the factory immutable overlay built with this executable. Arbitrary public callbacks keep ordinary dispatch and revoke that promise.",
+    "Exhaustive opcode membership is not an exhaustive cross-product of every CPU, RAM, CCR, budget and phase state."
+  ],
+  "review_writes_only": "/workspace/scratch/5ff592c17efa/performance_recovery/final_review",
+  "emulator_started_by_review": false,
+  "sources_modified_by_review": false
+}

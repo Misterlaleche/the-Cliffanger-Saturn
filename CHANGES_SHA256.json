@@ -1,6 +1,11 @@
 {
-  "base": "R04 complete source/reference union plus preserved R05 checkpoint",
+  "base": "R04 complete source/reference union plus accumulated R05, R06 and compact-engine changes",
+  "engine_scale_base_commit": "9d0293255f759e2ef538429827c405714d16f093",
   "files": {
+    "README_ENGINE_SCALE.md": {
+      "bytes": 966,
+      "sha256": "dac64b399e3f64bcfea2da62826351b027dbd742a47f2ab188f9ebdc3b1b6db4"
+    },
     "README_R05.md": {
       "bytes": 12883,
       "sha256": "25753e92eb82733fdd35d6bf4c644a0bdca498797fbd1601034d1606ad6128fc"
@@ -8,6 +13,10 @@
     "README_R06.md": {
       "bytes": 13926,
       "sha256": "8b700cde3ceebed21344427efd66411ce50b89f5942005c4316270c8ae3ea6e0"
+    },
+    "build_late_perf.py": {
+      "bytes": 17930,
+      "sha256": "63b2af73e002c76db5fa3bea9144aa446fe608c3173d9a717b6efd21d314f272"
     },
     "docs/r05_actor_prefix.md": {
       "bytes": 6247,
@@ -38,8 +47,8 @@
       "sha256": "7d079f1f8f3214288d4ca3217dc676e6f8a322d8c231307ab218247625902ea8"
     },
     "phase567/cpu/er567_board.c": {
-      "bytes": 957,
-      "sha256": "712728fd82f29de2f8ea1abdbd2f9347b787ee13f4dbcbb28b649a3048bca753"
+      "bytes": 1464,
+      "sha256": "8cf1a97f3afddf08a5d12421017b6062247c862d0b4147ce0725f3182b6c021c"
     },
     "phase567/cpu/er567_collision.inc": {
       "bytes": 10819,
@@ -60,6 +69,38 @@
     "phase567/cpu/er567_scroll.inc": {
       "bytes": 5724,
       "sha256": "939bf4ab4e467da21aac5f8d0b06478c30ff2eab0eb8a60ef82cb62d7822760d"
+    },
+    "phase567/cpu/er567_scroll_bulk.c": {
+      "bytes": 4926,
+      "sha256": "9dc302bba48e1c4d2d29eaffe10df9bc2a6abe9d251374e6555cb4bc27902820"
+    },
+    "phase567/cpu/er_exact_legacy_membership.inc": {
+      "bytes": 136036,
+      "sha256": "ae451f00b34c96e279faec8f460f077b5306c6574752457a4a3137befa1bc78e"
+    },
+    "phase567/cpu/er_local_fast.inc": {
+      "bytes": 29446,
+      "sha256": "9d42686109db83e4fbb3f60816a2896d82785296dcf265134c7ddefba2af579f"
+    },
+    "phase567/cpu/er_local_forms.inc": {
+      "bytes": 202,
+      "sha256": "9de87e8716123b96435d1d5fce4d4b1a2721d5ea50b1eff9530f16daa7e06eb0"
+    },
+    "phase567/cpu/er_native_board.inc": {
+      "bytes": 16048,
+      "sha256": "dc5e3a3a8d73e9aa3a4555a85f96697a34a9affd76032aa258ad359903663504"
+    },
+    "phase567/cpu/er_native_pages.inc": {
+      "bytes": 1112203,
+      "sha256": "3f2000f5c90f225f6d41371a7465914cfed273913bcbedde08fa686e8a5953be"
+    },
+    "phase567/cpu/er_scale_actor.inc": {
+      "bytes": 8748,
+      "sha256": "a0e50def81bc185cc0a3eaffcbe1370019e99efb5533c5d1bad68e3ac717e1f8"
+    },
+    "phase567/cpu/er_scale_overlay_context.inc": {
+      "bytes": 2328,
+      "sha256": "ed72d0dc1e517475187f37cc187aa62d25ff6a39d637cb1eb98fa8596b1cec25"
     },
     "tests/test_stage567_actor_full.py": {
       "bytes": 3277,
@@ -136,5 +177,5 @@
   },
   "format": "edrandy-r06-incremental-union-1",
   "r05_commit": "9c562f32795bc307633048497ab1714c04797efb",
-  "scope": "All cumulative project-relative files under changes/. Fourteen integrated R06 files are separately pinned by R06_FILES_SHA256.json."
+  "scope": "Current cumulative source overlay; historical R06 manifests remain unchanged."
 }

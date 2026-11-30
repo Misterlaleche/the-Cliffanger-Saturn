@@ -1,0 +1,60 @@
+{
+  "source_sha256": "a0e50def81bc185cc0a3eaffcbe1370019e99efb5533c5d1bad68e3ac717e1f8",
+  "commands": [
+    [
+      "python3",
+      "-B",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/review_scale/run_actor_adversarial.py",
+      "--baseline",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base",
+      "--candidate-cpu",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/review_scale/actor_layout/pointer_split/cpu",
+      "--output",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/review_scale/actor_layout/pointer_split/adversarial"
+    ],
+    [
+      "cc",
+      "-O2",
+      "-std=gnu99",
+      "-DER_TRANSLATE",
+      "-DER13_OVERLAY_HOST_TEST",
+      "-DER567_TEST_TRACE",
+      "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic",
+      "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/include",
+      "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/tools/phase567_perf",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/actor_bulk/actor_groups_differential.c",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/review_scale/actor_layout/pointer_split/cpu/er567_overlay.c",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/review_scale/actor_layout/pointer_split/adversarial/frozen.o",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/m68k.c",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_arith.c",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_bit.c",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_control.c",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_logic.c",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_move.c",
+      "-o",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/review_scale/actor_layout/pointer_split/group_differential"
+    ],
+    [
+      "/workspace/scratch/5ff592c17efa/performance_recovery/review_scale/actor_layout/pointer_split/group_differential"
+    ]
+  ],
+  "cwd": "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base",
+  "results": [
+    {
+      "exit": 0,
+      "stdout": "{\n  \"passed\": true,\n  \"elapsed_seconds\": 14.888,\n  \"last_result\": {\n    \"exit\": 0,\n    \"stdout\": \"{\\\"review_cases\\\":45693,\\\"guard_cases\\\":225,\\\"original_steps\\\":447733,\\\"failures\\\":0}\\n\",\n    \"stderr\": \"\"\n  },\n  \"receipt\": \"/workspace/scratch/5ff592c17efa/performance_recovery/review_scale/actor_layout/pointer_split/adversarial/receipt.json\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "exit": 0,
+      "stdout": "{\"cases\":66824,\"matched\":66295,\"safe_declines\":529,\"guards\":25,\"heads\":77,\"original_steps\":1373299,\"complete_returns\":2871}\n",
+      "stderr": "group[0]=3994\ngroup[1]=4728\ngroup[2]=5211\ngroup[3]=5805\ngroup[4]=4789\ngroup[5]=3485\ngroup[6]=3156\ngroup[7]=1750\ngroup[8]=954\ncompact actor groups: 9192\n"
+    }
+  ],
+  "passed": true
+}

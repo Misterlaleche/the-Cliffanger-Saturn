@@ -1,0 +1,10 @@
+{
+  "stage": "fixture include adaptation before compilation",
+  "error": "The pinned original references fast_cpu.inc twice: __has_include and #include. The initial wrapper expected one.",
+  "test_binaries_compiled": 0,
+  "test_cases_executed": 0,
+  "correction": "Replace both include references with exact count 2 and verify inverse; matches original runner behavior.",
+  "preserved_tool": "/dev/shm/local_forms_publication/preflight_tool",
+  "preserved_output": "/dev/shm/local_forms_publication/preflight_output",
+  "preflight_wrapper_sha256": "210ea8a356d38710b633135d772dfa1fc57e71d3ba857961969df575b09b84e1"
+}

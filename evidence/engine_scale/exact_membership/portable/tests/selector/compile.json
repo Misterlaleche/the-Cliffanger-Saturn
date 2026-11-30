@@ -1,0 +1,11 @@
+{
+  "command": [
+    "cc",
+    "-O2",
+    "-std=gnu99",
+    "/dev/shm/membership_portability_final/output/tests/selector/selector.c",
+    "-o",
+    "/dev/shm/membership_portability_final/output/tests/selector/selector"
+  ],
+  "returncode": 0
+}

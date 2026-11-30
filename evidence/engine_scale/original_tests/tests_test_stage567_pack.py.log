@@ -1,0 +1,11 @@
+test_corrupt_header_cannot_redirect_reads_past_physical_file (test_stage567_pack.PackTests.test_corrupt_header_cannot_redirect_reads_past_physical_file) ... ok
+test_invalid_virtual_names_are_rejected (test_stage567_pack.PackTests.test_invalid_virtual_names_are_rejected) ... ok
+test_member_offset_and_length_cannot_overflow_or_reach_directory (test_stage567_pack.PackTests.test_member_offset_and_length_cannot_overflow_or_reach_directory) ... ok
+test_sector_aligned_last_member_keeps_its_last_byte (test_stage567_pack.PackTests.test_sector_aligned_last_member_keeps_its_last_byte) ... ok
+test_short_directory_read_propagates_failure_without_a_range (test_stage567_pack.PackTests.test_short_directory_read_propagates_failure_without_a_range) ... ok
+test_unordered_inputs_round_trip_exact_members_without_adjacent_padding (test_stage567_pack.PackTests.test_unordered_inputs_round_trip_exact_members_without_adjacent_padding) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.038s
+
+OK

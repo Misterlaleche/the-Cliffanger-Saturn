@@ -1,0 +1,17 @@
+{
+  "program_end": "0x60db000",
+  "engine_work_start": "0x60dc000",
+  "engine_work_end": "0x60eb9a8",
+  "middle_bytes": 4096,
+  "auxiliary_bytes": 66128,
+  "trace_allocation_bytes": 0,
+  "snapshot_allocation_bytes": 27300,
+  "diagnostic_phase1_trace_disabled": false,
+  "legacy_phase1_trace_omitted": true,
+  "passed": true,
+  "remaining_middle_auxiliary": [
+    4096,
+    38828
+  ],
+  "scope": "Linked WRAM admission; actual allocation is checked separately in native F5 observations."
+}

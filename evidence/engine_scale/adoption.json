@@ -1,0 +1,132 @@
+{
+  "format": "r06-engine-scale-adoption-v1",
+  "decision": "Adopt verified compact-engine checkpoint on isolated performance branch; arcade speed goal remains open.",
+  "source_base_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "prior_campaign_commit": "307d070a74173736b5c45e327d763ee58ed98537",
+  "branch": "perf/r06-engine-scale",
+  "selected_variant": "kernels_contract",
+  "selected_source_manifest": "ENGINE_SCALE_FILES_SHA256.json",
+  "native_windows": [
+    {
+      "passed": true,
+      "phase": 5,
+      "completed_jobs": 600,
+      "warmup_jobs": 40,
+      "control_logic_ms": 44.763333333333335,
+      "candidate_logic_ms": 43.74,
+      "logic_reduction_percent": 2.2860972522153578,
+      "control_presented_per_second": 21.914324341934755,
+      "candidate_presented_per_second": 22.42077655970589,
+      "presentation_increase_percent": 2.3110555902560836,
+      "final_erb_sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+      "exact_final_cpu_board_inputs_match": true,
+      "same_diagnostic_sources": true,
+      "same_runtime_and_bios": true,
+      "same_native_observer_and_configuration": true,
+      "physical_saturn_tested": false,
+      "control": "/workspace/scratch/5ff592c17efa/performance_recovery/native/r06_f5",
+      "candidate": "/workspace/scratch/5ff592c17efa/performance_recovery/native/kernels_contract_f5",
+      "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
+    },
+    {
+      "passed": true,
+      "phase": 6,
+      "completed_jobs": 600,
+      "warmup_jobs": 40,
+      "control_logic_ms": 41.775,
+      "candidate_logic_ms": 41.276666666666664,
+      "logic_reduction_percent": 1.192898463993619,
+      "control_presented_per_second": 23.400041246472703,
+      "candidate_presented_per_second": 23.693507110289854,
+      "presentation_increase_percent": 1.2541254125412626,
+      "final_erb_sha256": "becf2ee59b1eee25013e45dbab4625224e3073dd6ae839617ccbdbaa690eb2ff",
+      "exact_final_cpu_board_inputs_match": true,
+      "same_diagnostic_sources": true,
+      "same_runtime_and_bios": true,
+      "same_native_observer_and_configuration": true,
+      "physical_saturn_tested": false,
+      "control": "/workspace/scratch/5ff592c17efa/performance_recovery/native/r06_f6",
+      "candidate": "/workspace/scratch/5ff592c17efa/performance_recovery/native/kernels_contract_f6_retry",
+      "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
+    },
+    {
+      "passed": true,
+      "phase": 7,
+      "completed_jobs": 600,
+      "warmup_jobs": 40,
+      "control_logic_ms": 53.70333333333333,
+      "candidate_logic_ms": 49.29833333333333,
+      "logic_reduction_percent": 8.202470361864567,
+      "control_presented_per_second": 18.314113914331188,
+      "candidate_presented_per_second": 19.930962394274918,
+      "presentation_increase_percent": 8.828428650749576,
+      "final_erb_sha256": "be6248477192e33e35d86ad3f0f943360a26ea9cc4dfe862718dac715731173e",
+      "exact_final_cpu_board_inputs_match": true,
+      "same_diagnostic_sources": true,
+      "same_runtime_and_bios": true,
+      "same_native_observer_and_configuration": true,
+      "physical_saturn_tested": false,
+      "control": "/workspace/scratch/5ff592c17efa/performance_recovery/native/r06_f7",
+      "candidate": "/workspace/scratch/5ff592c17efa/performance_recovery/native/kernels_contract_f7",
+      "scope": "600 newly presented states after 40 warmup, emulated Saturn FRT/VBlank. A bounded window, not a whole-phase average."
+    }
+  ],
+  "original_tests_passed": 193,
+  "host_full_states_enabled": 11720,
+  "host_full_states_late_kernels_disabled": 1920,
+  "original_sources_compared": 1133,
+  "ordinary_cold_start_passed": true,
+  "ordinary_cold_start_scope": "Cold boot, menu, active F1 after tick300; no savestate load or emulated memory writes.",
+  "production_memory_admission": {
+    "program_end": "0x60db000",
+    "engine_work_start": "0x60dc000",
+    "engine_work_end": "0x60eb9a8",
+    "middle_bytes": 4096,
+    "auxiliary_bytes": 66128,
+    "trace_allocation_bytes": 0,
+    "snapshot_allocation_bytes": 27300,
+    "diagnostic_phase1_trace_disabled": false,
+    "legacy_phase1_trace_omitted": true,
+    "passed": true,
+    "remaining_middle_auxiliary": [
+      4096,
+      38828
+    ],
+    "scope": "Linked WRAM admission; actual allocation is checked separately in native F5 observations."
+  },
+  "production_artifacts": {
+    "game.elf": {
+      "bytes": 499140,
+      "sha256": "55fc393427f435e894d40a48cf7e69db70c8d40fe1e46bd123f6df88d13efedd"
+    },
+    "game.raw": {
+      "bytes": 437254,
+      "sha256": "34ba28a7de324b2c47fc59940c3db1d9cac077c9c13506faec7da61d2b64e556"
+    },
+    "game.map": {
+      "bytes": 226975,
+      "sha256": "697b414ff8f9446b832f6332b8180380129299646bf2bcbb53414d606b466ba1"
+    },
+    "game.bin": {
+      "bytes": 280732368,
+      "sha256": "12b3d15d0e4aec71b61d8d0ce98ea905aec040053e7868e8cc00df9f6ca1fbcf"
+    },
+    "game.cue": {
+      "bytes": 576,
+      "sha256": "2965807e600c987cf0edc2cafd72fe47e778fe59edefed2d12045ea08ffa1c5c"
+    }
+  },
+  "original_overlay_package_sha256": "c941847c99624e6b12bcf348cdf26deb12ae6e424e2bd90d22b29cee02e204f2",
+  "review": "evidence/engine_scale/review/REVIEW.md",
+  "arcade_speed_goal_met": false,
+  "physical_saturn_tested": false,
+  "new_complete_continuous_campaign_tested": false,
+  "native_f6_excluded_run": "kernels_contract_f6/interruption.json",
+  "native_f6_accepted_run": "kernels_contract_f6_retry",
+  "limits": [
+    "Bounded 600-job windows after 40 warmup jobs, not full-phase averages.",
+    "Native terminal ERB is not the full SH2/SCSP machine.",
+    "Full-state host windows do not certify resident menu or native campaign continuity.",
+    "No acoustic equivalence claim."
+  ]
+}

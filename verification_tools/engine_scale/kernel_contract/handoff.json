@@ -1,0 +1,75 @@
+{
+  "source_pin": "9d0293255f759e2ef538429827c405714d16f093",
+  "selected_variant": "/workspace/scratch/5ff592c17efa/performance_recovery/variants/kernels_contract",
+  "selected_files_sha256": {
+    "build_late_perf.py": "63b2af73e002c76db5fa3bea9144aa446fe608c3173d9a717b6efd21d314f272",
+    "phase567/cpu/er567_board.c": "8cf1a97f3afddf08a5d12421017b6062247c862d0b4147ce0725f3182b6c021c",
+    "phase567/cpu/er567_scroll_bulk.c": "9dc302bba48e1c4d2d29eaffe10df9bc2a6abe9d251374e6555cb4bc27902820",
+    "phase567/cpu/er_exact_legacy_membership.inc": "ae451f00b34c96e279faec8f460f077b5306c6574752457a4a3137befa1bc78e",
+    "phase567/cpu/er_local_fast.inc": "9d42686109db83e4fbb3f60816a2896d82785296dcf265134c7ddefba2af579f",
+    "phase567/cpu/er_local_forms.inc": "9de87e8716123b96435d1d5fce4d4b1a2721d5ea50b1eff9530f16daa7e06eb0",
+    "phase567/cpu/er_native_board.inc": "dc5e3a3a8d73e9aa3a4555a85f96697a34a9affd76032aa258ad359903663504",
+    "phase567/cpu/er_native_pages.inc": "3f2000f5c90f225f6d41371a7465914cfed273913bcbedde08fa686e8a5953be",
+    "phase567/cpu/er_scale_actor.inc": "a0e50def81bc185cc0a3eaffcbe1370019e99efb5533c5d1bad68e3ac717e1f8",
+    "phase567/cpu/er_scale_overlay_context.inc": "ed72d0dc1e517475187f37cc187aa62d25ff6a39d637cb1eb98fa8596b1cec25"
+  },
+  "modified_existing": [
+    "build_late_perf.py",
+    "phase567/cpu/er567_board.c",
+    "phase567/cpu/er_native_board.inc"
+  ],
+  "new_files": [
+    "phase567/cpu/er_scale_overlay_context.inc"
+  ],
+  "kernels_exact_sources_unchanged": true,
+  "protected_original_sha256": {
+    "project/logic/overlay_cpu.inc": "59a4ee6a0dd228fe8eadde18ca0fe0a63ce31655ce0d6bfdd086a7549b01af48",
+    "project/logic/overlay_api.h": "934026ca3fd3e8326a88d3229bfa8b0b343b116e30403cfffa4e015b596800ae",
+    "project/logic/overlay_loader.inc": "245438207413f477f3f35731af96f510bdabfe33192db10a8743d8aaa82784d0",
+    "project/logic/overlay_loader.h": "4924b39dcf84f76dab330290575183649b3d128e43b75ec647b0a06bb165e119",
+    "project/logic/overlay_assets.inc": "e7ed869f977a61a3458f6cbb618739730fd269801aa43c62b64cd7e3431a07c2",
+    "project/assets.c": "fd493aea56e5bdec2d4d78a76aac76bbf8d40c8e6461a4d08c3a094871bccf9e",
+    "project/logic/phase34_gateway.inc": "36bdb811d6b4ad9d527f7c9ddf5810ca25823bd8bb1a3fe2f7b5867204b8073e",
+    "tests/test_stage567_gateway.py": "71a240be7e99a0df8b58ae0ea1803fc89a391f7f6029e516ae45e65f1e72418e",
+    "tools/phase567_perf/actor_prefix_gateway.c": "96d7be7f031135c53898724c904b3115ed121527ffd831742ec0bafe81e41768"
+  },
+  "canonical_overlay_copies": false,
+  "native_valuation_owner": "root",
+  "native_measurement_claim": null,
+  "red_receipt": "resident_canonical/kernel_contract_checks/red/receipt.json",
+  "green_receipt": "resident_canonical/kernel_contract_checks/green/receipt.json",
+  "build_opt_in": "ER_SCALE_RESIDENT_KERNELS",
+  "per_unit_remap_only": "project/assets.c",
+  "resident_decline_macro_preserved": "ER567_DISABLE_CPU",
+  "portable_tools_sha256": {
+    "contract_probe.c": "c26b9f6c55ca591a6a9027c5cc456cc2bc0be48db76d376bb8fe70293774050f",
+    "run_tests.py": "1f5621c69e4c581f0575f8cdef3ef942437e72c6c9c1eeb1a6ea411bd283b0d7",
+    "generate_context.py": "4662b6112a10a70bb3f9f287bf87e22e235b7d99fc26526c2d362faba91401d1",
+    "verify_host.py": "fe362185f0c1b3783ca4a387e6377ef780e7731b5216a1624405cc5db467c5f2",
+    "README.md": "79460d2b66e60aa46d81ec088f3fc517f46f54aaed40fd57b77a1fae4ffc9c6a"
+  },
+  "generator_output_matches_selected_context": true,
+  "initial_green_fixture_count": 7,
+  "new_directed_case_counts": {
+    "default": 12,
+    "trusted": 23,
+    "disabled_macro": 23
+  },
+  "original_gateways_passed_modes": [
+    "default",
+    "ER_SCALE_RESIDENT_KERNELS"
+  ],
+  "original_gateway_expectations_changed": false,
+  "environment_interruption": {
+    "path": "kernel_contract/reproduction",
+    "cause": "ENOSPC after five successful fixtures; original seven-fixture GREEN remains valid",
+    "retry": "kernel_contract/reproduction_complete"
+  },
+  "portable_reproduction": {
+    "receipt": "kernel_contract/reproduction_complete/receipt.json",
+    "sha256": "aaa902c833f73b7426c863395e27e6a422d16e8f22f8e92d20ec02b7f5700ebe",
+    "passed": true,
+    "fixtures": 7,
+    "inputs_unchanged": true
+  }
+}

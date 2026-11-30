@@ -1,0 +1,363 @@
+{
+  "source_pin": "9d0293255f759e2ef538429827c405714d16f093",
+  "baseline": "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base",
+  "candidate": "/workspace/scratch/5ff592c17efa/performance_recovery/work",
+  "caller_cwd": "/tmp",
+  "execution_cwd": "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_scroll_matrices_run/runtime",
+  "input_sha256": {
+    "baseline": {
+      "project/logic/board.c": "f86468822b7035cb5c4dc1475b0819a7f745b49332f3b536ea78e770183ff466",
+      "project/logic/board.h": "cfbd0bdcaaabdfae5be90e77d34390f68cef53ac7639c2ede3a4d3890ba0cb4f",
+      "project/logic/core/include/m68k.h": "d999c0fb0572185c5689b970d91da719181c40e6852626e545a42b3ef30ccfb9",
+      "project/logic/core/src/m68k/m68k.c": "f6e0f82a46557a3e76198fef51d9a9313cf830ba418780c184e46e992c70378b",
+      "project/logic/core/src/m68k/m68k_internal.h": "90be1b52d99224cbbfd16d33645696758198d3fe0c45e3bc6dba1b1365f5ffd8",
+      "project/logic/core/src/m68k/ops_arith.c": "0a331a6e6fc3778be6ad689f822c0d54420663c693989d37afa3d5cb3404e99e",
+      "project/logic/core/src/m68k/ops_bit.c": "7a0cf826822a9f51727ec4c4660b4f68189c5fbe57c0a7a635896eb3103b33ee",
+      "project/logic/core/src/m68k/ops_control.c": "dfc5efb985ef22d0ef07a645660ee9e4518f84e18eb71df7cf89d384379cbff2",
+      "project/logic/core/src/m68k/ops_logic.c": "1912091e26208ae7fd2151dc24934093f8f2af79fc534a09fd3905aafdecc0bd",
+      "project/logic/core/src/m68k/ops_move.c": "e36c29f4051de06154103dc36c4b1b8b07cad060b3a53d8de4c13b38a7be73f0",
+      "project/logic/deco_table.inc": "021deafba994bfb722983b49344aea82dafb2d6fa90478c143e65ae9907d6c03",
+      "project/logic/fast_cpu.inc": "ab418ab892402c73ddccc90231efb0981e5da1e5bd8634c3340a0fd43e82ef1c",
+      "project/logic/fast_fault.inc": "ddb3f41d5f4ef3b04858b18d6501f8509ff736e5644e9d4ea12549d59f640cd8",
+      "project/logic/legacy_membership.inc": "8916733fd547c46e2dbca99905eea122598568de62f90a68acf8c3c024902a03",
+      "project/logic/overlay_api.h": "934026ca3fd3e8326a88d3229bfa8b0b343b116e30403cfffa4e015b596800ae",
+      "project/logic/overlay_assets.inc": "e7ed869f977a61a3458f6cbb618739730fd269801aa43c62b64cd7e3431a07c2",
+      "project/logic/overlay_cpu.inc": "59a4ee6a0dd228fe8eadde18ca0fe0a63ce31655ce0d6bfdd086a7549b01af48",
+      "project/logic/overlay_loader.h": "4924b39dcf84f76dab330290575183649b3d128e43b75ec647b0a06bb165e119",
+      "project/logic/overlay_loader.inc": "245438207413f477f3f35731af96f510bdabfe33192db10a8743d8aaa82784d0",
+      "project/logic/overlay_src/flags12.inc": "d6711d30b7e303e786f7cb8b0281c6c52a9f09751a728436970e5fbf8e2f0d92",
+      "project/logic/overlay_src/overlay_api.h": "934026ca3fd3e8326a88d3229bfa8b0b343b116e30403cfffa4e015b596800ae",
+      "project/logic/overlay_src/overlay_cpu.c": "53c41078405eb363dfc9bb99081ac58a1eabd78050f17d34d74a7719296ea28f",
+      "project/logic/overlay_src/partial_fast.inc": "b32ba4365d9f4e3986f6fec0f99963130a195eca9174241e8fb504625362e95b",
+      "project/logic/palette.inc": "7849d4ae4d1a30e840c6e3da6964b378da76fce9b4ce2e7bac19a05583ad71b5",
+      "project/logic/phase2_cpu.inc": "b0cdf9361ad85d48c567f4e134690588aa61fec01f55476ea716394f2a6b7d99",
+      "project/logic/phase34_cpu.inc": "61197c3fa981956ab9d250363b9bd2fe10656835274240db3730e06b54a73efc",
+      "project/logic/phase34_gateway.inc": "36bdb811d6b4ad9d527f7c9ddf5810ca25823bd8bb1a3fe2f7b5867204b8073e",
+      "project/logic/phase34_overlay.c": "db9dfa037d2d7635e5a3f6c497633096b85906d99945b9943bba6a2266e87468",
+      "project/logic/raster.h": "7d3856236ed9a55bf4975154994a0d3fa9428747d7ca59f3040a23b93f6a3b38",
+      "project/logic/raster_cpu.inc": "efab60dd443f761c03b360831db5eb0026e62e053e2023e5c384d69218294410",
+      "project/logic/rom.h": "ffba22d4476e07f5d81fb8f6d1cd4d70f584f6584fc43c723f3caf93d59ac6b5",
+      "project/logic/sprite_chain.inc": "4faf3a07daae208ff93f55cb483e9dc2aa549b220c2ee86370981bbe082e62b3",
+      "project/logic/transfer.inc": "cf3ef18b17e7d7ea9982f9e1e13def7ef9e972fa956efebcf0871c4265a4acdb",
+      "project/logic/translated.inc": "4d3e95cb1a1c4e35a66b8f76f9a677a7942d2609d3f3c342cca3382329527f4c",
+      "project/logic/translated_base.inc": "aba42528a7408bffe7746543b58d6f67fd9e73f381181d1e5abd1d902cc57bf1",
+      "tools/phase567_perf/differential.c": "0c51f55f32c2f2883e6e4c3e25256f76fdcfdd1c6e5b43b05aa915a14d11838b",
+      "project/cd/PROGRAM.BIN": "899cda0a02f78a2adca384162d868a86c0523e904f99f68b64bcdab308538ffe",
+      "phase567/cpu/er567_actor_full.inc": "fe902f64d96eb5649979f20af7e2713a44f8bf75cba84889bcf8b3a8dcb77b8f",
+      "phase567/cpu/er567_actor_full_data.inc": "f470cf8b12ac13994bc135dedb67414ac7f4de9ab92eccadaf9ba3b7a5b2928f",
+      "phase567/cpu/er567_actor_prefix.inc": "7d079f1f8f3214288d4ca3217dc676e6f8a322d8c231307ab218247625902ea8",
+      "phase567/cpu/er567_board.c": "712728fd82f29de2f8ea1abdbd2f9347b787ee13f4dbcbb28b649a3048bca753",
+      "phase567/cpu/er567_collision.inc": "9286e401e9762c84a66b64a17b553fe6654b135171f81c6bc7524e45d605cae3",
+      "phase567/cpu/er567_collision_compact.inc": "faeb38854cc453136b1f5447d6fea3e7785e3d857d56430184d1faa02aac1108",
+      "phase567/cpu/er567_collision_dispatch.inc": "27f04568870b945899c78e794bea2f9cab6aa8c6f5a30624c9ebbdc0170cd688",
+      "phase567/cpu/er567_collision_words.inc": "44189d9f81d16112c1f78d433fff7d649a558eb7e8e488c983badbb1e9b4c0a4",
+      "phase567/cpu/er567_map_continuation.inc": "4e6f4c2639e8c4b8494898a25723bc7cba1bd815455db59c34ae81b4d2a51fa6",
+      "phase567/cpu/er567_overlay.c": "f3dd16c2df9a1ed526dad3a21effc44480736a6f9bc28e233f2f2487e7d42185",
+      "phase567/cpu/er567_scroll.inc": "939bf4ab4e467da21aac5f8d0b06478c30ff2eab0eb8a60ef82cb62d7822760d"
+    },
+    "candidate": {
+      "phase567/cpu/er567_scroll_bulk.c": "9dc302bba48e1c4d2d29eaffe10df9bc2a6abe9d251374e6555cb4bc27902820"
+    },
+    "probe": {
+      "scroll_rom_bulk_differential.c": "8e2a0aa063de9015895f08fc98b2897c7955453c2a2bdab6c037b95f990a7cec",
+      "scroll_ram_compat_differential.c": "d333a799ee6066aa15fb46ff8c96122b7c717c885f7ab9f7b3e3601fc1919df4",
+      "scroll_bulk_gateway.c": "4ca65c61bb703b2fc33f0a2fd5c230460598733ead1d1c4baf1d1f9b1ac54202",
+      "scroll_bulk_r06.c": "bb5545bb66d7a4348bb61cc3df9c161a0fbccf97c60b075e1ecb62085636de19"
+    }
+  },
+  "runner_sha256": "d1a3fbda6291cef3469f9ed4cf41db0c733a8ef4ba0250a5d04cbb64917787b5",
+  "pins_sha256": "c1c3c475a039f8843e763adaf2433d72caf62caa804be1e2244343d82f21dd55",
+  "generated_fixture": {
+    "source": "phase567/cpu/er567_scroll.inc",
+    "output": "fixtures/er567_scroll_r06.inc",
+    "sha256": "939bf4ab4e467da21aac5f8d0b06478c30ff2eab0eb8a60ef82cb62d7822760d"
+  },
+  "suites": [
+    {
+      "name": "rom_callbacks",
+      "commands": [
+        [
+          "cc",
+          "-O2",
+          "-std=gnu99",
+          "-DER_TRANSLATE",
+          "-DER13_OVERLAY_HOST_TEST",
+          "-DER567_TEST_TRACE",
+          "-DER567_TEST_FUSION",
+          "-DER567_TEST_BULK",
+          "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic",
+          "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/include",
+          "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/tools/phase567_perf",
+          "-I/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_scroll_matrices_run",
+          "-c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/phase34_overlay.c",
+          "-o",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_scroll_matrices_run/rom_callbacks/frozen.o"
+        ],
+        [
+          "objcopy",
+          "--redefine-sym",
+          "erov_entry=er567_frozen_overlay",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_scroll_matrices_run/rom_callbacks/frozen.o"
+        ],
+        [
+          "cc",
+          "-O2",
+          "-std=gnu99",
+          "-DER_TRANSLATE",
+          "-DER13_OVERLAY_HOST_TEST",
+          "-DER567_TEST_TRACE",
+          "-DER567_TEST_FUSION",
+          "-DER567_TEST_BULK",
+          "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic",
+          "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/include",
+          "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/tools/phase567_perf",
+          "-I/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_scroll_matrices_run",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs/scroll/scroll_rom_bulk_differential.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs/scroll/scroll_bulk_r06.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/phase567/cpu/er567_overlay.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs/scroll/scroll_bulk_gateway.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/work/phase567/cpu/er567_scroll_bulk.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_scroll_matrices_run/rom_callbacks/frozen.o",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/m68k.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_arith.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_bit.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_control.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_logic.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_move.c",
+          "-o",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_scroll_matrices_run/rom_callbacks/test"
+        ],
+        [
+          "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_scroll_matrices_run/rom_callbacks/test"
+        ]
+      ],
+      "results": [
+        {
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "exit": 0,
+          "stdout": "{\"rom_matrix_cases\":3120,\"admission_cases\":15,\"bulk_cases\":3135,\"page_cache_cases\":2,\"bulk_batches\":800,\"bulk_groups\":2826,\"page_installs\":10213}\n",
+          "stderr": ""
+        }
+      ],
+      "binary_sha256": "5da4628d5c9dc888c9332838e2b9be7ca28ef3b6c9656fbd442f08c977090347",
+      "report": {
+        "rom_matrix_cases": 3120,
+        "admission_cases": 15,
+        "bulk_cases": 3135,
+        "page_cache_cases": 2,
+        "bulk_batches": 800,
+        "bulk_groups": 2826,
+        "page_installs": 10213
+      },
+      "passed": true
+    },
+    {
+      "name": "rom_pages",
+      "commands": [
+        [
+          "cc",
+          "-O2",
+          "-std=gnu99",
+          "-DER_TRANSLATE",
+          "-DER13_OVERLAY_HOST_TEST",
+          "-DER567_TEST_TRACE",
+          "-DER567_TEST_FUSION",
+          "-DER567_TEST_BULK",
+          "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic",
+          "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/include",
+          "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/tools/phase567_perf",
+          "-I/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_scroll_matrices_run",
+          "-DER567_TEST_ROM_PAGES",
+          "-c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/phase34_overlay.c",
+          "-o",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_scroll_matrices_run/rom_pages/frozen.o"
+        ],
+        [
+          "objcopy",
+          "--redefine-sym",
+          "erov_entry=er567_frozen_overlay",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_scroll_matrices_run/rom_pages/frozen.o"
+        ],
+        [
+          "cc",
+          "-O2",
+          "-std=gnu99",
+          "-DER_TRANSLATE",
+          "-DER13_OVERLAY_HOST_TEST",
+          "-DER567_TEST_TRACE",
+          "-DER567_TEST_FUSION",
+          "-DER567_TEST_BULK",
+          "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic",
+          "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/include",
+          "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/tools/phase567_perf",
+          "-I/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_scroll_matrices_run",
+          "-DER567_TEST_ROM_PAGES",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs/scroll/scroll_rom_bulk_differential.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs/scroll/scroll_bulk_r06.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/phase567/cpu/er567_overlay.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs/scroll/scroll_bulk_gateway.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/work/phase567/cpu/er567_scroll_bulk.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_scroll_matrices_run/rom_pages/frozen.o",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/m68k.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_arith.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_bit.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_control.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_logic.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_move.c",
+          "-o",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_scroll_matrices_run/rom_pages/test"
+        ],
+        [
+          "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_scroll_matrices_run/rom_pages/test"
+        ]
+      ],
+      "results": [
+        {
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "exit": 0,
+          "stdout": "{\"rom_matrix_cases\":3120,\"admission_cases\":15,\"bulk_cases\":3135,\"page_cache_cases\":2,\"bulk_batches\":800,\"bulk_groups\":2826,\"page_installs\":9196}\n",
+          "stderr": ""
+        }
+      ],
+      "binary_sha256": "b9dd7ca6cdf6fbacc38db679ae3e0e6b7a100dc8fe03b224c4744f5492ba28c1",
+      "report": {
+        "rom_matrix_cases": 3120,
+        "admission_cases": 15,
+        "bulk_cases": 3135,
+        "page_cache_cases": 2,
+        "bulk_batches": 800,
+        "bulk_groups": 2826,
+        "page_installs": 9196
+      },
+      "passed": true
+    },
+    {
+      "name": "ram",
+      "commands": [
+        [
+          "cc",
+          "-O2",
+          "-std=gnu99",
+          "-DER_TRANSLATE",
+          "-DER13_OVERLAY_HOST_TEST",
+          "-DER567_TEST_TRACE",
+          "-DER567_TEST_FUSION",
+          "-DER567_TEST_BULK",
+          "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic",
+          "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/include",
+          "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/tools/phase567_perf",
+          "-I/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_scroll_matrices_run",
+          "-c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/phase34_overlay.c",
+          "-o",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_scroll_matrices_run/ram/frozen.o"
+        ],
+        [
+          "objcopy",
+          "--redefine-sym",
+          "erov_entry=er567_frozen_overlay",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_scroll_matrices_run/ram/frozen.o"
+        ],
+        [
+          "cc",
+          "-O2",
+          "-std=gnu99",
+          "-DER_TRANSLATE",
+          "-DER13_OVERLAY_HOST_TEST",
+          "-DER567_TEST_TRACE",
+          "-DER567_TEST_FUSION",
+          "-DER567_TEST_BULK",
+          "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic",
+          "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/include",
+          "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/tools/phase567_perf",
+          "-I/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_scroll_matrices_run",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs/scroll/scroll_ram_compat_differential.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs/scroll/scroll_bulk_r06.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/phase567/cpu/er567_overlay.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs/scroll/scroll_bulk_gateway.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/work/phase567/cpu/er567_scroll_bulk.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_scroll_matrices_run/ram/frozen.o",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/m68k.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_arith.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_bit.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_control.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_logic.c",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_move.c",
+          "-o",
+          "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_scroll_matrices_run/ram/test"
+        ],
+        [
+          "/workspace/scratch/5ff592c17efa/performance_recovery/publication_proofs_scroll_matrices_run/ram/test"
+        ]
+      ],
+      "results": [
+        {
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "exit": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "exit": 0,
+          "stdout": "{\"bulk_cases\":29726,\"admission_cases\":22,\"alias_cases\":6460,\"boundary_cases\":23244,\"guard_cases\":39,\"positive_phase_pairs\":4,\"bulk_batches\":12056,\"bulk_groups\":85998}\n",
+          "stderr": ""
+        }
+      ],
+      "binary_sha256": "0ddb52d999f42d0cb58580eaead72129afc05bf36a8d0fb8834a9823ebc55100",
+      "report": {
+        "bulk_cases": 29726,
+        "admission_cases": 22,
+        "alias_cases": 6460,
+        "boundary_cases": 23244,
+        "guard_cases": 39,
+        "positive_phase_pairs": 4,
+        "bulk_batches": 12056,
+        "bulk_groups": 85998
+      },
+      "passed": true
+    }
+  ],
+  "scope": "Existing differential matrices only; no native timing claim.",
+  "inputs_unchanged": true,
+  "generated_fixture_unchanged": true,
+  "passed": true
+}

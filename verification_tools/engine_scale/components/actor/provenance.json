@@ -1,0 +1,16 @@
+{
+  "actor_adversarial.c": {
+    "original": "review_scale/actor_adversarial.c",
+    "original_sha256": "0e01885ab1510be43845bd45279e7a339dcb012f3dba3d0868c4cea4b0b2702c",
+    "portable_sha256": "0e01885ab1510be43845bd45279e7a339dcb012f3dba3d0868c4cea4b0b2702c",
+    "changes": []
+  },
+  "actor_groups_differential.c": {
+    "original": "actor_bulk/actor_groups_differential.c",
+    "original_sha256": "ef110b71a5591f9fe6b1317d827f30c64893dd91fb5d5d0cf23ba84604127375",
+    "portable_sha256": "01499c1b2c3380102b869c4b1b02f21b43b3fb57cd5beddcaf446c4517febe83",
+    "changes": [
+      "Two include path prefixes removed; differential.c and actor_full_original_pcs.inc retain their names."
+    ]
+  }
+}

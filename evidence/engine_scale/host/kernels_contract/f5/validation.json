@@ -1,0 +1,74 @@
+{
+  "format": "r06-host-exact-replay-v1",
+  "base_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "role": "candidate",
+  "phase": 5,
+  "checkpoint": "54382_active",
+  "checkpoint_sha256": "0fc280d24e35de47e7a5c59203ff6a54c771269e8cd194a413c8c8ce4d8d3bec",
+  "start": 54382,
+  "end": 55022,
+  "warmup_jobs": 40,
+  "measured_jobs": 600,
+  "joined_frames_compared": 640,
+  "frame_bytes": 56744,
+  "schema": {
+    "cpu": 146,
+    "cpu_extra": 68,
+    "board": 53336,
+    "ports": 512,
+    "device": 24,
+    "map_dirty": 32,
+    "row_dirty": 16,
+    "pal_dirty": 8,
+    "pal_generation": 4,
+    "raster": 550,
+    "visible_rows": 2048,
+    "board_ram_offset": 32800
+  },
+  "different_frames": 0,
+  "first_differences": [],
+  "stream_sha256": {
+    "control": "cfe336391936c79ed2eaf51416c7763e790e165b0541204a6bf06b1ff2037736",
+    "candidate": "cfe336391936c79ed2eaf51416c7763e790e165b0541204a6bf06b1ff2037736"
+  },
+  "measured_stream_sha256": {
+    "control": "c7f367518910c6e5fb782fa1c8ad8d30ae0f3ee7919bc6d47338f45e8f633b5f",
+    "candidate": "c7f367518910c6e5fb782fa1c8ad8d30ae0f3ee7919bc6d47338f45e8f633b5f"
+  },
+  "final_state_sha256": {
+    "control": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae",
+    "candidate": "5eb3d80d31b1a9f2579729e8045b8d74e5f9da20df6a81439b47c189165eb5ae"
+  },
+  "exit_codes": {
+    "control": 0,
+    "candidate": 0
+  },
+  "commands": {
+    "control": [
+      "/workspace/scratch/5ff592c17efa/performance_recovery/generic_profile/baseline",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/evidence/r03/route/54382_active.erb",
+      "54382",
+      "55022",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/combined_host/kernels_contract/host/candidate/f5/control"
+    ],
+    "candidate": [
+      "/workspace/scratch/5ff592c17efa/performance_recovery/combined_host/kernels_contract/host/candidate/replay",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/evidence/r03/route/54382_active.erb",
+      "54382",
+      "55022",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/combined_host/kernels_contract/host/candidate/f5/candidate"
+    ]
+  },
+  "cwd": "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base",
+  "binary_sha256": "31409cb7dbaf7e11e0893e27249a5217378999c83a82202b36296411a02ccfa7",
+  "baseline_sha256": "f876cb04aef977b277231f659571b38f08b5976a632bc2d25b142ca3d15853e5",
+  "final_erb_sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+  "accepted_native_r06_final_erb_sha256": "46d88a1b4fdf2f7e4a44e0649d0d69bb2321edab4d067dd11de632134e0c55c5",
+  "accepted_native_terminal_tick": 55022,
+  "run_info": {
+    "overlay_active_at_end": true,
+    "terminal_tick": 55022
+  },
+  "scope": "Host exact state witness; no host timing/FPS or physical-Saturn performance claim.",
+  "passed": true
+}

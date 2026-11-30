@@ -1,0 +1,21 @@
+{
+  "format": "r06-engine-scale-final-delivery-check-v1",
+  "passed": true,
+  "selected_sources_match_repo_work_and_variant": 10,
+  "original_tests": 193,
+  "native_windows_passed": [
+    5,
+    6,
+    7
+  ],
+  "enabled_complete_host_states": 11720,
+  "disabled_complete_host_states": 1920,
+  "ordinary_cold_start_passed": true,
+  "production_memory_admission_passed": true,
+  "archives_complete_and_payload_hashes_verified": 2,
+  "delivery_files_saved": true,
+  "portable_regression_original_source_pins_supplied": 53,
+  "documented_arcade_speed_goal_still_open": true,
+  "selected_manifest_sha256": "2016878546b292310eeaa53080b1a0a8f22e417c8191ddbf7178c95f5adfd8dd",
+  "scope": "Checks delivery against completed evidence; no additional performance run or expanded campaign claim."
+}

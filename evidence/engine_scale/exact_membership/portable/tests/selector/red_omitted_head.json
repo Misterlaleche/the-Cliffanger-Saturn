@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/dev/shm/membership_portability_final/output/tests/selector/selector",
+    "omitted"
+  ],
+  "returncode": 1,
+  "result": {
+    "passed": false,
+    "cases": 524293,
+    "original_even_heads": 2141,
+    "false_positive_even": 0,
+    "false_negative_even": 1
+  },
+  "binary_sha256": "b1761296b3b6e190b0f3ec9cc69e3080ac1e727b35ea9fe8dabfcd196339ad5c"
+}

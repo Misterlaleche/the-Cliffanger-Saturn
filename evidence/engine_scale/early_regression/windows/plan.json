@@ -1,0 +1,148 @@
+{
+  "format": "r06-early-regression-plan-v1",
+  "base_commit": "9d0293255f759e2ef538429827c405714d16f093",
+  "label": "kernels_contract",
+  "binary_sha256": {
+    "baseline": "f876cb04aef977b277231f659571b38f08b5976a632bc2d25b142ca3d15853e5",
+    "candidate": "31409cb7dbaf7e11e0893e27249a5217378999c83a82202b36296411a02ccfa7"
+  },
+  "pins": {
+    "/workspace/scratch/5ff592c17efa/performance_recovery/generic_profile/baseline": "f876cb04aef977b277231f659571b38f08b5976a632bc2d25b142ca3d15853e5",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/combined_host/kernels_contract/host/candidate/replay": "31409cb7dbaf7e11e0893e27249a5217378999c83a82202b36296411a02ccfa7",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/cd/PROGRAM.BIN": "899cda0a02f78a2adca384162d868a86c0523e904f99f68b64bcdab308538ffe",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/phase34/evidence/route/inputs.tsv": "b73d3e9b717be7b00340711eab8f00185135b552680945c0ce2f29e99afb1e93",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/phase34/evidence/route/states.tsv": "dc65880eff02c1179c2e371681c477b024a360b0b649a70902ba6b6306e09f43",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/early_regression/run_windows.py": "a2fcece931ca70be95613fcf28db33af58a1c7e859cbe7e414b00a76ec91ffc3"
+  },
+  "windows": [
+    {
+      "name": "f1_early",
+      "start": 900,
+      "end": 1540,
+      "frames": 640,
+      "required_active_phases": [
+        1
+      ]
+    },
+    {
+      "name": "f1_late",
+      "start": 8400,
+      "end": 9040,
+      "frames": 640,
+      "required_active_phases": [
+        1
+      ]
+    },
+    {
+      "name": "f1_f2",
+      "start": 11400,
+      "end": 12040,
+      "frames": 640,
+      "required_active_phases": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "f2_early",
+      "start": 12300,
+      "end": 12940,
+      "frames": 640,
+      "required_active_phases": [
+        2
+      ]
+    },
+    {
+      "name": "f2_late",
+      "start": 21900,
+      "end": 22540,
+      "frames": 640,
+      "required_active_phases": [
+        2
+      ]
+    },
+    {
+      "name": "f2_f3",
+      "start": 25500,
+      "end": 26140,
+      "frames": 640,
+      "required_active_phases": [
+        2,
+        3
+      ]
+    },
+    {
+      "name": "f3_early",
+      "start": 26400,
+      "end": 27040,
+      "frames": 640,
+      "required_active_phases": [
+        3
+      ]
+    },
+    {
+      "name": "f3_late",
+      "start": 33000,
+      "end": 33640,
+      "frames": 640,
+      "required_active_phases": [
+        3
+      ]
+    },
+    {
+      "name": "f3_f4",
+      "start": 35700,
+      "end": 36340,
+      "frames": 640,
+      "required_active_phases": [
+        3,
+        4
+      ]
+    },
+    {
+      "name": "f4_early",
+      "start": 36900,
+      "end": 37540,
+      "frames": 640,
+      "required_active_phases": [
+        4
+      ]
+    },
+    {
+      "name": "f4_late",
+      "start": 47100,
+      "end": 47740,
+      "frames": 640,
+      "required_active_phases": [
+        4
+      ]
+    },
+    {
+      "name": "f4_f5",
+      "start": 49200,
+      "end": 49840,
+      "frames": 640,
+      "required_active_phases": [
+        4,
+        5
+      ]
+    },
+    {
+      "name": "credits_middle",
+      "start": 87712,
+      "end": 88352,
+      "frames": 640,
+      "required_active_phases": []
+    },
+    {
+      "name": "credits_terminal",
+      "start": 93000,
+      "end": 93840,
+      "frames": 840,
+      "required_active_phases": []
+    }
+  ],
+  "planned_joined_frames_per_binary": 9160,
+  "compiled": false,
+  "native_or_emulator_execution": false
+}

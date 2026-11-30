@@ -1,0 +1,56 @@
+{
+  "format": "r06-local-form-publication-handoff-v1",
+  "passed": true,
+  "package_files": {
+    "README.md": {
+      "bytes": 2688,
+      "sha256": "540ff00c2352d6045ebe35f9f0425efef04101b08e49a21032e2797c45694488"
+    },
+    "direct_fixture.c": {
+      "bytes": 6095,
+      "sha256": "d44663332120c526d10d96b654ec530d7eff7d548e2ec0710d34f9a8ac1c3dbe"
+    },
+    "expected_results.json": {
+      "bytes": 2704,
+      "sha256": "41aabd8be1830c43643893c61f8bf7c3dcecd2a7014a181eac24d46d26ebd4c9"
+    },
+    "generate_local.py": {
+      "bytes": 7208,
+      "sha256": "2e089e4d63ee90890c716730f1671a2c6dfb938154b9065b173cf5a62e1fe866"
+    },
+    "local_forms.py": {
+      "bytes": 2864,
+      "sha256": "0e66ea3dad78d1513c7e9dd85a24f4e23fd1b82dcc0fa1f21438e819a3c97319"
+    },
+    "original_inputs_sha256.json": {
+      "bytes": 4207,
+      "sha256": "7d1450c3a254c59b45921ba5cd42f7444b6de51e70020926c0967b8f46b255d6"
+    },
+    "prove_local_forms.py": {
+      "bytes": 8538,
+      "sha256": "c974c0937c08354af28aae53aa78ca8c306840ca3dd3fa0ca351c670474d30d2"
+    }
+  },
+  "verification_sha256": "3a3470143d41628432b6d1efd677b9cea55f96512fe17a2760d6cccd78bb486a",
+  "direct_cases": 113952,
+  "oracle_cases": 190408,
+  "local_route_hit_counts": [
+    1232,
+    1376,
+    11008,
+    11264,
+    10880,
+    9856
+  ],
+  "selected_sources_sha256": {
+    "er_local_fast.inc": "475359572b3803d99eb4a5b032d48aa3c1d09dd414fecc6d6ed392bac7ef2c2b",
+    "er_local_forms.inc": "9de87e8716123b96435d1d5fce4d4b1a2721d5ea50b1eff9530f16daa7e06eb0"
+  },
+  "single_execution_per_fixture": true,
+  "relocated_tool": "/dev/shm/local_forms_publication/tool",
+  "relocated_source": "/dev/shm/membership_portability_final/input_tree",
+  "original_sources_changed": false,
+  "fixture_bodies_unchanged": true,
+  "binary_distribution": false,
+  "scope": "Accepted local-inline physical six-form primitive. Final integration, exact-membership and replay evidence remain separate."
+}

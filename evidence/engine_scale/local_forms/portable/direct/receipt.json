@@ -1,0 +1,37 @@
+{
+  "compile_command": [
+    "cc",
+    "-O2",
+    "-std=gnu99",
+    "-DER_TRANSLATE",
+    "-I/dev/shm/local_forms_publication/run/direct",
+    "-I/dev/shm/membership_portability_final/input_tree/project/logic",
+    "-I/dev/shm/membership_portability_final/input_tree/project/logic/core/include",
+    "/dev/shm/local_forms_publication/run/direct/direct.c",
+    "/dev/shm/membership_portability_final/input_tree/project/logic/core/src/m68k/m68k.c",
+    "/dev/shm/membership_portability_final/input_tree/project/logic/core/src/m68k/ops_arith.c",
+    "/dev/shm/membership_portability_final/input_tree/project/logic/core/src/m68k/ops_bit.c",
+    "/dev/shm/membership_portability_final/input_tree/project/logic/core/src/m68k/ops_control.c",
+    "/dev/shm/membership_portability_final/input_tree/project/logic/core/src/m68k/ops_logic.c",
+    "/dev/shm/membership_portability_final/input_tree/project/logic/core/src/m68k/ops_move.c",
+    "-o",
+    "/dev/shm/local_forms_publication/run/direct/test"
+  ],
+  "compile_returncode": 0,
+  "command": [
+    "/dev/shm/local_forms_publication/run/direct/test"
+  ],
+  "returncode": 0,
+  "binary_sha256": "15822091bc3d4eb972daa365ab140bb099786ffb767948c6910b2e4fea821a44",
+  "result": {
+    "passed": true,
+    "cases": 113952,
+    "hits": 86560,
+    "declines": 27392,
+    "failures": 0,
+    "selected_encodings": 272,
+    "boundary_cases": 6800,
+    "unhandled_cases": 65264,
+    "ordered_raw_operand_events": 123469
+  }
+}

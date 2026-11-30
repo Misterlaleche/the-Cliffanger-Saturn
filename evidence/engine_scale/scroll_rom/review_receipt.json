@@ -1,0 +1,55 @@
+{
+  "commands": [
+    [
+      "cc",
+      "-O2",
+      "-std=gnu99",
+      "-DER_TRANSLATE",
+      "-DER13_OVERLAY_HOST_TEST",
+      "-DER567_TEST_TRACE",
+      "-DER567_TEST_ROM_PAGES",
+      "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic",
+      "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/include",
+      "-I/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/tools/phase567_perf",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/review_scale/rom_scroll_review/page_reentry.c",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/scroll_rom_bulk/phase567/cpu/er567_scroll_bulk.c",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/m68k.c",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_arith.c",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_bit.c",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_control.c",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_logic.c",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_move.c",
+      "-o",
+      "/workspace/scratch/5ff592c17efa/performance_recovery/review_scale/rom_scroll_review/page_reentry"
+    ],
+    [
+      "/workspace/scratch/5ff592c17efa/performance_recovery/review_scale/rom_scroll_review/page_reentry"
+    ]
+  ],
+  "cwd": "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base",
+  "input_sha256": {
+    "/workspace/scratch/5ff592c17efa/performance_recovery/review_scale/rom_scroll_review/page_reentry.c": "4e1eb5833c1ba3e19d285b7595832c0cacf89451cc12ce5da450c15588039602",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/scroll_rom_bulk/phase567/cpu/er567_scroll_bulk.c": "9dc302bba48e1c4d2d29eaffe10df9bc2a6abe9d251374e6555cb4bc27902820",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/tools/phase567_perf/differential.c": "0c51f55f32c2f2883e6e4c3e25256f76fdcfdd1c6e5b43b05aa915a14d11838b",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/board.c": "f86468822b7035cb5c4dc1475b0819a7f745b49332f3b536ea78e770183ff466",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/m68k.c": "f6e0f82a46557a3e76198fef51d9a9313cf830ba418780c184e46e992c70378b",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_arith.c": "0a331a6e6fc3778be6ad689f822c0d54420663c693989d37afa3d5cb3404e99e",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_bit.c": "7a0cf826822a9f51727ec4c4660b4f68189c5fbe57c0a7a635896eb3103b33ee",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_control.c": "dfc5efb985ef22d0ef07a645660ee9e4518f84e18eb71df7cf89d384379cbff2",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_logic.c": "1912091e26208ae7fd2151dc24934093f8f2af79fc534a09fd3905aafdecc0bd",
+    "/workspace/scratch/5ff592c17efa/performance_recovery/r06_base/project/logic/core/src/m68k/ops_move.c": "e36c29f4051de06154103dc36c4b1b8b07cad060b3a53d8de4c13b38a7be73f0"
+  },
+  "results": [
+    {
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "exit": 0,
+      "stdout": "{\"cases\":292,\"hits\":248,\"single_group_caps\":48,\"warm_reverse_hits\":36,\"evicted_reentry_hits\":104,\"original_steps\":5544,\"failures\":0}\n",
+      "stderr": ""
+    }
+  ],
+  "passed": true
+}
